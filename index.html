@@ -96,6 +96,17 @@ svg text{font-family:var(--body);fill:var(--muted);font-size:12px}
 ol.refs{margin:0;padding-left:1.6em;display:flex;flex-direction:column;gap:10px;max-width:80ch}
 ol.refs li:target,ol.refs li.hit{background:var(--leaf-soft)}
 .note{background:var(--sunk);border-radius:8px;padding:14px;max-width:80ch}
+.hb{display:grid;grid-template-columns:9.5em minmax(0,1fr) 3.2em;gap:8px;align-items:center;font-size:.95rem}
+.hb i{display:block;height:18px;border-radius:4px;min-width:2px}
+.hb b{font-variant-numeric:tabular-nums;text-align:right}
+.scroll{overflow-x:auto}
+table.cmp{border-collapse:collapse;width:100%;min-width:420px;font-size:.97rem}
+table.cmp th,table.cmp td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+table.cmp th{font-family:var(--display)}
+.pp{fill:var(--line);stroke:var(--muted);stroke-width:1.5}
+.pp.on{fill:var(--leaf);stroke:var(--leaf)}
+.pl{stroke:var(--muted);stroke-width:5;fill:none;stroke-linecap:round}
+.pl.on{stroke:var(--leaf)}
 @media (prefers-reduced-motion:no-preference){.card,.seg button,nav a{transition:background-color .15s,border-color .15s}}
 </style>
 
@@ -110,60 +121,147 @@ ol.refs li:target,ol.refs li.hit{background:var(--leaf-soft)}
   <div class="notes">
     <p class="eyebrow">Plant physiology for farmers</p>
     <h1>A crop is a living factory. Learn how to keep it running.</h1>
-    <p class="lede">Six short lessons. Each one explains one thing the plant does, lets you try it with a hands-on tool, and tells you what to do about it on the farm. Every fact is linked to the published research it comes from.</p>
+    <p class="lede">Eight short lessons that follow the plant science chapter of the Form 5 agriculture syllabus (Sains Tumbuhan). Each one explains one thing the plant does, lets you try it with a hands-on tool, and tells you what to do about it on the farm. Every fact is linked to the published research it comes from.</p>
   </div>
   <div class="lessons" id="lessonCards"></div>
   <p class="small">The tools use simplified models with typical values. They teach the principle. They do not replace local advice, soil tests or leaf tests for your own crop.</p>
 </section>
 
+<!-- PLANT -->
+<section class="view" id="view-plant" hidden>
+  <div class="notes"><p class="eyebrow">Lesson 1</p><h2>Know your plant: parts and plumbing</h2>
+  <p class="lede">Every crop is built from the same few parts. Knowing what each part does, and which of two big groups your crop belongs to, explains a lot of everyday farm practice.</p></div>
+  <div class="split">
+    <div class="tool">
+      <h3>Plant explorer <span class="tag">Tap a part</span></h3>
+      <div class="seg" id="pl-seg" role="group" aria-label="Plant part"></div>
+      <svg id="pl-svg" viewBox="0 0 300 250" role="img" aria-label="Simple drawing of a plant with flower, leaves, stem and roots" style="max-width:300px;align-self:center"></svg>
+      <div class="readout"><h3 id="pl-name"></h3><span id="pl-what"></span><span class="small" id="pl-farm"></span></div>
+      <p class="small">Structure and function summarised from Esau's Plant Anatomy<a class="cite" data-ref="esau"></a>, Taiz et al.<a class="cite" data-ref="taiz"></a> and Hetherington &amp; Woodward on stomata.<a class="cite" data-ref="hetherington"></a></p>
+    </div>
+    <div class="notes">
+      <p>Flowering crops fall into two groups. <b>Monocots</b> (monokotiledon) sprout with one seed leaf. <b>Dicots</b> (dikotiledon) sprout with two. The difference runs through the whole plant.<a class="cite" data-ref="esau"></a></p>
+      <div class="scroll"><table class="cmp">
+        <tr><th></th><th>Monocot</th><th>Dicot</th></tr>
+        <tr><td><b>Seed leaves</b></td><td>One</td><td>Two</td></tr>
+        <tr><td><b>Roots</b></td><td>Many thin fibrous roots</td><td>One main taproot with branches</td></tr>
+        <tr><td><b>Leaf veins</b></td><td>Parallel</td><td>Branching net</td></tr>
+        <tr><td><b>Flower parts</b></td><td>In threes</td><td>In fours or fives</td></tr>
+        <tr><td><b>Stem</b></td><td>Pipes scattered, no cambium, does not thicken as wood</td><td>Pipes in a ring with cambium, can thicken every year</td></tr>
+        <tr><td><b>Crops</b></td><td>Rice, maize, sugarcane, oil palm, coconut, banana, ginger</td><td>Chilli, eggplant, beans, rubber, durian, papaya, cassava</td></tr>
+      </table></div>
+      <p class="small">Botanists now split the old dicot group further, but the two-group rule still works well for crops.<a class="cite" data-ref="apg"></a></p>
+      <div class="farm"><h3>On the farm</h3><ul>
+        <li><b>Grafting and budding</b> need cambium, so they work on dicot trees such as durian, mango and rubber, and not on palms.</li>
+        <li><b>Palms have one growing point.</b> If the crown bud of an oil palm or coconut dies, the whole palm dies.</li>
+        <li><b>Some weedkillers are selective.</b> Auxin-type products such as 2,4-D hit broadleaf (dicot) weeds much harder than grasses, which is why they can be used in rice and maize.<a class="cite" data-ref="grossmann"></a></li>
+        <li><b>Fibrous roots feed near the surface,</b> so monocot crops respond quickly to top-dressing and suffer quickly when the topsoil dries.</li>
+      </ul></div>
+    </div>
+  </div>
+  <div class="tool" style="max-width:560px">
+    <h3>Monocot or dicot? <span class="tag">Quick sorter</span></h3>
+    <div class="readout"><span class="unit">Which group does this crop belong to?</span><span class="big" id="so-crop"></span><span id="so-msg"></span></div>
+    <div class="seg"><button id="so-m" class="btn">Monocot</button><button id="so-d" class="btn">Dicot</button><button id="so-next" class="btn primary">Next crop</button></div>
+    <p class="small" id="so-score"></p>
+  </div>
+</section>
+
 <!-- LIGHT -->
 <section class="view" id="view-light" hidden>
-  <div class="notes"><p class="eyebrow">Lesson 1</p><h2>Light: how a leaf makes food</h2>
-  <p class="lede">Leaves use sunlight to turn carbon dioxide from the air and water from the soil into sugar. Sugar is what builds grain, fruit, roots and tubers.</p></div>
+  <div class="notes"><p class="eyebrow">Lesson 2</p><h2>Photosynthesis: how a leaf makes food</h2>
+  <p class="lede">In photosynthesis (fotosintesis), leaves use sunlight to turn carbon dioxide from the air and water from the soil into sugar, and give off oxygen. Sugar is what builds grain, fruit, roots and tubers.</p></div>
   <div class="split">
     <div class="notes">
       <p>More light gives more sugar, but only up to a point. A single leaf fills up at well below full sun. After that, something else is holding it back: temperature, water, or nutrients such as nitrogen, which the leaf needs to build its sugar-making machinery.<a class="cite" data-ref="farquhar"></a><a class="cite" data-ref="evans"></a></p>
-      <p>Crops come in two main types. <b>C3 crops</b> (rice, wheat, soybean, potato, tomato) do best in mild weather. <b>C4 crops</b> (maize, sugarcane, sorghum, millet) have an extra pump that concentrates carbon dioxide inside the leaf, so they keep working in strong sun and heat.<a class="cite" data-ref="sage"></a><a class="cite" data-ref="ehleringer"></a></p>
+      <p>The green pigment chlorophyll catches the light. A leaf needs nitrogen and magnesium to build chlorophyll and iron to make it, so a pale leaf is a weak factory.<a class="cite" data-ref="marschner"></a> Carbon dioxide is the raw material. Air holds only about 0.04% of it, and in bright light that small supply is often what holds a leaf back.<a class="cite" data-ref="ainsworth"></a></p>
+      <p>Crops come in two main types. <b>C3 crops</b> (rice, soybean, chilli, tomato, oil palm) do best in mild to warm weather. <b>C4 crops</b> (maize, sugarcane, sorghum, millet) have an extra pump that concentrates carbon dioxide inside the leaf, so they keep working in strong sun and heat.<a class="cite" data-ref="sage"></a><a class="cite" data-ref="ehleringer"></a></p>
       <p>Even a healthy crop turns only a few percent of the sunlight it receives into plant material, so every lost leaf-day counts.<a class="cite" data-ref="zhu"></a></p>
       <div class="farm"><h3>On the farm</h3><ul>
         <li>Plant at a spacing that lets the canopy close quickly but does not leave lower leaves in deep shade.</li>
         <li>Protect leaves from pests and disease. Damaged leaf area is lost factory floor.</li>
         <li>Pale leaves short of nitrogen cannot use the light they receive.</li>
-        <li>Match the crop to the season: C4 crops for the hot months, C3 crops for the cooler ones.</li>
+        <li>In open, hot, sunny fields C4 crops such as maize and sugarcane make the most of the light.</li>
+        <li>In a closed greenhouse, still air can run short of carbon dioxide by midday. Ventilate.</li>
       </ul></div>
     </div>
     <div class="tool">
       <h3>Leaf food-making simulator <span class="tag">Illustrative model</span></h3>
       <div class="seg" role="group" aria-label="Crop type">
-        <button id="ps-c3" aria-pressed="true">C3 crop (rice, wheat)</button>
+        <button id="ps-c3" aria-pressed="true">C3 crop (rice, chilli)</button>
         <button id="ps-c4" aria-pressed="false">C4 crop (maize, sugarcane)</button>
       </div>
       <div class="ctl"><label for="ps-light">Sunlight on the leaf</label><output id="ps-light-o"></output>
         <input type="range" id="ps-light" min="0" max="2000" step="25" value="900"></div>
       <div class="ctl"><label for="ps-temp">Leaf temperature</label><output id="ps-temp-o"></output>
-        <input type="range" id="ps-temp" min="8" max="45" step="1" value="26"></div>
+        <input type="range" id="ps-temp" min="8" max="45" step="1" value="30"></div>
+      <div class="ctl"><label for="ps-co2">Carbon dioxide in the air</label><output id="ps-co2-o"></output>
+        <input type="range" id="ps-co2" min="150" max="1200" step="10" value="420"></div>
       <svg id="ps-chart" viewBox="0 0 480 270" role="img" aria-label="Chart of sugar-making rate against light for C3 and C4 leaves"></svg>
       <div class="readout"><span class="unit">Sugar-making rate</span><span class="big" id="ps-rate"></span><span id="ps-msg"></span></div>
-      <p class="small">Curve shape after Marshall &amp; Biscoe<a class="cite" data-ref="marshall"></a>; light-use efficiency and temperature behaviour after Ehleringer &amp; Björkman<a class="cite" data-ref="ehleringer"></a> and Sage &amp; Kubien.<a class="cite" data-ref="sage"></a> Full midday sun is about 2000 units (µmol of light per m² per second).</p>
+      <p class="small">Curve shape after Marshall &amp; Biscoe<a class="cite" data-ref="marshall"></a>; light-use efficiency and temperature behaviour after Ehleringer &amp; Björkman<a class="cite" data-ref="ehleringer"></a> and Sage &amp; Kubien.<a class="cite" data-ref="sage"></a> Response to carbon dioxide after Ainsworth &amp; Long.<a class="cite" data-ref="ainsworth"></a> Full midday sun is about 2000 units (µmol of light per m² per second).</p>
+    </div>
+  </div>
+</section>
+
+<!-- RESPIRATION -->
+<section class="view" id="view-respiration" hidden>
+  <div class="notes"><p class="eyebrow">Lesson 3</p><h2>Respiration: how the plant spends its sugar</h2>
+  <p class="lede">Making sugar is only half the story. Every living cell burns sugar with oxygen to get energy for growth and upkeep. This is respiration (respirasi), and it runs day and night.</p></div>
+  <div class="split">
+    <div class="notes">
+      <p>Only green parts in the light make sugar. Roots, stems, flowers, fruit and seeds all spend it. Over a season a crop uses a large share of the sugar it makes, often a third to a half, just to stay alive and build new tissue.<a class="cite" data-ref="amthor"></a></p>
+      <p>A plant grows only when it makes more than it spends. The light level where the two are equal is the <b>break-even point</b> (titik keseimbangan). You can see it on the chart in Lesson 2, where the curve crosses zero.</p>
+      <p>Respiration speeds up with warmth, roughly doubling for every 10 °C over the normal range.<a class="cite" data-ref="atkin"></a> Photosynthesis stops at sunset but respiration does not, so warm nights are costly. In a long-running rice trial, grain yield fell about 10% for each 1 °C rise in night temperature.<a class="cite" data-ref="peng"></a></p>
+      <p>Roots respire too, and they need oxygen from air spaces in the soil. In waterlogged or compacted soil they run short of energy and stop taking up water and nutrients.<a class="cite" data-ref="bailey"></a></p>
+      <div class="farm"><h3>On the farm</h3><ul>
+        <li>Keep soil open and drained so roots can breathe. Raised beds help in wet seasons.</li>
+        <li>Avoid heavy shade and crowding. Leaves below the break-even light cost the plant more than they earn.</li>
+        <li>Harvested fruit, vegetables and grain are still alive and still burning sugar. Cool, shaded storage slows the loss.<a class="cite" data-ref="taiz"></a></li>
+        <li>Expect lower yields in seasons with hot nights, and choose varieties bred for them where available.</li>
+      </ul></div>
+    </div>
+    <div class="tool">
+      <h3>One day's sugar budget <span class="tag">Illustrative model</span></h3>
+      <div class="ctl"><label for="rs-light">Average daylight on the leaf</label><output id="rs-light-o"></output>
+        <input type="range" id="rs-light" min="50" max="1800" step="25" value="900"></div>
+      <div class="ctl"><label for="rs-day">Day temperature</label><output id="rs-day-o"></output>
+        <input type="range" id="rs-day" min="20" max="40" step="1" value="31"></div>
+      <div class="ctl"><label for="rs-night">Night temperature</label><output id="rs-night-o"></output>
+        <input type="range" id="rs-night" min="15" max="32" step="1" value="24"></div>
+      <div id="rs-bars" style="display:flex;flex-direction:column;gap:8px"></div>
+      <div class="readout"><span class="unit">Sugar kept for growth and yield</span><span class="big" id="rs-val"></span><span id="rs-msg"></span></div>
+      <p class="small">A 12-hour day and 12-hour night for a C3 crop such as rice. Whole-plant respiration is scaled so that it falls in the range reported by Amthor<a class="cite" data-ref="amthor"></a>, with the temperature response from Atkin &amp; Tjoelker.<a class="cite" data-ref="atkin"></a> Units are relative.</p>
     </div>
   </div>
 </section>
 
 <!-- WATER -->
 <section class="view" id="view-water" hidden>
-  <div class="notes"><p class="eyebrow">Lesson 2</p><h2>Water: the plant's cooling and delivery system</h2>
-  <p class="lede">Almost all the water a crop takes up passes straight through it and evaporates from the leaves. That stream cools the leaf and carries nutrients up from the roots.</p></div>
+  <div class="notes"><p class="eyebrow">Lesson 4</p><h2>Water: getting it in, and letting it go</h2>
+  <p class="lede">Roots take water in by osmosis (penyerapan). Almost all of it then passes straight through the plant and evaporates from the leaves (transpirasi). That stream cools the leaf and carries nutrients up from the roots.</p></div>
   <div class="split">
     <div class="notes">
+      <p>Water moves through root cell membranes towards the side with more dissolved material. Root cells are normally richer in dissolved sugars and salts than the soil water, so water flows in and keeps the cells firm.<a class="cite" data-ref="maurel"></a><a class="cite" data-ref="taiz"></a> If the soil water becomes saltier than the root, the flow stops or reverses and the plant wilts in wet soil.<a class="cite" data-ref="munns"></a></p>
       <p>Water leaves through tiny pores called <b>stomata</b>. The same pores let carbon dioxide in. So the plant faces a trade: open pores to feed, or closed pores to save water. It cannot do both.<a class="cite" data-ref="buckley"></a><a class="cite" data-ref="taiz"></a></p>
       <p>Evaporation from the leaf pulls water up from the roots in unbroken threads inside the stem. No pump is needed. If the soil is too dry, the threads break and the leaf wilts.<a class="cite" data-ref="tyree"></a></p>
-      <p>How hard the air pulls depends on its <b>drying power</b> (vapour pressure deficit, VPD): hot, dry air pulls hard; cool, humid air barely pulls. When the pull is too strong the plant closes its pores and stops growing, even in wet soil.<a class="cite" data-ref="grossiord"></a></p>
+      <p>How hard the air pulls depends on its <b>drying power</b> (vapour pressure deficit, VPD): hot, dry air pulls hard; cool, humid air barely pulls. Wind and bright sun increase the pull further. When the pull is too strong the plant closes its pores and stops growing, even in wet soil.<a class="cite" data-ref="grossiord"></a></p>
       <div class="farm"><h3>On the farm</h3><ul>
+        <li>Never pile fertiliser against the stem or roots, and water it in. A strong fertiliser solution pulls water out of root cells. This is fertiliser burn.</li>
         <li>Irrigate before the hottest part of the day, so the plant enters the afternoon with a full supply.</li>
         <li>Midday leaf rolling or wilting in moist soil is the air, not the soil. Shade nets, windbreaks and mulch help.</li>
         <li>In still, humid weather, calcium delivery to fruit slows down because calcium only travels with the water stream. This is one cause of blossom-end rot and tip burn.<a class="cite" data-ref="white"></a></li>
         <li>Very humid air keeps leaves wet and favours fungal disease. Open the canopy for airflow.</li>
       </ul></div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:18px;min-width:0">
+    <div class="tool">
+      <h3>Root cell in soil water <span class="tag">Osmosis</span></h3>
+      <div class="ctl"><label for="os-c">Salts and fertiliser dissolved in the soil water</label><output id="os-c-o"></output>
+        <input type="range" id="os-c" min="0" max="100" step="1" value="12"></div>
+      <svg id="os-svg" viewBox="0 0 480 190" role="img" aria-label="A plant cell swelling or shrinking as water moves in or out"></svg>
+      <div class="readout"><h3 id="os-state"></h3><span id="os-msg"></span></div>
+      <p class="small">A teaching sketch of one cell. Plant water relations after Taiz et al.<a class="cite" data-ref="taiz"></a>; salt effects after Munns &amp; Tester.<a class="cite" data-ref="munns"></a></p>
     </div>
     <div class="tool">
       <h3>Air drying-power meter <span class="tag">FAO-56 formula</span></h3>
@@ -179,12 +277,43 @@ ol.refs li:target,ol.refs li.hit{background:var(--leaf-soft)}
       </div>
       <p class="small">Calculated with the saturation vapour pressure equation in FAO Irrigation and Drainage Paper 56.<a class="cite" data-ref="fao56"></a> The coloured bands are rules of thumb for teaching. The comfortable range differs between crops.<a class="cite" data-ref="grossiord"></a></p>
     </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSPORT -->
+<section class="view" id="view-transport" hidden>
+  <div class="notes"><p class="eyebrow">Lesson 5</p><h2>Transport: moving sugar to where it is needed</h2>
+  <p class="lede">A plant has two sets of pipes. One carries water up. The other carries sugar from the leaves to every part that cannot feed itself. Moving sugar is called translocation (translokasi).</p></div>
+  <div class="split">
+    <div class="notes">
+      <p><b>Xylem</b> carries water and minerals one way, from roots to leaves, pulled by evaporation. <b>Phloem</b> carries sugar, mostly as sucrose, in whichever direction it is needed.<a class="cite" data-ref="taiz"></a></p>
+      <p>Mature leaves are the <b>sources</b>. Roots, shoot tips, flowers, fruit, seeds and tubers are the <b>sinks</b>. Leaves load sugar into the phloem, water follows by osmosis, and the pressure pushes the sugary sap towards the sinks, where it is unloaded.<a class="cite" data-ref="knoblauch"></a></p>
+      <p>Sinks compete. Yield depends on both how much sugar the leaves make and how it is shared out among the parts you harvest.<a class="cite" data-ref="lemoine"></a><a class="cite" data-ref="smith"></a></p>
+      <div class="farm"><h3>On the farm</h3><ul>
+        <li><b>Thin fruit</b> when a tree sets more than its leaves can feed. You get fewer, larger fruits.</li>
+        <li><b>Protect the leaves nearest the fruit</b> during filling. They supply most of its sugar.</li>
+        <li><b>Marcotting (air layering)</b> works because removing a ring of bark cuts the phloem. Sugar and hormones collect above the cut and new roots form there.</li>
+        <li><b>Ring damage to the bark</b> from tools, wire or animals starves the roots and can kill a tree, even though water still moves up.</li>
+        <li><b>Remove suckers and water shoots</b> you do not want. They are sinks that take sugar from the crop.</li>
+      </ul></div>
+    </div>
+    <div class="tool">
+      <h3>Leaves and fruit: who gets the sugar? <span class="tag">Illustrative model</span></h3>
+      <div class="ctl"><label for="tr-l">Healthy leaves (sources)</label><output id="tr-l-o"></output>
+        <input type="range" id="tr-l" min="4" max="40" step="1" value="20"></div>
+      <div class="ctl"><label for="tr-f">Fruits on the plant (sinks)</label><output id="tr-f-o"></output>
+        <input type="range" id="tr-f" min="1" max="30" step="1" value="14"></div>
+      <svg id="tr-svg" viewBox="0 0 480 200" role="img" aria-label="Leaves above and fruits below, with fruit size changing"></svg>
+      <div class="readout"><span class="unit">Size each fruit can reach</span><span class="big" id="tr-val"></span><span id="tr-msg"></span></div>
+      <p class="small">Assumes each leaf supplies one unit of sugar, roots and shoots take 30%, and a fruit needs two units to reach full size. Real figures differ for every crop. The principle follows Lemoine et al.<a class="cite" data-ref="lemoine"></a> and Smith et al.<a class="cite" data-ref="smith"></a></p>
+    </div>
   </div>
 </section>
 
 <!-- NUTRIENTS -->
 <section class="view" id="view-nutrients" hidden>
-  <div class="notes"><p class="eyebrow">Lesson 3</p><h2>Nutrients: what the plant eats</h2>
+  <div class="notes"><p class="eyebrow">Lesson 6</p><h2>Nutrients: what the plant eats</h2>
   <p class="lede">Plants need 17 elements. Three come from air and water. The other fourteen come from the soil, and a shortage of any single one limits the whole crop.</p></div>
   <div class="split">
     <div class="notes">
@@ -214,7 +343,7 @@ ol.refs li:target,ol.refs li.hit{background:var(--leaf-soft)}
 
 <!-- HORMONES -->
 <section class="view" id="view-hormones" hidden>
-  <div class="notes"><p class="eyebrow">Lesson 4</p><h2>Hormones: the plant's internal messages</h2>
+  <div class="notes"><p class="eyebrow">Lesson 7</p><h2>Hormones: the plant's internal messages</h2>
   <p class="lede">Plants have no nerves. They send chemical messages instead. Five classic hormones decide when to grow, branch, ripen, rest or shut down.<a class="cite" data-ref="santner"></a><a class="cite" data-ref="davies"></a></p></div>
   <div class="tool">
     <h3>Pick a farm practice. See which message you are sending. <span class="tag">Tap to try</span></h3>
@@ -229,49 +358,16 @@ ol.refs li:target,ol.refs li.hit{background:var(--leaf-soft)}
   </ul></div></div>
 </section>
 
-<!-- TIME -->
-<section class="view" id="view-time" hidden>
-  <div class="notes"><p class="eyebrow">Lesson 5</p><h2>Heat and time: the crop's clock runs on temperature</h2>
-  <p class="lede">A crop does not count days. It counts warmth. Warm days move it quickly towards flowering and harvest. Cool days slow it down.</p></div>
-  <div class="split">
-    <div class="notes">
-      <p>Each crop has a <b>base temperature</b> below which it stops developing. Warmth above the base is added up day by day as <b>growing degree days</b> (GDD). A variety needs roughly the same total each season to reach a given stage, whatever the calendar says.<a class="cite" data-ref="mcmaster"></a></p>
-      <p>There is an upper limit too. Above it, extra heat no longer speeds the crop and starts to harm it. Flowering is the most sensitive time: a few very hot days at pollination can cut grain or fruit set badly.<a class="cite" data-ref="hatfield"></a></p>
-      <div class="farm"><h3>On the farm</h3><ul>
-        <li>Use heat units, not the calendar, to time top-dressing, scouting and harvest.</li>
-        <li>Choose a planting date that keeps flowering away from the hottest weeks.</li>
-        <li>Ask your seed supplier for the heat-unit requirement of the variety. It differs a lot between varieties.</li>
-      </ul></div>
-    </div>
-    <div class="tool">
-      <h3>Heat-unit calculator <span class="tag">Growing degree days</span></h3>
-      <div class="seg" role="group" aria-label="Crop preset" id="gdd-seg">
-        <button data-b="10" data-c="30" aria-pressed="true">Maize</button>
-        <button data-b="0" data-c="40" aria-pressed="false">Wheat</button>
-        <button data-b="" data-c="" aria-pressed="false">My own values</button>
-      </div>
-      <div class="fields">
-        <label for="gdd-min">Night low (°C)<input type="number" id="gdd-min" value="18" step="0.5"></label>
-        <label for="gdd-max">Day high (°C)<input type="number" id="gdd-max" value="31" step="0.5"></label>
-        <label for="gdd-base">Base (°C)<input type="number" id="gdd-base" value="10" step="0.5"></label>
-        <label for="gdd-cap">Upper limit (°C)<input type="number" id="gdd-cap" value="30" step="0.5"></label>
-        <label for="gdd-target">Target heat units<input type="number" id="gdd-target" value="800" step="10"></label>
-      </div>
-      <div class="readout"><span class="unit">Heat units gained on a day like this</span><span class="big" id="gdd-val"></span><span id="gdd-msg"></span></div>
-      <p class="small">Method and the maize (base 10 °C, limit 30 °C) and wheat (base 0 °C) settings follow McMaster &amp; Wilhelm.<a class="cite" data-ref="mcmaster"></a> The target is an example. Enter the figure for your own variety.</p>
-    </div>
-  </div>
-</section>
-
 <!-- STRESS -->
 <section class="view" id="view-stress" hidden>
-  <div class="notes"><p class="eyebrow">Lesson 6</p><h2>Stress: when the factory slows down</h2>
-  <p class="lede">Drought, heat, flooding and salt all cut yield, often before you can see anything wrong. Knowing what the plant is doing helps you act early.</p></div>
+  <div class="notes"><p class="eyebrow">Lesson 8</p><h2>Stress: when the factory slows down</h2>
+  <p class="lede">Drought, heat, flooding, salt and deep shade all cut yield, often before you can see anything wrong. Knowing what the plant is doing helps you act early.</p></div>
   <div class="grid">
     <div class="card"><h3>Drought</h3><p>The first response is closing the leaf pores. That saves water but stops food-making, so growth slows long before leaves wilt.<a class="cite" data-ref="chaves"></a></p><p class="small"><b>Act:</b> mulch, irrigate at flowering and grain or fruit fill first, control weeds that compete for water.</p></div>
     <div class="card"><h3>Heat</h3><p>High temperature damages the food-making machinery and makes the plant burn sugar faster than it earns it. Pollen is the weakest link.<a class="cite" data-ref="wahid"></a><a class="cite" data-ref="hatfield"></a></p><p class="small"><b>Act:</b> adjust planting date, keep the crop well watered so it can cool itself, use tolerant varieties.</p></div>
     <div class="card"><h3>Flooding</h3><p>Roots need oxygen. In waterlogged soil they suffocate within days, and then they cannot take up water or nutrients, so a flooded crop can look droughted and hungry.<a class="cite" data-ref="bailey"></a></p><p class="small"><b>Act:</b> drainage, raised beds, and nitrogen top-up after the water has gone.</p></div>
     <div class="card"><h3>Salt</h3><p>Salt in the soil holds on to water, so roots struggle to drink. Later, salt builds up in the leaves and poisons them from the edges inward.<a class="cite" data-ref="munns"></a></p><p class="small"><b>Act:</b> test irrigation water, leach salts with good water where drainage allows, choose tolerant crops.</p></div>
+    <div class="card"><h3>Too little light</h3><p>Seedlings kept in the dark or deep shade grow tall, thin and pale as they stretch to find light. They are weak and fall over easily. This is etiolation.<a class="cite" data-ref="taiz"></a></p><p class="small"><b>Act:</b> give nursery seedlings enough light, thin them early, and harden them in stronger light before transplanting.</p></div>
   </div>
   <div class="tool">
     <h3>Salt and yield calculator <span class="tag">Maas–Hoffman model</span></h3>
@@ -291,7 +387,7 @@ ol.refs li:target,ol.refs li.hit{background:var(--leaf-soft)}
 <!-- QUIZ -->
 <section class="view" id="view-quiz" hidden>
   <div class="notes"><p class="eyebrow">Check yourself</p><h2>Field quiz</h2>
-  <p class="lede">Eight questions from the six lessons. Tap an answer to see whether it is right and why.</p></div>
+  <p class="lede">Questions from all eight lessons. Tap an answer to see whether it is right and why.</p></div>
   <div class="readout" style="max-width:420px"><span class="unit">Your score</span><span class="big" id="quiz-score"></span>
     <button class="btn" id="quiz-reset" style="align-self:flex-start">Start again</button></div>
   <div id="quiz" style="display:flex;flex-direction:column;gap:12px;max-width:70ch"></div>
@@ -301,7 +397,7 @@ ol.refs li:target,ol.refs li.hit{background:var(--leaf-soft)}
 <section class="view" id="view-sources" hidden>
   <div class="notes"><p class="eyebrow">Where the facts come from</p><h2>Sources</h2>
   <p class="lede">Every lesson is written in our own words from the published research and reference works below. Numbers in the lessons point to this list.</p></div>
-  <div class="note"><b>How this material was prepared.</b> No text, figure or table has been copied from any textbook or paper. Scientific facts and equations are not owned by anyone, but the credit for discovering them is, so each one is cited. The charts are drawn by this app from simple equations and published parameter values, and are labelled as illustrative where they simplify.</div>
+  <div class="note"><b>How this material was prepared.</b> The choice and order of topics follow chapter 1 (Sains Tumbuhan) of the Malaysian KSSM Pertanian Tingkatan 5 syllabus. No text, figure or table has been copied from that textbook or from any other book or paper. Scientific facts and equations are not owned by anyone, but the credit for discovering them is, so each one is cited. The charts are drawn by this app from simple equations and published parameter values, and are labelled as illustrative where they simplify.</div>
   <ol class="refs" id="refs"></ol>
 </section>
 </main>
@@ -314,32 +410,43 @@ var NS="http://www.w3.org/2000/svg";
 
 /* ---------- references ---------- */
 var REFS=[
+ ["esau","Evert RF (2006). <i>Esau's Plant Anatomy: Meristems, Cells, and Tissues of the Plant Body</i>, 3rd edition. Wiley, Hoboken, NJ.","10.1002/0470047380"],
+ ["taiz","Taiz L, Zeiger E, Møller IM, Murphy A (2015). <i>Plant Physiology and Development</i>, 6th edition. Sinauer Associates, Sunderland, MA.",""],
+ ["hetherington","Hetherington AM, Woodward FI (2003). The role of stomata in sensing and driving environmental change. <i>Nature</i> 424: 901–908.","10.1038/nature01843"],
+ ["apg","The Angiosperm Phylogeny Group (2016). An update of the Angiosperm Phylogeny Group classification for the orders and families of flowering plants: APG IV. <i>Botanical Journal of the Linnean Society</i> 181: 1–20.","10.1111/boj.12385"],
+ ["grossmann","Grossmann K (2010). Auxin herbicides: current status of mechanism and mode of action. <i>Pest Management Science</i> 66: 113–120.","10.1002/ps.1860"],
  ["farquhar","Farquhar GD, von Caemmerer S, Berry JA (1980). A biochemical model of photosynthetic CO₂ assimilation in leaves of C₃ species. <i>Planta</i> 149: 78–90.","10.1007/BF00386231"],
  ["evans","Evans JR (1989). Photosynthesis and nitrogen relationships in leaves of C₃ plants. <i>Oecologia</i> 78: 9–19.","10.1007/BF00377192"],
+ ["marschner","Marschner P, editor (2012). <i>Marschner's Mineral Nutrition of Higher Plants</i>, 3rd edition. Academic Press, London.","10.1016/C2009-0-63043-9"],
+ ["ainsworth","Ainsworth EA, Long SP (2005). What have we learned from 15 years of free-air CO₂ enrichment (FACE)? A meta-analytic review of the responses of photosynthesis, canopy properties and plant production to rising CO₂. <i>New Phytologist</i> 165: 351–372.","10.1111/j.1469-8137.2004.01224.x"],
  ["sage","Sage RF, Kubien DS (2007). The temperature response of C₃ and C₄ photosynthesis. <i>Plant, Cell &amp; Environment</i> 30: 1086–1106.","10.1111/j.1365-3040.2007.01682.x"],
  ["ehleringer","Ehleringer J, Björkman O (1977). Quantum yields for CO₂ uptake in C₃ and C₄ plants. <i>Plant Physiology</i> 59: 86–90.","10.1104/pp.59.1.86"],
  ["zhu","Zhu X-G, Long SP, Ort DR (2010). Improving photosynthetic efficiency for greater yield. <i>Annual Review of Plant Biology</i> 61: 235–261.","10.1146/annurev-arplant-042809-112206"],
  ["marshall","Marshall B, Biscoe PV (1980). A model for C₃ leaves describing the dependence of net photosynthesis on irradiance. <i>Journal of Experimental Botany</i> 31: 29–39.","10.1093/jxb/31.1.29"],
+ ["amthor","Amthor JS (2000). The McCree–de Wit–Penning de Vries–Thornley respiration paradigms: 30 years later. <i>Annals of Botany</i> 86: 1–20.","10.1006/anbo.2000.1175"],
+ ["atkin","Atkin OK, Tjoelker MG (2003). Thermal acclimation and the dynamic response of plant respiration to temperature. <i>Trends in Plant Science</i> 8: 343–351.","10.1016/S1360-1385(03)00136-5"],
+ ["peng","Peng S, Huang J, Sheehy JE, Laza RC, Visperas RM, Zhong X, Centeno GS, Khush GS, Cassman KG (2004). Rice yields decline with higher night temperature from global warming. <i>Proceedings of the National Academy of Sciences</i> 101: 9971–9975.","10.1073/pnas.0403720101"],
+ ["bailey","Bailey-Serres J, Voesenek LACJ (2008). Flooding stress: acclimations and genetic diversity. <i>Annual Review of Plant Biology</i> 59: 313–339.","10.1146/annurev.arplant.59.032607.092752"],
+ ["maurel","Maurel C, Verdoucq L, Luu D-T, Santoni V (2008). Plant aquaporins: membrane channels with multiple integrated functions. <i>Annual Review of Plant Biology</i> 59: 595–624.","10.1146/annurev.arplant.59.032607.092734"],
+ ["munns","Munns R, Tester M (2008). Mechanisms of salinity tolerance. <i>Annual Review of Plant Biology</i> 59: 651–681.","10.1146/annurev.arplant.59.032607.092911"],
  ["buckley","Buckley TN (2005). The control of stomata by water balance. <i>New Phytologist</i> 168: 275–292.","10.1111/j.1469-8137.2005.01543.x"],
- ["taiz","Taiz L, Zeiger E, Møller IM, Murphy A (2015). <i>Plant Physiology and Development</i>, 6th edition. Sinauer Associates, Sunderland, MA.",""],
  ["tyree","Tyree MT (1997). The cohesion–tension theory of sap ascent: current controversies. <i>Journal of Experimental Botany</i> 48: 1753–1765.","10.1093/jxb/48.10.1753"],
  ["grossiord","Grossiord C, Buckley TN, Cernusak LA, Novick KA, Poulter B, Siegwolf RTW, Sperry JS, McDowell NG (2020). Plant responses to rising vapor pressure deficit. <i>New Phytologist</i> 226: 1550–1566.","10.1111/nph.16485"],
  ["white","White PJ, Broadley MR (2003). Calcium in plants. <i>Annals of Botany</i> 92: 487–511.","10.1093/aob/mcg164"],
  ["fao56","Allen RG, Pereira LS, Raes D, Smith M (1998). <i>Crop evapotranspiration: guidelines for computing crop water requirements</i>. FAO Irrigation and Drainage Paper 56. FAO, Rome.","","https://www.fao.org/4/x0490e/x0490e00.htm"],
+ ["knoblauch","Knoblauch M, Knoblauch J, Mullendore DL, Savage JA, Babst BA, Beecher SD, Dodgen AC, Jensen KH, Holbrook NM (2016). Testing the Münch hypothesis of long distance phloem transport in plants. <i>eLife</i> 5: e15341.","10.7554/eLife.15341"],
+ ["lemoine","Lemoine R, La Camera S, Atanassova R, et al. (2013). Source-to-sink transport of sugar and regulation by environmental factors. <i>Frontiers in Plant Science</i> 4: 272.","10.3389/fpls.2013.00272"],
+ ["smith","Smith MR, Rao IM, Merchant A (2018). Source-sink relationships in crop plants and their influence on yield development and nutritional quality. <i>Frontiers in Plant Science</i> 9: 1889.","10.3389/fpls.2018.01889"],
  ["arnon","Arnon DI, Stout PR (1939). The essentiality of certain elements in minute quantity for plants with special reference to copper. <i>Plant Physiology</i> 14: 371–375.","10.1104/pp.14.2.371"],
  ["brown","Brown PH, Welch RM, Cary EE (1987). Nickel: a micronutrient essential for higher plants. <i>Plant Physiology</i> 85: 801–803.","10.1104/pp.85.3.801"],
  ["ploeg","van der Ploeg RR, Böhm W, Kirkham MB (1999). On the origin of the theory of mineral nutrition of plants and the law of the minimum. <i>Soil Science Society of America Journal</i> 63: 1055–1062.","10.2136/sssaj1999.6351055x"],
  ["hartemink","Hartemink AE, Barrow NJ (2023). Soil pH – nutrient relationships: the diagram. <i>Plant and Soil</i> 486: 209–215.","10.1007/s11104-022-05861-z"],
- ["marschner","Marschner P, editor (2012). <i>Marschner's Mineral Nutrition of Higher Plants</i>, 3rd edition. Academic Press, London.","10.1016/C2009-0-63043-9"],
  ["santner","Santner A, Estelle M (2009). Recent advances and emerging trends in plant hormone signalling. <i>Nature</i> 459: 1071–1078.","10.1038/nature08122"],
  ["davies","Davies PJ, editor (2010). <i>Plant Hormones: Biosynthesis, Signal Transduction, Action!</i> 3rd edition. Springer, Dordrecht.","10.1007/978-1-4020-2686-7"],
  ["barry","Barry CS, Giovannoni JJ (2007). Ethylene and fruit ripening. <i>Journal of Plant Growth Regulation</i> 26: 143–159.","10.1007/s00344-007-9002-y"],
- ["mcmaster","McMaster GS, Wilhelm WW (1997). Growing degree-days: one equation, two interpretations. <i>Agricultural and Forest Meteorology</i> 87: 291–300.","10.1016/S0168-1923(97)00027-0"],
- ["hatfield","Hatfield JL, Prueger JH (2015). Temperature extremes: effect on plant growth and development. <i>Weather and Climate Extremes</i> 10: 4–10.","10.1016/j.wace.2015.08.001"],
  ["chaves","Chaves MM, Maroco JP, Pereira JS (2003). Understanding plant responses to drought — from genes to the whole plant. <i>Functional Plant Biology</i> 30: 239–264.","10.1071/FP02076"],
  ["wahid","Wahid A, Gelani S, Ashraf M, Foolad MR (2007). Heat tolerance in plants: an overview. <i>Environmental and Experimental Botany</i> 61: 199–223.","10.1016/j.envexpbot.2007.05.011"],
- ["bailey","Bailey-Serres J, Voesenek LACJ (2008). Flooding stress: acclimations and genetic diversity. <i>Annual Review of Plant Biology</i> 59: 313–339.","10.1146/annurev.arplant.59.032607.092752"],
- ["munns","Munns R, Tester M (2008). Mechanisms of salinity tolerance. <i>Annual Review of Plant Biology</i> 59: 651–681.","10.1146/annurev.arplant.59.032607.092911"],
+ ["hatfield","Hatfield JL, Prueger JH (2015). Temperature extremes: effect on plant growth and development. <i>Weather and Climate Extremes</i> 10: 4–10.","10.1016/j.wace.2015.08.001"],
  ["maas","Maas EV, Hoffman GJ (1977). Crop salt tolerance — current assessment. <i>Journal of the Irrigation and Drainage Division, ASCE</i> 103: 115–134.","10.1061/JRCEA4.0001137"],
  ["fao29","Ayers RS, Westcot DW (1985). <i>Water quality for agriculture</i>. FAO Irrigation and Drainage Paper 29, Rev. 1. FAO, Rome.","","https://www.fao.org/4/t0234e/t0234e00.htm"]
 ];
@@ -354,7 +461,7 @@ Array.prototype.forEach.call(document.querySelectorAll("a.cite"),function(a){
 var pendingRef=null;
 
 /* ---------- navigation ---------- */
-var VIEWS=[["start","Start"],["light","Light","How a leaf makes food from sunlight","Simulator"],["water","Water","Why crops drink so much, and when they stop","Drying-power meter"],["nutrients","Nutrients","What the plant eats and how to read hunger signs","Barrel + symptom finder"],["hormones","Hormones","The messages behind pruning, rooting and ripening","Practice matcher"],["time","Heat & time","Why the crop's clock runs on temperature","Heat-unit calculator"],["stress","Stress","Drought, heat, flood and salt","Salt calculator"],["quiz","Quiz"],["sources","Sources"]];
+var VIEWS=[["start","Start"],["plant","The plant","Parts, plumbing, and monocots versus dicots","Plant explorer + sorter"],["light","Photosynthesis","How a leaf makes food from light, air and water","Leaf simulator"],["respiration","Respiration","How the plant spends its sugar, day and night","Daily sugar budget"],["water","Water","Uptake by osmosis and loss from the leaves","Root cell + drying-power meter"],["transport","Transport","Moving sugar from leaves to fruit and roots","Leaves and fruit model"],["nutrients","Nutrients","What the plant eats and how to read hunger signs","Barrel + symptom finder"],["hormones","Hormones","The messages behind pruning, rooting and ripening","Practice matcher"],["stress","Stress","Drought, heat, flood, salt and shade","Salt calculator"],["quiz","Quiz"],["sources","Sources"]];
 $("nav").innerHTML=VIEWS.map(function(v){return '<a href="#'+v[0]+'">'+v[1]+'</a>'}).join("");
 $("lessonCards").innerHTML=VIEWS.filter(function(v){return v[2]}).map(function(v,i){return '<a href="#'+v[0]+'"><em>Lesson '+(i+1)+'</em><h3>'+v[1]+'</h3><span>'+v[2]+'</span><span class="tag">'+v[3]+'</span></a>'}).join("");
 function show(){
@@ -387,39 +494,146 @@ function path(svg,pts,s,color,width,dash){
   var a={d:d,fill:"none",stroke:color,"stroke-width":width,"stroke-linejoin":"round"};if(dash)a["stroke-dasharray"]=dash;svg.appendChild(el("path",a));
 }
 
-/* ---------- 1. photosynthesis ---------- */
+/* ---------- photosynthesis ---------- */
 var psType="c3";
-function photo(type,I,T){
-  var c4=type==="c4",opt=c4?34:25,wd=c4?12:13;
-  var tf=Math.exp(-Math.pow((T-opt)/wd,2));
-  var amax=(c4?42:28)*tf, phi=c4?0.054:Math.max(0.02,0.078-0.00087*T), th=c4?0.85:0.7;
-  var rd=1.2*Math.pow(2,(T-25)/10), s=phi*I+amax;
-  return (s-Math.sqrt(Math.max(0,s*s-4*th*phi*I*amax)))/(2*th)-rd;
+function rdark(T){return 1.2*Math.pow(2,(T-25)/10);}
+function photo(type,I,T,C){
+  var c4=type==="c4",opt=c4?34:25,wd=c4?12:13,K=c4?50:700;
+  var tf=Math.exp(-Math.pow((T-opt)/wd,2)),cf=(C/(C+K))/(420/(420+K));
+  var amax=(c4?42:28)*tf*cf, phi=c4?0.054:Math.max(0.02,0.078-0.00087*T), th=c4?0.85:0.7;
+  var s=phi*I+amax;
+  return (s-Math.sqrt(Math.max(0,s*s-4*th*phi*I*amax)))/(2*th)-rdark(T);
 }
 function drawPhoto(){
-  var I=+$("ps-light").value,T=+$("ps-temp").value;
+  var I=+$("ps-light").value,T=+$("ps-temp").value,C=+$("ps-co2").value;
   $("ps-light-o").textContent=I+" units ("+Math.round(I/20)+"% of full sun)";$("ps-temp-o").textContent=T+" °C";
-  var svg=$("ps-chart"),s=axes(svg,{W:480,H:270,x0:0,x1:2000,y0:-5,y1:45,xt:[0,500,1000,1500,2000],yt:[0,10,20,30,40],xl:"Sunlight on the leaf (µmol m⁻² s⁻¹)",yl:"Sugar-making rate"});
-  ["c3","c4"].forEach(function(t){var pts=[];for(var x=0;x<=2000;x+=25)pts.push([x,photo(t,x,T)]);
-    var on=t===psType;path(svg,pts,s,t==="c3"?"var(--leaf)":"var(--sun)",on?3.5:2,on?null:"5 4");
-    svg.appendChild(el("text",{x:s.sx(2000)-4,y:s.sy(pts[pts.length-1][1])+(t==="c4"?-8:16),"text-anchor":"end",style:"font-weight:700;fill:"+(t==="c3"?"var(--leaf)":"var(--sun)")},t==="c3"?"C3 crop":"C4 crop"));});
-  var a=photo(psType,I,T);
+  $("ps-co2-o").textContent=(C/10000).toFixed(3)+"% ("+C+" ppm)"+(C===420?", today's air":"");
+  var svg=$("ps-chart"),s=axes(svg,{W:480,H:270,x0:0,x1:2000,y0:-5,y1:60,xt:[0,500,1000,1500,2000],yt:[0,10,20,30,40,50,60],xl:"Sunlight on the leaf (µmol m⁻² s⁻¹)",yl:"Sugar-making rate"});
+  var ends={};
+  ["c3","c4"].forEach(function(t){var pts=[];for(var x=0;x<=2000;x+=25)pts.push([x,photo(t,x,T,C)]);
+    var on=t===psType;path(svg,pts,s,t==="c3"?"var(--leaf)":"var(--sun)",on?3.5:2,on?null:"5 4");ends[t]=pts[pts.length-1][1];});
+  ["c3","c4"].forEach(function(t){var hi=ends[t]>=ends[t==="c3"?"c4":"c3"];
+    svg.appendChild(el("text",{x:s.sx(2000)-4,y:s.sy(ends[t])+(hi?-8:16),"text-anchor":"end",style:"font-weight:700;fill:"+(t==="c3"?"var(--leaf)":"var(--sun)")},t==="c3"?"C3 crop":"C4 crop"));});
+  var a=photo(psType,I,T,C),be=null;
+  for(var x=0;x<=2000;x+=5){if(photo(psType,x,T,C)>=0){be=x;break;}}
+  if(be!==null&&be>0){svg.appendChild(el("circle",{cx:s.sx(be),cy:s.sy(0),r:4,fill:"var(--warn)"}));
+    svg.appendChild(el("text",{x:s.sx(be)+8,y:s.sy(0)+15,style:"fill:var(--warn);font-weight:700"},"break-even"));}
   svg.appendChild(el("line",{x1:s.sx(I),x2:s.sx(I),y1:s.sy(-5),y2:s.sy(a),stroke:"var(--muted)","stroke-width":1,"stroke-dasharray":"3 3"}));
   svg.appendChild(el("circle",{cx:s.sx(I),cy:s.sy(a),r:7,fill:"var(--surface)",stroke:"var(--ink)","stroke-width":3}));
   $("ps-rate").innerHTML=a.toFixed(1)+' <span class="unit">µmol CO₂ per m² per second</span>';
-  var full=photo(psType,2000,T),other=photo(psType==="c3"?"c4":"c3",I,T),m;
-  if(a<=0)m="The leaf is using more sugar than it makes. It is too dark, or too hot, to grow.";
+  var full=photo(psType,2000,T,C),other=photo(psType==="c3"?"c4":"c3",I,T,C),m;
+  if(a<=0)m="The leaf is using more sugar than it makes. It is below its break-even point: too dark, or too hot, to grow.";
   else if(a<0.6*full)m="Light is the limit here. More light would give more food. This is what shaded lower leaves experience.";
   else if(a<0.9*full)m="The leaf is starting to fill up. Extra light now gives a smaller and smaller gain.";
-  else m="The leaf is full. More light will not help. Temperature, water or nutrients now set the pace.";
+  else m="The leaf is full. More light will not help. Carbon dioxide, temperature, water or nutrients now set the pace.";
+  if(be!==null&&a>0)m+=" Break-even light for this leaf is about "+be+" units.";
   var opt=psType==="c4"?34:25;
   if(Math.abs(T-opt)>9)m+=" The temperature is far from this crop type's comfort zone, which pulls the whole curve down.";
+  if(C>=600&&psType==="c3")m+=" Extra carbon dioxide lifts a C3 leaf a lot.";
+  if(C>=600&&psType==="c4")m+=" Extra carbon dioxide does little for a C4 leaf, which already concentrates its own.";
   if(other>a+2)m+=" A "+(psType==="c3"?"C4":"C3")+" crop would do better in these conditions.";
   $("ps-msg").textContent=m;
 }
 function setPs(t){psType=t;$("ps-c3").setAttribute("aria-pressed",t==="c3");$("ps-c4").setAttribute("aria-pressed",t==="c4");drawPhoto();}
 $("ps-c3").onclick=function(){setPs("c3")};$("ps-c4").onclick=function(){setPs("c4")};
-$("ps-light").oninput=$("ps-temp").oninput=drawPhoto;
+$("ps-light").oninput=$("ps-temp").oninput=$("ps-co2").oninput=drawPhoto;
+
+/* ---------- plant explorer ---------- */
+var PARTS=[
+ ["root","Root (akar)","root","Anchors the plant and takes up water and dissolved minerals, mostly through fine root hairs just behind the growing tips. Some roots store food, as in cassava and sweet potato.","On the farm: the young fine roots do most of the feeding, so avoid cutting them when weeding or tilling. Hard, compacted or waterlogged soil stops them growing."],
+ ["stem","Stem (batang)","stem","Holds the leaves up to the light and carries water up and sugar down. Some stems store food, as in sugarcane and the underground stems of ginger.","On the farm: borers, wounds and tight ties interrupt the pipes inside, so everything above the damage suffers."],
+ ["leaf","Leaf (daun)","leaf","The food factory. Green chlorophyll catches light to make sugar. Leaves also breathe and lose water.","On the farm: yield follows healthy leaf area. Old yellow leaves have lost their chlorophyll and contribute little."],
+ ["flower","Flower (bunga)","flower","The reproductive organ. Pollen from the male part (anther) must reach the female part (stigma) before fruit and seed can form.","On the farm: no pollination, no fruit. Protect pollinating insects and avoid spraying insecticide on open flowers."],
+ ["stomata","Stomata","leaf","Tiny pores, mostly on the underside of leaves. Each has two guard cells that swell to open the pore and go limp to close it. Carbon dioxide enters and water vapour leaves through them.","On the farm: pores close in drought and darkness. Many leaf sprays work better when they reach the underside."],
+ ["xylem","Xylem","stem","Hollow tubes of dead cells that carry water and minerals one way, from roots to leaves. Their thick walls also give stems and wood their strength.","On the farm: wilt diseases block these tubes, which is why a plant can wilt in wet soil."],
+ ["phloem","Phloem","stem","Living tubes that carry sugar from the leaves to roots, shoots, flowers and fruit. In trees they lie just under the bark.","On the farm: cutting a ring of bark cuts the phloem. This is used on purpose in marcotting, and by accident it can kill a tree."],
+ ["cambium","Cambium","stem","A thin layer of dividing cells between xylem and phloem. It adds new pipes each year and makes dicot stems thicker. Monocots lack it.","On the farm: a graft takes only when the cambium of scion and rootstock touch. Line them up carefully."],
+ ["epidermis","Epidermis","leaf","The plant's skin, a single layer of cells covered with a waxy coat that keeps water in and germs out.","On the farm: wounds are open doors for disease. The waxy coat makes spray bead up, so a wetting agent helps it spread."]];
+var plSel=2;
+function drawPlant(){
+  $("pl-seg").innerHTML=PARTS.map(function(p,i){return '<button data-i="'+i+'" aria-pressed="'+(i===plSel)+'">'+p[1].split(" (")[0]+'</button>'}).join("");
+  var p=PARTS[plSel],o=p[2],svg=$("pl-svg");svg.textContent="";
+  var c=function(k,base){return base+(o===k?" on":"")};
+  svg.appendChild(el("line",{x1:20,x2:280,y1:170,y2:170,stroke:"var(--muted)","stroke-width":1,"stroke-dasharray":"4 4"}));
+  [[150,170,150,245],[150,180,105,230],[150,180,195,230],[150,195,75,215],[150,195,225,215]].forEach(function(r){svg.appendChild(el("line",{x1:r[0],y1:r[1],x2:r[2],y2:r[3],"class":c("root","pl"),style:"stroke-width:"+(r[2]===150?5:3)}));});
+  svg.appendChild(el("line",{x1:150,y1:170,x2:150,y2:52,"class":c("stem","pl"),style:"stroke-width:7"}));
+  [[100,125,-25],[200,105,25],[105,82,-25]].forEach(function(l){svg.appendChild(el("ellipse",{cx:l[0],cy:l[1],rx:46,ry:15,transform:"rotate("+l[2]+" "+l[0]+" "+l[1]+")","class":c("leaf","pp")}));});
+  for(var k=0;k<6;k++){var an=k*Math.PI/3;svg.appendChild(el("circle",{cx:150+17*Math.cos(an),cy:36+17*Math.sin(an),r:10,"class":c("flower","pp")}));}
+  svg.appendChild(el("circle",{cx:150,cy:36,r:9,fill:"var(--sun)"}));
+  svg.appendChild(el("text",{x:24,y:186},"soil"));
+  $("pl-name").textContent=p[1];$("pl-what").textContent=p[3];$("pl-farm").textContent=p[4];
+}
+$("pl-seg").addEventListener("click",function(e){var b=e.target.closest("button");if(b){plSel=+b.getAttribute("data-i");drawPlant();}});
+
+var SORT=[["Rice (padi)","m","A grass: fibrous roots and narrow leaves with parallel veins."],["Chilli (cili)","d","Net-veined leaves, a taproot and flower parts in fives."],["Oil palm (kelapa sawit)","m","Palms have a single growing point, fibrous roots and no cambium."],["Rubber (getah)","d","A woody trunk that thickens every year thanks to its cambium."],["Banana (pisang)","m","Its trunk is really a roll of leaf bases. The true stem is underground."],["Durian","d","A woody, branching tree that can be grafted."],["Maize (jagung)","m","A grass, like rice and sugarcane."],["Groundnut (kacang tanah)","d","A legume. The seed splits into two halves, the two seed leaves."],["Ginger (halia)","m","Parallel-veined leaves rising from an underground stem."],["Papaya (betik)","d","Broad, net-veined, hand-shaped leaves."],["Pineapple (nanas)","m","Long, parallel-veined leaves in a rosette."],["Eggplant (terung)","d","Same family as chilli and tomato."],["Coconut (kelapa)","m","A palm, like oil palm."],["Cassava (ubi kayu)","d","A woody shrub with net-veined, hand-shaped leaves."],["Lemongrass (serai)","m","A grass."],["Long bean (kacang panjang)","d","A legume, like groundnut and soybean."]];
+var soI=0,soOK=0,soN=0,soDone=false;
+function drawSort(msg){
+  $("so-crop").textContent=SORT[soI][0];$("so-msg").textContent=msg||"Choose a group.";
+  $("so-m").disabled=$("so-d").disabled=soDone;
+  $("so-score").textContent=soN?soOK+" right out of "+soN:"";
+}
+function sortAns(a){if(soDone)return;var c=SORT[soI];soN++;var ok=a===c[1];if(ok)soOK++;soDone=true;
+  drawSort((ok?"Correct. ":"Not quite. ")+"It is a "+(c[1]==="m"?"monocot":"dicot")+". "+c[2]);}
+$("so-m").onclick=function(){sortAns("m")};$("so-d").onclick=function(){sortAns("d")};
+$("so-next").onclick=function(){soI=(soI+1)%SORT.length;soDone=false;drawSort();};
+
+/* ---------- respiration budget ---------- */
+function drawResp(){
+  var I=+$("rs-light").value,Td=+$("rs-day").value,Tn=+$("rs-night").value;
+  $("rs-light-o").textContent=I+" units";$("rs-day-o").textContent=Td+" °C";$("rs-night-o").textContent=Tn+" °C";
+  var made=(photo("c3",I,Td,420)+rdark(Td))*12,day=2.5*rdark(Td)*12,night=2.5*rdark(Tn)*12,kept=made-day-night;
+  var rows=[["Made in the light",made,"var(--leaf)"],["Spent by day",day,"var(--sun)"],["Spent at night",night,"var(--warn)"],["Kept for growth",Math.max(0,kept),"var(--water)"]];
+  $("rs-bars").innerHTML=rows.map(function(r){return '<div class="hb"><span>'+r[0]+'</span><i style="width:'+Math.min(100,r[1]/340*100).toFixed(1)+'%;background:'+r[2]+'"></i><b>'+Math.round(r[1])+'</b></div>'}).join("");
+  var share=Math.round((day+night)/made*100);
+  $("rs-val").innerHTML=Math.round(kept)+' <span class="unit">units ('+Math.max(0,100-share)+'% of what was made)</span>';
+  var m=kept<=0?"The plant spent more than it made today. It is living off its reserves and cannot grow."
+    :"Respiration used "+share+"% of the day's sugar.";
+  if(Tn>=27&&kept>0)m+=" The warm night is expensive. Try lowering the night temperature and watch the red bar shrink.";
+  if(I<300)m+=" In dull light the leaf makes little, so the fixed running costs take a bigger share.";
+  if(Td>=36)m+=" At this day temperature the leaf makes less and spends more.";
+  $("rs-msg").textContent=m;
+}
+$("rs-light").oninput=$("rs-day").oninput=$("rs-night").oninput=drawResp;
+
+/* ---------- osmosis ---------- */
+function drawOsm(){
+  var v=+$("os-c").value,d=v-35,svg=$("os-svg");svg.textContent="";
+  $("os-c-o").textContent=v<10?"Very little":v<30?"Low":v<45?"About the same as the cell":v<70?"High":"Very high";
+  var sh=d>8?Math.min(1,(d-8)/50):0,sc=1-0.4*sh,W=190,H=150,cx=240,cy=95;
+  svg.appendChild(el("rect",{x:cx-W/2,y:cy-H/2,width:W,height:H,rx:10,fill:"var(--sunk)",stroke:"var(--ink)","stroke-width":4}));
+  var w=(W-10)*sc,h=(H-10)*sc;
+  svg.appendChild(el("rect",{x:cx-w/2,y:cy-h/2,width:w,height:h,rx:8,fill:"var(--leaf-soft)",stroke:"var(--leaf)","stroke-width":2.5}));
+  svg.appendChild(el("rect",{x:cx-w*0.36,y:cy-h*0.34,width:w*0.72,height:h*0.68,rx:8,fill:"var(--water)",opacity:.45}));
+  svg.appendChild(el("text",{x:cx,y:cy+4,"text-anchor":"middle",style:"fill:var(--ink);font-weight:700"},"water store"));
+  svg.appendChild(el("text",{x:cx,y:cy-H/2-6,"text-anchor":"middle"},"cell wall"));
+  var st,m,arrowL="",arrowR="";
+  if(d<-8){st="Firm cell";arrowL="→ → →";arrowR="← ← ←";m="The soil water is more dilute than the cell, so water moves in. The cell swells against its wall and becomes firm. Firm cells hold leaves and soft stems upright.";}
+  else if(d<=8){st="Balanced";m="Soil water and cell are about equally concentrated. Water moves in and out at the same rate, so there is no net gain. The plant cannot take up the extra water it needs on a hot day.";}
+  else{st=sh>0.5?"Shrunken cell":"Limp cell";arrowL="← ← ←";arrowR="→ → →";m="The soil water is more concentrated than the cell, so water is pulled out. The cell contents shrink away from the wall and the plant wilts even though the soil is wet. This is what too much fertiliser or salty water does to roots.";}
+  svg.appendChild(el("text",{x:cx-W/2-14,y:cy+7,"text-anchor":"end",style:"font-size:22px;fill:var(--water);font-weight:700"},arrowL));
+  svg.appendChild(el("text",{x:cx+W/2+14,y:cy+7,style:"font-size:22px;fill:var(--water);font-weight:700"},arrowR));
+  if(arrowL)svg.appendChild(el("text",{x:cx-W/2-14,y:cy+28,"text-anchor":"end"},d<0?"water in":"water out"));
+  $("os-state").textContent=st;$("os-msg").textContent=m;
+}
+$("os-c").oninput=drawOsm;
+
+/* ---------- source and sink ---------- */
+function drawTrans(){
+  var L=+$("tr-l").value,F=+$("tr-f").value,svg=$("tr-svg");svg.textContent="";
+  $("tr-l-o").textContent=L;$("tr-f-o").textContent=F;
+  var supply=0.7*L,size=Math.min(1,supply/(2*F)),i;
+  for(i=0;i<L;i++){var lx=22+(i%20)*23,ly=18+Math.floor(i/20)*24;svg.appendChild(el("ellipse",{cx:lx,cy:ly,rx:10,ry:6,fill:"var(--leaf)",transform:"rotate(-20 "+lx+" "+ly+")"}));}
+  svg.appendChild(el("text",{x:240,y:80,"text-anchor":"middle",style:"font-weight:700"},"sugar moves down the phloem  ↓"));
+  for(i=0;i<F;i++){var fx=28+(i%15)*30.3,fy=118+Math.floor(i/15)*40;svg.appendChild(el("circle",{cx:fx,cy:fy,r:(4+10*Math.sqrt(size)).toFixed(1),fill:"var(--sun)"}));}
+  $("tr-val").innerHTML=Math.round(size*100)+'<span class="unit">% of full size</span>';
+  var total=(F*size).toFixed(1),m="Total harvest is worth about "+total+" full-size fruits. ";
+  if(size<0.6)m+="There are too many fruits for the leaf area, so all of them stay small. Thinning some would give larger fruit for nearly the same total weight.";
+  else if(size<1)m+="The leaves cannot quite fill every fruit. A little thinning, or healthier leaves, would bring them to full size.";
+  else if(supply>3*F)m+="The leaves make far more sugar than these fruits can take. The surplus goes to roots, shoots and storage, and the plant could carry more fruit.";
+  else m+="Leaves and fruit are in balance.";
+  $("tr-msg").textContent=m;
+}
+$("tr-l").oninput=$("tr-f").oninput=drawTrans;
 
 /* ---------- 2. VPD ---------- */
 function vpdCalc(T,RH){return 0.6108*Math.exp(17.27*T/(T+237.3))*(1-RH/100);}
@@ -498,25 +712,7 @@ function drawHor(){
 }
 $("hor-seg").addEventListener("click",function(e){var b=e.target.closest("button");if(b){horSel=+b.getAttribute("data-i");drawHor();}});
 
-/* ---------- 5. GDD ---------- */
-function drawGdd(){
-  var mn=+$("gdd-min").value,mx=+$("gdd-max").value,b=+$("gdd-base").value,c=+$("gdd-cap").value,t=+$("gdd-target").value;
-  if([mn,mx,b,c,t].some(isNaN)||c<=b||mx<mn){$("gdd-val").textContent="–";$("gdd-msg").textContent="Check the numbers: the day high must be above the night low, and the upper limit above the base.";return;}
-  var clamp=function(x){return Math.min(Math.max(x,b),c)},g=(clamp(mx)+clamp(mn))/2-b;
-  $("gdd-val").innerHTML=g.toFixed(1)+' <span class="unit">°C·days</span>';
-  var m=g<=0?"No progress. It is too cold for this crop to develop.":"At this rate the crop needs about "+Math.ceil(t/g)+" days to collect "+t+" heat units.";
-  if(mx>c)m+=" The day high is above the upper limit, so the extra heat does not speed the crop and may harm it, especially at flowering.";
-  if(mn<b)m+=" The night low is below the base, so the nights add nothing.";
-  $("gdd-msg").textContent=m;
-}
-["gdd-min","gdd-max","gdd-base","gdd-cap","gdd-target"].forEach(function(id){$(id).oninput=drawGdd});
-$("gdd-seg").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
-  Array.prototype.forEach.call($("gdd-seg").children,function(x){x.setAttribute("aria-pressed",x===b)});
-  if(b.getAttribute("data-b")!==""){$("gdd-base").value=b.getAttribute("data-b");$("gdd-cap").value=b.getAttribute("data-c");}
-  else $("gdd-base").focus();
-  drawGdd();});
-
-/* ---------- 6. salinity ---------- */
+/* ---------- salinity ---------- */
 var SAL=[["Bean",1.0,19],["Onion",1.2,16],["Lettuce",1.3,13],["Maize",1.7,12],["Potato",1.7,12],["Sugarcane",1.7,5.9],["Cabbage",1.8,9.7],["Tomato",2.5,9.9],["Rice (paddy)",3.0,12],["Groundnut",3.2,29],["Soybean",5.0,20],["Wheat",6.0,7.1],["Cotton",7.7,5.2],["Barley",8.0,5.0]];
 $("sal-crop").innerHTML=SAL.map(function(c,i){return '<option value="'+i+'"'+(i===8?" selected":"")+'>'+c[0]+'</option>'}).join("");
 function salY(c,ec){return Math.max(0,Math.min(100,100-c[2]*(ec-c[1])));}
@@ -537,17 +733,21 @@ $("sal-crop").onchange=$("sal-ec").oninput=drawSal;
 
 /* ---------- quiz ---------- */
 var QUIZ=[
- ["A maize leaf in full midday sun is already 'full' of light. What is most likely to raise its food-making now?",["Even more light","Fixing a water or nutrient shortage","Removing neighbouring plants"],1,"Once light is no longer the limit, water, nutrients and temperature set the pace."],
- ["Which crop keeps working best in strong sun and heat?",["Wheat (C3)","Potato (C3)","Sorghum (C4)"],2,"C4 crops concentrate carbon dioxide in the leaf, which suits heat and bright light."],
- ["The soil is moist, but at 2 pm on a hot, dry, windy day the crop wilts. Why?",["The air is pulling water out faster than roots can supply it","The roots have died","The crop needs nitrogen"],0,"Hot, dry air has high drying power. The plant closes its pores and may still wilt for a few hours."],
+ ["Why can a durian tree be grafted but an oil palm cannot?",["Durian has cambium and the palm does not","Palms have no leaves","Durian has fibrous roots"],0,"A graft joins where the cambium of the two pieces meets. Monocots such as palms have no cambium."],
+ ["A leaf in full midday sun is already 'full' of light. What is most likely to raise its food-making now?",["Even more light","Fixing a water, nutrient or carbon dioxide shortage","Removing neighbouring plants"],1,"Once light is no longer the limit, another factor sets the pace."],
+ ["Which crop keeps working best in strong sun and heat?",["Rice (C3)","Chilli (C3)","Maize (C4)"],2,"C4 crops concentrate carbon dioxide in the leaf, which suits heat and bright light."],
+ ["Two seasons have the same sunshine, but in one the nights are much warmer. What happens to yield?",["It rises, because warm is good","It falls, because more sugar is burned at night","No change"],1,"Respiration runs all night and speeds up with warmth, so less sugar is left for grain or fruit."],
+ ["A farmer drops a handful of fertiliser right at the base of a seedling. Next day it has wilted. Why?",["The strong solution pulled water out of the roots","The fertiliser blocked the sunlight","The seedling grew too fast"],0,"Water moves towards the more concentrated side. A very strong fertiliser solution draws water out of root cells."],
+ ["The soil is moist, but at 2 pm on a hot, dry, windy day the crop wilts. Why?",["The air is pulling water out faster than roots can supply it","The roots have died","The crop needs nitrogen"],0,"Hot, dry, moving air has high drying power. The plant closes its pores and may still wilt for a few hours."],
+ ["In marcotting, a ring of bark is removed from a branch. Why do roots form above the cut?",["Water collects there","Sugar moving down the phloem collects there","The xylem is cut"],1,"The bark holds the phloem. Sugar and hormones coming down from the leaves pile up above the ring."],
+ ["A tree is carrying far more fruit than its leaves can feed. What is the result?",["Many small fruits","A few giant fruits","More leaves"],0,"Fruits are sinks that compete for the same sugar supply. Thinning gives fewer, larger fruits."],
  ["The oldest leaves are yellowing first while the top stays green. Which shortage fits best?",["Iron","Nitrogen","Calcium"],1,"Nitrogen can move, so the plant takes it from old leaves to feed new ones."],
- ["Tomatoes show blossom-end rot in humid, still weather although the soil has calcium. Why?",["Calcium only travels with the water stream, and that stream is slow","Too much sunlight","The fruit has too much sugar"],0,"Calcium cannot be re-routed inside the plant. Fruit depends on a steady water stream."],
  ["You apply plenty of nitrogen but potassium is very low. What happens to yield?",["It rises in step with nitrogen","It stays held back by potassium","It doubles"],1,"The law of the minimum: the shortest stave sets the level."],
  ["Why does one ripe mango speed up the ripening of the others in the box?",["It releases ethylene gas","It warms the box","It uses up the oxygen"],0,"Ethylene is a gas hormone that switches on ripening."],
- ["Two seasons have the same planting date, but one is cooler. In the cooler season the crop will flower…",["Earlier","Later","On the same date"],1,"Development follows accumulated heat units, not the calendar."]
+ ["Seedlings raised in a dark corner are tall, thin and pale. What went wrong?",["Too much water","Too little light","Too much fertiliser"],1,"Without enough light, seedlings stretch and make little chlorophyll. This is etiolation."]
 ];
 var answers=[];
-try{answers=JSON.parse(localStorage.getItem("cpfs-quiz")||"[]")||[]}catch(e){}
+try{answers=JSON.parse(localStorage.getItem("cpfs-quiz2")||"[]")||[]}catch(e){}
 function drawQuiz(){
   $("quiz").innerHTML=QUIZ.map(function(q,i){var a=answers[i];
     return '<div class="q"><h3>'+(i+1)+'. '+q[0]+'</h3><div class="opts">'+q[1].map(function(o,j){
@@ -556,12 +756,12 @@ function drawQuiz(){
       (a!=null?'<p><b>'+(a===q[2]?"Correct.":"Not quite.")+'</b> '+q[3]+'</p>':'')+'</div>'}).join("");
   var done=answers.filter(function(a){return a!=null}).length,ok=answers.filter(function(a,i){return a===QUIZ[i][2]}).length;
   $("quiz-score").innerHTML=ok+' <span class="unit">correct of '+done+' answered ('+QUIZ.length+' questions)</span>';
-  try{localStorage.setItem("cpfs-quiz",JSON.stringify(answers))}catch(e){}
+  try{localStorage.setItem("cpfs-quiz2",JSON.stringify(answers))}catch(e){}
 }
 $("quiz").addEventListener("click",function(e){var b=e.target.closest("button");if(!b||b.disabled)return;answers[+b.getAttribute("data-q")]=+b.getAttribute("data-a");drawQuiz();});
 $("quiz-reset").onclick=function(){answers=[];drawQuiz();};
 
-drawPhoto();drawVpd();drawBarrel();drawSym();drawHor();drawGdd();drawSal();drawQuiz();show();
+drawPlant();drawSort();drawPhoto();drawResp();drawOsm();drawVpd();drawTrans();drawBarrel();drawSym();drawHor();drawSal();drawQuiz();show();
 })();
 </script>
 </body>
