@@ -1,0 +1,2035 @@
+# Bahasa Melayu translation review checklist
+
+For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 617 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+
+*Ringkasan: senarai semak ini untuk penyemak bahasa. Setiap item menunjukkan teks Inggeris dan terjemahan Bahasa Melayu yang digunakan sekarang. Tandakan item yang betul; jika perlu dibetulkan, tulis ayat yang betul di bawahnya. Mulakan dengan istilah utama dan nasihat keselamatan.*
+
+This file is generated from the language packs by `python3 tools/review_checklist.py ms`. Regenerating it does not keep your ticks, so send corrections before the text changes again.
+
+## How to review
+
+Open the app next to this list and switch it to Bahasa Melayu with the language button in the header, so you can see each sentence where it is used. Work through the four parts in order:
+
+1. **Key terms** below. These choices repeat across the app, so settle them first.
+2. **Safety-relevant advice**. Read these slowly: a wrong word here could lead a farmer to harm a crop.
+3. **Page text**, lesson by lesson.
+4. **Tool text, quiz and research findings**.
+
+## What to check for each item
+
+- **Meaning:** says the same as the English. Nothing added or left out, especially numbers, crop names, “only”, “about”, “not”.
+- **Malaysian standard Malay:** Bahasa Melayu baku as used in Malaysia, not Indonesian (for example *kerana* not *karena*, *boleh* not *bisa*).
+- **Syllabus terms:** scientific words match the KSSM Pertanian and Biologi textbooks (fotosintesis, respirasi, translokasi, transpirasi, xilem, floem, stomata, klorofil…).
+- **Plain for farmers:** short sentences, everyday words where possible, a friendly but not childish tone, used the same way throughout.
+- **Leave these exactly as they are:** numbers and units (°C, %, kPa, dS/m, µmol), C3 / C4 / CAM, CO₂, author names, book and journal titles, and the reference numbers shown here as `[name]` (in the app they appear as [12]). Keep the number in the same sentence it follows now.
+- **Words in curly brackets** such as `{crop}`, `{n}`, `{p}` are filled in by the app with a crop name or a number. Keep them, you may move them within the sentence.
+- **Short labels** (marked *label* below) appear inside small pictures or buttons. Keep them about as short as the English.
+- **Bold words** (`<b>…</b>`) should stay bold; translate the words inside.
+
+## 1. Key terms to decide first
+
+| ✓ | Where | English | Current Bahasa Melayu | Question |
+|---|---|---|---|---|
+| ☐ | `j.plx.petal` | petal | kelopak | Petal. Some texts use “kelopak” for the sepal (the green outer part) instead. Which does the KSSM textbook use? |
+| ☐ | `j.plx.sepal` | sepal | sepal | Sepal (green outer part of the flower). |
+| ☐ | `j.views.8.0` | Stress | Tekanan | Lesson 8 title, “Stress” (crop stress from drought, heat, flood, salt). Alternatives: “Tegasan”, “Stres”. |
+| ☐ | `h.h144` | Healthy leaves (sources) | Daun sihat (sumber) | “Sources” and “sinks” in sugar transport (sumber / sinki). Note “Sumber” is also the name of the references page. |
+| ☐ | `j.vp.surface` | leaf surface, magnified | permukaan daun, dibesarkan | Picture label, must stay short. |
+| ☐ | `h.h77` | How hard the air pulls depends on its <b>drying power</b> (vapour pressure deficit, VPD): hot, dry air pulls hard; cool, humid air barely pulls. Wind and bright sun increase the pull further.[fao56] When the pull is strong the plant narrows its pores to save water. That also cuts the carbon dioxide coming in, so sugar-making and growth slow down, even when the soil is moist.[grossiord] | Kuat atau lemahnya tarikan udara bergantung pada <b>kuasa pengeringnya</b> (defisit tekanan wap, VPD): udara panas dan kering menarik dengan kuat; udara sejuk dan lembap hampir tidak menarik. Angin dan cahaya terik menguatkan lagi tarikan itu.[fao56] Apabila tarikan kuat, pokok mengecilkan liangnya untuk menjimatkan air. Ini juga mengurangkan karbon dioksida yang masuk, jadi pembuatan gula dan pertumbuhan menjadi perlahan, walaupun tanah lembap.[grossiord] | “Drying power of the air” (kuasa pengering udara), the app’s plain name for VPD. |
+| ☐ | `j.sal.crops.21` | Cowpea | Kacang mata hitam | Cowpea. Is “kacang mata hitam” right for Malaysia, or is another name more familiar to farmers? |
+| ☐ | `h.h95` | <b>Marcotting (air layering)</b> works because removing a ring of bark cuts the phloem. Sugar and hormones collect above the cut and new roots form there.[propg][lemoine] | <b>Tut (marcotting)</b> berjaya kerana membuang segelang kulit kayu memutuskan floem. Gula dan hormon terkumpul di atas potongan itu, dan akar baharu tumbuh di situ.[propg][lemoine] | Marcotting / air layering (tut). Is “tut” the word farmers use? |
+| ☐ | `h.h34` | <b>Grafting and budding</b> need cambium, so they work on dicot trees such as durian and mango, but not on palms, which have no cambium.[umn_graft][chau_durian][broschat_palm] | <b>Cantuman dan cantuman mata tunas</b> memerlukan kambium. Jadi ia berjaya pada pokok dikotiledon seperti durian dan mangga, tetapi tidak pada pokok palma, yang tiada kambium.[umn_graft][chau_durian][broschat_palm] | Grafting and budding (cantuman, cantuman mata tunas). |
+| ☐ | `j.parts.7.3` | On the farm: a graft takes only when the cambium of scion and rootstock touch. Line them up carefully. | Di kebun: cantuman hanya menjadi apabila kambium sion dan kambium pokok penanti bersentuhan. Padankan kedua-duanya dengan teliti. | Scion and rootstock (sion, pokok penanti). |
+| ☐ | `h.h37` | <b>Rooting depth depends on the crop and the soil</b> more than on the monocot or dicot group. Shallow-rooted crops such as paddy rice feed mostly in the topsoil, so they suffer quickly when it dries, while maize and sugarcane can root much deeper.[fao56] | <b>Kedalaman akar bergantung pada jenis tanaman dan tanah,</b> lebih daripada kumpulan monokotiledon atau dikotiledon. Tanaman berakar cetek seperti padi sawah mengambil makanan terutamanya dari tanah atas, jadi ia cepat terjejas apabila tanah atas kering, manakala jagung dan tebu boleh berakar jauh lebih dalam.[fao56] | Rooting depth and topsoil wording. |
+| ☐ | `j.stress.items.3.2` | test irrigation water, leach salts with extra water or rain where drainage allows, choose tolerant crops.[fao29] | uji air pengairan, larut lesapkan garam dengan air tambahan atau air hujan jika saliran mengizinkan, pilih tanaman yang tahan garam.[fao29] | Leaching salts (larut lesapkan). |
+| ☐ | `j.stress.items.4.2` | give nursery seedlings enough light, thin them early, and harden them in stronger light before transplanting.[umnseeds] | beri anak benih di tapak semaian cahaya yang cukup, jarangkan awal, dan lasakkan dalam cahaya yang lebih kuat sebelum diubah ke ladang.[umnseeds] | Hardening seedlings (lasakkan). |
+| ☐ | `j.deeper.light.2` | A rice line with short stems and upright leaves gave about 30% more grain than the normal type when planted densely, because light reached the lower leaves.[zhu] | Satu titisan padi yang berbatang pendek dan berdaun tegak memberi kira-kira 30% lebih banyak bijian berbanding jenis biasa apabila ditanam rapat, kerana cahaya sampai ke daun bawah.[zhu] | “Rice line” (titisan padi); alternatives “baka”, “varieti”. |
+| ☐ | `j.deeper.respiration.1` | Warmer nights shrank the whole rice plant, not only the grain. Total dry matter fell about 10% for each 1 °C, with fewer panicles and spikelets. Hotter days showed no such link.[peng] | Malam yang lebih panas mengecilkan seluruh pokok padi, bukan bijian sahaja. Jumlah bahan kering jatuh kira-kira 10% bagi setiap 1 °C, dengan tangkai dan spikelet yang lebih sedikit. Siang yang lebih panas tidak menunjukkan kaitan seperti itu.[peng] | “Panicles and spikelets” (tangkai, spikelet). |
+| ☐ | `j.types.tell.5` | Some plants switch. Purslane, for example, uses C3 when water is plentiful and CAM during drought.[winter] | Sesetengah tumbuhan boleh bertukar. Contohnya gelang pasir menggunakan C3 apabila air cukup dan CAM semasa kemarau.[winter] | Purslane (gelang pasir). |
+| ☐ | `j.types.crops.2` | Pineapple, the most valuable CAM crop, and also agave and prickly pear cactus.[ming][yang2015] | Nanas, tanaman CAM yang paling bernilai, serta agave dan kaktus pir berduri.[ming][yang2015] | Prickly pear cactus (kaktus pir berduri), agave. |
+| ☐ | `j.types.crops.1` | Maize, sugarcane and sorghum. Most C4 plants are grasses and sedges from hot places.[langdale][sage_sultmanis] | Jagung, tebu dan sorgum. Kebanyakan tumbuhan C4 ialah rumput dan rumput sendayan dari kawasan panas.[langdale][sage_sultmanis] | Sedges (rumput sendayan). |
+| ☐ | `j.types.tell.2` | Under a microscope, a C4 leaf cut across shows a wreath of cells around each vein, called Kranz anatomy.[langdale] | Di bawah mikroskop, keratan rentas daun C4 menunjukkan gelang sel seperti kalungan di sekeliling setiap urat daun, dipanggil anatomi Kranz.[langdale] | “Kranz anatomy” (anatomi Kranz). |
+| ☐ | `j.plx.endo` | endodermis | endodermis | Endodermis (root picture label). |
+| ☐ | `j.plx.spg` | spongy cells | sel span | Spongy cells (sel span). |
+| ☐ | `j.plx.hair` | root hair | akar rambut | Root hair (akar rambut). |
+| ☐ | `h.h32` | Botanists now split the old dicot group further. Most broadleaf crops are eudicots, while a few, such as black pepper, avocado and soursop, belong to an older branch.[apg] For everyday farm decisions the two-group rule still works well. | Ahli botani kini memecahkan kumpulan dikotiledon lama kepada beberapa kumpulan lagi. Kebanyakan tanaman berdaun lebar ialah eudikot, manakala beberapa tanaman, seperti lada hitam, avokado dan durian belanda, tergolong dalam cabang yang lebih tua.[apg] Untuk keputusan harian di kebun, petua dua kumpulan ini masih sesuai. | Eudicots and the older branch of broadleaf plants. |
+| ☐ | `j.deeper.plant.0` | Not every broadleaf crop is a dicot in the modern sense. Black pepper, avocado, cinnamon, nutmeg and soursop sit on an older branch called magnoliids, separate from both the monocots and the main broadleaf group.[apg] | Bukan semua tanaman berdaun lebar ialah dikotiledon mengikut pengertian moden. Lada hitam, avokado, kayu manis, buah pala dan durian belanda berada pada cabang lebih tua yang dipanggil magnoliid, berasingan daripada monokotiledon dan juga daripada kumpulan utama berdaun lebar.[apg] | Black pepper, avocado, cinnamon, nutmeg, soursop (lada hitam, avokado, kayu manis, buah pala, durian belanda); magnoliids. |
+| ☐ | `j.ps.breakEven` | break-even | keseimbangan | Short chart label for the break-even point (titik keseimbangan). |
+| ☐ | `h.mono` | Monocot | Monokot | Picture labels “Monokot” / “Dikot” (shortened). |
+| ☐ | `j.missions.nutrients` | Fill the barrel to the brim. | Isi tong sampai penuh ke bibir. | Mission wording, should sound natural and encouraging. |
+| ☐ | `j.quiz.ranks.0` | Master grower. You know how a crop works. | Pekebun mahir. Anda tahu cara tanaman berfungsi. | Quiz ranks (Pekebun mahir / Pekebun cekap / Anak benih). |
+| ☐ | `h.brand` | Crop Physiology | Fisiologi Tanaman | App name (Fisiologi Tanaman). |
+| ☐ | `h.h33` | On the farm | Di kebun | Heading used in every lesson. Does “Di kebun” suit field crops and estates as well as gardens, or is “Di ladang” better? |
+
+## 2. Safety-relevant advice
+
+- [ ] **Fertiliser placement and fertiliser burn** · `h.h79`
+  - EN: Never pile fertiliser against the seed, stem or roots. Fertilisers are salts, and a strong dose close to a young plant pulls water out of its roots. This is fertiliser burn. Give small doses, spread out.[fao29]
+  - BM: Jangan sekali-kali longgokkan baja pada biji benih, batang atau akar. Baja ialah garam, dan dos yang pekat dekat pokok muda menarik air keluar dari akarnya. Inilah yang dipanggil pokok terbakar kerana baja. Beri dos kecil secara berasingan.[fao29]
+- [ ] **Growth regulators: follow the label rate and timing** · `h.h118`
+  - EN: Commercial growth regulators contain hormones or man-made chemicals that act like them, and work at very small doses. Follow the label rate and timing exactly.[openstax][propg]
+  - BM: Pengawal atur tumbesaran komersial mengandungi hormon atau bahan kimia buatan yang bertindak seperti hormon, dan berkesan pada dos yang sangat kecil. Ikut kadar dan masa pada label dengan tepat.[openstax][propg]
+- [ ] **Nitrogen after flooding: only maize and upland grains that turn pale** · `j.stress.items.2.2`
+  - EN: drainage, raised beds, and, for maize and other upland grain crops that turn pale after the water has gone, a nitrogen top-dressing as soon as you can get onto the field.[manik][umncorn]
+  - BM: saliran, batas tinggi, dan bagi jagung serta tanaman bijirin tanah tinggi lain yang menjadi pucat selepas air surut, baja nitrogen tabur atas sebaik sahaja ladang boleh dimasuki.[manik][umncorn]
+- [ ] **Salt: test water, leach salts, tolerant crops** · `j.stress.items.3.2`
+  - EN: test irrigation water, leach salts with extra water or rain where drainage allows, choose tolerant crops.[fao29]
+  - BM: uji air pengairan, larut lesapkan garam dengan air tambahan atau air hujan jika saliran mengizinkan, pilih tanaman yang tahan garam.[fao29]
+- [ ] **Midday wilting: when to check for waterlogging or root disease** · `h.h81`
+  - EN: Leaves that droop at midday in moist soil and recover by evening are usually reacting to hot, dry or windy air. Short spells do no harm. If they stay wilted, check for waterlogging or root disease.[umdwilt] Windbreaks reduce the pull of the wind.[fao56]
+  - BM: Daun yang layu pada tengah hari walaupun tanah lembap, dan pulih menjelang petang, biasanya bertindak balas terhadap udara yang panas, kering atau berangin. Tempoh singkat tidak memudaratkan. Jika daun terus layu, periksa sama ada tanah bertakung air atau akar berpenyakit.[umdwilt] Penahan angin mengurangkan tarikan angin.[fao56]
+- [ ] **When and how to water** · `h.h80`
+  - EN: Water in the morning, and water the soil rather than the leaves. Leaves wetted in the morning sun dry quickly, which keeps disease down.[ugadisease]
+  - BM: Siram pada waktu pagi, dan siram tanah, bukan daun. Daun yang basah pada waktu pagi cepat kering di bawah matahari, jadi penyakit berkurang.[ugadisease]
+- [ ] **Storing harvested produce** · `h.h65`
+  - EN: Harvested fruit, vegetables and root crops are still alive and still burning sugar. Keep them cool, shaded and aired to slow the loss.[faopostharvest]
+  - BM: Buah, sayur dan tanaman ubi yang sudah dituai masih hidup dan masih membakar gula. Simpan di tempat yang sejuk, teduh dan berangin untuk melambatkan kehilangan ini.[faopostharvest]
+- [ ] **Confirm nutrient symptoms with a soil or leaf test** · `h.h108`
+  - EN: Symptoms can look like disease, herbicide damage or waterlogging. Confirm with a soil or leaf test.[msu9]
+  - BM: Simptom boleh kelihatan seperti penyakit, kerosakan racun rumpai atau tanah bertakung air. Sahkan dengan ujian tanah atau ujian daun.[msu9]
+- [ ] **The tools teach principles and do not replace local advice** · `h.h4`
+  - EN: The tools use simplified models with typical values. They teach the principle. They do not replace local advice, soil tests or leaf tests for your own crop. Statements marked with a number link to a published source, and the Sources page shows how far each source has been checked. Practical tips without a number are general farming guidance.
+  - BM: Alat di sini menggunakan model ringkas dengan nilai biasa. Tujuannya untuk mengajar prinsip. Ia tidak menggantikan nasihat tempatan, ujian tanah atau ujian daun untuk tanaman anda sendiri. Kenyataan yang bernombor dipautkan kepada sumber yang telah diterbitkan, dan halaman Sumber menunjukkan sejauh mana setiap sumber telah disemak. Petua amali tanpa nombor ialah panduan pertanian umum.
+- [ ] **Salt calculator messages (numbers are filled in by the app)** · `j.sal.mOk`
+  - EN: {crop} tolerates salt up to about {t} dS/m. No loss is expected yet.
+  - BM: {crop} tahan garam hingga kira-kira {t} dS/m. Belum ada kerugian dijangka.
+- [ ] **continued** · `j.sal.mLoss`
+  - EN: Above {t} dS/m, {cropl} loses about {s}% of yield for each extra dS/m.
+  - BM: Melebihi {t} dS/m, {cropl} kehilangan kira-kira {s}% hasil bagi setiap dS/m tambahan.
+- [ ] **continued** · `j.sal.mNone`
+  - EN: At this salinity the model predicts no harvest for {cropl}.
+  - BM: Pada kemasinan ini, model meramalkan tiada tuaian bagi {cropl}.
+
+## 3. Page text
+
+### Start page
+
+- [ ] `h.h1`
+  - EN: Plant science for farmers
+  - BM: Sains tumbuhan untuk petani
+- [ ] `h.h2`
+  - EN: A crop is a living factory. Come and run one.
+  - BM: Tanaman ialah kilang yang hidup. Mari cuba kendalikannya.
+- [ ] `h.h3`
+  - EN: Eight short lessons that follow the plant science chapter of the Form 5 agriculture syllabus (Sains Tumbuhan). Play with a living picture, read what it means on your farm, and finish a mission to earn a star.
+  - BM: Lapan pelajaran ringkas yang mengikut bab Sains Tumbuhan dalam sukatan pelajaran pertanian Tingkatan 5. Cuba gambar hidup, baca maksudnya untuk kebun anda, dan selesaikan misi untuk mendapat bintang.
+- [ ] `h.startBtn`
+  - EN: Start lesson 1
+  - BM: Mula pelajaran 1
+- [ ] `h.h4`
+  - EN: The tools use simplified models with typical values. They teach the principle. They do not replace local advice, soil tests or leaf tests for your own crop. Statements marked with a number link to a published source, and the Sources page shows how far each source has been checked. Practical tips without a number are general farming guidance.
+  - BM: Alat di sini menggunakan model ringkas dengan nilai biasa. Tujuannya untuk mengajar prinsip. Ia tidak menggantikan nasihat tempatan, ujian tanah atau ujian daun untuk tanaman anda sendiri. Kenyataan yang bernombor dipautkan kepada sumber yang telah diterbitkan, dan halaman Sumber menunjukkan sejauh mana setiap sumber telah disemak. Petua amali tanpa nombor ialah panduan pertanian umum.
+
+### Lesson 1 · The plant
+
+- [ ] `h.h5`
+  - EN: Lesson 1
+  - BM: Pelajaran 1
+- [ ] `h.h6`
+  - EN: Know your plant: parts and plumbing
+  - BM: Kenali pokok anda: bahagian dan saluran paipnya
+- [ ] `h.h7`
+  - EN: Every crop is built from the same few parts. Knowing what each part does, and which of two big groups your crop belongs to, explains a lot of everyday farm practice.
+  - BM: Setiap tanaman dibina daripada beberapa bahagian yang sama. Apabila anda tahu fungsi setiap bahagian, dan tanaman anda termasuk dalam kumpulan besar yang mana satu, banyak amalan harian di kebun menjadi lebih mudah difahami.
+- [ ] `h.h8`
+  - EN: Plant explorer <span class="tag">Tap a part</span>
+  - BM: Peneroka pokok <span class="tag">Ketik satu bahagian</span>
+- [ ] `h.h9`
+  - EN: Structure and function summarised from Esau's Plant Anatomy[esau], Taiz et al.[taiz] and Hetherington &amp; Woodward on stomata.[hetherington]
+  - BM: Struktur dan fungsi diringkaskan daripada Esau's Plant Anatomy[esau], Taiz et al.[taiz] dan Hetherington &amp; Woodward tentang stomata.[hetherington]
+- [ ] `h.h10`
+  - EN: Monocot or dicot? <span class="tag">Quick sorter</span>
+  - BM: Monokotiledon atau dikotiledon? <span class="tag">Pengasing pantas</span>
+- [ ] `h.h148`
+  - EN: Which group does this crop belong to?
+  - BM: Tanaman ini termasuk dalam kumpulan mana?
+- [ ] `h.h130`
+  - EN: Monocot
+  - BM: Monokotiledon
+- [ ] `h.h131`
+  - EN: Dicot
+  - BM: Dikotiledon
+- [ ] `h.h132`
+  - EN: Next crop
+  - BM: Tanaman seterusnya
+- [ ] `h.h11`
+  - EN: Flowering crops fall into two groups. <b>Monocots</b> (monokotiledon) sprout with one seed leaf. <b>Dicots</b> (dikotiledon) sprout with two. The difference runs through the whole plant.[esau]
+  - BM: Tanaman berbunga terbahagi kepada dua kumpulan. <b>Monokotiledon</b> bercambah dengan satu daun benih. <b>Dikotiledon</b> bercambah dengan dua daun benih. Perbezaan ini dapat dilihat pada seluruh pokok.[esau]
+- [ ] `h.mono` · *label*
+  - EN: Monocot
+  - BM: Monokot
+- [ ] `h.di` · *label*
+  - EN: Dicot
+  - BM: Dikot
+- [ ] `h.h12`
+  - EN: Monocot
+  - BM: Monokotiledon
+- [ ] `h.h13`
+  - EN: Dicot
+  - BM: Dikotiledon
+- [ ] `h.h14`
+  - EN: <b>Seed leaves</b>
+  - BM: <b>Daun benih</b>
+- [ ] `h.h15`
+  - EN: One
+  - BM: Satu
+- [ ] `h.h16`
+  - EN: Two
+  - BM: Dua
+- [ ] `h.h17`
+  - EN: <b>Roots</b>
+  - BM: <b>Akar</b>
+- [ ] `h.h18`
+  - EN: Many thin fibrous roots
+  - BM: Akar serabut yang banyak dan halus
+- [ ] `h.h19`
+  - EN: One main taproot with branches
+  - BM: Satu akar tunjang dengan cabang
+- [ ] `h.h20`
+  - EN: <b>Leaf veins</b>
+  - BM: <b>Urat daun</b>
+- [ ] `h.h21`
+  - EN: Parallel
+  - BM: Selari
+- [ ] `h.h22`
+  - EN: Branching net
+  - BM: Jejala
+- [ ] `h.h23`
+  - EN: <b>Flower parts</b>
+  - BM: <b>Bahagian bunga</b>
+- [ ] `h.h24`
+  - EN: In threes
+  - BM: Gandaan tiga
+- [ ] `h.h25`
+  - EN: In fours or fives
+  - BM: Gandaan empat atau lima
+- [ ] `h.h26`
+  - EN: <b>Stem</b>
+  - BM: <b>Batang</b>
+- [ ] `h.h27`
+  - EN: Pipes scattered, no cambium, does not thicken as wood
+  - BM: Saluran berselerak, tiada kambium, tidak menebal menjadi kayu
+- [ ] `h.h28`
+  - EN: Pipes in a ring with cambium, can thicken every year
+  - BM: Saluran tersusun dalam gelang dengan kambium, boleh menebal setiap tahun
+- [ ] `h.h29`
+  - EN: <b>Crops</b>
+  - BM: <b>Tanaman</b>
+- [ ] `h.h30`
+  - EN: Rice, maize, sugarcane, oil palm, coconut, banana, ginger
+  - BM: Padi, jagung, tebu, kelapa sawit, kelapa, pisang, halia
+- [ ] `h.h31`
+  - EN: Chilli, eggplant, beans, rubber, durian, papaya, cassava
+  - BM: Cili, terung, kacang, getah, durian, betik, ubi kayu
+- [ ] `h.h32`
+  - EN: Botanists now split the old dicot group further. Most broadleaf crops are eudicots, while a few, such as black pepper, avocado and soursop, belong to an older branch.[apg] For everyday farm decisions the two-group rule still works well.
+  - BM: Ahli botani kini memecahkan kumpulan dikotiledon lama kepada beberapa kumpulan lagi. Kebanyakan tanaman berdaun lebar ialah eudikot, manakala beberapa tanaman, seperti lada hitam, avokado dan durian belanda, tergolong dalam cabang yang lebih tua.[apg] Untuk keputusan harian di kebun, petua dua kumpulan ini masih sesuai.
+- [ ] `h.h33`
+  - EN: On the farm
+  - BM: Di kebun
+- [ ] `h.h34`
+  - EN: <b>Grafting and budding</b> need cambium, so they work on dicot trees such as durian and mango, but not on palms, which have no cambium.[umn_graft][chau_durian][broschat_palm]
+  - BM: <b>Cantuman dan cantuman mata tunas</b> memerlukan kambium. Jadi ia berjaya pada pokok dikotiledon seperti durian dan mangga, tetapi tidak pada pokok palma, yang tiada kambium.[umn_graft][chau_durian][broschat_palm]
+- [ ] `h.h35`
+  - EN: <b>Palms have one growing point.</b> If the crown bud of an oil palm or coconut dies, the whole palm dies.[broschat_palm]
+  - BM: <b>Pokok palma hanya ada satu titik tumbuh.</b> Jika umbut kelapa sawit atau kelapa mati, seluruh pokok akan mati.[broschat_palm]
+- [ ] `h.h36`
+  - EN: <b>Some weedkillers are selective.</b> Auxin-type products such as 2,4-D hit broadleaf (dicot) weeds much harder than grasses, which is why they can be used in rice and maize.[grossmann]
+  - BM: <b>Sesetengah racun rumpai bersifat memilih.</b> Racun jenis auksin seperti 2,4-D jauh lebih kuat kesannya pada rumpai berdaun lebar (dikotiledon) berbanding rumput. Sebab itu ia boleh digunakan dalam tanaman padi dan jagung.[grossmann]
+- [ ] `h.h37`
+  - EN: <b>Rooting depth depends on the crop and the soil</b> more than on the monocot or dicot group. Shallow-rooted crops such as paddy rice feed mostly in the topsoil, so they suffer quickly when it dries, while maize and sugarcane can root much deeper.[fao56]
+  - BM: <b>Kedalaman akar bergantung pada jenis tanaman dan tanah,</b> lebih daripada kumpulan monokotiledon atau dikotiledon. Tanaman berakar cetek seperti padi sawah mengambil makanan terutamanya dari tanah atas, jadi ia cepat terjejas apabila tanah atas kering, manakala jagung dan tebu boleh berakar jauh lebih dalam.[fao56]
+
+### Lesson 2 · Photosynthesis
+
+- [ ] `h.h38`
+  - EN: Lesson 2
+  - BM: Pelajaran 2
+- [ ] `h.h39`
+  - EN: Photosynthesis: how a leaf makes food
+  - BM: Fotosintesis: cara daun membuat makanan
+- [ ] `h.h40`
+  - EN: In photosynthesis (fotosintesis), leaves use sunlight to turn carbon dioxide from the air and water from the soil into sugar, and give off oxygen. Sugar is what builds grain, fruit, roots and tubers.
+  - BM: Dalam fotosintesis, daun menggunakan cahaya matahari untuk menukar karbon dioksida dari udara dan air dari tanah menjadi gula, lalu membebaskan oksigen. Gula inilah yang membina bijian, buah, akar dan ubi.
+- [ ] `h.h41`
+  - EN: Leaf food-making simulator <span class="tag">Illustrative model</span>
+  - BM: Simulator daun membuat makanan <span class="tag">Model ilustrasi</span>
+- [ ] `h.h133`
+  - EN: C3 crop (rice, soybean)
+  - BM: Tanaman C3 (padi, kacang soya)
+- [ ] `h.h134`
+  - EN: C4 crop (maize, sugarcane)
+  - BM: Tanaman C4 (jagung, tebu)
+- [ ] `h.h135`
+  - EN: Sunlight on the leaf
+  - BM: Cahaya matahari pada daun
+- [ ] `h.h136`
+  - EN: Leaf temperature
+  - BM: Suhu daun
+- [ ] `h.h137`
+  - EN: Carbon dioxide in the air
+  - BM: Karbon dioksida dalam udara
+- [ ] `h.h149`
+  - EN: Sugar-making rate
+  - BM: Kadar membuat gula
+- [ ] `h.h42`
+  - EN: Curve shape after Marshall &amp; Biscoe[marshall]; light-use efficiency and temperature behaviour after Ehleringer &amp; Björkman[ehleringer] and Sage &amp; Kubien.[sage] Response to carbon dioxide after Ainsworth &amp; Long.[ainsworth] The peak rates, best temperatures, curve bend and carbon dioxide constants in this model are our own round teaching values, chosen so that the curves show these published patterns. They are not measurements of any crop. Full midday sun is about 2000 units (µmol of light per m² per second).
+  - BM: Bentuk lengkung mengikut Marshall &amp; Biscoe[marshall]; kecekapan penggunaan cahaya dan kesan suhu mengikut Ehleringer &amp; Björkman[ehleringer] dan Sage &amp; Kubien.[sage] Tindak balas terhadap karbon dioksida mengikut Ainsworth &amp; Long.[ainsworth] Kadar puncak, suhu terbaik, lenturan lengkung dan pemalar karbon dioksida dalam model ini ialah nilai bulat pilihan kami sendiri untuk tujuan mengajar, dipilih supaya lengkung menunjukkan pola yang telah diterbitkan ini. Ia bukan ukuran mana-mana tanaman. Cahaya matahari penuh waktu tengah hari ialah kira-kira 2000 unit (µmol cahaya bagi setiap m² sesaat).
+- [ ] `h.h43`
+  - EN: More light gives more sugar, but only up to a point. A single leaf starts to fill up at about a quarter of full sun.[zhu] After that, something else is holding it back: temperature, water, or nutrients such as nitrogen, which the leaf needs to build its sugar-making machinery.[farquhar][evans]
+  - BM: Lebih banyak cahaya memberi lebih banyak gula, tetapi hanya sampai satu tahap. Sehelai daun mula penuh pada kira-kira satu perempat daripada cahaya matahari penuh.[zhu] Selepas itu, ada perkara lain yang menahannya: suhu, air, atau nutrien seperti nitrogen, yang diperlukan daun untuk membina jentera pembuat gulanya.[farquhar][evans]
+- [ ] `h.h44`
+  - EN: The green pigment chlorophyll catches the light. A leaf needs nitrogen and magnesium to build chlorophyll and iron to make it, so a pale leaf is a weak factory.[marschner] Carbon dioxide is the raw material. Air holds only about 0.04% of it, and in bright light that small supply is often what holds a C3 leaf back. In open-field trials, raising it by about half lifted bright-light photosynthesis by about a third in C3 plants, but by only about a tenth in C4 plants.[ainsworth]
+  - BM: Klorofil, iaitu pigmen hijau, menangkap cahaya. Daun memerlukan nitrogen dan magnesium untuk membina klorofil, dan ferum untuk menghasilkannya. Jadi daun yang pucat ialah kilang yang lemah.[marschner] Karbon dioksida ialah bahan mentahnya. Udara hanya mengandungi kira-kira 0.04% karbon dioksida, dan dalam cahaya terang bekalan yang sedikit inilah yang sering menahan daun C3. Dalam ujian di ladang terbuka, menambah karbon dioksida kira-kira separuh lagi menaikkan fotosintesis dalam cahaya terang kira-kira satu pertiga pada tumbuhan C3, tetapi hanya kira-kira satu persepuluh pada tumbuhan C4.[ainsworth]
+- [ ] `h.h45`
+  - EN: Crops come in two main types. <b>C3 crops</b> (rice, wheat, soybean) do best in mild to warm weather. <b>C4 crops</b> (maize, sugarcane, sorghum) have an extra pump that concentrates carbon dioxide inside the leaf, so they keep working in strong sun and heat.[zhu][sage][ehleringer]
+  - BM: Tanaman terbahagi kepada dua jenis utama. <b>Tanaman C3</b> (padi, gandum, kacang soya) paling sesuai dengan cuaca sederhana hingga panas. <b>Tanaman C4</b> (jagung, tebu, sorgum) mempunyai pam tambahan yang memekatkan karbon dioksida di dalam daun, jadi ia terus bekerja dalam cahaya terik dan cuaca panas.[zhu][sage][ehleringer]
+- [ ] `h.h46`
+  - EN: Even a healthy crop turns only a few percent of the sunlight it receives into plant material, so every lost leaf-day counts.[zhu]
+  - BM: Tanaman yang sihat pun hanya menukar beberapa peratus cahaya matahari yang diterimanya menjadi bahan tumbuhan. Jadi setiap hari daun yang hilang adalah kerugian.[zhu]
+- [ ] `h.h47`
+  - EN: On the farm
+  - BM: Di kebun
+- [ ] `h.h48`
+  - EN: Plant at a spacing that lets the canopy close quickly but does not leave lower leaves in deep shade.[postma]
+  - BM: Tanam pada jarak yang membolehkan kanopi cepat bertaut, tetapi tidak sampai daun bawah terlindung teruk.[postma]
+- [ ] `h.h49`
+  - EN: Protect leaves from pests and disease. They live on the sugar the plant makes.[lemoine]
+  - BM: Lindungi daun daripada perosak dan penyakit. Ia hidup dengan gula yang dibuat oleh pokok.[lemoine]
+- [ ] `h.h50`
+  - EN: Pale leaves short of nitrogen make less sugar from the light they receive.[evans][umncorn]
+  - BM: Daun pucat yang kekurangan nitrogen membuat kurang gula daripada cahaya yang diterimanya.[evans][umncorn]
+- [ ] `h.h51`
+  - EN: In open, hot, sunny fields C4 crops such as maize and sugarcane make the most of the light.[ehleringer]
+  - BM: Di ladang yang terbuka, panas dan cerah, tanaman C4 seperti jagung dan tebu paling pandai memanfaatkan cahaya.[ehleringer]
+- [ ] `h.h52`
+  - EN: In a closed greenhouse, still air can run short of carbon dioxide during the day. Ventilate.[okco2]
+  - BM: Dalam rumah hijau yang tertutup, udara yang tidak bergerak boleh kekurangan karbon dioksida pada waktu siang. Buka pengudaraan.[okco2]
+
+### Lesson 3 · Respiration
+
+- [ ] `h.h53`
+  - EN: Lesson 3
+  - BM: Pelajaran 3
+- [ ] `h.h54`
+  - EN: Respiration: how the plant spends its sugar
+  - BM: Respirasi: cara pokok membelanjakan gulanya
+- [ ] `h.h55`
+  - EN: Making sugar is only half the story. Every living cell burns sugar with oxygen to get energy for growth and upkeep. This is respiration (respirasi), and it runs day and night.
+  - BM: Membuat gula hanyalah separuh cerita. Setiap sel hidup membakar gula dengan oksigen untuk mendapat tenaga bagi pertumbuhan dan penyelenggaraan. Inilah respirasi, dan ia berjalan siang dan malam.
+- [ ] `h.h56`
+  - EN: One day's sugar budget <span class="tag">Illustrative model</span>
+  - BM: Belanjawan gula sehari <span class="tag">Model ilustrasi</span>
+- [ ] `h.h138`
+  - EN: Average daylight on the leaf
+  - BM: Purata cahaya siang pada daun
+- [ ] `h.h139`
+  - EN: Day temperature
+  - BM: Suhu siang
+- [ ] `h.h140`
+  - EN: Night temperature
+  - BM: Suhu malam
+- [ ] `h.h150`
+  - EN: Sugar kept for growth and yield
+  - BM: Gula yang disimpan untuk pertumbuhan dan hasil
+- [ ] `h.h57`
+  - EN: A 12-hour day and 12-hour night for a C3 crop such as rice. Whole-plant respiration is scaled so that it falls in the range reported by Amthor[amthor], and it rises by the common rule of doubling for every 10 °C. Real plants respond less steeply in heat and adjust to the temperature they grow in.[atkin] Units are relative.
+  - BM: Siang 12 jam dan malam 12 jam untuk tanaman C3 seperti padi. Respirasi seluruh pokok diskalakan supaya berada dalam julat yang dilaporkan oleh Amthor[amthor], dan ia meningkat mengikut petua biasa, iaitu berganda bagi setiap kenaikan 10 °C. Tumbuhan sebenar bertindak balas kurang curam dalam cuaca panas dan menyesuaikan diri dengan suhu tempat ia tumbuh.[atkin] Unit adalah relatif.
+- [ ] `h.h58`
+  - EN: Only green parts in the light make sugar. Roots, stems, flowers, fruit and seeds all spend it. Over a season a crop uses a large share of the sugar it makes, often a third to a half, just to stay alive and build new tissue.[amthor]
+  - BM: Hanya bahagian hijau yang terkena cahaya membuat gula. Akar, batang, bunga, buah dan biji semuanya membelanjakannya. Sepanjang satu musim, tanaman menggunakan sebahagian besar gula yang dibuatnya, selalunya satu pertiga hingga separuh, hanya untuk terus hidup dan membina tisu baharu.[amthor]
+- [ ] `h.h59`
+  - EN: A plant grows only when it makes more than it spends. The light level where the two are equal is the <b>break-even point</b> (titik keseimbangan). You can see it on the chart in Lesson 2, where the curve crosses zero.
+  - BM: Pokok hanya membesar apabila ia membuat lebih banyak daripada yang dibelanjakan. Aras cahaya ketika kedua-duanya sama ialah <b>titik keseimbangan</b>. Anda boleh melihatnya pada carta dalam Pelajaran 2, di tempat lengkung melintasi sifar.
+- [ ] `h.h60`
+  - EN: Respiration speeds up with warmth. A common rule of thumb is a doubling for every 10 °C, though the rise is flatter in hot conditions and plants partly adjust when the warmth lasts.[atkin] Photosynthesis stops at sunset but respiration does not, so warm nights are costly. In a long-running rice trial in the Philippines, dry-season grain yield fell about 10% for each 1 °C rise in night temperature, although the researchers could not say that respiration alone was the cause.[peng]
+  - BM: Respirasi semakin laju apabila cuaca panas. Petua kasar yang biasa ialah berganda bagi setiap kenaikan 10 °C, walaupun kenaikannya lebih landai dalam keadaan panas dan tumbuhan menyesuaikan diri sedikit sebanyak apabila panas itu berpanjangan.[atkin] Fotosintesis berhenti apabila matahari terbenam tetapi respirasi tidak, jadi malam yang panas merugikan. Dalam satu kajian padi jangka panjang di Filipina, hasil bijian musim kering jatuh kira-kira 10% bagi setiap kenaikan 1 °C suhu malam, walaupun para penyelidik tidak dapat memastikan bahawa respirasi sahaja yang menjadi puncanya.[peng]
+- [ ] `h.h61`
+  - EN: Roots respire too, and they need oxygen from air spaces in the soil. In waterlogged soil they run short of oxygen and have to fall back on a far less efficient way of getting energy.[bailey]
+  - BM: Akar juga berespirasi, dan ia memerlukan oksigen dari ruang udara di dalam tanah. Dalam tanah yang bertakung air, akar kekurangan oksigen dan terpaksa bergantung pada cara mendapatkan tenaga yang jauh kurang cekap.[bailey]
+- [ ] `h.h62`
+  - EN: On the farm
+  - BM: Di kebun
+- [ ] `h.h63`
+  - EN: Keep soil open and drained so roots can breathe. Raised beds help in wet seasons.[manik][umdwilt]
+  - BM: Pastikan tanah gembur dan bersaliran baik supaya akar boleh bernafas. Batas tinggi membantu pada musim hujan.[manik][umdwilt]
+- [ ] `h.h64`
+  - EN: Avoid heavy shade and crowding.[postma] Leaves below the break-even light cost the plant more than they earn.
+  - BM: Elakkan teduhan yang teruk dan tanaman yang terlalu rapat.[postma] Daun yang menerima cahaya di bawah titik keseimbangan lebih banyak merugikan pokok daripada menguntungkannya.
+- [ ] `h.h65`
+  - EN: Harvested fruit, vegetables and root crops are still alive and still burning sugar. Keep them cool, shaded and aired to slow the loss.[faopostharvest]
+  - BM: Buah, sayur dan tanaman ubi yang sudah dituai masih hidup dan masih membakar gula. Simpan di tempat yang sejuk, teduh dan berangin untuk melambatkan kehilangan ini.[faopostharvest]
+- [ ] `h.h66`
+  - EN: Expect lower yields in seasons with hot nights, and choose varieties bred for them where available.[peng][hatfield]
+  - BM: Jangkakan hasil yang lebih rendah pada musim yang malamnya panas, dan pilih varieti yang dibiak baka untuk keadaan itu jika ada.[peng][hatfield]
+
+### Lesson 4 · Water
+
+- [ ] `h.h67`
+  - EN: Lesson 4
+  - BM: Pelajaran 4
+- [ ] `h.h68`
+  - EN: Water: getting it in, and letting it go
+  - BM: Air: menyerapnya, dan melepaskannya
+- [ ] `h.h69`
+  - EN: Roots take water in by osmosis (penyerapan). Almost all of it then passes straight through the plant and evaporates from the leaves (transpirasi). That stream cools the leaf and carries nutrients up from the roots.
+  - BM: Akar menyerap air melalui osmosis. Hampir semua air itu kemudian terus melalui pokok dan tersejat dari daun. Inilah transpirasi. Aliran air itu menyejukkan daun dan membawa nutrien naik dari akar.
+- [ ] `h.h70`
+  - EN: Root cell in soil water <span class="tag">Osmosis</span>
+  - BM: Sel akar dalam air tanah <span class="tag">Osmosis</span>
+- [ ] `h.h141`
+  - EN: Salts and fertiliser in the soil water
+  - BM: Garam dan baja dalam air tanah
+- [ ] `h.h71`
+  - EN: A teaching sketch of one cell. Plant water relations after Taiz et al.[taiz]; salt effects after Munns &amp; Tester.[munns]
+  - BM: Lakaran pengajaran bagi satu sel. Hubungan air tumbuhan mengikut Taiz et al.[taiz]; kesan garam mengikut Munns &amp; Tester.[munns]
+- [ ] `h.h72`
+  - EN: Air drying-power meter <span class="tag">FAO-56 formula</span>
+  - BM: Meter kuasa pengering udara <span class="tag">Formula FAO-56</span>
+- [ ] `h.h142`
+  - EN: Air temperature
+  - BM: Suhu udara
+- [ ] `h.h143`
+  - EN: Relative humidity
+  - BM: Kelembapan relatif
+- [ ] `h.h151`
+  - EN: Drying power of the air (VPD)
+  - BM: Kuasa pengering udara (VPD)
+- [ ] `h.h73`
+  - EN: Calculated with the saturation vapour pressure equation in FAO Irrigation and Drainage Paper 56.[fao56] The coloured bands are our own rules of thumb for teaching, not measured limits. How strongly a plant reacts to dry air differs between species and even between varieties.[grossiord]
+  - BM: Dikira dengan persamaan tekanan wap tepu dalam FAO Irrigation and Drainage Paper 56.[fao56] Jalur berwarna ialah petua kasar kami sendiri untuk pengajaran, bukan had yang diukur. Kuat atau lemahnya tindak balas tumbuhan terhadap udara kering berbeza antara spesies, malah antara varieti.[grossiord]
+- [ ] `h.h74`
+  - EN: Water moves through root cell membranes towards the side with more dissolved material. Root cells are normally richer in dissolved sugars and salts than the soil water, so water flows in and keeps the cells firm.[maurel][taiz] If the soil water is salty, roots find it harder to draw water in, and the plant's first response is to slow the growth of its young leaves.[munns]
+  - BM: Air bergerak merentasi membran sel akar ke arah bahagian yang mempunyai lebih banyak bahan terlarut. Sel akar biasanya lebih kaya dengan gula dan garam terlarut berbanding air tanah, jadi air mengalir masuk dan mengekalkan sel dalam keadaan segah.[maurel][taiz] Jika air tanah masin, akar lebih sukar menarik air masuk, dan tindak balas pertama pokok ialah memperlahankan pertumbuhan daun mudanya.[munns]
+- [ ] `h.h75`
+  - EN: Water leaves through tiny pores called <b>stomata</b>. The same pores let carbon dioxide in. So the plant faces a trade: open pores to feed, or closed pores to save water. It cannot do both.[buckley][taiz]
+  - BM: Air keluar melalui liang halus yang dipanggil <b>stomata</b>. Liang yang sama membenarkan karbon dioksida masuk. Jadi pokok terpaksa memilih: buka liang untuk mendapat makanan, atau tutup liang untuk menjimatkan air. Ia tidak boleh membuat kedua-duanya.[buckley][taiz]
+- [ ] `h.h76`
+  - EN: Evaporation from the leaf pulls water up from the roots in unbroken threads inside the stem. No pump is needed. If the soil is too dry, the threads break and the leaf wilts.[tyree]
+  - BM: Penyejatan dari daun menarik air naik dari akar dalam bentuk turus air yang tidak terputus di dalam batang. Pam tidak diperlukan. Jika tanah terlalu kering, turus air itu terputus dan daun layu.[tyree]
+- [ ] `h.h77`
+  - EN: How hard the air pulls depends on its <b>drying power</b> (vapour pressure deficit, VPD): hot, dry air pulls hard; cool, humid air barely pulls. Wind and bright sun increase the pull further.[fao56] When the pull is strong the plant narrows its pores to save water. That also cuts the carbon dioxide coming in, so sugar-making and growth slow down, even when the soil is moist.[grossiord]
+  - BM: Kuat atau lemahnya tarikan udara bergantung pada <b>kuasa pengeringnya</b> (defisit tekanan wap, VPD): udara panas dan kering menarik dengan kuat; udara sejuk dan lembap hampir tidak menarik. Angin dan cahaya terik menguatkan lagi tarikan itu.[fao56] Apabila tarikan kuat, pokok mengecilkan liangnya untuk menjimatkan air. Ini juga mengurangkan karbon dioksida yang masuk, jadi pembuatan gula dan pertumbuhan menjadi perlahan, walaupun tanah lembap.[grossiord]
+- [ ] `h.h78`
+  - EN: On the farm
+  - BM: Di kebun
+- [ ] `h.h79`
+  - EN: Never pile fertiliser against the seed, stem or roots. Fertilisers are salts, and a strong dose close to a young plant pulls water out of its roots. This is fertiliser burn. Give small doses, spread out.[fao29]
+  - BM: Jangan sekali-kali longgokkan baja pada biji benih, batang atau akar. Baja ialah garam, dan dos yang pekat dekat pokok muda menarik air keluar dari akarnya. Inilah yang dipanggil pokok terbakar kerana baja. Beri dos kecil secara berasingan.[fao29]
+- [ ] `h.h80`
+  - EN: Water in the morning, and water the soil rather than the leaves. Leaves wetted in the morning sun dry quickly, which keeps disease down.[ugadisease]
+  - BM: Siram pada waktu pagi, dan siram tanah, bukan daun. Daun yang basah pada waktu pagi cepat kering di bawah matahari, jadi penyakit berkurang.[ugadisease]
+- [ ] `h.h81`
+  - EN: Leaves that droop at midday in moist soil and recover by evening are usually reacting to hot, dry or windy air. Short spells do no harm. If they stay wilted, check for waterlogging or root disease.[umdwilt] Windbreaks reduce the pull of the wind.[fao56]
+  - BM: Daun yang layu pada tengah hari walaupun tanah lembap, dan pulih menjelang petang, biasanya bertindak balas terhadap udara yang panas, kering atau berangin. Tempoh singkat tidak memudaratkan. Jika daun terus layu, periksa sama ada tanah bertakung air atau akar berpenyakit.[umdwilt] Penahan angin mengurangkan tarikan angin.[fao56]
+- [ ] `h.h82`
+  - EN: Calcium travels only with the water stream and cannot be moved later out of old leaves. Parts that lose little water, such as fruit and young inner leaves, can run short. This is one cause of blossom-end rot and tip burn.[white]
+  - BM: Kalsium hanya bergerak bersama aliran air dan tidak boleh dipindahkan kemudian keluar dari daun tua. Bahagian yang kehilangan sedikit air, seperti buah dan daun muda di bahagian dalam, boleh kekurangan kalsium. Ini salah satu punca reput hujung buah dan hujung daun hangus.[white]
+- [ ] `h.h83`
+  - EN: Very humid air keeps leaves wet and favours fungal disease. Open the canopy for airflow.[ugadisease]
+  - BM: Udara yang sangat lembap membuatkan daun sentiasa basah dan menggalakkan penyakit kulat. Buka kanopi supaya udara dapat mengalir.[ugadisease]
+
+### Lesson 5 · Transport
+
+- [ ] `h.h84`
+  - EN: Lesson 5
+  - BM: Pelajaran 5
+- [ ] `h.h85`
+  - EN: Transport: moving sugar to where it is needed
+  - BM: Pengangkutan: menghantar gula ke tempat yang memerlukannya
+- [ ] `h.h86`
+  - EN: A plant has two sets of pipes. One carries water up. The other carries sugar from the leaves to every part that cannot feed itself. Moving sugar is called translocation (translokasi).
+  - BM: Pokok mempunyai dua set saluran. Satu membawa air ke atas. Satu lagi membawa gula dari daun ke setiap bahagian yang tidak dapat membuat makanan sendiri. Pergerakan gula ini dipanggil translokasi.
+- [ ] `h.h87`
+  - EN: Leaves and fruit: who gets the sugar? <span class="tag">Illustrative model</span>
+  - BM: Daun dan buah: siapa yang dapat gula? <span class="tag">Model ilustrasi</span>
+- [ ] `h.h144`
+  - EN: Healthy leaves (sources)
+  - BM: Daun sihat (sumber)
+- [ ] `h.h145`
+  - EN: Fruits on the plant (sinks)
+  - BM: Buah pada pokok (sinki)
+- [ ] `h.h152`
+  - EN: Size each fruit can reach
+  - BM: Saiz yang boleh dicapai setiap buah
+- [ ] `h.h88`
+  - EN: Assumes each leaf supplies one unit of sugar, roots and shoots take 30%, and a fruit needs two units to reach full size. Real figures differ for every crop. The principle follows Lemoine et al.[lemoine] and Smith et al.[smith]
+  - BM: Andaian: setiap daun membekalkan satu unit gula, akar dan pucuk mengambil 30%, dan sebiji buah memerlukan dua unit untuk mencapai saiz penuh. Angka sebenar berbeza bagi setiap tanaman. Prinsipnya mengikut Lemoine et al.[lemoine] dan Smith et al.[smith]
+- [ ] `h.h89`
+  - EN: <b>Xylem</b> carries water and minerals one way, from roots to leaves, pulled by evaporation. <b>Phloem</b> carries sugar, mostly as sucrose, in whichever direction it is needed.[taiz]
+  - BM: <b>Xilem</b> membawa air dan mineral sehala, dari akar ke daun, ditarik oleh penyejatan. <b>Floem</b> membawa gula, kebanyakannya sebagai sukrosa, ke mana-mana arah yang memerlukannya.[taiz]
+- [ ] `h.h90`
+  - EN: Mature leaves are the <b>sources</b>. Roots, shoot tips, flowers, fruit, seeds and tubers are the <b>sinks</b>. Leaves load sugar into the phloem, water follows by osmosis, and the pressure pushes the sugary sap towards the sinks, where it is unloaded.[knoblauch]
+  - BM: Daun matang ialah <b>sumber</b>. Akar, hujung pucuk, bunga, buah, biji dan ubi ialah <b>sinki</b>. Daun memuatkan gula ke dalam floem, air mengikut masuk secara osmosis, dan tekanan itu menolak sap bergula ke arah sinki, lalu gula dipunggah di situ.[knoblauch]
+- [ ] `h.h91`
+  - EN: Sinks compete. Yield depends on both how much sugar the leaves make and how it is shared out among the parts you harvest.[lemoine][smith]
+  - BM: Sinki saling bersaing. Hasil bergantung pada banyaknya gula yang dibuat oleh daun dan juga cara gula itu dibahagikan antara bahagian yang anda tuai.[lemoine][smith]
+- [ ] `h.h92`
+  - EN: On the farm
+  - BM: Di kebun
+- [ ] `h.h93`
+  - EN: <b>Thin fruit</b> when a tree sets more than its leaves can feed. You get fewer, larger fruits.[rossouw]
+  - BM: <b>Jarangkan buah</b> apabila pokok berbuah lebih banyak daripada yang mampu ditampung oleh daunnya. Anda mendapat buah yang kurang bilangannya tetapi lebih besar.[rossouw]
+- [ ] `h.h94`
+  - EN: <b>Protect the leaves near the fruit</b> during filling. Fruit is fed mainly by the nearest leaves, and draws on stored reserves when those leaves are lost.[rossouw]
+  - BM: <b>Lindungi daun yang dekat dengan buah</b> semasa buah membesar. Buah mendapat makanan terutamanya daripada daun yang paling dekat, dan menggunakan simpanan pokok apabila daun itu hilang.[rossouw]
+- [ ] `h.h95`
+  - EN: <b>Marcotting (air layering)</b> works because removing a ring of bark cuts the phloem. Sugar and hormones collect above the cut and new roots form there.[propg][lemoine]
+  - BM: <b>Tut (marcotting)</b> berjaya kerana membuang segelang kulit kayu memutuskan floem. Gula dan hormon terkumpul di atas potongan itu, dan akar baharu tumbuh di situ.[propg][lemoine]
+- [ ] `h.h96`
+  - EN: <b>Ring damage to the bark</b> from tools, wire or animals starves the roots and can kill a tree, even though water still moves up at first.[lopez_girdle][umn_graft]
+  - BM: <b>Kulit batang yang rosak segelang</b> kerana alatan, dawai atau haiwan menyebabkan akar kebuluran dan boleh membunuh pokok, walaupun pada mulanya air masih naik ke atas.[lopez_girdle][umn_graft]
+- [ ] `h.h97`
+  - EN: <b>Remove suckers and water shoots</b> you do not want. They are sinks that take sugar from the crop.[rossouw][promusa]
+  - BM: <b>Buang sulur dan tunas air</b> yang tidak dikehendaki. Ia ialah sinki yang mengambil gula daripada hasil tanaman.[rossouw][promusa]
+
+### Lesson 6 · Nutrients
+
+- [ ] `h.h98`
+  - EN: Lesson 6
+  - BM: Pelajaran 6
+- [ ] `h.h99`
+  - EN: Nutrients: what the plant eats
+  - BM: Nutrien: makanan pokok
+- [ ] `h.h100`
+  - EN: Plants need 17 elements. Three come from air and water. The other fourteen come from the soil, and a shortage of any single one limits the whole crop.[msu2]
+  - BM: Tumbuhan memerlukan 17 unsur. Tiga datang dari udara dan air. Empat belas lagi datang dari tanah, dan kekurangan mana-mana satu unsur akan mengehadkan seluruh tanaman.[msu2]
+- [ ] `h.h101`
+  - EN: The barrel: what is holding your yield back? <span class="tag">Law of the minimum</span>
+  - BM: Tong: apa yang menahan hasil anda? <span class="tag">Hukum minimum</span>
+- [ ] `h.h153`
+  - EN: Yield the crop can reach
+  - BM: Hasil yang boleh dicapai tanaman
+- [ ] `h.h102`
+  - EN: An element is called essential when the plant cannot complete its life without it and no other element can take its place.[arnon] Nickel is the most recent addition: it was shown to be essential in 1987.[brown]
+  - BM: Sesuatu unsur dikatakan perlu apabila tumbuhan tidak dapat melengkapkan hidupnya tanpa unsur itu dan tiada unsur lain yang boleh menggantikannya.[arnon] Nikel ialah unsur terbaharu yang masuk ke dalam senarai ini: ia dibuktikan perlu pada tahun 1987.[brown]
+- [ ] `h.h103`
+  - EN: The old <b>law of the minimum</b>, first stated by Carl Sprengel in 1828 and made famous by Liebig, says yield is set by the nutrient in shortest supply.[ploeg] It is often pictured as a barrel that can only fill to its shortest stave. It is a simplification, because nutrients also affect one another, but it is a good first rule.
+  - BM: <b>Hukum minimum</b> yang lama, yang mula-mula dinyatakan oleh Carl Sprengel pada tahun 1828 dan dimasyhurkan oleh Liebig, menyatakan bahawa hasil ditentukan oleh nutrien yang paling kurang bekalannya.[ploeg] Ia sering digambarkan sebagai tong yang hanya boleh diisi setakat bilah tong yang paling pendek. Ini satu gambaran ringkas, kerana nutrien juga saling mempengaruhi, tetapi ia petua pertama yang baik.
+- [ ] `h.h104`
+  - EN: Soil pH affects how much of each nutrient the roots can reach, but not in a simple way. A recent review argues that the popular chart of nutrient availability against pH has too many exceptions to rely on, so a soil test is worth more than the chart.[hartemink]
+  - BM: pH tanah mempengaruhi banyaknya setiap nutrien yang dapat dicapai oleh akar, tetapi bukan dengan cara yang mudah. Satu ulasan kajian baru-baru ini berhujah bahawa carta popular tentang ketersediaan nutrien mengikut pH mempunyai terlalu banyak pengecualian untuk dijadikan pegangan, jadi ujian tanah lebih bernilai daripada carta itu.[hartemink]
+- [ ] `h.h105`
+  - EN: On the farm
+  - BM: Di kebun
+- [ ] `h.h106`
+  - EN: Find the shortest stave before buying fertiliser. Extra nitrogen will not fix a potassium shortage.[msu2]
+  - BM: Cari bilah tong yang paling pendek sebelum membeli baja. Nitrogen tambahan tidak akan membetulkan kekurangan kalium.[msu2]
+- [ ] `h.h107`
+  - EN: Look at <b>where</b> symptoms appear. Some nutrients can move inside the plant, so the plant strips old leaves to feed new ones. Others cannot move, so young leaves suffer first.[marschner][msu9]
+  - BM: Lihat <b>di mana</b> simptom muncul. Sesetengah nutrien boleh bergerak di dalam pokok, jadi pokok mengambilnya dari daun tua untuk memberi makan daun baharu. Nutrien lain tidak boleh bergerak, jadi daun muda yang terjejas dahulu.[marschner][msu9]
+- [ ] `h.h108`
+  - EN: Symptoms can look like disease, herbicide damage or waterlogging. Confirm with a soil or leaf test.[msu9]
+  - BM: Simptom boleh kelihatan seperti penyakit, kerosakan racun rumpai atau tanah bertakung air. Sahkan dengan ujian tanah atau ujian daun.[msu9]
+- [ ] `h.h109`
+  - EN: Symptom finder <span class="tag">Where does it show first?</span>
+  - BM: Pencari simptom <span class="tag">Di mana ia muncul dahulu?</span>
+- [ ] `h.h110`
+  - EN: Typical symptoms summarised from Marschner's Mineral Nutrition of Higher Plants[marschner] and Taiz et al.[taiz] The leaf drawings are simplified. Appearance varies with crop and variety.
+  - BM: Simptom biasa diringkaskan daripada Marschner's Mineral Nutrition of Higher Plants[marschner] dan Taiz et al.[taiz] Lukisan daun dipermudahkan. Rupa simptom berbeza mengikut tanaman dan varieti.
+
+### Lesson 7 · Hormones
+
+- [ ] `h.h111`
+  - EN: Lesson 7
+  - BM: Pelajaran 7
+- [ ] `h.h112`
+  - EN: Hormones: the plant's internal messages
+  - BM: Hormon: pesanan dalaman pokok
+- [ ] `h.h113`
+  - EN: Plants have no nerves. They send chemical messages called hormones instead. The five classic ones decide when to grow, branch, ripen, rest or shut down, and at least five more kinds have been found since.[santner][davies]
+  - BM: Tumbuhan tidak mempunyai saraf. Sebaliknya, ia menghantar pesanan kimia yang dipanggil hormon. Lima hormon klasik menentukan masa untuk membesar, bercabang, masak, berehat atau berhenti, dan sekurang-kurangnya lima jenis lagi telah ditemui sejak itu.[santner][davies]
+- [ ] `h.h114`
+  - EN: Pick a farm practice. See which message you are sending. <span class="tag">Tap to try</span>
+  - BM: Pilih satu amalan kebun. Lihat pesanan yang anda hantar. <span class="tag">Ketik untuk cuba</span>
+- [ ] `h.h115`
+  - EN: On the farm
+  - BM: Di kebun
+- [ ] `h.h116`
+  - EN: Many things farmers have always done, such as pruning, pinching and ripening rooms, work by changing hormone balance.[openstax]
+  - BM: Banyak perkara yang sudah lama diamalkan petani, seperti memangkas, mencantas pucuk dan bilik pemeraman, berkesan kerana mengubah imbangan hormon.[openstax]
+- [ ] `h.h117`
+  - EN: Keep ripe or damaged fruit away from produce you want to store. The ripening gas ethylene spreads through the air.[barry]
+  - BM: Jauhkan buah yang masak atau rosak daripada hasil yang hendak disimpan. Gas pemasak buah, etilena, merebak melalui udara.[barry]
+- [ ] `h.h118`
+  - EN: Commercial growth regulators contain hormones or man-made chemicals that act like them, and work at very small doses. Follow the label rate and timing exactly.[openstax][propg]
+  - BM: Pengawal atur tumbesaran komersial mengandungi hormon atau bahan kimia buatan yang bertindak seperti hormon, dan berkesan pada dos yang sangat kecil. Ikut kadar dan masa pada label dengan tepat.[openstax][propg]
+
+### Lesson 8 · Stress
+
+- [ ] `h.h119`
+  - EN: Lesson 8
+  - BM: Pelajaran 8
+- [ ] `h.h120`
+  - EN: Stress: when the factory slows down
+  - BM: Tekanan: apabila kilang menjadi perlahan
+- [ ] `h.h121`
+  - EN: Drought, heat, flooding, salt and deep shade all cut yield, often before you can see anything wrong. Knowing what the plant is doing helps you act early.
+  - BM: Kemarau, panas, banjir, garam dan teduhan yang teruk semuanya mengurangkan hasil, selalunya sebelum anda nampak apa-apa yang tidak kena. Apabila anda tahu apa yang sedang berlaku dalam pokok, anda boleh bertindak awal.
+- [ ] `h.h122`
+  - EN: Salt and yield calculator <span class="tag">Maas–Hoffman model</span>
+  - BM: Kalkulator garam dan hasil <span class="tag">Model Maas–Hoffman</span>
+- [ ] `h.cropLbl`
+  - EN: Crop
+  - BM: Tanaman
+- [ ] `h.h146`
+  - EN: Soil salinity
+  - BM: Kemasinan tanah
+- [ ] `h.h154`
+  - EN: Expected yield compared with non-salty soil
+  - BM: Jangkaan hasil berbanding tanah tidak masin
+- [ ] `h.h123`
+  - EN: Salinity is the electrical conductivity of a saturated soil extract. Each crop tolerates salt up to a threshold, then loses a fixed share of yield for every extra unit. The thresholds are tabulated in FAO Irrigation and Drainage Paper 29[fao29], and the slopes are the Maas &amp; Hoffman values that reproduce that table.[maas] Real losses also depend on climate, soil and variety.
+  - BM: Kemasinan ialah kekonduksian elektrik bagi ekstrak tanah tepu. Setiap tanaman tahan garam hingga satu had, kemudian kehilangan bahagian hasil yang tetap bagi setiap unit tambahan. Nilai had dijadualkan dalam FAO Irrigation and Drainage Paper 29[fao29], dan kecerunan ialah nilai Maas &amp; Hoffman yang menghasilkan semula jadual itu.[maas] Kerugian sebenar juga bergantung pada iklim, tanah dan varieti.
+
+### Quiz
+
+- [ ] `h.h124`
+  - EN: Check yourself
+  - BM: Uji diri anda
+- [ ] `h.h125`
+  - EN: Field quiz
+  - BM: Kuiz kebun
+- [ ] `h.h126`
+  - EN: Questions from all eight lessons. Tap an answer to see whether it is right and why.
+  - BM: Soalan daripada kesemua lapan pelajaran. Ketik satu jawapan untuk melihat sama ada ia betul dan sebabnya.
+- [ ] `h.h155`
+  - EN: Your score
+  - BM: Markah anda
+- [ ] `h.h147`
+  - EN: Start again
+  - BM: Mula semula
+
+### Sources
+
+- [ ] `h.h127`
+  - EN: Where the facts come from
+  - BM: Dari mana fakta ini datang
+- [ ] `h.h128`
+  - EN: Sources
+  - BM: Sumber
+- [ ] `h.h129`
+  - EN: Numbers in the lessons point to this list of published research and reference works.
+  - BM: Nombor dalam pelajaran merujuk kepada senarai kajian terbitan dan karya rujukan ini.
+- [ ] `h.note`
+  - EN: <b>How this material was prepared.</b> The choice and order of topics follow chapter 1 (Sains Tumbuhan) of the Malaysian KSSM Pertanian Tingkatan 5 syllabus. Scientific facts and equations are not owned by anyone, but the credit for discovering them is, so sources are cited wherever a lesson draws on them. The pictures and charts are drawn by this app from simple equations. Where a value comes from a publication it is cited; the rest are teaching assumptions and are labelled as illustrative.
+  - BM: <b>Cara bahan ini disediakan.</b> Pilihan dan susunan topik mengikut bab 1 (Sains Tumbuhan) dalam sukatan pelajaran KSSM Pertanian Tingkatan 5 Malaysia. Fakta dan persamaan sains bukan milik sesiapa, tetapi penghargaan kerana menemuinya ada pemiliknya, jadi sumber dipetik di mana-mana pelajaran menggunakannya. Gambar dan carta dilukis oleh aplikasi ini daripada persamaan mudah. Nilai yang datang daripada terbitan disertakan rujukan; yang lain ialah andaian untuk mengajar dan dilabel sebagai ilustrasi.
+
+### Other page text (header, picture labels, notes)
+
+- [ ] `h.brand`
+  - EN: Crop Physiology
+  - BM: Fisiologi Tanaman
+
+## 4. Tool text, quiz and research findings
+
+### Header, menus, buttons and messages
+
+- [ ] `j.ui.back`
+  - EN: Back
+  - BM: Kembali
+- [ ] `j.ui.next`
+  - EN: Next
+  - BM: Seterusnya
+- [ ] `j.ui.begin`
+  - EN: Begin
+  - BM: Mula
+- [ ] `j.ui.lessonOf`
+  - EN: Lesson {n} of 8
+  - BM: Pelajaran {n} daripada 8
+- [ ] `j.ui.progress`
+  - EN: {n} of 8 missions complete
+  - BM: {n} daripada 8 misi selesai
+- [ ] `j.ui.mission`
+  - EN: Mission: 
+  - BM: Misi: 
+- [ ] `j.ui.missionDone`
+  - EN: Mission complete. 
+  - BM: Misi selesai. 
+- [ ] `j.ui.cardDone`
+  - EN: ★ Mission complete
+  - BM: ★ Misi selesai
+- [ ] `j.ui.toast`
+  - EN: Mission complete! You earned a star.
+  - BM: Misi selesai! Anda mendapat satu bintang.
+- [ ] `j.ui.seeSource`
+  - EN: See source {n}
+  - BM: Lihat sumber {n}
+- [ ] `j.ui.menu`
+  - EN: All lessons
+  - BM: Semua pelajaran
+- [ ] `j.ui.close`
+  - EN: Close
+  - BM: Tutup
+- [ ] `j.ui.deeper`
+  - EN: Go deeper: what the research found
+  - BM: Lebih mendalam: apa yang ditemui oleh kajian
+- [ ] `j.ui.deeperNote`
+  - EN: These figures come from the cited studies. They apply to the crops and places where they were measured.
+  - BM: Angka-angka ini datang daripada kajian yang dipetik. Ia terpakai bagi tanaman dan tempat yang diukur.
+- [ ] `j.ui.chkIntro`
+  - EN: Each source is marked to show how far the lesson claims that cite it have been compared with it.
+  - BM: Setiap sumber ditanda untuk menunjukkan sejauh mana fakta pelajaran yang merujuknya telah dibandingkan dengan sumber itu.
+- [ ] `j.ui.chk.full`
+  - EN: Checked against the full text
+  - BM: Disemak dengan teks penuh
+- [ ] `j.ui.chk.partial`
+  - EN: Checked against part of the text
+  - BM: Disemak dengan sebahagian teks
+- [ ] `j.ui.chk.abstract`
+  - EN: Checked against the summary only
+  - BM: Disemak dengan ringkasan sahaja
+- [ ] `j.ui.chk.none`
+  - EN: Not yet checked against the source
+  - BM: Belum disemak dengan sumber
+- [ ] `j.ui.update`
+  - EN: A new version is ready
+  - BM: Versi baharu sudah sedia
+- [ ] `j.ui.refresh`
+  - EN: Refresh
+  - BM: Muat semula
+- [ ] `j.ui.install`
+  - EN: Install app
+  - BM: Pasang aplikasi
+- [ ] `j.ui.iosHint`
+  - EN: To keep this app on your iPhone or iPad: tap the Share button, then “Add to Home Screen”. It then works without internet.
+  - BM: Untuk menyimpan aplikasi ini di iPhone atau iPad: tekan butang Kongsi, kemudian “Tambah ke Skrin Utama”. Selepas itu ia boleh digunakan tanpa internet.
+- [ ] `j.views.0.0` · *label*
+  - EN: Start
+  - BM: Mula
+- [ ] `j.views.1.0` · *label*
+  - EN: The plant
+  - BM: Pokok
+- [ ] `j.views.1.1`
+  - EN: Parts, plumbing, monocots and dicots
+  - BM: Bahagian, saluran, monokotiledon dan dikotiledon
+- [ ] `j.views.2.0` · *label*
+  - EN: Photosynthesis
+  - BM: Fotosintesis
+- [ ] `j.views.2.1`
+  - EN: How a leaf makes food
+  - BM: Cara daun membuat makanan
+- [ ] `j.views.3.0` · *label*
+  - EN: Respiration
+  - BM: Respirasi
+- [ ] `j.views.3.1`
+  - EN: How the plant spends its sugar
+  - BM: Cara pokok membelanjakan gulanya
+- [ ] `j.views.4.0` · *label*
+  - EN: Water
+  - BM: Air
+- [ ] `j.views.4.1`
+  - EN: Getting it in and letting it go
+  - BM: Menyerapnya dan melepaskannya
+- [ ] `j.views.5.0` · *label*
+  - EN: Transport
+  - BM: Pengangkutan
+- [ ] `j.views.5.1`
+  - EN: Moving sugar to fruit and roots
+  - BM: Menghantar gula ke buah dan akar
+- [ ] `j.views.6.0` · *label*
+  - EN: Nutrients
+  - BM: Nutrien
+- [ ] `j.views.6.1`
+  - EN: What the plant eats, and hunger signs
+  - BM: Makanan pokok, dan tanda kelaparan
+- [ ] `j.views.7.0` · *label*
+  - EN: Hormones
+  - BM: Hormon
+- [ ] `j.views.7.1`
+  - EN: The messages behind pruning and ripening
+  - BM: Pesanan di sebalik pemangkasan dan pemasakan buah
+- [ ] `j.views.8.0` · *label*
+  - EN: Stress
+  - BM: Tekanan
+- [ ] `j.views.8.1`
+  - EN: Drought, heat, flood, salt and shade
+  - BM: Kemarau, panas, banjir, garam dan teduhan
+- [ ] `j.views.9.0` · *label*
+  - EN: Quiz
+  - BM: Kuiz
+- [ ] `j.views.10.0` · *label*
+  - EN: Sources
+  - BM: Sumber
+- [ ] `j.missions.plant`
+  - EN: Sort 5 crops in a row without a mistake.
+  - BM: Asingkan 5 tanaman berturut-turut tanpa silap.
+- [ ] `j.missions.light`
+  - EN: Push a C3 leaf above 30. Light alone will not get you there.
+  - BM: Naikkan daun C3 melebihi 30. Cahaya sahaja tidak cukup untuk sampai ke situ.
+- [ ] `j.missions.respiration`
+  - EN: Keep at least 75% of the day's sugar.
+  - BM: Simpan sekurang-kurangnya 75% gula hari itu.
+- [ ] `j.missions.water`
+  - EN: It is a hot day. Set 34 °C or more and still get the needle into the green band.
+  - BM: Hari ini panas. Tetapkan 34 °C atau lebih, dan masih bawa jarum ke jalur hijau.
+- [ ] `j.missions.transport`
+  - EN: Grow at least 12 fruits, all at full size.
+  - BM: Hasilkan sekurang-kurangnya 12 biji buah, semuanya bersaiz penuh.
+- [ ] `j.missions.nutrients`
+  - EN: Fill the barrel to the brim.
+  - BM: Isi tong sampai penuh ke bibir.
+- [ ] `j.missions.hormones`
+  - EN: Try all seven farm practices.
+  - BM: Cuba kesemua tujuh amalan kebun.
+- [ ] `j.missions.stress`
+  - EN: Find the salinity where rice loses half its yield.
+  - BM: Cari tahap kemasinan yang menyebabkan padi kehilangan separuh hasilnya.
+
+### Start page picture
+
+- [ ] `j.hero.light` · *label*
+  - EN: light
+  - BM: cahaya
+- [ ] `j.hero.co2` · *label*
+  - EN: CO₂ in
+  - BM: CO₂ masuk
+- [ ] `j.hero.o2` · *label*
+  - EN: O₂ out
+  - BM: O₂ keluar
+- [ ] `j.hero.water1` · *label*
+  - EN: water and
+  - BM: air dan
+- [ ] `j.hero.water2` · *label*
+  - EN: minerals up
+  - BM: mineral naik
+- [ ] `j.hero.sugar` · *label*
+  - EN: sugar down
+  - BM: gula turun
+
+### Lesson 1 · Plant explorer, close-up labels and crop sorter
+
+- [ ] `j.parts.0.0`
+  - EN: Root
+  - BM: Akar
+- [ ] `j.parts.0.1`
+  - EN: Root (akar)
+  - BM: Akar
+- [ ] `j.parts.0.2`
+  - EN: Anchors the plant and takes up water and dissolved minerals, mostly through fine root hairs just behind the growing tips. Some roots store food, as in cassava and sweet potato.
+  - BM: Mencengkam pokok pada tanah dan menyerap air serta mineral terlarut, kebanyakannya melalui rambut akar halus di belakang hujung akar yang sedang tumbuh. Sesetengah akar menyimpan makanan, seperti pada ubi kayu dan ubi keledek.
+- [ ] `j.parts.0.3`
+  - EN: On the farm: the young fine roots do most of the feeding, so avoid cutting them when weeding or tilling. Hard, compacted or waterlogged soil stops them growing.
+  - BM: Di kebun: akar muda yang halus paling banyak menyerap makanan, jadi elakkan memotongnya semasa merumput atau membajak. Tanah yang keras, padat atau bertakung air menghalang akar ini tumbuh.
+- [ ] `j.parts.1.0`
+  - EN: Stem
+  - BM: Batang
+- [ ] `j.parts.1.1`
+  - EN: Stem (batang)
+  - BM: Batang
+- [ ] `j.parts.1.2`
+  - EN: Holds the leaves up to the light and carries water up and sugar down. Some stems store food, as in sugarcane and the underground stems of ginger.
+  - BM: Mengangkat daun ke arah cahaya dan membawa air ke atas serta gula ke bawah. Sesetengah batang menyimpan makanan, seperti pada tebu dan batang bawah tanah halia.
+- [ ] `j.parts.1.3`
+  - EN: On the farm: borers, wounds and tight ties interrupt the pipes inside, so everything above the damage suffers.
+  - BM: Di kebun: ulat pengorek, luka dan ikatan yang ketat mengganggu saluran di dalam batang, jadi semua bahagian di atas kerosakan itu terjejas.
+- [ ] `j.parts.2.0`
+  - EN: Leaf
+  - BM: Daun
+- [ ] `j.parts.2.1`
+  - EN: Leaf (daun)
+  - BM: Daun
+- [ ] `j.parts.2.2`
+  - EN: The food factory. Green chlorophyll catches light to make sugar. Leaves also breathe and lose water.
+  - BM: Kilang makanan. Klorofil yang hijau menangkap cahaya untuk membuat gula. Daun juga bernafas dan kehilangan air.
+- [ ] `j.parts.2.3`
+  - EN: On the farm: yield follows healthy leaf area. Old yellow leaves have lost their chlorophyll and contribute little.
+  - BM: Di kebun: hasil bergantung pada luas daun yang sihat. Daun tua yang kuning sudah kehilangan klorofil dan tidak banyak menyumbang.
+- [ ] `j.parts.3.0`
+  - EN: Flower
+  - BM: Bunga
+- [ ] `j.parts.3.1`
+  - EN: Flower and fruit (bunga)
+  - BM: Bunga dan buah
+- [ ] `j.parts.3.2`
+  - EN: The reproductive organ. Pollen from the male part (anther) must reach the female part (stigma) before fruit and seed can form.
+  - BM: Organ pembiakan. Debunga dari bahagian jantan (anter) mesti sampai ke bahagian betina (stigma) sebelum buah dan biji boleh terbentuk.
+- [ ] `j.parts.3.3`
+  - EN: On the farm: no pollination, no fruit. Protect pollinating insects and avoid spraying insecticide on open flowers.
+  - BM: Di kebun: tiada pendebungaan, tiada buah. Lindungi serangga pendebunga dan elakkan menyembur racun serangga pada bunga yang sedang kembang.
+- [ ] `j.parts.4.0`
+  - EN: Stomata
+  - BM: Stomata
+- [ ] `j.parts.4.1`
+  - EN: Stomata
+  - BM: Stomata
+- [ ] `j.parts.4.2`
+  - EN: Tiny pores, mostly on the underside of leaves. Each has two guard cells that swell to open the pore and go limp to close it. Carbon dioxide enters and water vapour leaves through them.
+  - BM: Liang halus, kebanyakannya di bahagian bawah daun. Setiap satu mempunyai dua sel pengawal yang mengembang untuk membuka liang dan mengendur untuk menutupnya. Karbon dioksida masuk dan wap air keluar melaluinya.
+- [ ] `j.parts.4.3`
+  - EN: On the farm: pores close in drought and darkness. Many leaf sprays work better when they reach the underside.
+  - BM: Di kebun: liang tertutup semasa kemarau dan dalam gelap. Banyak semburan daun lebih berkesan apabila sampai ke bahagian bawah daun.
+- [ ] `j.parts.5.0`
+  - EN: Xylem
+  - BM: Xilem
+- [ ] `j.parts.5.1`
+  - EN: Xylem
+  - BM: Xilem
+- [ ] `j.parts.5.2`
+  - EN: Hollow tubes of dead cells that carry water and minerals one way, from roots to leaves. Their thick walls also give stems and wood their strength.
+  - BM: Tiub berongga daripada sel mati yang membawa air dan mineral sehala, dari akar ke daun. Dindingnya yang tebal juga memberi kekuatan kepada batang dan kayu.
+- [ ] `j.parts.5.3`
+  - EN: On the farm: wilt diseases block these tubes, which is why a plant can wilt in wet soil.
+  - BM: Di kebun: penyakit layu menyumbat tiub ini. Sebab itu pokok boleh layu walaupun tanah basah.
+- [ ] `j.parts.6.0`
+  - EN: Phloem
+  - BM: Floem
+- [ ] `j.parts.6.1`
+  - EN: Phloem
+  - BM: Floem
+- [ ] `j.parts.6.2`
+  - EN: Living tubes that carry sugar from the leaves to roots, shoots, flowers and fruit. In trees they lie just under the bark.
+  - BM: Tiub hidup yang membawa gula dari daun ke akar, pucuk, bunga dan buah. Pada pokok berkayu, floem terletak betul-betul di bawah kulit kayu.
+- [ ] `j.parts.6.3`
+  - EN: On the farm: cutting a ring of bark cuts the phloem. This is used on purpose in marcotting, and by accident it can kill a tree.
+  - BM: Di kebun: memotong segelang kulit kayu akan memutuskan floem. Ini dilakukan dengan sengaja dalam tut (marcotting), tetapi jika berlaku tanpa sengaja ia boleh membunuh pokok.
+- [ ] `j.parts.7.0`
+  - EN: Cambium
+  - BM: Kambium
+- [ ] `j.parts.7.1`
+  - EN: Cambium
+  - BM: Kambium
+- [ ] `j.parts.7.2`
+  - EN: A thin layer of dividing cells between xylem and phloem. It adds new pipes each year and makes dicot stems thicker. Monocots lack it.
+  - BM: Lapisan nipis sel yang sedang membahagi di antara xilem dan floem. Ia menambah saluran baharu setiap tahun dan menebalkan batang dikotiledon. Monokotiledon tidak mempunyainya.
+- [ ] `j.parts.7.3`
+  - EN: On the farm: a graft takes only when the cambium of scion and rootstock touch. Line them up carefully.
+  - BM: Di kebun: cantuman hanya menjadi apabila kambium sion dan kambium pokok penanti bersentuhan. Padankan kedua-duanya dengan teliti.
+- [ ] `j.parts.8.0`
+  - EN: Epidermis
+  - BM: Epidermis
+- [ ] `j.parts.8.1`
+  - EN: Epidermis
+  - BM: Epidermis
+- [ ] `j.parts.8.2`
+  - EN: The plant's skin, a single layer of cells covered with a waxy coat that keeps water in and germs out.
+  - BM: Kulit pokok, iaitu selapis sel yang diliputi salutan berlilin untuk menahan air di dalam dan kuman di luar.
+- [ ] `j.parts.8.3`
+  - EN: On the farm: wounds are open doors for disease. The waxy coat makes spray bead up, so a wetting agent helps it spread.
+  - BM: Di kebun: luka ialah pintu terbuka bagi penyakit. Salutan berlilin membuatkan semburan menjadi titisan bulat, jadi agen pembasah membantu semburan merebak rata.
+- [ ] `j.plx.stemX` · *label*
+  - EN: Stem, cut across
+  - BM: Keratan rentas batang
+- [ ] `j.plx.leafX` · *label*
+  - EN: Underside of a leaf
+  - BM: Permukaan bawah daun
+- [ ] `j.plx.pith` · *label*
+  - EN: pith
+  - BM: empulur
+- [ ] `j.plx.cortex` · *label*
+  - EN: cortex
+  - BM: korteks
+- [ ] `j.plx.guard` · *label*
+  - EN: guard cells
+  - BM: sel pengawal
+- [ ] `j.plx.pore` · *label*
+  - EN: pore
+  - BM: liang
+- [ ] `j.plx.up` · *label*
+  - EN: water ↑
+  - BM: air ↑
+- [ ] `j.plx.down` · *label*
+  - EN: sugar ↓
+  - BM: gula ↓
+- [ ] `j.plx.rootX` · *label*
+  - EN: Root, cut across
+  - BM: Keratan rentas akar
+- [ ] `j.plx.hair` · *label*
+  - EN: root hair
+  - BM: akar rambut
+- [ ] `j.plx.endo` · *label*
+  - EN: endodermis
+  - BM: endodermis
+- [ ] `j.plx.leafSec` · *label*
+  - EN: Leaf, cut across
+  - BM: Keratan rentas daun
+- [ ] `j.plx.upEpi` · *label*
+  - EN: upper epidermis
+  - BM: epidermis atas
+- [ ] `j.plx.pal` · *label*
+  - EN: palisade cells
+  - BM: sel palisad
+- [ ] `j.plx.spg` · *label*
+  - EN: spongy cells
+  - BM: sel span
+- [ ] `j.plx.air` · *label*
+  - EN: air space
+  - BM: ruang udara
+- [ ] `j.plx.vein` · *label*
+  - EN: vein
+  - BM: urat daun
+- [ ] `j.plx.loEpi` · *label*
+  - EN: lower epidermis
+  - BM: epidermis bawah
+- [ ] `j.plx.flowerSec` · *label*
+  - EN: Flower, cut in half
+  - BM: Keratan membujur bunga
+- [ ] `j.plx.stigma` · *label*
+  - EN: stigma
+  - BM: stigma
+- [ ] `j.plx.anther` · *label*
+  - EN: anther (pollen)
+  - BM: anter (debunga)
+- [ ] `j.plx.petal` · *label*
+  - EN: petal
+  - BM: kelopak
+- [ ] `j.plx.ovule` · *label*
+  - EN: ovules
+  - BM: ovul
+- [ ] `j.plx.ovary` · *label*
+  - EN: ovary
+  - BM: ovari
+- [ ] `j.plx.sepal` · *label*
+  - EN: sepal
+  - BM: sepal
+- [ ] `j.sort.choose`
+  - EN: Choose a group.
+  - BM: Pilih satu kumpulan.
+- [ ] `j.sort.correct`
+  - EN: Correct.
+  - BM: Betul.
+- [ ] `j.sort.notQuite`
+  - EN: Not quite.
+  - BM: Kurang tepat.
+- [ ] `j.sort.isM`
+  - EN: It is a monocot.
+  - BM: Ia monokotiledon.
+- [ ] `j.sort.isD`
+  - EN: It is a dicot.
+  - BM: Ia dikotiledon.
+- [ ] `j.sort.score`
+  - EN: {ok} right out of {n}. Current streak: {s}.
+  - BM: {ok} betul daripada {n}. Betul berturut-turut sekarang: {s}.
+- [ ] `j.sort.crops.0.0`
+  - EN: Rice (padi)
+  - BM: Padi
+- [ ] `j.sort.crops.0.1`
+  - EN: A grass: fibrous roots and narrow leaves with parallel veins.
+  - BM: Sejenis rumput: akar serabut dan daun sempit dengan urat daun selari.
+- [ ] `j.sort.crops.1.0`
+  - EN: Chilli (cili)
+  - BM: Cili
+- [ ] `j.sort.crops.1.1`
+  - EN: Net-veined leaves, a taproot and flower parts in fives.
+  - BM: Urat daun jejala, akar tunjang dan bahagian bunga dalam gandaan lima.
+- [ ] `j.sort.crops.2.0`
+  - EN: Oil palm (kelapa sawit)
+  - BM: Kelapa sawit
+- [ ] `j.sort.crops.2.1`
+  - EN: Palms have a single growing point, fibrous roots and no cambium.
+  - BM: Pokok palma mempunyai satu titik tumbuh sahaja, akar serabut dan tiada kambium.
+- [ ] `j.sort.crops.3.0`
+  - EN: Rubber (getah)
+  - BM: Getah
+- [ ] `j.sort.crops.3.1`
+  - EN: A woody trunk that thickens every year thanks to its cambium.
+  - BM: Batang berkayu yang menebal setiap tahun kerana ada kambium.
+- [ ] `j.sort.crops.4.0`
+  - EN: Banana (pisang)
+  - BM: Pisang
+- [ ] `j.sort.crops.4.1`
+  - EN: Its trunk is really a roll of leaf bases. The true stem is underground.
+  - BM: Batangnya sebenarnya gulungan pelepah daun. Batang sejatinya berada di bawah tanah.
+- [ ] `j.sort.crops.5.0`
+  - EN: Durian
+  - BM: Durian
+- [ ] `j.sort.crops.5.1`
+  - EN: A woody, branching tree that can be grafted.
+  - BM: Pokok berkayu dan bercabang yang boleh dicantum.
+- [ ] `j.sort.crops.6.0`
+  - EN: Maize (jagung)
+  - BM: Jagung
+- [ ] `j.sort.crops.6.1`
+  - EN: A grass, like rice and sugarcane.
+  - BM: Sejenis rumput, seperti padi dan tebu.
+- [ ] `j.sort.crops.7.0`
+  - EN: Groundnut (kacang tanah)
+  - BM: Kacang tanah
+- [ ] `j.sort.crops.7.1`
+  - EN: A legume. The seed splits into two halves, the two seed leaves.
+  - BM: Sejenis kekacang. Bijinya terbelah dua, iaitu dua daun benihnya.
+- [ ] `j.sort.crops.8.0`
+  - EN: Ginger (halia)
+  - BM: Halia
+- [ ] `j.sort.crops.8.1`
+  - EN: Parallel-veined leaves rising from an underground stem.
+  - BM: Daun dengan urat selari yang tumbuh dari batang bawah tanah.
+- [ ] `j.sort.crops.9.0`
+  - EN: Papaya (betik)
+  - BM: Betik
+- [ ] `j.sort.crops.9.1`
+  - EN: Broad, net-veined, hand-shaped leaves.
+  - BM: Daun lebar berbentuk tapak tangan dengan urat jejala.
+- [ ] `j.sort.crops.10.0`
+  - EN: Pineapple (nanas)
+  - BM: Nanas
+- [ ] `j.sort.crops.10.1`
+  - EN: Long, parallel-veined leaves in a rosette.
+  - BM: Daun panjang dengan urat selari, tersusun dalam roset.
+- [ ] `j.sort.crops.11.0`
+  - EN: Eggplant (terung)
+  - BM: Terung
+- [ ] `j.sort.crops.11.1`
+  - EN: Same family as chilli and tomato.
+  - BM: Sama keluarga dengan cili dan tomato.
+- [ ] `j.sort.crops.12.0`
+  - EN: Coconut (kelapa)
+  - BM: Kelapa
+- [ ] `j.sort.crops.12.1`
+  - EN: A palm, like oil palm.
+  - BM: Sejenis palma, seperti kelapa sawit.
+- [ ] `j.sort.crops.13.0`
+  - EN: Cassava (ubi kayu)
+  - BM: Ubi kayu
+- [ ] `j.sort.crops.13.1`
+  - EN: A woody shrub with net-veined, hand-shaped leaves.
+  - BM: Pokok renek berkayu dengan daun berbentuk tapak tangan dan urat jejala.
+- [ ] `j.sort.crops.14.0`
+  - EN: Lemongrass (serai)
+  - BM: Serai
+- [ ] `j.sort.crops.14.1`
+  - EN: A grass.
+  - BM: Sejenis rumput.
+- [ ] `j.sort.crops.15.0`
+  - EN: Long bean (kacang panjang)
+  - BM: Kacang panjang
+- [ ] `j.sort.crops.15.1`
+  - EN: A legume, like groundnut and soybean.
+  - BM: Sejenis kekacang, seperti kacang tanah dan kacang soya.
+
+### Lesson 2 · Leaf simulator and C3 / C4 / CAM comparison
+
+- [ ] `j.ps.fullSun`
+  - EN: {p}% of full sun
+  - BM: {p}% daripada matahari penuh
+- [ ] `j.ps.todayAir`
+  - EN:  (today's air)
+  - BM:  (udara hari ini)
+- [ ] `j.ps.axisX`
+  - EN: Sunlight on the leaf (µmol m⁻² s⁻¹)
+  - BM: Cahaya matahari pada daun (µmol m⁻² s⁻¹)
+- [ ] `j.ps.axisY`
+  - EN: Sugar-making rate
+  - BM: Kadar membuat gula
+- [ ] `j.ps.c3` · *label*
+  - EN: C3 crop
+  - BM: Tanaman C3
+- [ ] `j.ps.c4` · *label*
+  - EN: C4 crop
+  - BM: Tanaman C4
+- [ ] `j.ps.breakEven` · *label*
+  - EN: break-even
+  - BM: keseimbangan
+- [ ] `j.ps.unit`
+  - EN: µmol CO₂ per m² per second
+  - BM: µmol CO₂ bagi setiap m² sesaat
+- [ ] `j.ps.sugar` · *label*
+  - EN: sugar
+  - BM: gula
+- [ ] `j.ps.noSugar` · *label*
+  - EN: no spare sugar
+  - BM: tiada gula lebih
+- [ ] `j.ps.mNeg`
+  - EN: The leaf is using more sugar than it makes. It is below its break-even point: too dark, or too hot, to grow.
+  - BM: Daun menggunakan lebih banyak gula daripada yang dibuatnya. Ia berada di bawah titik keseimbangan: terlalu gelap, atau terlalu panas, untuk membesar.
+- [ ] `j.ps.mLight`
+  - EN: Light is the limit here. More light would give more food. This is what shaded lower leaves experience.
+  - BM: Di sini cahaya menjadi penghad. Lebih banyak cahaya akan memberi lebih banyak makanan. Inilah yang dialami daun bawah yang terlindung.
+- [ ] `j.ps.mFilling`
+  - EN: The leaf is starting to fill up. Extra light now gives a smaller and smaller gain.
+  - BM: Daun mula penuh. Cahaya tambahan sekarang memberi kenaikan yang semakin kecil.
+- [ ] `j.ps.mFull`
+  - EN: The leaf is full. More light will not help. Carbon dioxide, temperature, water or nutrients now set the pace.
+  - BM: Daun sudah penuh. Cahaya tambahan tidak akan membantu. Kini karbon dioksida, suhu, air atau nutrien yang menentukan kadarnya.
+- [ ] `j.ps.be`
+  - EN: Break-even light for this leaf is about {x} units.
+  - BM: Cahaya titik keseimbangan bagi daun ini ialah kira-kira {x} unit.
+- [ ] `j.ps.far`
+  - EN: The temperature is far from this crop type's comfort zone, which pulls the whole curve down.
+  - BM: Suhu ini jauh daripada julat selesa jenis tanaman ini, lalu menurunkan keseluruhan lengkung.
+- [ ] `j.ps.co2c3`
+  - EN: Extra carbon dioxide lifts a C3 leaf a lot.
+  - BM: Karbon dioksida tambahan banyak membantu daun C3.
+- [ ] `j.ps.co2c4`
+  - EN: Extra carbon dioxide does little for a C4 leaf, which already concentrates its own.
+  - BM: Karbon dioksida tambahan tidak banyak membantu daun C4, kerana ia sudah memekatkan karbon dioksidanya sendiri.
+- [ ] `j.ps.betterC4`
+  - EN: A C4 crop would do better in these conditions.
+  - BM: Tanaman C4 lebih sesuai dalam keadaan ini.
+- [ ] `j.ps.betterC3`
+  - EN: A C3 crop would do better in these conditions.
+  - BM: Tanaman C3 lebih sesuai dalam keadaan ini.
+- [ ] `j.types.title`
+  - EN: C3, C4 or CAM? Three ways to make sugar
+  - BM: C3, C4 atau CAM? Tiga cara membuat gula
+- [ ] `j.types.tag`
+  - EN: Compare
+  - BM: Bandingkan
+- [ ] `j.types.btn.0` · *label*
+  - EN: C3
+  - BM: C3
+- [ ] `j.types.btn.1` · *label*
+  - EN: C4
+  - BM: C4
+- [ ] `j.types.btn.2` · *label*
+  - EN: CAM
+  - BM: CAM
+- [ ] `j.types.name.0`
+  - EN: C3: the ordinary way
+  - BM: C3: cara biasa
+- [ ] `j.types.name.1`
+  - EN: C4: the carbon dioxide pump
+  - BM: C4: pam karbon dioksida
+- [ ] `j.types.name.2`
+  - EN: CAM: the night shift
+  - BM: CAM: syif malam
+- [ ] `j.types.lblHow`
+  - EN: How it works
+  - BM: Cara ia berfungsi
+- [ ] `j.types.lblCrops`
+  - EN: Crops
+  - BM: Tanaman
+- [ ] `j.types.lblGood`
+  - EN: Where it does well
+  - BM: Keadaan yang sesuai
+- [ ] `j.types.how.0`
+  - EN: Pores open by day. The leaf fixes carbon dioxide straight into sugar. Most plants work this way.[langdale]
+  - BM: Liang terbuka pada waktu siang. Daun terus menukar karbon dioksida menjadi gula. Kebanyakan tumbuhan menggunakan cara ini.[langdale]
+- [ ] `j.types.how.1`
+  - EN: Pores open by day. An extra step pumps carbon dioxide into a ring of cells around each vein, where the sugar is made.[langdale]
+  - BM: Liang terbuka pada waktu siang. Satu langkah tambahan mengepam karbon dioksida ke dalam gelang sel di sekeliling setiap urat daun, dan gula dibuat di situ.[langdale]
+- [ ] `j.types.how.2`
+  - EN: Pores open at night, when it is cooler, and stay closed in the hot day. The leaf stores carbon dioxide overnight as malic acid and turns it into sugar in daylight.[openstax8][ming]
+  - BM: Liang dibuka pada waktu malam ketika lebih sejuk, dan ditutup pada siang yang panas. Daun menyimpan karbon dioksida semalaman sebagai asid malik dan menukarnya menjadi gula pada waktu siang.[openstax8][ming]
+- [ ] `j.types.crops.0`
+  - EN: Rice, wheat and soybean,[zhu] and almost all trees, including fruit trees such as mango, durian and rambutan.[sage_sultmanis]
+  - BM: Padi, gandum dan kacang soya,[zhu] serta hampir semua pokok, termasuk pokok buah seperti mangga, durian dan rambutan.[sage_sultmanis]
+- [ ] `j.types.crops.1`
+  - EN: Maize, sugarcane and sorghum. Most C4 plants are grasses and sedges from hot places.[langdale][sage_sultmanis]
+  - BM: Jagung, tebu dan sorgum. Kebanyakan tumbuhan C4 ialah rumput dan rumput sendayan dari kawasan panas.[langdale][sage_sultmanis]
+- [ ] `j.types.crops.2`
+  - EN: Pineapple, the most valuable CAM crop, and also agave and prickly pear cactus.[ming][yang2015]
+  - BM: Nanas, tanaman CAM yang paling bernilai, serta agave dan kaktus pir berduri.[ming][yang2015]
+- [ ] `j.types.good.0`
+  - EN: Does best in mild to warm weather, and loses efficiency in strong heat.[ehleringer]
+  - BM: Paling baik dalam cuaca sederhana hingga panas, dan kecekapannya menurun dalam panas terik.[ehleringer]
+- [ ] `j.types.good.1`
+  - EN: Keeps working in strong sun and heat. Only about 3% of plant species are C4, but they do about a quarter of all photosynthesis on land.[langdale]
+  - BM: Terus bekerja dalam cahaya terik dan panas. Hanya kira-kira 3% spesies tumbuhan ialah C4, tetapi ia melakukan kira-kira satu perempat daripada semua fotosintesis di darat.[langdale]
+- [ ] `j.types.good.2`
+  - EN: Saves a lot of water. On poor, dry land some CAM crops give yields like the most water-efficient C3 or C4 crops with only about 20% of the water.[borland]
+  - BM: Sangat menjimatkan air. Di tanah yang miskin dan kering, sesetengah tanaman CAM memberi hasil setanding tanaman C3 atau C4 yang paling cekap menggunakan air, dengan hanya kira-kira 20% air.[borland]
+- [ ] `j.types.open` · *label*
+  - EN: pores open
+  - BM: liang terbuka
+- [ ] `j.types.acid` · *label*
+  - EN: acid in leaf
+  - BM: asid dalam daun
+- [ ] `j.types.tellTitle`
+  - EN: How do I know which type my crop is?
+  - BM: Bagaimana saya tahu jenis tanaman saya?
+- [ ] `j.types.tell.0`
+  - EN: The surest way is to look the crop up. Most crops are C3, and the main C4 crops are maize, sugarcane and sorghum.[langdale]
+  - BM: Cara paling pasti ialah menyemaknya dalam senarai. Kebanyakan tanaman ialah C3, dan tanaman C4 yang utama ialah jagung, tebu dan sorgum.[langdale]
+- [ ] `j.types.tell.1`
+  - EN: A clue for C4: most C4 plants are grasses and sedges that thrive in hot places.[sage_sultmanis]
+  - BM: Petunjuk C4: kebanyakan tumbuhan C4 ialah rumput dan rumput sendayan yang tumbuh subur di kawasan panas.[sage_sultmanis]
+- [ ] `j.types.tell.2`
+  - EN: Under a microscope, a C4 leaf cut across shows a wreath of cells around each vein, called Kranz anatomy.[langdale]
+  - BM: Di bawah mikroskop, keratan rentas daun C4 menunjukkan gelang sel seperti kalungan di sekeliling setiap urat daun, dipanggil anatomi Kranz.[langdale]
+- [ ] `j.types.tell.3`
+  - EN: In CAM plants, acid builds up in the leaf cells during the night and is used up again during the day.[marshall07]
+  - BM: Dalam tumbuhan CAM, asid terkumpul dalam sel daun pada waktu malam dan digunakan semula pada waktu siang.[marshall07]
+- [ ] `j.types.tell.4`
+  - EN: A laboratory test of carbon in dried leaves settles it: about −27 per mil for C3 and about −14 for C4. CAM plants give about −11, close to C4, so this test cannot separate those two.[marshall07]
+  - BM: Ujian makmal karbon dalam daun kering memberikan jawapan pasti: kira-kira −27 per mil bagi C3 dan kira-kira −14 bagi C4. Tumbuhan CAM memberi kira-kira −11, hampir sama dengan C4, jadi ujian ini tidak dapat membezakan kedua-duanya.[marshall07]
+- [ ] `j.types.tell.5`
+  - EN: Some plants switch. Purslane, for example, uses C3 when water is plentiful and CAM during drought.[winter]
+  - BM: Sesetengah tumbuhan boleh bertukar. Contohnya gelang pasir menggunakan C3 apabila air cukup dan CAM semasa kemarau.[winter]
+
+### Lesson 3 · Sugar budget
+
+- [ ] `j.rs.day` · *label*
+  - EN: Day
+  - BM: Siang
+- [ ] `j.rs.night` · *label*
+  - EN: Night
+  - BM: Malam
+- [ ] `j.rs.kept`
+  - EN: Kept
+  - BM: Disimpan
+- [ ] `j.rs.burnDay`
+  - EN: Burned by day
+  - BM: Dibakar waktu siang
+- [ ] `j.rs.burnNight`
+  - EN: Burned at night
+  - BM: Dibakar waktu malam
+- [ ] `j.rs.made`
+  - EN: Made
+  - BM: Dibuat
+- [ ] `j.rs.unit`
+  - EN: units ({p}% of what was made)
+  - BM: unit ({p}% daripada yang dibuat)
+- [ ] `j.rs.mNeg`
+  - EN: The plant spent more than it made today. It is living off its reserves and cannot grow.
+  - BM: Hari ini pokok berbelanja lebih daripada yang dibuatnya. Ia hidup dengan simpanannya dan tidak dapat membesar.
+- [ ] `j.rs.mMain`
+  - EN: Each cube is a share of the day's sugar. Respiration burned {p}% of it.
+  - BM: Setiap kiub ialah sebahagian daripada gula hari itu. Respirasi membakar {p}% daripadanya.
+- [ ] `j.rs.warm`
+  - EN: The warm night is expensive. Lower the night temperature and watch the red cubes disappear.
+  - BM: Malam yang panas itu mahal. Turunkan suhu malam dan lihat kiub merah hilang.
+- [ ] `j.rs.dull`
+  - EN: In dull light the leaf makes little, so the fixed running costs take a bigger share.
+  - BM: Dalam cahaya malap daun membuat sedikit sahaja, jadi kos operasi yang tetap mengambil bahagian yang lebih besar.
+- [ ] `j.rs.hot`
+  - EN: At this day temperature the leaf makes less and spends more.
+  - BM: Pada suhu siang ini daun membuat kurang dan berbelanja lebih.
+
+### Lesson 4 · Root cell and drying-power meter
+
+- [ ] `j.os.levels.0`
+  - EN: Very little
+  - BM: Sangat sedikit
+- [ ] `j.os.levels.1`
+  - EN: Low
+  - BM: Rendah
+- [ ] `j.os.levels.2`
+  - EN: Same as the cell
+  - BM: Sama dengan sel
+- [ ] `j.os.levels.3`
+  - EN: High
+  - BM: Tinggi
+- [ ] `j.os.levels.4`
+  - EN: Very high
+  - BM: Sangat tinggi
+- [ ] `j.os.rootCell` · *label*
+  - EN: root cell
+  - BM: sel akar
+- [ ] `j.os.store` · *label*
+  - EN: water store
+  - BM: simpanan air
+- [ ] `j.os.in` · *label*
+  - EN: water in
+  - BM: air masuk
+- [ ] `j.os.out` · *label*
+  - EN: water out
+  - BM: air keluar
+- [ ] `j.os.sFirm`
+  - EN: Firm cell, upright plant
+  - BM: Sel segah, pokok tegak
+- [ ] `j.os.sBal`
+  - EN: Balanced, plant goes limp
+  - BM: Seimbang, pokok menjadi lembik
+- [ ] `j.os.sLimp`
+  - EN: Limp cell, drooping plant
+  - BM: Sel lembik, pokok terkulai
+- [ ] `j.os.sShrunk`
+  - EN: Shrunken cell, wilted plant
+  - BM: Sel mengecut, pokok layu
+- [ ] `j.os.mFirm`
+  - EN: The soil water is more dilute than the cell, so water moves in. The cell swells against its wall and becomes firm. Firm cells hold leaves and soft stems upright.
+  - BM: Air tanah lebih cair daripada sel, jadi air bergerak masuk. Sel mengembang menekan dindingnya dan menjadi segah. Sel yang segah menegakkan daun dan batang lembut.
+- [ ] `j.os.mBal`
+  - EN: Soil water and cell are about equally concentrated. Water moves in and out at the same rate, so there is no net gain. The plant cannot take up the extra water it needs on a hot day.
+  - BM: Kepekatan air tanah dan sel lebih kurang sama. Air bergerak masuk dan keluar pada kadar yang sama, jadi tiada pertambahan bersih. Pokok tidak dapat menyerap air tambahan yang diperlukannya pada hari panas.
+- [ ] `j.os.mOut`
+  - EN: The soil water is more concentrated than the cell, so water is pulled out. The cell contents shrink away from the wall and the plant wilts even though the soil is wet. This is what too much fertiliser or salty water does to roots.
+  - BM: Air tanah lebih pekat daripada sel, jadi air ditarik keluar. Kandungan sel mengecut menjauhi dinding sel (plasmolisis) dan pokok layu walaupun tanah basah. Inilah kesan baja yang berlebihan atau air masin pada akar.
+- [ ] `j.vp.mWeak`
+  - EN: Weak pull. The water stream through the plant is slow, leaves stay damp, and calcium delivery to fruit and young leaves drops. Watch for fungal disease.
+  - BM: Tarikan lemah. Aliran air melalui pokok perlahan, daun kekal lembap, dan penghantaran kalsium ke buah dan daun muda berkurang. Awasi penyakit kulat.
+- [ ] `j.vp.mOk`
+  - EN: Comfortable. Pores can stay open, so the plant feeds and cools itself well, provided the soil has water.
+  - BM: Selesa. Liang boleh kekal terbuka, jadi pokok dapat membuat makanan dan menyejukkan dirinya dengan baik, asalkan tanah ada air.
+- [ ] `j.vp.mStrong`
+  - EN: Strong pull. The crop uses water fast. Many crops begin to close their pores around midday, which slows growth.
+  - BM: Tarikan kuat. Tanaman cepat menggunakan air. Banyak tanaman mula menutup liangnya sekitar tengah hari, lalu pertumbuhan menjadi perlahan.
+- [ ] `j.vp.mVery`
+  - EN: Very strong pull. Most crops narrow their pores sharply to save water. Food-making slows right down and leaves heat up, even if the soil is wet.
+  - BM: Tarikan sangat kuat. Kebanyakan tanaman mengecilkan liangnya dengan ketara untuk menjimatkan air. Pembuatan makanan menjadi sangat perlahan dan daun menjadi panas, walaupun tanah basah.
+- [ ] `j.vp.open` · *label*
+  - EN: Pore open
+  - BM: Liang buka
+- [ ] `j.vp.closing` · *label*
+  - EN: Pore closing
+  - BM: Liang menutup
+- [ ] `j.vp.shut` · *label*
+  - EN: Pore shut
+  - BM: Liang tutup
+- [ ] `j.vp.rush` · *label*
+  - EN: water rushing out
+  - BM: air keluar deras
+- [ ] `j.vp.vapour` · *label*
+  - EN: water vapour out
+  - BM: wap air keluar
+- [ ] `j.vp.none` · *label*
+  - EN: no water out, no CO₂ in
+  - BM: air tak keluar, CO₂ tak masuk
+- [ ] `j.vp.hardly` · *label*
+  - EN: hardly any water out
+  - BM: air keluar sedikit
+- [ ] `j.vp.surface` · *label*
+  - EN: leaf surface, magnified
+  - BM: permukaan daun, dibesarkan
+
+### Lesson 5 · Leaves and fruit
+
+- [ ] `j.tr.unit`
+  - EN: % of full size
+  - BM: % daripada saiz penuh
+- [ ] `j.tr.total`
+  - EN: Total harvest is worth about {x} full-size fruits.
+  - BM: Jumlah tuaian bersamaan kira-kira {x} biji buah bersaiz penuh.
+- [ ] `j.tr.mMany`
+  - EN: There are too many fruits for the leaf area, so all of them stay small. Thinning some would give larger fruit for nearly the same total weight.
+  - BM: Buah terlalu banyak untuk luas daun yang ada, jadi semuanya kekal kecil. Jika sebahagiannya dijarangkan, buah menjadi lebih besar dengan jumlah berat yang hampir sama.
+- [ ] `j.tr.mNear`
+  - EN: The leaves cannot quite fill every fruit. A little thinning, or healthier leaves, would bring them to full size.
+  - BM: Daun hampir cukup, tetapi belum dapat mengisi setiap buah. Sedikit penjarangan, atau daun yang lebih sihat, akan membawa buah ke saiz penuh.
+- [ ] `j.tr.mSurplus`
+  - EN: The leaves make far more sugar than these fruits can take. The surplus goes to roots, shoots and storage, and the plant could carry more fruit.
+  - BM: Daun membuat jauh lebih banyak gula daripada yang dapat diambil oleh buah ini. Lebihannya pergi ke akar, pucuk dan simpanan, dan pokok boleh menampung lebih banyak buah.
+- [ ] `j.tr.mBal`
+  - EN: Leaves and fruit are in balance. Ripe red fruit all round.
+  - BM: Daun dan buah seimbang. Semua buah masak merah.
+
+### Lesson 6 · Barrel and symptom finder
+
+- [ ] `j.barrel.staves.0` · *label*
+  - EN: Nitrogen
+  - BM: Nitrogen
+- [ ] `j.barrel.staves.1` · *label*
+  - EN: Phosphorus
+  - BM: Fosforus
+- [ ] `j.barrel.staves.2` · *label*
+  - EN: Potassium
+  - BM: Kalium
+- [ ] `j.barrel.staves.3` · *label*
+  - EN: Water
+  - BM: Air
+- [ ] `j.barrel.staves.4` · *label*
+  - EN: Sunlight
+  - BM: Cahaya
+- [ ] `j.barrel.ofNeed`
+  - EN: {v}% of need
+  - BM: {v}% daripada keperluan
+- [ ] `j.barrel.unit`
+  - EN: % of potential
+  - BM: % daripada potensi
+- [ ] `j.barrel.full`
+  - EN: Nothing is short. The barrel is full and the crop can reach its full potential.
+  - BM: Tiada yang kurang. Tong penuh dan tanaman boleh mencapai potensi penuhnya.
+- [ ] `j.barrel.several`
+  - EN: Several staves are equally short.
+  - BM: Beberapa bilah tong sama pendek.
+- [ ] `j.barrel.shortest`
+  - EN: {name} is the shortest stave, so the yield leaks out there.
+  - BM: {name} ialah bilah tong yang paling pendek, jadi hasil bocor keluar di situ.
+- [ ] `j.barrel.rest`
+  - EN: Adding more of anything else will not raise yield until this is fixed.
+  - BM: Menambah perkara lain tidak akan menaikkan hasil selagi ini belum dibetulkan.
+- [ ] `j.sym.filters.0`
+  - EN: Show all
+  - BM: Tunjuk semua
+- [ ] `j.sym.filters.1`
+  - EN: Older, lower leaves first
+  - BM: Daun tua di bawah dahulu
+- [ ] `j.sym.filters.2`
+  - EN: Young, upper leaves first
+  - BM: Daun muda di atas dahulu
+- [ ] `j.sym.filters.3`
+  - EN: Growing tips and fruit
+  - BM: Titik tumbuh dan buah
+- [ ] `j.sym.why.old`
+  - EN: This nutrient can move inside the plant, so old leaves are stripped to feed new growth.
+  - BM: Nutrien ini boleh bergerak di dalam pokok, jadi pokok mengambilnya dari daun tua untuk memberi makan pertumbuhan baharu.
+- [ ] `j.sym.why.young`
+  - EN: This nutrient cannot move much once it is in a leaf, so new growth goes short first.
+  - BM: Nutrien ini tidak banyak bergerak selepas berada di dalam daun, jadi pertumbuhan baharu yang kekurangan dahulu.
+- [ ] `j.sym.why.tip`
+  - EN: This nutrient travels only with the water stream and cannot be re-used, so the newest, fastest-growing parts suffer.
+  - BM: Nutrien ini hanya bergerak bersama aliran air dan tidak boleh diguna semula, jadi bahagian yang paling baharu dan paling cepat tumbuh yang terjejas.
+- [ ] `j.sym.items.0.0`
+  - EN: Nitrogen
+  - BM: Nitrogen
+- [ ] `j.sym.items.0.1`
+  - EN: Whole leaf turns pale green then yellow, starting with the oldest leaves. Plants are small and thin.
+  - BM: Seluruh daun menjadi hijau pucat kemudian kuning, bermula dengan daun paling tua. Pokok kecil dan kurus.
+- [ ] `j.sym.items.1.0`
+  - EN: Phosphorus
+  - BM: Fosforus
+- [ ] `j.sym.items.1.1`
+  - EN: Stunted plants with dark, dull green leaves. Older leaves may turn purple or bronze. Maturity is delayed.
+  - BM: Pokok terbantut dengan daun hijau gelap dan kusam. Daun tua mungkin menjadi ungu atau warna gangsa. Pokok lambat matang.
+- [ ] `j.sym.items.2.0`
+  - EN: Potassium
+  - BM: Kalium
+- [ ] `j.sym.items.2.1`
+  - EN: Edges and tips of older leaves turn yellow, then brown and scorched. Weak stems, more lodging.
+  - BM: Tepi dan hujung daun tua menjadi kuning, kemudian perang dan seperti hangus. Batang lemah, lebih mudah rebah.
+- [ ] `j.sym.items.3.0`
+  - EN: Magnesium
+  - BM: Magnesium
+- [ ] `j.sym.items.3.1`
+  - EN: Older leaves yellow between the veins while the veins stay green.
+  - BM: Daun tua menguning di antara urat, sedangkan urat kekal hijau.
+- [ ] `j.sym.items.4.0`
+  - EN: Sulfur
+  - BM: Sulfur
+- [ ] `j.sym.items.4.1`
+  - EN: Even pale yellowing like nitrogen shortage, but it shows on the young leaves first.
+  - BM: Kuning pucat sekata seperti kekurangan nitrogen, tetapi muncul pada daun muda dahulu.
+- [ ] `j.sym.items.5.0`
+  - EN: Iron
+  - BM: Ferum
+- [ ] `j.sym.items.5.1`
+  - EN: Young leaves turn yellow to almost white between sharply green veins. Common on high-pH soils.
+  - BM: Daun muda menjadi kuning hingga hampir putih di antara urat yang jelas hijau. Biasa berlaku pada tanah ber-pH tinggi.
+- [ ] `j.sym.items.6.0`
+  - EN: Manganese
+  - BM: Mangan
+- [ ] `j.sym.items.6.1`
+  - EN: Yellowing between veins on younger leaves, often with small dead spots.
+  - BM: Kuning di antara urat pada daun yang lebih muda, sering disertai bintik mati yang kecil.
+- [ ] `j.sym.items.7.0`
+  - EN: Zinc
+  - BM: Zink
+- [ ] `j.sym.items.7.1`
+  - EN: Small, narrow leaves and short internodes, so shoots look bunched like a rosette.
+  - BM: Daun kecil dan sempit serta ruas pendek, jadi pucuk kelihatan berhimpun seperti roset.
+- [ ] `j.sym.items.8.0`
+  - EN: Copper
+  - BM: Kuprum
+- [ ] `j.sym.items.8.1`
+  - EN: Young leaf tips wilt, twist or die back. Poor grain set in cereals.
+  - BM: Hujung daun muda layu, berpintal atau mati rosot. Pembentukan bijian lemah pada tanaman bijirin.
+- [ ] `j.sym.items.9.0`
+  - EN: Calcium
+  - BM: Kalsium
+- [ ] `j.sym.items.9.1`
+  - EN: Growing points and young leaf edges die. Blossom-end rot in tomato and pepper, tip burn in leafy vegetables.
+  - BM: Titik tumbuh dan tepi daun muda mati. Reput hujung buah pada tomato dan cili, hujung daun hangus pada sayur berdaun.
+- [ ] `j.sym.items.10.0`
+  - EN: Boron
+  - BM: Boron
+- [ ] `j.sym.items.10.1`
+  - EN: Growing tips die, stems and fruit crack or go hollow, flowers drop and fruit set is poor.
+  - BM: Titik tumbuh mati, batang dan buah merekah atau berongga, bunga gugur dan buah kurang menjadi.
+- [ ] `j.sym.items.11.0`
+  - EN: Molybdenum
+  - BM: Molibdenum
+- [ ] `j.sym.items.11.1`
+  - EN: Looks like nitrogen shortage, especially in legumes. Narrow, strap-like leaves (whiptail) in cauliflower.
+  - BM: Kelihatan seperti kekurangan nitrogen, terutamanya pada kekacang. Daun sempit seperti tali (ekor cemeti) pada kubis bunga.
+
+### Lesson 7 · Hormones
+
+- [ ] `j.hor.hormones.0.0`
+  - EN: Auxin
+  - BM: Auksin
+- [ ] `j.hor.hormones.0.1`
+  - EN: Made in shoot tips and young leaves. Tells cells to lengthen, starts new roots, and keeps side buds asleep.[openstax][propg]
+  - BM: Dihasilkan di hujung pucuk dan daun muda. Menyuruh sel memanjang, memulakan akar baharu, dan memastikan tunas sisi terus tidur.[openstax][propg]
+- [ ] `j.hor.hormones.1.0`
+  - EN: Cytokinin
+  - BM: Sitokinin
+- [ ] `j.hor.hormones.1.1`
+  - EN: Made in roots and shoots, and roots send it up to the leaves. Drives cell division, wakes side buds and keeps leaves green for longer.[openstax][osugi]
+  - BM: Dihasilkan di akar dan pucuk, dan akar menghantarnya naik ke daun. Menggalakkan pembahagian sel, membangunkan tunas sisi dan mengekalkan daun hijau lebih lama.[openstax][osugi]
+- [ ] `j.hor.hormones.2.0`
+  - EN: Gibberellin
+  - BM: Giberelin
+- [ ] `j.hor.hormones.2.1`
+  - EN: Makes stems stretch, wakes seeds from dormancy and can enlarge fruit.[openstax]
+  - BM: Memanjangkan batang, membangunkan biji benih daripada dormansi dan boleh membesarkan buah.[openstax]
+- [ ] `j.hor.hormones.3.0`
+  - EN: Abscisic acid (ABA)
+  - BM: Asid absisik (ABA)
+- [ ] `j.hor.hormones.3.1`
+  - EN: The stress signal. Closes leaf pores when water is short and keeps seeds and buds dormant.[openstax][propg]
+  - BM: Isyarat tekanan. Menutup liang daun apabila air kurang dan mengekalkan biji benih serta tunas dalam keadaan dorman.[openstax][propg]
+- [ ] `j.hor.hormones.4.0`
+  - EN: Ethylene
+  - BM: Etilena
+- [ ] `j.hor.hormones.4.1`
+  - EN: A gas. Triggers ripening in fruit such as banana, mango and tomato, and speeds leaf and fruit drop.[openstax][kitinoja]
+  - BM: Sejenis gas. Mencetuskan pemasakan buah seperti pisang, mangga dan tomato, dan mempercepat keguguran daun dan buah.[openstax][kitinoja]
+- [ ] `j.hor.prac.0.0`
+  - EN: Pinching out the shoot tip
+  - BM: Mencantas hujung pucuk
+- [ ] `j.hor.prac.0.1`
+  - EN: Removing the tip removes the main source of auxin. Side buds are released and the plant becomes bushier, helped by cytokinin from the roots.[openstax][osugi]
+  - BM: Membuang hujung pucuk bermakna membuang sumber utama auksin. Tunas sisi terlepas dan pokok menjadi lebih rimbun, dibantu oleh sitokinin dari akar.[openstax][osugi]
+- [ ] `j.hor.prac.1.0`
+  - EN: Dipping cuttings in rooting powder
+  - BM: Mencelup keratan dalam serbuk pengakaran
+- [ ] `j.hor.prac.1.1`
+  - EN: Rooting powders contain a form of auxin, which tells the cut stem to start new roots.[propg][openstax]
+  - BM: Serbuk pengakaran mengandungi sejenis auksin, yang menyuruh batang yang dipotong mengeluarkan akar baharu.[propg][openstax]
+- [ ] `j.hor.prac.2.0`
+  - EN: Ripening bananas next to ripe fruit
+  - BM: Memeram pisang di sebelah buah masak
+- [ ] `j.hor.prac.2.1`
+  - EN: Ripe fruit gives off ethylene gas, which switches on ripening in the fruit beside it.[openstax][kitinoja]
+  - BM: Buah masak mengeluarkan gas etilena, yang menghidupkan proses pemasakan pada buah di sebelahnya.[openstax][kitinoja]
+- [ ] `j.hor.prac.3.0`
+  - EN: Crop wilts and closes up in a dry spell
+  - BM: Tanaman layu dan menutup liang semasa musim kering
+- [ ] `j.hor.prac.3.1`
+  - EN: When the soil dries, the plant makes more ABA, which closes the leaf pores to save water.[openstax][propg]
+  - BM: Apabila tanah mengering, pokok menghasilkan lebih banyak ABA, yang menutup liang daun untuk menjimatkan air.[openstax][propg]
+- [ ] `j.hor.prac.4.0`
+  - EN: Spraying grapes to get larger berries
+  - BM: Menyembur anggur untuk mendapat buah lebih besar
+- [ ] `j.hor.prac.4.1`
+  - EN: Gibberellin sprays lengthen the bunch and enlarge the berries of seedless grapes.[openstax]
+  - BM: Semburan giberelin memanjangkan tangkai gugusan dan membesarkan buah anggur tanpa biji.[openstax]
+- [ ] `j.hor.prac.5.0`
+  - EN: Soaking hard-to-sprout seed
+  - BM: Merendam biji benih yang sukar bercambah
+- [ ] `j.hor.prac.5.1`
+  - EN: Gibberellin wakes the seed from dormancy and starts it growing. ABA does the opposite and keeps it dormant.[openstax]
+  - BM: Giberelin membangunkan biji benih daripada dormansi dan memulakan pertumbuhannya. ABA berbuat sebaliknya dan mengekalkannya dorman.[openstax]
+- [ ] `j.hor.prac.6.0`
+  - EN: Healthy roots keep leaves green longer
+  - BM: Akar sihat mengekalkan daun hijau lebih lama
+- [ ] `j.hor.prac.6.1`
+  - EN: Roots send cytokinin up to the shoots, and cytokinin delays leaf yellowing. Healthy roots help keep leaves green.[osugi][openstax]
+  - BM: Akar menghantar sitokinin naik ke pucuk, dan sitokinin melambatkan daun menguning. Akar yang sihat membantu mengekalkan daun hijau.[osugi][openstax]
+
+### Lesson 8 · Stress cards and salt calculator
+
+- [ ] `j.stress.act`
+  - EN: Act:
+  - BM: Tindakan:
+- [ ] `j.stress.items.0.0`
+  - EN: Drought
+  - BM: Kemarau
+- [ ] `j.stress.items.0.1`
+  - EN: Among the first responses are closing the leaf pores and slowing leaf growth. That saves water but cuts food-making, so growth slows before leaves wilt.[chaves]
+  - BM: Antara tindak balas pertama ialah menutup liang daun dan memperlahankan pertumbuhan daun. Ini menjimatkan air tetapi mengurangkan pembuatan makanan, jadi pertumbuhan menjadi perlahan sebelum daun layu.[chaves]
+- [ ] `j.stress.items.0.2`
+  - EN: mulch, irrigate at flowering and grain or fruit fill first, control weeds that compete for water.[fao56][ugadisease]
+  - BM: guna sungkupan, utamakan pengairan semasa berbunga dan semasa pengisian bijian atau buah, kawal rumpai yang berebut air.[fao56][ugadisease]
+- [ ] `j.stress.items.1.0`
+  - EN: Heat
+  - BM: Panas
+- [ ] `j.stress.items.1.1`
+  - EN: High temperature harms photosynthesis, and warm nights make the plant burn more of its sugar in respiration. Pollen is the weakest link.[wahid][hatfield]
+  - BM: Suhu tinggi menjejaskan fotosintesis, dan malam yang panas membuatkan pokok membakar lebih banyak gulanya dalam respirasi. Debunga ialah bahagian yang paling lemah.[wahid][hatfield]
+- [ ] `j.stress.items.1.2`
+  - EN: adjust planting date, keep the crop well watered so it can cool itself, use tolerant varieties.[fatima][hatfield]
+  - BM: ubah tarikh menanam, pastikan tanaman cukup air supaya dapat menyejukkan dirinya, guna varieti yang tahan panas.[fatima][hatfield]
+- [ ] `j.stress.items.2.0`
+  - EN: Flooding
+  - BM: Banjir
+- [ ] `j.stress.items.2.1`
+  - EN: Roots need oxygen. In waterlogged soil oxygen runs short within hours, the roots run short of energy, and if the water stays they die.[bailey]
+  - BM: Akar memerlukan oksigen. Dalam tanah bertakung air, oksigen berkurangan dalam masa beberapa jam, akar kekurangan tenaga, dan jika air terus bertakung akar akan mati.[bailey]
+- [ ] `j.stress.items.2.2`
+  - EN: drainage, raised beds, and, for maize and other upland grain crops that turn pale after the water has gone, a nitrogen top-dressing as soon as you can get onto the field.[manik][umncorn]
+  - BM: saliran, batas tinggi, dan bagi jagung serta tanaman bijirin tanah tinggi lain yang menjadi pucat selepas air surut, baja nitrogen tabur atas sebaik sahaja ladang boleh dimasuki.[manik][umncorn]
+- [ ] `j.stress.items.3.0`
+  - EN: Salt
+  - BM: Garam
+- [ ] `j.stress.items.3.1`
+  - EN: Salt in the soil holds on to water, so roots struggle to drink. Later, salt builds up in the older leaves and scorches them from the outer edges inward.[munns][fao29]
+  - BM: Garam di dalam tanah memegang air, jadi akar sukar menyerapnya. Kemudian garam terkumpul di dalam daun tua dan menghanguskannya dari tepi luar ke tengah.[munns][fao29]
+- [ ] `j.stress.items.3.2`
+  - EN: test irrigation water, leach salts with extra water or rain where drainage allows, choose tolerant crops.[fao29]
+  - BM: uji air pengairan, larut lesapkan garam dengan air tambahan atau air hujan jika saliran mengizinkan, pilih tanaman yang tahan garam.[fao29]
+- [ ] `j.stress.items.4.0`
+  - EN: Too little light
+  - BM: Terlalu sedikit cahaya
+- [ ] `j.stress.items.4.1`
+  - EN: Seedlings kept in the dark or deep shade grow tall, thin and pale as they stretch to find light. They are weak and fall over easily. This is etiolation.[taiz]
+  - BM: Anak benih yang disimpan dalam gelap atau teduhan teruk tumbuh tinggi, kurus dan pucat kerana memanjang mencari cahaya. Ia lemah dan mudah tumbang. Inilah etiolasi.[taiz]
+- [ ] `j.stress.items.4.2`
+  - EN: give nursery seedlings enough light, thin them early, and harden them in stronger light before transplanting.[umnseeds]
+  - BM: beri anak benih di tapak semaian cahaya yang cukup, jarangkan awal, dan lasakkan dalam cahaya yang lebih kuat sebelum diubah ke ladang.[umnseeds]
+- [ ] `j.sal.crops.0` · *label*
+  - EN: Bean
+  - BM: Kacang
+- [ ] `j.sal.crops.1` · *label*
+  - EN: Onion
+  - BM: Bawang
+- [ ] `j.sal.crops.2` · *label*
+  - EN: Lettuce
+  - BM: Salad
+- [ ] `j.sal.crops.3` · *label*
+  - EN: Maize
+  - BM: Jagung
+- [ ] `j.sal.crops.4` · *label*
+  - EN: Potato
+  - BM: Kentang
+- [ ] `j.sal.crops.5` · *label*
+  - EN: Sugarcane
+  - BM: Tebu
+- [ ] `j.sal.crops.6` · *label*
+  - EN: Cabbage
+  - BM: Kubis
+- [ ] `j.sal.crops.7` · *label*
+  - EN: Tomato
+  - BM: Tomato
+- [ ] `j.sal.crops.8` · *label*
+  - EN: Rice (paddy)
+  - BM: Padi
+- [ ] `j.sal.crops.9` · *label*
+  - EN: Groundnut
+  - BM: Kacang tanah
+- [ ] `j.sal.crops.10` · *label*
+  - EN: Soybean
+  - BM: Kacang soya
+- [ ] `j.sal.crops.11` · *label*
+  - EN: Wheat
+  - BM: Gandum
+- [ ] `j.sal.crops.12` · *label*
+  - EN: Cotton
+  - BM: Kapas
+- [ ] `j.sal.crops.13` · *label*
+  - EN: Barley
+  - BM: Barli
+- [ ] `j.sal.crops.14` · *label*
+  - EN: Carrot
+  - BM: Lobak merah
+- [ ] `j.sal.crops.15` · *label*
+  - EN: Chilli pepper
+  - BM: Cili
+- [ ] `j.sal.crops.16` · *label*
+  - EN: Sweet potato
+  - BM: Keledek
+- [ ] `j.sal.crops.17` · *label*
+  - EN: Sweet corn
+  - BM: Jagung manis
+- [ ] `j.sal.crops.18` · *label*
+  - EN: Orange
+  - BM: Oren
+- [ ] `j.sal.crops.19` · *label*
+  - EN: Spinach
+  - BM: Bayam
+- [ ] `j.sal.crops.20` · *label*
+  - EN: Cucumber
+  - BM: Timun
+- [ ] `j.sal.crops.21` · *label*
+  - EN: Cowpea
+  - BM: Kacang mata hitam
+- [ ] `j.sal.crops.22` · *label*
+  - EN: Sorghum
+  - BM: Sorgum
+- [ ] `j.sal.axisX`
+  - EN: Soil salinity (dS/m)
+  - BM: Kemasinan tanah (dS/m)
+- [ ] `j.sal.axisY`
+  - EN: Yield (%)
+  - BM: Hasil (%)
+- [ ] `j.sal.mOk`
+  - EN: {crop} tolerates salt up to about {t} dS/m. No loss is expected yet.
+  - BM: {crop} tahan garam hingga kira-kira {t} dS/m. Belum ada kerugian dijangka.
+- [ ] `j.sal.mLoss`
+  - EN: Above {t} dS/m, {cropl} loses about {s}% of yield for each extra dS/m.
+  - BM: Melebihi {t} dS/m, {cropl} kehilangan kira-kira {s}% hasil bagi setiap dS/m tambahan.
+- [ ] `j.sal.mNone`
+  - EN: At this salinity the model predicts no harvest for {cropl}.
+  - BM: Pada kemasinan ini, model meramalkan tiada tuaian bagi {cropl}.
+- [ ] `j.sal.zero`
+  - EN: Predicted yield reaches zero near {z} dS/m.
+  - BM: Hasil yang diramalkan menjadi sifar hampir {z} dS/m.
+
+### Quiz questions
+
+- [ ] `j.quiz.correct`
+  - EN: Correct.
+  - BM: Betul.
+- [ ] `j.quiz.notQuite`
+  - EN: Not quite.
+  - BM: Kurang tepat.
+- [ ] `j.quiz.score`
+  - EN: correct of {d} answered ({n} questions)
+  - BM: betul daripada {d} yang dijawab ({n} soalan)
+- [ ] `j.quiz.ranks.0`
+  - EN: Master grower. You know how a crop works.
+  - BM: Pekebun mahir. Anda tahu cara tanaman berfungsi.
+- [ ] `j.quiz.ranks.1`
+  - EN: Skilled grower. Revisit the lessons you missed.
+  - BM: Pekebun cekap. Ulang kaji pelajaran yang anda tersilap.
+- [ ] `j.quiz.ranks.2`
+  - EN: Seedling. Go through the lessons again and try once more.
+  - BM: Anak benih. Ikuti semula pelajaran dan cuba sekali lagi.
+- [ ] `j.quiz.items.0.0`
+  - EN: Why can a durian tree be grafted but an oil palm cannot?
+  - BM: Mengapa pokok durian boleh dicantum tetapi kelapa sawit tidak?
+- [ ] `j.quiz.items.0.1.0`
+  - EN: Durian has cambium and the palm does not
+  - BM: Durian ada kambium, palma tiada
+- [ ] `j.quiz.items.0.1.1`
+  - EN: Palms have no leaves
+  - BM: Palma tiada daun
+- [ ] `j.quiz.items.0.1.2`
+  - EN: Durian has fibrous roots
+  - BM: Durian berakar serabut
+- [ ] `j.quiz.items.0.2`
+  - EN: A graft joins where the cambium of the two pieces meets. Monocots such as palms have no cambium.
+  - BM: Cantuman bersambung di tempat kambium kedua-dua bahagian bertemu. Monokotiledon seperti palma tidak mempunyai kambium.
+- [ ] `j.quiz.items.1.0`
+  - EN: A leaf in full midday sun is already 'full' of light. What is most likely to raise its food-making now?
+  - BM: Daun di bawah matahari penuh tengah hari sudah 'penuh' cahaya. Apakah yang paling mungkin menaikkan pembuatan makanannya sekarang?
+- [ ] `j.quiz.items.1.1.0`
+  - EN: Even more light
+  - BM: Cahaya yang lebih banyak lagi
+- [ ] `j.quiz.items.1.1.1`
+  - EN: Fixing a water, nutrient or carbon dioxide shortage
+  - BM: Membetulkan kekurangan air, nutrien atau karbon dioksida
+- [ ] `j.quiz.items.1.1.2`
+  - EN: Removing neighbouring plants
+  - BM: Membuang pokok di sebelahnya
+- [ ] `j.quiz.items.1.2`
+  - EN: Once light is no longer the limit, another factor sets the pace.
+  - BM: Apabila cahaya bukan lagi penghad, faktor lain yang menentukan kadarnya.
+- [ ] `j.quiz.items.2.0`
+  - EN: Which crop keeps working best in strong sun and heat?
+  - BM: Tanaman mana yang terus bekerja paling baik dalam cahaya terik dan cuaca panas?
+- [ ] `j.quiz.items.2.1.0`
+  - EN: Rice (C3)
+  - BM: Padi (C3)
+- [ ] `j.quiz.items.2.1.1`
+  - EN: Soybean (C3)
+  - BM: Kacang soya (C3)
+- [ ] `j.quiz.items.2.1.2`
+  - EN: Maize (C4)
+  - BM: Jagung (C4)
+- [ ] `j.quiz.items.2.2`
+  - EN: C4 crops concentrate carbon dioxide in the leaf, which suits heat and bright light.
+  - BM: Tanaman C4 memekatkan karbon dioksida di dalam daun, sesuai untuk cuaca panas dan cahaya terang.
+- [ ] `j.quiz.items.3.0`
+  - EN: Two seasons have the same sunshine, but in one the nights are much warmer. What happens to yield?
+  - BM: Dua musim mendapat cahaya matahari yang sama, tetapi pada satu musim malamnya jauh lebih panas. Apa yang berlaku kepada hasil?
+- [ ] `j.quiz.items.3.1.0`
+  - EN: It rises, because warm is good
+  - BM: Naik, kerana panas itu baik
+- [ ] `j.quiz.items.3.1.1`
+  - EN: It falls, because more sugar is burned at night
+  - BM: Turun, kerana lebih banyak gula dibakar pada waktu malam
+- [ ] `j.quiz.items.3.1.2`
+  - EN: No change
+  - BM: Tiada perubahan
+- [ ] `j.quiz.items.3.2`
+  - EN: Respiration runs all night and speeds up with warmth, so less sugar is left for grain or fruit.
+  - BM: Respirasi berjalan sepanjang malam dan semakin laju apabila panas, jadi kurang gula yang tinggal untuk bijian atau buah.
+- [ ] `j.quiz.items.4.0`
+  - EN: A farmer drops a handful of fertiliser right at the base of a seedling. Next day it has wilted. Why?
+  - BM: Seorang petani meletakkan segenggam baja betul-betul di pangkal anak benih. Esoknya anak benih itu layu. Mengapa?
+- [ ] `j.quiz.items.4.1.0`
+  - EN: The strong solution pulled water out of the roots
+  - BM: Larutan pekat menarik air keluar dari akar
+- [ ] `j.quiz.items.4.1.1`
+  - EN: The fertiliser blocked the sunlight
+  - BM: Baja menghalang cahaya matahari
+- [ ] `j.quiz.items.4.1.2`
+  - EN: The seedling grew too fast
+  - BM: Anak benih tumbuh terlalu cepat
+- [ ] `j.quiz.items.4.2`
+  - EN: Water moves towards the more concentrated side. A very strong fertiliser solution draws water out of root cells.
+  - BM: Air bergerak ke arah bahagian yang lebih pekat. Larutan baja yang sangat pekat menarik air keluar dari sel akar.
+- [ ] `j.quiz.items.5.0`
+  - EN: The soil is moist, but at 2 pm on a hot, dry, windy day the crop wilts. Why?
+  - BM: Tanah lembap, tetapi pada pukul 2 petang pada hari yang panas, kering dan berangin, tanaman layu. Mengapa?
+- [ ] `j.quiz.items.5.1.0`
+  - EN: The air is pulling water out faster than roots can supply it
+  - BM: Udara menarik air keluar lebih cepat daripada yang dapat dibekalkan akar
+- [ ] `j.quiz.items.5.1.1`
+  - EN: The roots have died
+  - BM: Akar sudah mati
+- [ ] `j.quiz.items.5.1.2`
+  - EN: The crop needs nitrogen
+  - BM: Tanaman memerlukan nitrogen
+- [ ] `j.quiz.items.5.2`
+  - EN: Hot, dry, moving air has high drying power. The plant closes its pores and may still wilt for a few hours.
+  - BM: Udara yang panas, kering dan bergerak mempunyai kuasa pengering yang tinggi. Pokok menutup liangnya dan mungkin masih layu selama beberapa jam.
+- [ ] `j.quiz.items.6.0`
+  - EN: In marcotting, a ring of bark is removed from a branch. Why do roots form above the cut?
+  - BM: Dalam tut (marcotting), segelang kulit kayu dibuang dari dahan. Mengapa akar tumbuh di atas potongan itu?
+- [ ] `j.quiz.items.6.1.0`
+  - EN: Water collects there
+  - BM: Air terkumpul di situ
+- [ ] `j.quiz.items.6.1.1`
+  - EN: Sugar moving down the phloem collects there
+  - BM: Gula yang turun melalui floem terkumpul di situ
+- [ ] `j.quiz.items.6.1.2`
+  - EN: The xylem is cut
+  - BM: Xilem terputus
+- [ ] `j.quiz.items.6.2`
+  - EN: The bark holds the phloem. Sugar and hormones coming down from the leaves pile up above the ring.
+  - BM: Floem terletak pada kulit kayu. Gula dan hormon yang turun dari daun terkumpul di atas gelang itu.
+- [ ] `j.quiz.items.7.0`
+  - EN: A tree is carrying far more fruit than its leaves can feed. What is the result?
+  - BM: Sebatang pokok berbuah jauh lebih banyak daripada yang mampu ditampung oleh daunnya. Apakah akibatnya?
+- [ ] `j.quiz.items.7.1.0`
+  - EN: Many small fruits
+  - BM: Banyak buah kecil
+- [ ] `j.quiz.items.7.1.1`
+  - EN: A few giant fruits
+  - BM: Beberapa biji buah gergasi
+- [ ] `j.quiz.items.7.1.2`
+  - EN: More leaves
+  - BM: Lebih banyak daun
+- [ ] `j.quiz.items.7.2`
+  - EN: Fruits are sinks that compete for the same sugar supply. Thinning gives fewer, larger fruits.
+  - BM: Buah ialah sinki yang berebut bekalan gula yang sama. Penjarangan memberi buah yang kurang bilangannya tetapi lebih besar.
+- [ ] `j.quiz.items.8.0`
+  - EN: The oldest leaves are yellowing first while the top stays green. Which shortage fits best?
+  - BM: Daun paling tua menguning dahulu sedangkan bahagian atas kekal hijau. Kekurangan apa yang paling sepadan?
+- [ ] `j.quiz.items.8.1.0`
+  - EN: Iron
+  - BM: Ferum
+- [ ] `j.quiz.items.8.1.1`
+  - EN: Nitrogen
+  - BM: Nitrogen
+- [ ] `j.quiz.items.8.1.2`
+  - EN: Calcium
+  - BM: Kalsium
+- [ ] `j.quiz.items.8.2`
+  - EN: Nitrogen can move, so the plant takes it from old leaves to feed new ones.
+  - BM: Nitrogen boleh bergerak, jadi pokok mengambilnya dari daun tua untuk memberi makan daun baharu.
+- [ ] `j.quiz.items.9.0`
+  - EN: You apply plenty of nitrogen but potassium is very low. What happens to yield?
+  - BM: Anda membubuh banyak nitrogen tetapi kalium sangat rendah. Apa yang berlaku kepada hasil?
+- [ ] `j.quiz.items.9.1.0`
+  - EN: It rises in step with nitrogen
+  - BM: Naik seiring dengan nitrogen
+- [ ] `j.quiz.items.9.1.1`
+  - EN: It stays held back by potassium
+  - BM: Kekal tertahan oleh kalium
+- [ ] `j.quiz.items.9.1.2`
+  - EN: It doubles
+  - BM: Menjadi dua kali ganda
+- [ ] `j.quiz.items.9.2`
+  - EN: The law of the minimum: the shortest stave sets the level.
+  - BM: Hukum minimum: bilah tong yang paling pendek menentukan parasnya.
+- [ ] `j.quiz.items.10.0`
+  - EN: Why does one ripe mango speed up the ripening of the others in the box?
+  - BM: Mengapa sebiji mangga masak mempercepat pemasakan mangga lain di dalam kotak?
+- [ ] `j.quiz.items.10.1.0`
+  - EN: It releases ethylene gas
+  - BM: Ia membebaskan gas etilena
+- [ ] `j.quiz.items.10.1.1`
+  - EN: It warms the box
+  - BM: Ia memanaskan kotak
+- [ ] `j.quiz.items.10.1.2`
+  - EN: It uses up the oxygen
+  - BM: Ia menghabiskan oksigen
+- [ ] `j.quiz.items.10.2`
+  - EN: Ethylene is a gas hormone that switches on ripening.
+  - BM: Etilena ialah hormon berbentuk gas yang menghidupkan proses pemasakan.
+- [ ] `j.quiz.items.11.0`
+  - EN: Seedlings raised in a dark corner are tall, thin and pale. What went wrong?
+  - BM: Anak benih yang dibesarkan di sudut gelap menjadi tinggi, kurus dan pucat. Apa yang tidak kena?
+- [ ] `j.quiz.items.11.1.0`
+  - EN: Too much water
+  - BM: Terlalu banyak air
+- [ ] `j.quiz.items.11.1.1`
+  - EN: Too little light
+  - BM: Terlalu sedikit cahaya
+- [ ] `j.quiz.items.11.1.2`
+  - EN: Too much fertiliser
+  - BM: Terlalu banyak baja
+- [ ] `j.quiz.items.11.2`
+  - EN: Without enough light, seedlings stretch and make little chlorophyll. This is etiolation.
+  - BM: Tanpa cahaya yang cukup, anak benih memanjang dan membuat sedikit klorofil. Inilah etiolasi.
+
+### Go deeper panels (findings from the research)
+
+- [ ] `j.deeper.plant.0`
+  - EN: Not every broadleaf crop is a dicot in the modern sense. Black pepper, avocado, cinnamon, nutmeg and soursop sit on an older branch called magnoliids, separate from both the monocots and the main broadleaf group.[apg]
+  - BM: Bukan semua tanaman berdaun lebar ialah dikotiledon mengikut pengertian moden. Lada hitam, avokado, kayu manis, buah pala dan durian belanda berada pada cabang lebih tua yang dipanggil magnoliid, berasingan daripada monokotiledon dan juga daripada kumpulan utama berdaun lebar.[apg]
+- [ ] `j.deeper.plant.1`
+  - EN: Flowering plants are now sorted into 64 orders and 416 families using DNA evidence. Palms and grasses, including rice and maize, are separate orders of monocots.[apg]
+  - BM: Tumbuhan berbunga kini dikelaskan kepada 64 order dan 416 famili berdasarkan bukti DNA. Palma dan rumput, termasuk padi dan jagung, ialah order monokotiledon yang berasingan.[apg]
+- [ ] `j.deeper.light.0`
+  - EN: On paper, the most a crop could turn into plant material is about 4.6% of the sun's energy for a C3 crop and 6% for a C4 crop. The best crops measured in the field reach about a third of that.[zhu]
+  - BM: Di atas kertas, paling banyak tenaga matahari yang dapat ditukar oleh tanaman menjadi bahan tumbuhan ialah kira-kira 4.6% bagi tanaman C3 dan 6% bagi tanaman C4. Tanaman terbaik yang diukur di ladang mencapai kira-kira satu pertiga daripada nilai itu.[zhu]
+- [ ] `j.deeper.light.1`
+  - EN: A leaf uses weak light well and strong light badly. In full sun, less than a tenth of the light it catches is actually used. This is why a canopy that shares light among many leaves does better than one where the top leaves take it all.[zhu]
+  - BM: Daun menggunakan cahaya lemah dengan baik dan cahaya kuat dengan teruk. Dalam cahaya matahari penuh, kurang daripada satu persepuluh cahaya yang ditangkapnya benar-benar digunakan. Sebab itu kanopi yang membahagikan cahaya kepada banyak daun lebih baik daripada kanopi yang daun atasnya mengambil semua cahaya.[zhu]
+- [ ] `j.deeper.light.2`
+  - EN: A rice line with short stems and upright leaves gave about 30% more grain than the normal type when planted densely, because light reached the lower leaves.[zhu]
+  - BM: Satu titisan padi yang berbatang pendek dan berdaun tegak memberi kira-kira 30% lebih banyak bijian berbanding jenis biasa apabila ditanam rapat, kerana cahaya sampai ke daun bawah.[zhu]
+- [ ] `j.deeper.light.3`
+  - EN: In open-field trials with about one and a half times normal carbon dioxide, crop yield rose only about 17% on average, and the gain disappeared when nitrogen fertiliser was low.[ainsworth]
+  - BM: Dalam ujian di ladang terbuka dengan karbon dioksida kira-kira satu setengah kali paras biasa, hasil tanaman naik hanya kira-kira 17% secara purata, dan kenaikan itu hilang apabila baja nitrogen rendah.[ainsworth]
+- [ ] `j.deeper.light.4`
+  - EN: In heat, a C3 leaf wastes more of its effort because oxygen gets in the way of carbon dioxide capture. The loss was 14% at 14 °C but 47% at 38 °C. C4 leaves showed no such loss.[ehleringer]
+  - BM: Dalam cuaca panas, daun C3 membazirkan lebih banyak usahanya kerana oksigen mengganggu penangkapan karbon dioksida. Kerugiannya 14% pada 14 °C tetapi 47% pada 38 °C. Daun C4 tidak menunjukkan kerugian seperti itu.[ehleringer]
+- [ ] `j.deeper.respiration.0`
+  - EN: At the research farm where the rice trial was run, nights warmed about three times faster than days. Between 1979 and 2003 the average night minimum rose 1.13 °C and the average day maximum rose 0.35 °C.[peng]
+  - BM: Di ladang penyelidikan tempat kajian padi itu dijalankan, malam menjadi panas kira-kira tiga kali lebih cepat daripada siang. Antara tahun 1979 dan 2003, purata suhu minimum malam naik 1.13 °C dan purata suhu maksimum siang naik 0.35 °C.[peng]
+- [ ] `j.deeper.respiration.1`
+  - EN: Warmer nights shrank the whole rice plant, not only the grain. Total dry matter fell about 10% for each 1 °C, with fewer panicles and spikelets. Hotter days showed no such link.[peng]
+  - BM: Malam yang lebih panas mengecilkan seluruh pokok padi, bukan bijian sahaja. Jumlah bahan kering jatuh kira-kira 10% bagi setiap 1 °C, dengan tangkai dan spikelet yang lebih sedikit. Siang yang lebih panas tidak menunjukkan kaitan seperti itu.[peng]
+- [ ] `j.deeper.respiration.2`
+  - EN: The effect showed only in the dry season. In the wet season no link was found.[peng]
+  - BM: Kesan itu hanya kelihatan pada musim kering. Pada musim hujan, tiada kaitan ditemui.[peng]
+- [ ] `j.deeper.respiration.3`
+  - EN: Cereals respire roughly 30 to 60% of a season's photosynthesis. Tropical moist forests respire 66 to 88%, because a large standing body of wood, roots and leaves costs a lot to keep alive.[amthor]
+  - BM: Tanaman bijirin menggunakan kira-kira 30 hingga 60% daripada fotosintesis semusim untuk respirasi. Hutan lembap tropika menggunakan 66 hingga 88%, kerana kayu, akar dan daun yang banyak memerlukan kos yang tinggi untuk terus hidup.[amthor]
+- [ ] `j.deeper.water.0`
+  - EN: A crop's water need can be estimated as a crop factor times the water used by a well-watered grass surface. At full growth the factor is about 1.20 for rice and maize, 1.25 for sugarcane, 1.15 for tomato, 1.10 to 1.20 for banana, and 1.00 for palms, cucumber and lettuce.[fao56]
+  - BM: Keperluan air tanaman boleh dianggarkan sebagai faktor tanaman didarab dengan air yang digunakan oleh permukaan rumput yang cukup air. Pada pertumbuhan penuh, faktor itu kira-kira 1.20 bagi padi dan jagung, 1.25 bagi tebu, 1.15 bagi tomato, 1.10 hingga 1.20 bagi pisang, dan 1.00 bagi palma, timun dan salad.[fao56]
+- [ ] `j.deeper.water.1`
+  - EN: Crops differ in how much of the stored soil water they can use before they start to suffer: rice about 20%, lettuce 30%, banana 35%, tomato 40%, maize 55%, sugarcane and palms 65%. On hot, dry days stress starts sooner.[fao56]
+  - BM: Tanaman berbeza dari segi banyaknya air simpanan tanah yang boleh digunakan sebelum ia mula terjejas: padi kira-kira 20%, salad 30%, pisang 35%, tomato 40%, jagung 55%, tebu dan palma 65%. Pada hari yang panas dan kering, tekanan bermula lebih awal.[fao56]
+- [ ] `j.deeper.water.2`
+  - EN: Heat raises the drying power of the air sharply even when humidity stays the same. At a steady 20% humidity, warming from 25 °C to 35 °C lifts it from 2.5 to 4.5 kPa.[grossiord]
+  - BM: Panas menaikkan kuasa pengering udara dengan mendadak walaupun kelembapan tidak berubah. Pada kelembapan tetap 20%, kenaikan suhu dari 25 °C ke 35 °C menaikkannya dari 2.5 ke 4.5 kPa.[grossiord]
+- [ ] `j.deeper.water.3`
+  - EN: In dry air a crop often uses more water, not less. The pores narrow, but total water loss still tends to rise, so the soil dries faster.[grossiord]
+  - BM: Dalam udara kering, tanaman sering menggunakan lebih banyak air, bukan kurang. Liang mengecil, tetapi jumlah kehilangan air masih cenderung meningkat, jadi tanah kering lebih cepat.[grossiord]
+- [ ] `j.deeper.water.4`
+  - EN: Calcium enters the plant's water pipes only at the very tips of the roots. Damaged or poorly growing root tips mean less calcium for the fruit, even in calcium-rich soil.[white]
+  - BM: Kalsium masuk ke dalam saluran air pokok hanya di bahagian paling hujung akar. Hujung akar yang rosak atau kurang subur bermakna kurang kalsium untuk buah, walaupun tanah kaya dengan kalsium.[white]
+- [ ] `j.deeper.transport.0`
+  - EN: A healthy mature leaf keeps little of what it makes. Up to about 80% of the carbon it fixes is shipped out through the phloem.[lemoine]
+  - BM: Daun matang yang sihat menyimpan sedikit sahaja daripada apa yang dibuatnya. Sehingga kira-kira 80% karbon yang diikatnya dihantar keluar melalui floem.[lemoine]
+- [ ] `j.deeper.transport.1`
+  - EN: In wheat, maize and soybean, yield is usually limited by how many grains are set and how large they can grow, not by how much sugar the leaves can make. Stress at flowering is therefore especially costly.[smith]
+  - BM: Pada gandum, jagung dan kacang soya, hasil biasanya dihadkan oleh bilangan bijian yang terbentuk dan sebesar mana bijian itu boleh membesar, bukan oleh banyaknya gula yang boleh dibuat oleh daun. Oleh itu, tekanan semasa berbunga amat merugikan.[smith]
+- [ ] `j.deeper.transport.2`
+  - EN: Pests and diseases act as extra sinks. In wheat with leaf rust, the fungus took sugar ahead of the filling grain.[lemoine]
+  - BM: Perosak dan penyakit bertindak sebagai sinki tambahan. Pada gandum yang dijangkiti karat daun, kulat itu mengambil gula mendahului bijian yang sedang berisi.[lemoine]
+- [ ] `j.deeper.transport.3`
+  - EN: Cutting the phloem ring almost stops sugar reaching the roots. In one experiment, girdling the stem cut delivery to the roots by 95%.[lemoine]
+  - BM: Memotong gelang floem hampir menghentikan gula daripada sampai ke akar. Dalam satu eksperimen, menggelang batang mengurangkan penghantaran ke akar sebanyak 95%.[lemoine]
+- [ ] `j.deeper.transport.4`
+  - EN: The pressure that drives the flow has been measured. In a 7.5 m vine it was about 1.08 MPa in the leaf phloem and 0.59 MPa at the root, several times the pressure in a car tyre.[knoblauch]
+  - BM: Tekanan yang menggerakkan aliran itu telah diukur. Pada pokok menjalar sepanjang 7.5 m, tekanannya kira-kira 1.08 MPa di dalam floem daun dan 0.59 MPa di akar, iaitu beberapa kali ganda tekanan dalam tayar kereta.[knoblauch]
+- [ ] `j.deeper.nutrients.0`
+  - EN: A shortage of nitrogen or phosphorus makes the plant send more of its sugar to the roots. A shortage of magnesium or potassium does the opposite: sugar gets stuck in the leaves because loading into the phloem fails, so roots and fruit go hungry.[lemoine]
+  - BM: Kekurangan nitrogen atau fosforus membuatkan pokok menghantar lebih banyak gulanya ke akar. Kekurangan magnesium atau kalium memberi kesan sebaliknya: gula tersekat di dalam daun kerana pemuatan ke dalam floem gagal, jadi akar dan buah kelaparan.[lemoine]
+- [ ] `j.deeper.stress.0`
+  - EN: Flowering is when heat does the most harm. Maize pollen starts to lose viability above about 35 °C. In rice, pollen viability falls once the day's maximum passes about 33 °C and reaches zero near 40 °C.[hatfield]
+  - BM: Masa berbunga ialah masa panas paling memudaratkan. Debunga jagung mula hilang daya hidupnya di atas kira-kira 35 °C. Pada padi, daya hidup debunga menurun apabila suhu maksimum siang melebihi kira-kira 33 °C dan menjadi sifar hampir 40 °C.[hatfield]
+- [ ] `j.deeper.stress.1`
+  - EN: A heat-stressed tomato plant can look healthy and still give no fruit. The leaves keep working but the pollen is dead.[hatfield]
+  - BM: Pokok tomato yang tertekan oleh panas boleh kelihatan sihat tetapi tetap tidak berbuah. Daunnya terus bekerja tetapi debunganya sudah mati.[hatfield]
+- [ ] `j.deeper.stress.2`
+  - EN: Oxygen moves through water about 10,000 times more slowly than through air, which is why roots in waterlogged soil run out so quickly. Without oxygen a root cell gets only 2 to 4 units of energy from each sugar instead of 30 to 36.[bailey]
+  - BM: Oksigen bergerak melalui air kira-kira 10,000 kali lebih perlahan berbanding melalui udara. Sebab itu akar di dalam tanah bertakung air cepat kehabisan oksigen. Tanpa oksigen, sel akar hanya mendapat 2 hingga 4 unit tenaga daripada setiap gula, bukannya 30 hingga 36.[bailey]
+- [ ] `j.deeper.stress.3`
+  - EN: Flood-tolerant rice survives by stopping growth and saving its sugar until the water goes down. Ordinary rice stretches upward, uses up its reserves and dies if the flood is deep.[bailey]
+  - BM: Padi yang tahan banjir terus hidup dengan menghentikan pertumbuhan dan menyimpan gulanya sehingga air surut. Padi biasa memanjang ke atas, menghabiskan simpanannya dan mati jika banjir itu dalam.[bailey]
+- [ ] `j.deeper.stress.4`
+  - EN: In a mild dry spell, the fall in food-making comes mostly from closed pores and recovers after watering. Lasting damage inside the leaf begins only when it has lost about 30% of its water.[chaves]
+  - BM: Dalam musim kering yang ringan, penurunan pembuatan makanan kebanyakannya berpunca daripada liang yang tertutup dan pulih selepas disiram. Kerosakan berkekalan di dalam daun bermula hanya apabila daun telah kehilangan kira-kira 30% airnya.[chaves]
+- [ ] `j.deeper.stress.5`
+  - EN: After some seasons, soil ends up about 1.5 times as salty as the irrigation water if 15 to 20% extra water drains through. With only 5% drainage it becomes about 3.2 times as salty.[fao29]
+  - BM: Selepas beberapa musim, tanah menjadi kira-kira 1.5 kali lebih masin daripada air pengairan jika 15 hingga 20% air tambahan tersalir keluar. Dengan saliran 5% sahaja, tanah menjadi kira-kira 3.2 kali lebih masin.[fao29]
+- [ ] `j.deeper.stress.6`
+  - EN: Seeds and seedlings are often more sensitive to salt than the established crop. Surface-soil salinity above about 4 dS/m can slow or stop germination.[fao29]
+  - BM: Biji benih dan anak benih sering lebih sensitif terhadap garam berbanding tanaman yang sudah teguh. Kemasinan tanah permukaan melebihi kira-kira 4 dS/m boleh melambatkan atau menghentikan percambahan.[fao29]
+
+## Sending corrections
+
+Either write the corrected wording under each item and send this file back, or edit `src/i18n/ms.json` directly: find the item by the path shown (for example `h.h79` is the entry `"h79"` under `"h"`; `j.stress.items.2.2` is the third text of the third item in `"stress"` → `"items"`). Then run `python3 build.py`, which also checks that nothing was dropped.
+
+Reviewer: ______________________  Date: ____________
+

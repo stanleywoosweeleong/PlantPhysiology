@@ -34,3 +34,8 @@ The app is a Progressive Web App (PWA). Open it once on a phone, with internet, 
 There is no version number to change. The service worker (`sw.js`) compares the published `index.html` with the saved copy and offers the update by itself.
 
 Browser tests (need Node and Playwright with Chromium): `node tests/update-test.js .` checks updating and offline loading; `node tests/pwa-test.js . /tmp` checks the language picker, installability and offline use.
+
+## Translation review
+
+`docs/review/ms-translation-checklist.md` is a checklist for a native Malay speaker. It lists every piece of text in the app with the English beside it, starting with the key terms to decide and the safety-relevant advice. Regenerate it after the text changes with `python3 tools/review_checklist.py ms` (the same tool works for `zh`).
+
