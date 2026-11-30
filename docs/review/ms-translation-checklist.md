@@ -1,6 +1,6 @@
 # Bahasa Melayu translation review checklist
 
-For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 1022 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 1028 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *Ringkasan: senarai semak ini untuk penyemak bahasa. Setiap item menunjukkan teks Inggeris dan terjemahan Bahasa Melayu yang digunakan sekarang. Tandakan item yang betul; jika perlu dibetulkan, tulis ayat yang betul di bawahnya. Mulakan dengan istilah utama dan nasihat keselamatan.*
 
@@ -967,6 +967,18 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.parts.8.3`
   - EN: On the farm: wounds are open doors for disease. The waxy coat makes spray bead up, so a wetting agent helps it spread.
   - BM: Di kebun: luka ialah pintu terbuka bagi penyakit. Salutan berlilin membuatkan semburan menjadi titisan bulat, jadi agen pembasah membantu semburan merebak rata.
+- [ ] `j.parts.9.0`
+  - EN: Cortex
+  - BM: Korteks
+- [ ] `j.parts.9.1`
+  - EN: Cortex
+  - BM: Korteks
+- [ ] `j.parts.9.2`
+  - EN: The layer of cells between the skin (epidermis) and the pipes in the centre of a stem or root. In roots, water and minerals cross it on their way to the xylem. In stems it gives support and can store food.[esau][openstax303]
+  - BM: Lapisan sel di antara kulit (epidermis) dengan salur di tengah batang atau akar. Dalam akar, air dan mineral merentasinya untuk sampai ke xilem. Dalam batang, ia memberi sokongan dan boleh menyimpan makanan.[esau][openstax303]
+- [ ] `j.parts.9.3`
+  - EN: On the farm: water and dissolved nutrients cross the root cortex, then pass a waxy screen at the endodermis before they enter the xylem.[openstax303] Damaged roots take up less.
+  - BM: Di kebun: air dan nutrien terlarut merentasi korteks akar, kemudian melalui penapis berlilin di endodermis sebelum memasuki xilem.[openstax303] Akar yang rosak menyerap kurang.
 - [ ] `j.plx.stemX` · *label*
   - EN: Stem, cut across
   - BM: Keratan rentas batang
@@ -3241,6 +3253,12 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.gloss.items.waterlogging.1`
   - EN: Soil so full of water that air is pushed out of its pores, leaving roots short of oxygen.[bailey]
   - BM: Tanah yang terlalu penuh dengan air sehingga udara ditolak keluar dari liangnya, menyebabkan akar kekurangan oksigen.[bailey]
+- [ ] `j.gloss.items.cortex.0`
+  - EN: Cortex
+  - BM: Korteks
+- [ ] `j.gloss.items.cortex.1`
+  - EN: The layer of cells between the epidermis and the central pipes of a stem or root. Water and minerals cross the root cortex on their way to the xylem.[esau][openstax303]
+  - BM: Lapisan sel di antara epidermis dengan salur di tengah batang atau akar. Air dan mineral merentasi korteks akar untuk sampai ke xilem.[esau][openstax303]
 - [ ] `j.gloss.count1`
   - EN: 1 word
   - BM: 1 istilah

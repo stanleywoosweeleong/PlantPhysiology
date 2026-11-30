@@ -329,6 +329,12 @@
     "Epidermis",
     "Kulit pokok, iaitu selapis sel yang diliputi salutan berlilin untuk menahan air di dalam dan kuman di luar.",
     "Di kebun: luka ialah pintu terbuka bagi penyakit. Salutan berlilin membuatkan semburan menjadi titisan bulat, jadi agen pembasah membantu semburan merebak rata."
+   ],
+   [
+    "Korteks",
+    "Korteks",
+    "Lapisan sel di antara kulit (epidermis) dengan salur di tengah batang atau akar. Dalam akar, air dan mineral merentasinya untuk sampai ke xilem. Dalam batang, ia memberi sokongan dan boleh menyimpan makanan.[[esau]][[openstax303]]",
+    "Di kebun: air dan nutrien terlarut merentasi korteks akar, kemudian melalui penapis berlilin di endodermis sebelum memasuki xilem.[[openstax303]] Akar yang rosak menyerap kurang."
    ]
   ],
   "sort": {
@@ -1549,6 +1555,10 @@
     "waterlogging": [
      "Tanah bertakung air",
      "Tanah yang terlalu penuh dengan air sehingga udara ditolak keluar dari liangnya, menyebabkan akar kekurangan oksigen.[[bailey]]"
+    ],
+    "cortex": [
+     "Korteks",
+     "Lapisan sel di antara epidermis dengan salur di tengah batang atau akar. Air dan mineral merentasi korteks akar untuk sampai ke xilem.[[esau]][[openstax303]]"
     ]
    },
    "count1": "1 istilah"

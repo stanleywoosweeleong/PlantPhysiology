@@ -329,6 +329,12 @@
     "Epidermis",
     "The plant's skin, a single layer of cells covered with a waxy coat that keeps water in and germs out.",
     "On the farm: wounds are open doors for disease. The waxy coat makes spray bead up, so a wetting agent helps it spread."
+   ],
+   [
+    "Cortex",
+    "Cortex",
+    "The layer of cells between the skin (epidermis) and the pipes in the centre of a stem or root. In roots, water and minerals cross it on their way to the xylem. In stems it gives support and can store food.[[esau]][[openstax303]]",
+    "On the farm: water and dissolved nutrients cross the root cortex, then pass a waxy screen at the endodermis before they enter the xylem.[[openstax303]] Damaged roots take up less."
    ]
   ],
   "sort": {
@@ -1549,6 +1555,10 @@
     "waterlogging": [
      "Waterlogging",
      "Soil so full of water that air is pushed out of its pores, leaving roots short of oxygen.[[bailey]]"
+    ],
+    "cortex": [
+     "Cortex",
+     "The layer of cells between the epidermis and the central pipes of a stem or root. Water and minerals cross the root cortex on their way to the xylem.[[esau]][[openstax303]]"
     ]
    },
    "count1": "1 word"

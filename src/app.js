@@ -274,8 +274,8 @@ function drawHero(){const svg=$("hero"),h=S.hero;svg.textContent="";backdrop(svg
 
 /* ---------- plant explorer ---------- */
 /* which organ to highlight on the whole plant, and which magnified view (if any) shows the part */
-const PART_ORGAN=["root","stem","leaf","flower","leaf","stem","stem","stem","stem"];
-const PART_VIEW=["root","all","leafsec","flower","leaf","xylem","phloem","cambium","epidermis"];
+const PART_ORGAN=["root","stem","leaf","flower","leaf","stem","stem","stem","stem","stem"];
+const PART_VIEW=["root","all","leafsec","flower","leaf","xylem","phloem","cambium","epidermis","cortex"];
 let plSel=2;
 /* small whole plant in the corner, with a ring showing where the magnified view comes from */
 function locator(svg,organ){
@@ -303,6 +303,7 @@ function drawStemX(svg,hl){
   const g=add(svg,"g",{transform:`translate(${ox} ${oy}) scale(${k}) translate(${-cx} ${-cy})`});
   add(svg,"line",{x1:lx+6,y1:ly+4,x2:map(cx-R*.72,cy-R*.72)[0],y2:map(cx-R*.72,cy-R*.72)[1],stroke:"var(--ink)","stroke-width":1.5,"stroke-dasharray":"4 4"});
   add(g,"circle",{cx,cy,r:R,fill:"var(--leaf-soft)"});
+  if(hl==="cortex"){add(g,"circle",{cx,cy,r:(R-6+80)/2,fill:"none",stroke:"var(--sunny)","stroke-width":R-6-80,opacity:.45});add(g,"circle",{cx,cy,r:R-6,fill:"none",stroke:"var(--sunny)","stroke-width":2});add(g,"circle",{cx,cy,r:80,fill:"none",stroke:"var(--sunny)","stroke-width":2});}
   add(g,"circle",{cx,cy,r:R-2,fill:"none",stroke:"var(--leaf)","stroke-width":7,"class":on("epidermis")});
   if(hl==="epidermis")add(g,"circle",{cx,cy,r:R+3,fill:"none",stroke:"var(--sunny)","stroke-width":2.5});
   add(g,"circle",{cx,cy,r:34,fill:"var(--surface)",stroke:"var(--line)","stroke-width":1.5});
@@ -324,8 +325,8 @@ function drawStemX(svg,hl){
     callout(svg,...pt(180,63),108,176,P[7][0],"end");
     callout(svg,...pt(157.5,51),108,206,P[5][0],"end");
   }else{
-    add(svg,"text",{x:cx+48,y:cy-R+38,"text-anchor":"middle"},X.cortex);
-    const tgt={xylem:pt(67.5,51),phloem:pt(67.5,76),cambium:pt(67.5,63),epidermis:pt(67.5,R-2)}[hl];
+    if(hl!=="cortex")add(svg,"text",{x:cx+48,y:cy-R+38,"text-anchor":"middle"},X.cortex);
+    const tgt={cortex:pt(67.5,88),xylem:pt(67.5,51),phloem:pt(67.5,76),cambium:pt(67.5,63),epidermis:pt(67.5,R-2)}[hl];
     if(tgt)callout(svg,tgt[0],tgt[1],70,236,S.parts[PART_VIEW.indexOf(hl)][0],"end");
     if(hl==="xylem")lbl(svg,8,206,X.up,"start","var(--water)");
     if(hl==="phloem")lbl(svg,8,206,X.down,"start","var(--sun)");
@@ -609,7 +610,7 @@ function drawGt(){const G=S.germ.test,n=Math.max(0,+$("gt-n").value||0),k=Math.m
 $("gt-n").oninput=$("gt-k").oninput=drawGt;
 
 /* ---------- glossary: each word in all three languages, linked to its lesson ---------- */
-const GLOSS={"monocot": "plant", "dicot": "plant", "cotyledon": "plant", "xylem": "plant", "phloem": "plant", "stomata": "plant", "roothair": "plant", "cambium": "plant", "pollination": "plant", "doublefert": "plant", "photosynthesis": "light", "chlorophyll": "light", "c3": "light", "c4": "light", "cam": "light", "respiration": "respiration", "breakeven": "respiration", "waterpot": "water", "osmosis": "water", "turgor": "water", "transpiration": "water", "cohesion": "water", "vpd": "water", "wilting": "water", "source": "transport", "sink": "transport", "girdling": "transport", "macro": "nutrients", "micro": "nutrients", "mobile": "nutrients", "chlorosis": "nutrients", "minimum": "nutrients", "auxin": "hormones", "cytokinin": "hormones", "gibberellin": "hormones", "aba": "hormones", "ethylene": "hormones", "apical": "hormones", "germination": "germination", "dormancy": "germination", "radicle": "germination", "coleoptile": "germination", "endosperm": "germination", "dampingoff": "germination", "germrate": "germination", "salinity": "stress", "waterlogging": "stress"};
+const GLOSS={"cortex": "plant", "monocot": "plant", "dicot": "plant", "cotyledon": "plant", "xylem": "plant", "phloem": "plant", "stomata": "plant", "roothair": "plant", "cambium": "plant", "pollination": "plant", "doublefert": "plant", "photosynthesis": "light", "chlorophyll": "light", "c3": "light", "c4": "light", "cam": "light", "respiration": "respiration", "breakeven": "respiration", "waterpot": "water", "osmosis": "water", "turgor": "water", "transpiration": "water", "cohesion": "water", "vpd": "water", "wilting": "water", "source": "transport", "sink": "transport", "girdling": "transport", "macro": "nutrients", "micro": "nutrients", "mobile": "nutrients", "chlorosis": "nutrients", "minimum": "nutrients", "auxin": "hormones", "cytokinin": "hormones", "gibberellin": "hormones", "aba": "hormones", "ethylene": "hormones", "apical": "hormones", "germination": "germination", "dormancy": "germination", "radicle": "germination", "coleoptile": "germination", "endosperm": "germination", "dampingoff": "germination", "germrate": "germination", "salinity": "stress", "waterlogging": "stress"};
 const GL_HOR={"auxin": 0, "cytokinin": 1, "gibberellin": 2, "aba": 3, "ethylene": 4};   // hormone entries reuse the hormone cards' names and descriptions
 const glItem=(l,k)=>GL_HOR[k]!=null?PACKS[l].j.hor.hormones[GL_HOR[k]]:PACKS[l].j.gloss.items[k];
 function drawGloss(){
