@@ -64,10 +64,14 @@ const REFS=[
  ["maas","Maas EV, Hoffman GJ (1977). Crop salt tolerance — current assessment. <i>Journal of the Irrigation and Drainage Division, ASCE</i> 103: 115–134.","10.1061/JRCEA4.0001137"],
  ["fao29","Ayers RS, Westcot DW (1985). <i>Water quality for agriculture</i>. FAO Irrigation and Drainage Paper 29, Rev. 1. FAO, Rome.","","https://www.fao.org/4/t0234e/t0234e00.htm"]
 ];
+/* how far the lesson claims citing each source were compared with it (from the citation check) */
+const CHECKED={full:"apg ainsworth ehleringer zhu peng buckley grossiord white fao56 knoblauch lemoine smith fao29 chaves hatfield bailey",
+ partial:"amthor maas",abstract:"hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid"};
+const chkOf=k=>Object.keys(CHECKED).find(c=>CHECKED[c].split(" ").includes(k))||"none";
 const refNo={};let pendingRef=null;
 $("refs").innerHTML=REFS.map((r,i)=>{refNo[r[0]]=i+1;
   const link=r[2]?` <a href="https://doi.org/${r[2]}" target="_blank" rel="noopener">doi:${r[2]}</a>`:(r[3]?` <a href="${r[3]}" target="_blank" rel="noopener">fao.org</a>`:"");
-  return `<li id="ref-${r[0]}" lang="en">${r[1]}${link}</li>`;}).join("");
+  return `<li id="ref-${r[0]}"><span lang="en">${r[1]}${link}</span> <span class="chk chk-${chkOf(r[0])}"></span></li>`;}).join("");
 const cites=s=>s.replace(/\[\[(\w+)\]\]/g,(m,k)=>`<a class="cite" data-ref="${k}"></a>`);
 function wireCites(){document.querySelectorAll("a.cite:not([href])").forEach(a=>{
   const k=a.getAttribute("data-ref");a.textContent="["+refNo[k]+"]";a.href="#sources";a.title=fill(S.ui.seeSource,{n:refNo[k]});
@@ -447,13 +451,15 @@ const SPIC=[
  '<path d="M32 44V16" stroke="var(--leaf)" stroke-width="4" stroke-linecap="round"/><ellipse cx="22" cy="20" rx="11" ry="5" transform="rotate(-20 22 20)" fill="var(--leaf)"/><ellipse cx="43" cy="16" rx="11" ry="5" transform="rotate(20 43 16)" fill="var(--leaf)"/><path d="M2 38q7-7 15 0t15 0 15 0 15 0V60H2z" fill="var(--water)" opacity=".8"/>',
  '<rect x="4" y="38" width="56" height="20" rx="3" fill="var(--soil)"/><g fill="var(--surface)" stroke="var(--ink)" stroke-width="1.500"><rect x="10" y="30" width="9" height="9" transform="rotate(12 14 34)"/><rect x="27" y="27" width="11" height="11" transform="rotate(-8 32 32)"/><rect x="45" y="31" width="8" height="8" transform="rotate(20 49 35)"/></g><path d="M32 26q-2-10 6-18" stroke="#b9a04a" stroke-width="4" fill="none" stroke-linecap="round"/>',
  '<path d="M12 26a10 10 0 0 1 10-12 13 13 0 0 1 25 2 9 9 0 0 1 3 18H14a8 8 0 0 1-2-8z" fill="var(--muted)"/><path d="M32 60V36" stroke="#b9c96a" stroke-width="3" stroke-linecap="round"/><ellipse cx="26" cy="42" rx="6" ry="3" fill="#b9c96a"/><ellipse cx="38" cy="48" rx="6" ry="3" fill="#b9c96a"/>'];
-const STRESS_REF=[["chaves"],["wahid","hatfield"],["bailey"],["munns"],["taiz"]];
+const STRESS_REF=[["chaves"],["wahid","hatfield"],["bailey"],["munns","fao29"],["taiz"]];
 function drawStress(){
   $("stress-grid").innerHTML=S.stress.items.map((s,i)=>`<div class="card"><div class="row"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true">${SPIC[i]}</svg><h3>${s[0]}</h3></div><p>${s[1]}${STRESS_REF[i].map(r=>`<a class="cite" data-ref="${r}"></a>`).join("")}</p><p class="small"><b>${S.stress.act}</b> ${s[2]}</p></div>`).join("");
 }
 
 /* ---------- salinity: threshold (dS/m) and % yield lost per dS/m above it ---------- */
-const SAL=[[1.0,19],[1.2,16],[1.3,13],[1.7,12],[1.7,12],[1.7,5.9],[1.8,9.7],[2.5,9.9],[3.0,12],[3.2,29],[5.0,20],[6.0,7.1],[7.7,5.2],[8.0,5.0]];
+const SAL=[[1.0,19],[1.2,16],[1.3,13],[1.7,12],[1.7,12],[1.7,5.9],[1.8,9.7],[2.5,9.9],[3.0,12],[3.2,29],[5.0,20],[6.0,7.1],[7.7,5.2],[8.0,5.0],
+ /* added from FAO 29 Table 4; slopes worked out from the table's rounded end points */
+ [1.0,14],[1.5,14],[1.5,11],[1.7,12],[1.7,16],[2.0,7.7],[2.5,13],[4.9,12],[6.8,16]];
 const RICE=8;
 function paintCrops(){const sel=$("sal-crop"),v=sel.options.length?+sel.value:RICE;sel.innerHTML=S.sal.crops.map((c,i)=>`<option value="${i}">${c}</option>`).join("");sel.value=v;}
 const salY=(c,ec)=>Math.max(0,Math.min(100,100-c[1]*(ec-c[0])));
@@ -503,6 +509,7 @@ function applyLang(){
   document.querySelectorAll("[data-t]").forEach(e=>{const v=H[e.getAttribute("data-t")];if(v!=null)e.innerHTML=cites(v);});
   document.querySelectorAll(".farm h3").forEach(h=>h.insertAdjacentHTML("afterbegin",icon("tractor","24 24")));
   paintNav();paintCrops();drawStress();drawDeeper();wireCites();
+  $("chkIntro").textContent=S.ui.chkIntro;document.querySelectorAll("#refs .chk").forEach(e=>{e.textContent=S.ui.chk[e.className.split("chk-")[1]];});
   drawHero();drawPlant();drawSort();drawPhoto();drawResp();drawOsm();drawVpd();drawTrans();drawBarrel();drawSym();drawHor();drawSal();drawQuiz();
   paintMissions();paintDock();
 }

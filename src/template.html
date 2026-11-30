@@ -106,6 +106,9 @@ select{font:inherit;padding:10px;min-height:44px;border-radius:12px;border:1px s
 .q .opts button.wrong{border-color:var(--warn);color:var(--warn)}
 ol.refs{margin:0;padding-left:1.7em;display:flex;flex-direction:column;gap:10px;max-width:80ch;overflow-wrap:anywhere}
 ol.refs li.hit{background:var(--leaf-soft)}
+.chk{display:inline-block;font-size:.78rem;font-weight:700;padding:1px 9px;border-radius:999px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.chk-full{background:var(--leaf-soft);border-color:var(--leaf);color:var(--leaf)}
+.chk-partial,.chk-abstract{border-color:var(--sun);color:var(--sun)}
 .note{background:var(--sunk);border-radius:14px;padding:14px;max-width:80ch}
 .scroll{overflow-x:auto}
 table.cmp{border-collapse:collapse;width:100%;min-width:400px;font-size:.95rem}
@@ -502,6 +505,7 @@ table.cmp th{font-family:var(--display);font-weight:600}
   <div class="head"><p class="eyebrow" data-t="h127">Where the facts come from</p><h2 data-t="h128">Sources</h2>
   <p class="lede" data-t="h129">Numbers in the lessons point to this list of published research and reference works.</p></div>
   <div class="note" data-t="note"><b>How this material was prepared.</b> The choice and order of topics follow chapter 1 (Sains Tumbuhan) of the Malaysian KSSM Pertanian Tingkatan 5 syllabus. Scientific facts and equations are not owned by anyone, but the credit for discovering them is, so each one is cited. The pictures and charts are drawn by this app from simple equations and published parameter values, and are labelled as illustrative where they simplify.</div>
+  <p class="small" id="chkIntro" style="max-width:80ch"></p>
   <ol class="refs" id="refs"></ol>
 </section>
 </main>

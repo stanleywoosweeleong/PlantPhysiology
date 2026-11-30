@@ -31,7 +31,7 @@
   "h29": "<b>Crops</b>",
   "h30": "Rice, maize, sugarcane, oil palm, coconut, banana, ginger",
   "h31": "Chilli, eggplant, beans, rubber, durian, papaya, cassava",
-  "h32": "Botanists now split the old dicot group further, but the two-group rule still works well for crops.[[apg]]",
+  "h32": "Botanists now split the old dicot group further. Most broadleaf crops are eudicots, while a few, such as black pepper, avocado and soursop, belong to an older branch.[[apg]] For everyday farm decisions the two-group rule still works well.",
   "h33": "On the farm",
   "h34": "<b>Grafting and budding</b> need cambium, so they work on dicot trees such as durian, mango and rubber, and not on palms.",
   "h35": "<b>Palms have one growing point.</b> If the crown bud of an oil palm or coconut dies, the whole palm dies.",
@@ -42,9 +42,9 @@
   "h40": "In photosynthesis (fotosintesis), leaves use sunlight to turn carbon dioxide from the air and water from the soil into sugar, and give off oxygen. Sugar is what builds grain, fruit, roots and tubers.",
   "h41": "Leaf food-making simulator <span class=\"tag\">Illustrative model</span>",
   "h42": "Curve shape after Marshall &amp; Biscoe[[marshall]]; light-use efficiency and temperature behaviour after Ehleringer &amp; Björkman[[ehleringer]] and Sage &amp; Kubien.[[sage]] Response to carbon dioxide after Ainsworth &amp; Long.[[ainsworth]] Full midday sun is about 2000 units (µmol of light per m² per second).",
-  "h43": "More light gives more sugar, but only up to a point. A single leaf fills up at well below full sun. After that, something else is holding it back: temperature, water, or nutrients such as nitrogen, which the leaf needs to build its sugar-making machinery.[[farquhar]][[evans]]",
-  "h44": "The green pigment chlorophyll catches the light. A leaf needs nitrogen and magnesium to build chlorophyll and iron to make it, so a pale leaf is a weak factory.[[marschner]] Carbon dioxide is the raw material. Air holds only about 0.04% of it, and in bright light that small supply is often what holds a leaf back.[[ainsworth]]",
-  "h45": "Crops come in two main types. <b>C3 crops</b> (rice, soybean, chilli, tomato, oil palm) do best in mild to warm weather. <b>C4 crops</b> (maize, sugarcane, sorghum, millet) have an extra pump that concentrates carbon dioxide inside the leaf, so they keep working in strong sun and heat.[[sage]][[ehleringer]]",
+  "h43": "More light gives more sugar, but only up to a point. A single leaf starts to fill up at about a quarter of full sun.[[zhu]] After that, something else is holding it back: temperature, water, or nutrients such as nitrogen, which the leaf needs to build its sugar-making machinery.[[farquhar]][[evans]]",
+  "h44": "The green pigment chlorophyll catches the light. A leaf needs nitrogen and magnesium to build chlorophyll and iron to make it, so a pale leaf is a weak factory.[[marschner]] Carbon dioxide is the raw material. Air holds only about 0.04% of it, and in bright light that small supply is often what holds a C3 leaf back. In open-field trials, raising it by about half lifted bright-light photosynthesis by about a third in C3 plants, but by only about a tenth in C4 plants.[[ainsworth]]",
+  "h45": "Crops come in two main types. <b>C3 crops</b> (rice, wheat, soybean) do best in mild to warm weather. <b>C4 crops</b> (maize, sugarcane, sorghum) have an extra pump that concentrates carbon dioxide inside the leaf, so they keep working in strong sun and heat.[[zhu]][[sage]][[ehleringer]]",
   "h46": "Even a healthy crop turns only a few percent of the sunlight it receives into plant material, so every lost leaf-day counts.[[zhu]]",
   "h47": "On the farm",
   "h48": "Plant at a spacing that lets the canopy close quickly but does not leave lower leaves in deep shade.",
@@ -56,11 +56,11 @@
   "h54": "Respiration: how the plant spends its sugar",
   "h55": "Making sugar is only half the story. Every living cell burns sugar with oxygen to get energy for growth and upkeep. This is respiration (respirasi), and it runs day and night.",
   "h56": "One day's sugar budget <span class=\"tag\">Illustrative model</span>",
-  "h57": "A 12-hour day and 12-hour night for a C3 crop such as rice. Whole-plant respiration is scaled so that it falls in the range reported by Amthor[[amthor]], with the temperature response from Atkin &amp; Tjoelker.[[atkin]] Units are relative.",
+  "h57": "A 12-hour day and 12-hour night for a C3 crop such as rice. Whole-plant respiration is scaled so that it falls in the range reported by Amthor[[amthor]], and it rises by the common rule of doubling for every 10 °C. Real plants respond less steeply in heat and adjust to the temperature they grow in.[[atkin]] Units are relative.",
   "h58": "Only green parts in the light make sugar. Roots, stems, flowers, fruit and seeds all spend it. Over a season a crop uses a large share of the sugar it makes, often a third to a half, just to stay alive and build new tissue.[[amthor]]",
   "h59": "A plant grows only when it makes more than it spends. The light level where the two are equal is the <b>break-even point</b> (titik keseimbangan). You can see it on the chart in Lesson 2, where the curve crosses zero.",
-  "h60": "Respiration speeds up with warmth, roughly doubling for every 10 °C over the normal range.[[atkin]] Photosynthesis stops at sunset but respiration does not, so warm nights are costly. In a long-running rice trial, grain yield fell about 10% for each 1 °C rise in night temperature.[[peng]]",
-  "h61": "Roots respire too, and they need oxygen from air spaces in the soil. In waterlogged or compacted soil they run short of energy and stop taking up water and nutrients.[[bailey]]",
+  "h60": "Respiration speeds up with warmth. A common rule of thumb is a doubling for every 10 °C, though the rise is flatter in hot conditions and plants partly adjust when the warmth lasts.[[atkin]] Photosynthesis stops at sunset but respiration does not, so warm nights are costly. In a long-running rice trial in the Philippines, dry-season grain yield fell about 10% for each 1 °C rise in night temperature, although the researchers could not say that respiration alone was the cause.[[peng]]",
+  "h61": "Roots respire too, and they need oxygen from air spaces in the soil. In waterlogged soil they run short of oxygen and have to fall back on a far less efficient way of getting energy.[[bailey]]",
   "h62": "On the farm",
   "h63": "Keep soil open and drained so roots can breathe. Raised beds help in wet seasons.",
   "h64": "Avoid heavy shade and crowding. Leaves below the break-even light cost the plant more than they earn.",
@@ -72,16 +72,16 @@
   "h70": "Root cell in soil water <span class=\"tag\">Osmosis</span>",
   "h71": "A teaching sketch of one cell. Plant water relations after Taiz et al.[[taiz]]; salt effects after Munns &amp; Tester.[[munns]]",
   "h72": "Air drying-power meter <span class=\"tag\">FAO-56 formula</span>",
-  "h73": "Calculated with the saturation vapour pressure equation in FAO Irrigation and Drainage Paper 56.[[fao56]] The coloured bands are rules of thumb for teaching. The comfortable range differs between crops.[[grossiord]]",
-  "h74": "Water moves through root cell membranes towards the side with more dissolved material. Root cells are normally richer in dissolved sugars and salts than the soil water, so water flows in and keeps the cells firm.[[maurel]][[taiz]] If the soil water becomes saltier than the root, the flow stops or reverses and the plant wilts in wet soil.[[munns]]",
+  "h73": "Calculated with the saturation vapour pressure equation in FAO Irrigation and Drainage Paper 56.[[fao56]] The coloured bands are our own rules of thumb for teaching, not measured limits. How strongly a plant reacts to dry air differs between species and even between varieties.[[grossiord]]",
+  "h74": "Water moves through root cell membranes towards the side with more dissolved material. Root cells are normally richer in dissolved sugars and salts than the soil water, so water flows in and keeps the cells firm.[[maurel]][[taiz]] If the soil water is salty, roots find it harder to draw water in, and the plant's first response is to slow the growth of its young leaves.[[munns]]",
   "h75": "Water leaves through tiny pores called <b>stomata</b>. The same pores let carbon dioxide in. So the plant faces a trade: open pores to feed, or closed pores to save water. It cannot do both.[[buckley]][[taiz]]",
   "h76": "Evaporation from the leaf pulls water up from the roots in unbroken threads inside the stem. No pump is needed. If the soil is too dry, the threads break and the leaf wilts.[[tyree]]",
-  "h77": "How hard the air pulls depends on its <b>drying power</b> (vapour pressure deficit, VPD): hot, dry air pulls hard; cool, humid air barely pulls. Wind and bright sun increase the pull further. When the pull is too strong the plant closes its pores and stops growing, even in wet soil.[[grossiord]]",
+  "h77": "How hard the air pulls depends on its <b>drying power</b> (vapour pressure deficit, VPD): hot, dry air pulls hard; cool, humid air barely pulls. Wind and bright sun increase the pull further.[[fao56]] When the pull is strong the plant narrows its pores to save water. That also cuts the carbon dioxide coming in, so sugar-making and growth slow down, even when the soil is moist.[[grossiord]]",
   "h78": "On the farm",
   "h79": "Never pile fertiliser against the stem or roots, and water it in. A strong fertiliser solution pulls water out of root cells. This is fertiliser burn.",
   "h80": "Irrigate before the hottest part of the day, so the plant enters the afternoon with a full supply.",
   "h81": "Midday leaf rolling or wilting in moist soil is the air, not the soil. Shade nets, windbreaks and mulch help.",
-  "h82": "In still, humid weather, calcium delivery to fruit slows down because calcium only travels with the water stream. This is one cause of blossom-end rot and tip burn.[[white]]",
+  "h82": "Calcium travels only with the water stream and cannot be moved later out of old leaves. Parts that lose little water, such as fruit and young inner leaves, can run short. This is one cause of blossom-end rot and tip burn.[[white]]",
   "h83": "Very humid air keeps leaves wet and favours fungal disease. Open the canopy for airflow.",
   "h84": "Lesson 5",
   "h85": "Transport: moving sugar to where it is needed",
@@ -101,9 +101,9 @@
   "h99": "Nutrients: what the plant eats",
   "h100": "Plants need 17 elements. Three come from air and water. The other fourteen come from the soil, and a shortage of any single one limits the whole crop.",
   "h101": "The barrel: what is holding your yield back? <span class=\"tag\">Law of the minimum</span>",
-  "h102": "An element is called essential when the plant cannot complete its life without it and no other element can take its place.[[arnon]] Nickel was the last to join the list.[[brown]]",
-  "h103": "The old <b>law of the minimum</b> says yield is set by the nutrient in shortest supply, like a barrel that can only fill to its shortest stave.[[ploeg]] It is a simplification, because nutrients also affect one another, but it is a good first rule.",
-  "h104": "Soil pH changes how much of each nutrient the roots can reach. The popular chart of nutrient availability against pH is a rough guide only, so a soil test is worth more than the chart.[[hartemink]]",
+  "h102": "An element is called essential when the plant cannot complete its life without it and no other element can take its place.[[arnon]] Nickel is the most recent addition: it was shown to be essential in 1987.[[brown]]",
+  "h103": "The old <b>law of the minimum</b>, first stated by Carl Sprengel in 1828 and made famous by Liebig, says yield is set by the nutrient in shortest supply.[[ploeg]] It is often pictured as a barrel that can only fill to its shortest stave. It is a simplification, because nutrients also affect one another, but it is a good first rule.",
+  "h104": "Soil pH affects how much of each nutrient the roots can reach, but not in a simple way. A recent review argues that the popular chart of nutrient availability against pH has too many exceptions to rely on, so a soil test is worth more than the chart.[[hartemink]]",
   "h105": "On the farm",
   "h106": "Find the shortest stave before buying fertiliser. Extra nitrogen will not fix a potassium shortage.",
   "h107": "Look at <b>where</b> symptoms appear. Some nutrients can move inside the plant, so the plant strips old leaves to feed new ones. Others cannot move, so young leaves suffer first.[[marschner]]",
@@ -112,7 +112,7 @@
   "h110": "Typical symptoms summarised from Marschner's Mineral Nutrition of Higher Plants[[marschner]] and Taiz et al.[[taiz]] The leaf drawings are simplified. Appearance varies with crop and variety.",
   "h111": "Lesson 7",
   "h112": "Hormones: the plant's internal messages",
-  "h113": "Plants have no nerves. They send chemical messages instead. Five classic hormones decide when to grow, branch, ripen, rest or shut down.[[santner]][[davies]]",
+  "h113": "Plants have no nerves. They send chemical messages called hormones instead. The five classic ones decide when to grow, branch, ripen, rest or shut down, and at least five more kinds have been found since.[[santner]][[davies]]",
   "h114": "Pick a farm practice. See which message you are sending. <span class=\"tag\">Tap to try</span>",
   "h115": "On the farm",
   "h116": "Many things farmers have always done, such as pruning, pinching and ripening rooms, work by changing hormone balance.",
@@ -122,7 +122,7 @@
   "h120": "Stress: when the factory slows down",
   "h121": "Drought, heat, flooding, salt and deep shade all cut yield, often before you can see anything wrong. Knowing what the plant is doing helps you act early.",
   "h122": "Salt and yield calculator <span class=\"tag\">Maas–Hoffman model</span>",
-  "h123": "Salinity is the electrical conductivity of a saturated soil extract. Each crop tolerates salt up to a threshold, then loses a fixed share of yield for every extra unit. Thresholds and slopes are from Maas &amp; Hoffman[[maas]] as tabulated in FAO Irrigation and Drainage Paper 29.[[fao29]] Real losses also depend on climate, soil and variety.",
+  "h123": "Salinity is the electrical conductivity of a saturated soil extract. Each crop tolerates salt up to a threshold, then loses a fixed share of yield for every extra unit. The thresholds are tabulated in FAO Irrigation and Drainage Paper 29[[fao29]], and the slopes are the Maas &amp; Hoffman values that reproduce that table.[[maas]] Real losses also depend on climate, soil and variety.",
   "h124": "Check yourself",
   "h125": "Field quiz",
   "h126": "Questions from all eight lessons. Tap an answer to see whether it is right and why.",
@@ -132,7 +132,7 @@
   "h130": "Monocot",
   "h131": "Dicot",
   "h132": "Next crop",
-  "h133": "C3 crop (rice, chilli)",
+  "h133": "C3 crop (rice, soybean)",
   "h134": "C4 crop (maize, sugarcane)",
   "h135": "Sunlight on the leaf",
   "h136": "Leaf temperature",
@@ -177,7 +177,14 @@
    "menu": "All lessons",
    "close": "Close",
    "deeper": "Go deeper: what the research found",
-   "deeperNote": "These figures come from the cited studies. They apply to the crops and places where they were measured."
+   "deeperNote": "These figures come from the cited studies. They apply to the crops and places where they were measured.",
+   "chkIntro": "Each source is marked to show how far the lesson claims that cite it have been compared with it.",
+   "chk": {
+    "full": "Checked against the full text",
+    "partial": "Checked against part of the text",
+    "abstract": "Checked against the summary only",
+    "none": "Not yet checked against the source"
+   }
   },
   "views": [
    [
@@ -430,7 +437,7 @@
    "mWeak": "Weak pull. The water stream through the plant is slow, leaves stay damp, and calcium delivery to fruit and young leaves drops. Watch for fungal disease.",
    "mOk": "Comfortable. Pores can stay open, so the plant feeds and cools itself well, provided the soil has water.",
    "mStrong": "Strong pull. The crop uses water fast. Many crops begin to close their pores around midday, which slows growth.",
-   "mVery": "Very strong pull. Most crops close their pores to survive. Food-making stops and leaves heat up, even if the soil is wet.",
+   "mVery": "Very strong pull. Most crops narrow their pores sharply to save water. Food-making slows right down and leaves heat up, even if the soil is wet.",
    "open": "Pore open",
    "closing": "Pore closing",
    "shut": "Pore shut",
@@ -585,22 +592,22 @@
    "items": [
     [
      "Drought",
-     "The first response is closing the leaf pores. That saves water but stops food-making, so growth slows long before leaves wilt.",
+     "Among the first responses are closing the leaf pores and slowing leaf growth. That saves water but cuts food-making, so growth slows before leaves wilt.",
      "mulch, irrigate at flowering and grain or fruit fill first, control weeds that compete for water."
     ],
     [
      "Heat",
-     "High temperature damages the food-making machinery and makes the plant burn sugar faster than it earns it. Pollen is the weakest link.",
+     "High temperature harms photosynthesis, and warm nights make the plant burn more of its sugar in respiration. Pollen is the weakest link.",
      "adjust planting date, keep the crop well watered so it can cool itself, use tolerant varieties."
     ],
     [
      "Flooding",
-     "Roots need oxygen. In waterlogged soil they suffocate within days, and then they cannot take up water or nutrients, so a flooded crop can look droughted and hungry.",
+     "Roots need oxygen. In waterlogged soil oxygen runs short within hours, the roots run short of energy, and if the water stays they die.",
      "drainage, raised beds, and nitrogen top-up after the water has gone."
     ],
     [
      "Salt",
-     "Salt in the soil holds on to water, so roots struggle to drink. Later, salt builds up in the leaves and poisons them from the edges inward.",
+     "Salt in the soil holds on to water, so roots struggle to drink. Later, salt builds up in the older leaves and scorches them from the outer edges inward.",
      "test irrigation water, leach salts with good water where drainage allows, choose tolerant crops."
     ],
     [
@@ -625,7 +632,16 @@
     "Soybean",
     "Wheat",
     "Cotton",
-    "Barley"
+    "Barley",
+    "Carrot",
+    "Chilli and pepper",
+    "Sweet potato",
+    "Sweet corn",
+    "Orange",
+    "Spinach",
+    "Cucumber",
+    "Cowpea",
+    "Sorghum"
    ],
    "axisX": "Soil salinity (dS/m)",
    "axisY": "Yield (%)",
@@ -666,7 +682,7 @@
      "Which crop keeps working best in strong sun and heat?",
      [
       "Rice (C3)",
-      "Chilli (C3)",
+      "Soybean (C3)",
       "Maize (C4)"
      ],
      "C4 crops concentrate carbon dioxide in the leaf, which suits heat and bright light."
@@ -755,14 +771,50 @@
    ]
   },
   "deeper": {
-   "plant": [],
-   "light": [],
-   "respiration": [],
-   "water": [],
-   "transport": [],
-   "nutrients": [],
+   "plant": [
+    "Not every broadleaf crop is a dicot in the modern sense. Black pepper, avocado, cinnamon, nutmeg and soursop sit on an older branch called magnoliids, separate from both the monocots and the main broadleaf group.[[apg]]",
+    "Flowering plants are now sorted into 64 orders and 416 families using DNA evidence. Palms and grasses, including rice and maize, are separate orders of monocots.[[apg]]"
+   ],
+   "light": [
+    "On paper, the most a crop could turn into plant material is about 4.6% of the sun's energy for a C3 crop and 6% for a C4 crop. The best crops measured in the field reach about a third of that.[[zhu]]",
+    "A leaf uses weak light well and strong light badly. In full sun, less than a tenth of the light it catches is actually used. This is why a canopy that shares light among many leaves does better than one where the top leaves take it all.[[zhu]]",
+    "A rice line with short stems and upright leaves gave about 30% more grain than the normal type when planted densely, because light reached the lower leaves.[[zhu]]",
+    "In open-field trials with about one and a half times normal carbon dioxide, crop yield rose only about 17% on average, and the gain disappeared when nitrogen fertiliser was low.[[ainsworth]]",
+    "In heat, a C3 leaf wastes more of its effort because oxygen gets in the way of carbon dioxide capture. The loss was 14% at 14 °C but 47% at 38 °C. C4 leaves showed no such loss.[[ehleringer]]"
+   ],
+   "respiration": [
+    "At the research farm where the rice trial was run, nights warmed about three times faster than days. Between 1979 and 2003 the average night minimum rose 1.13 °C and the average day maximum rose 0.35 °C.[[peng]]",
+    "Warmer nights shrank the whole rice plant, not only the grain. Total dry matter fell about 10% for each 1 °C, with fewer panicles and spikelets. Hotter days showed no such link.[[peng]]",
+    "The effect showed only in the dry season. In the wet season no link was found.[[peng]]",
+    "Cereals respire roughly 30 to 60% of a season's photosynthesis. Tropical moist forests respire 66 to 88%, because a large standing body of wood, roots and leaves costs a lot to keep alive.[[amthor]]"
+   ],
+   "water": [
+    "A crop's water need can be estimated as a crop factor times the water used by a well-watered grass surface. At full growth the factor is about 1.20 for rice and maize, 1.25 for sugarcane, 1.15 for tomato, 1.10 to 1.20 for banana, and 1.00 for palms, cucumber and lettuce.[[fao56]]",
+    "Crops differ in how much of the stored soil water they can use before they start to suffer: rice about 20%, lettuce 30%, banana 35%, tomato 40%, maize 55%, sugarcane and palms 65%. On hot, dry days stress starts sooner.[[fao56]]",
+    "Heat raises the drying power of the air sharply even when humidity stays the same. At a steady 20% humidity, warming from 25 °C to 35 °C lifts it from 2.5 to 4.5 kPa.[[grossiord]]",
+    "In dry air a crop often uses more water, not less. The pores narrow, but total water loss still tends to rise, so the soil dries faster.[[grossiord]]",
+    "Calcium enters the plant's water pipes only at the very tips of the roots. Damaged or poorly growing root tips mean less calcium for the fruit, even in calcium-rich soil.[[white]]"
+   ],
+   "transport": [
+    "A healthy mature leaf keeps little of what it makes. Up to about 80% of the carbon it fixes is shipped out through the phloem.[[lemoine]]",
+    "In wheat, maize and soybean, yield is usually limited by how many grains are set and how large they can grow, not by how much sugar the leaves can make. Stress at flowering is therefore especially costly.[[smith]]",
+    "Pests and diseases act as extra sinks. In wheat with leaf rust, the fungus took sugar ahead of the filling grain.[[lemoine]]",
+    "Cutting the phloem ring almost stops sugar reaching the roots. In one experiment, girdling the stem cut delivery to the roots by 95%.[[lemoine]]",
+    "The pressure that drives the flow has been measured. In a 7.5 m vine it was about 1.08 MPa in the leaf phloem and 0.59 MPa at the root, several times the pressure in a car tyre.[[knoblauch]]"
+   ],
+   "nutrients": [
+    "A shortage of nitrogen or phosphorus makes the plant send more of its sugar to the roots. A shortage of magnesium or potassium does the opposite: sugar gets stuck in the leaves because loading into the phloem fails, so roots and fruit go hungry.[[lemoine]]"
+   ],
    "hormones": [],
-   "stress": []
+   "stress": [
+    "Flowering is when heat does the most harm. Maize pollen starts to lose viability above about 35 °C. In rice, pollen viability falls once the day's maximum passes about 33 °C and reaches zero near 40 °C.[[hatfield]]",
+    "A heat-stressed tomato plant can look healthy and still give no fruit. The leaves keep working but the pollen is dead.[[hatfield]]",
+    "Oxygen moves through water about 10,000 times more slowly than through air, which is why roots in waterlogged soil run out so quickly. Without oxygen a root cell gets only 2 to 4 units of energy from each sugar instead of 30 to 36.[[bailey]]",
+    "Flood-tolerant rice survives by stopping growth and saving its sugar until the water goes down. Ordinary rice stretches upward, uses up its reserves and dies if the flood is deep.[[bailey]]",
+    "In a mild dry spell, the fall in food-making comes mostly from closed pores and recovers after watering. Lasting damage inside the leaf begins only when it has lost about 30% of its water.[[chaves]]",
+    "After some seasons, soil ends up about 1.5 times as salty as the irrigation water if 15 to 20% extra water drains through. With only 5% drainage it becomes about 3.2 times as salty.[[fao29]]",
+    "Seeds and seedlings are often more sensitive to salt than the established crop. Surface-soil salinity above about 4 dS/m can slow or stop germination.[[fao29]]"
+   ]
   }
  }
 }
