@@ -33,10 +33,10 @@
   "h31": "Chilli, eggplant, beans, rubber, durian, papaya, cassava",
   "h32": "Botanists now split the old dicot group further. Most broadleaf crops are eudicots, while a few, such as black pepper, avocado and soursop, belong to an older branch.[[apg]] For everyday farm decisions the two-group rule still works well.",
   "h33": "On the farm",
-  "h34": "<b>Grafting and budding</b> need cambium, so they work on dicot trees such as durian, mango and rubber, and not on palms.",
-  "h35": "<b>Palms have one growing point.</b> If the crown bud of an oil palm or coconut dies, the whole palm dies.",
+  "h34": "<b>Grafting and budding</b> need cambium, so they work on dicot trees such as durian and mango, but not on palms, which have no cambium.[[umn_graft]][[chau_durian]][[broschat_palm]]",
+  "h35": "<b>Palms have one growing point.</b> If the crown bud of an oil palm or coconut dies, the whole palm dies.[[broschat_palm]]",
   "h36": "<b>Some weedkillers are selective.</b> Auxin-type products such as 2,4-D hit broadleaf (dicot) weeds much harder than grasses, which is why they can be used in rice and maize.[[grossmann]]",
-  "h37": "<b>Fibrous roots feed near the surface,</b> so monocot crops respond quickly to top-dressing and suffer quickly when the topsoil dries.",
+  "h37": "<b>Rooting depth depends on the crop and the soil</b> more than on the monocot or dicot group. Shallow-rooted crops such as paddy rice feed mostly in the topsoil, so they suffer quickly when it dries, while maize and sugarcane can root much deeper.[[fao56]]",
   "h38": "Lesson 2",
   "h39": "Photosynthesis: how a leaf makes food",
   "h40": "In photosynthesis (fotosintesis), leaves use sunlight to turn carbon dioxide from the air and water from the soil into sugar, and give off oxygen. Sugar is what builds grain, fruit, roots and tubers.",
@@ -92,11 +92,11 @@
   "h90": "Mature leaves are the <b>sources</b>. Roots, shoot tips, flowers, fruit, seeds and tubers are the <b>sinks</b>. Leaves load sugar into the phloem, water follows by osmosis, and the pressure pushes the sugary sap towards the sinks, where it is unloaded.[[knoblauch]]",
   "h91": "Sinks compete. Yield depends on both how much sugar the leaves make and how it is shared out among the parts you harvest.[[lemoine]][[smith]]",
   "h92": "On the farm",
-  "h93": "<b>Thin fruit</b> when a tree sets more than its leaves can feed. You get fewer, larger fruits.",
-  "h94": "<b>Protect the leaves nearest the fruit</b> during filling. They supply most of its sugar.",
-  "h95": "<b>Marcotting (air layering)</b> works because removing a ring of bark cuts the phloem. Sugar and hormones collect above the cut and new roots form there.",
-  "h96": "<b>Ring damage to the bark</b> from tools, wire or animals starves the roots and can kill a tree, even though water still moves up.",
-  "h97": "<b>Remove suckers and water shoots</b> you do not want. They are sinks that take sugar from the crop.",
+  "h93": "<b>Thin fruit</b> when a tree sets more than its leaves can feed. You get fewer, larger fruits.[[rossouw]]",
+  "h94": "<b>Protect the leaves near the fruit</b> during filling. Fruit is fed mainly by the nearest leaves, and draws on stored reserves when those leaves are lost.[[rossouw]]",
+  "h95": "<b>Marcotting (air layering)</b> works because removing a ring of bark cuts the phloem. Sugar and hormones collect above the cut and new roots form there.[[propg]][[lemoine]]",
+  "h96": "<b>Ring damage to the bark</b> from tools, wire or animals starves the roots and can kill a tree, even though water still moves up at first.[[lopez_girdle]][[umn_graft]]",
+  "h97": "<b>Remove suckers and water shoots</b> you do not want. They are sinks that take sugar from the crop.[[rossouw]][[promusa]]",
   "h98": "Lesson 6",
   "h99": "Nutrients: what the plant eats",
   "h100": "Plants need 17 elements. Three come from air and water. The other fourteen come from the soil, and a shortage of any single one limits the whole crop.[[msu2]]",
@@ -115,9 +115,9 @@
   "h113": "Plants have no nerves. They send chemical messages called hormones instead. The five classic ones decide when to grow, branch, ripen, rest or shut down, and at least five more kinds have been found since.[[santner]][[davies]]",
   "h114": "Pick a farm practice. See which message you are sending. <span class=\"tag\">Tap to try</span>",
   "h115": "On the farm",
-  "h116": "Many things farmers have always done, such as pruning, pinching and ripening rooms, work by changing hormone balance.",
+  "h116": "Many things farmers have always done, such as pruning, pinching and ripening rooms, work by changing hormone balance.[[openstax]]",
   "h117": "Keep ripe or damaged fruit away from produce you want to store. The ripening gas ethylene spreads through the air.[[barry]]",
-  "h118": "Commercial growth regulators are concentrated hormones. Follow the label rate and timing exactly.",
+  "h118": "Commercial growth regulators contain hormones or man-made chemicals that act like them, and work at very small doses. Follow the label rate and timing exactly.[[openstax]][[propg]]",
   "h119": "Lesson 8",
   "h120": "Stress: when the factory slows down",
   "h121": "Drought, heat, flooding, salt and deep shade all cut yield, often before you can see anything wrong. Knowing what the plant is doing helps you act early.",
@@ -537,53 +537,53 @@
    "hormones": [
     [
      "Auxin",
-     "Made in shoot tips and young leaves. Tells cells to lengthen, starts new roots, and keeps side buds asleep."
+     "Made in shoot tips and young leaves. Tells cells to lengthen, starts new roots, and keeps side buds asleep.[[openstax]][[propg]]"
     ],
     [
      "Cytokinin",
-     "Made mostly in roots. Drives cell division, wakes side buds and keeps leaves green for longer."
+     "Made in roots and shoots, and roots send it up to the leaves. Drives cell division, wakes side buds and keeps leaves green for longer.[[openstax]][[osugi]]"
     ],
     [
      "Gibberellin",
-     "Makes stems stretch, wakes seeds from dormancy and can enlarge fruit."
+     "Makes stems stretch, wakes seeds from dormancy and can enlarge fruit.[[openstax]]"
     ],
     [
      "Abscisic acid (ABA)",
-     "The stress signal. Closes leaf pores when water is short and keeps seeds and buds dormant."
+     "The stress signal. Closes leaf pores when water is short and keeps seeds and buds dormant.[[openstax]][[propg]]"
     ],
     [
      "Ethylene",
-     "A gas. Triggers ripening in fruit such as banana, mango and tomato, and speeds leaf and fruit drop."
+     "A gas. Triggers ripening in fruit such as banana, mango and tomato, and speeds leaf and fruit drop.[[openstax]][[kitinoja]]"
     ]
    ],
    "prac": [
     [
      "Pinching out the shoot tip",
-     "Removing the tip removes the main source of auxin. Side buds are released and the plant becomes bushier, helped by cytokinin from the roots."
+     "Removing the tip removes the main source of auxin. Side buds are released and the plant becomes bushier, helped by cytokinin from the roots.[[openstax]][[osugi]]"
     ],
     [
      "Dipping cuttings in rooting powder",
-     "Rooting powders contain a form of auxin, which tells the cut stem to start new roots."
+     "Rooting powders contain a form of auxin, which tells the cut stem to start new roots.[[propg]][[openstax]]"
     ],
     [
      "Ripening bananas next to ripe fruit",
-     "Ripe fruit gives off ethylene gas, which switches on ripening in the fruit beside it."
+     "Ripe fruit gives off ethylene gas, which switches on ripening in the fruit beside it.[[openstax]][[kitinoja]]"
     ],
     [
      "Crop wilts and closes up in a dry spell",
-     "Drying roots and leaves make ABA, which closes the leaf pores to save water."
+     "When the soil dries, the plant makes more ABA, which closes the leaf pores to save water.[[openstax]][[propg]]"
     ],
     [
      "Spraying grapes to get larger berries",
-     "Gibberellin sprays lengthen the bunch and enlarge the berries of seedless grapes."
+     "Gibberellin sprays lengthen the bunch and enlarge the berries of seedless grapes.[[openstax]]"
     ],
     [
      "Soaking hard-to-sprout seed",
-     "Gibberellin tells the seed to break down its stored food and start growing. ABA does the opposite."
+     "Gibberellin wakes the seed from dormancy and starts it growing. ABA does the opposite and keeps it dormant.[[openstax]]"
     ],
     [
      "Healthy roots keep leaves green longer",
-     "Roots send cytokinin up to the leaves, which delays yellowing. Damaged roots mean early leaf ageing."
+     "Roots send cytokinin up to the shoots, and cytokinin delays leaf yellowing. Healthy roots help keep leaves green.[[osugi]][[openstax]]"
     ]
    ]
   },

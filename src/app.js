@@ -74,11 +74,21 @@ const REFS=[
  ["msu2","Jones C, Olson-Rutz K (2016). <i>Plant Nutrition and Soil Fertility</i>. Nutrient Management Module No. 2 (4449-2). Montana State University Extension.","","https://landresources.montana.edu/nm/documents/soilmodulepdf/4449-2.pdf"],
  ["msu9","McCauley A, Jones C, Jacobsen J (reprinted 2011). <i>Plant Nutrient Functions and Deficiency and Toxicity Symptoms</i>. Nutrient Management Module No. 9 (4449-9). Montana State University Extension.","","https://landresources.montana.edu/nm/documents/soilmodulepdf/4449-9.pdf"],
  ["fatima","Fatima Z, Ahmed M, Hussain M, Abbas G, Ul-Allah S, Ahmad S, et al. (2020). The fingerprints of climate warming on cereal crops phenology and adaptation options. <i>Scientific Reports</i> 10: 18013.","10.1038/s41598-020-74740-3"],
- ["umnseeds","University of Minnesota Extension (reviewed 2026). <i>Starting seeds indoors</i>. University of Minnesota Extension.","","https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors"]
+ ["umnseeds","University of Minnesota Extension (reviewed 2026). <i>Starting seeds indoors</i>. University of Minnesota Extension.","","https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors"],
+ ["openstax","Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 30.6: Plant sensory systems and responses. OpenStax, Houston, TX.","","https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses"],
+ ["propg","Geneve RL, Wilson SB, Davies FT Jr (2023). <i>PropG: Plant Propagation Glossary</i> (girdling, layering, auxin, abscisic acid, gibberellin). University of Florida IFAS.","","https://propg.ifas.ufl.edu/05-cuttings/01-terminology/06-cuttingterms-girdling.html"],
+ ["broschat_palm","Broschat TK. <i>Palm Morphology and Anatomy</i>. EDIS publication EP473. University of Florida IFAS Extension.","","https://ask.ifas.ufl.edu/publication/EP473"],
+ ["umn_graft","University of Minnesota Libraries Publishing (2022). <i>The Science of Plants</i>, chapter 10.1: Grafts and wounds. Open textbook.","","https://open.lib.umn.edu/horticulture/chapter/10-1-grafts-and-wounds/"],
+ ["chau_durian","Chau NM, Tan HV, Diczbalis Y, Guest DI (2004). Durian propagation and nursery practice. In: Drenth A, Guest DI (eds) <i>Diversity and management of Phytophthora in Southeast Asia</i>, pp. 200–205. ACIAR, Canberra.","","https://era.daf.qld.gov.au/id/eprint/10664/1/Durian%20propagation%20and%20nursery%20practice.pdf"],
+ ["rossouw","Rossouw GC, Orr R, Bennett D, Bally ISE (2024). The roles of non-structural carbohydrates in fruiting: a review focusing on mango (<i>Mangifera indica</i>). <i>Functional Plant Biology</i> 51: FP23195.","10.1071/FP23195"],
+ ["lopez_girdle","López R, Brossa R, Gil L, Pita P (2015). Stem girdling evidences a trade-off between cambial activity and sprouting and dramatically reduces plant transpiration due to feedback inhibition of photosynthesis and hormone signaling. <i>Frontiers in Plant Science</i> 6: 285.","10.3389/fpls.2015.00285"],
+ ["osugi","Osugi A, Sakakibara H (2015). Q&amp;A: How do plants respond to cytokinins and what is their importance? <i>BMC Biology</i> 13: 102.","10.1186/s12915-015-0214-5"],
+ ["kitinoja","Kitinoja L, Kader AA (2003). <i>Small-Scale Postharvest Handling Practices: A Manual for Horticultural Crops</i>, 4th edition. Postharvest Horticulture Series No. 8E. University of California, Davis.","","https://www.fao.org/4/ae075e/ae075e21.htm"],
+ ["promusa","ProMusa. <i>Banana sucker</i>. Musapedia, ProMusa (Alliance of Bioversity International and CIAT).","","https://www.promusa.org/Banana+sucker"]
 ];
 /* how far the lesson claims citing each source were compared with it (from the citation check) */
-const CHECKED={full:"apg ainsworth ehleringer zhu peng buckley grossiord white fao56 knoblauch lemoine smith fao29 chaves hatfield bailey okco2 umncorn umdwilt ugadisease msu2 umnseeds",
- partial:"amthor maas manik faopostharvest msu9 fatima",abstract:"hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid postma"};
+const CHECKED={full:"apg ainsworth ehleringer zhu peng buckley grossiord white fao56 knoblauch lemoine smith fao29 chaves hatfield bailey okco2 umncorn umdwilt ugadisease msu2 umnseeds openstax propg broschat_palm umn_graft chau_durian rossouw lopez_girdle osugi promusa",
+ partial:"amthor maas manik faopostharvest msu9 fatima kitinoja",abstract:"hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid postma"};
 const chkOf=k=>Object.keys(CHECKED).find(c=>CHECKED[c].split(" ").includes(k))||"none";
 const refNo={};let pendingRef=null;
 $("refs").innerHTML=REFS.map((r,i)=>{refNo[r[0]]=i+1;

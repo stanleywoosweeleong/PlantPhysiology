@@ -33,10 +33,10 @@
   "h31": "Cili, terung, kacang, getah, durian, betik, ubi kayu",
   "h32": "Ahli botani kini memecahkan kumpulan dikotiledon lama kepada beberapa kumpulan lagi. Kebanyakan tanaman berdaun lebar ialah eudikot, manakala beberapa tanaman, seperti lada hitam, avokado dan durian belanda, tergolong dalam cabang yang lebih tua.[[apg]] Untuk keputusan harian di kebun, petua dua kumpulan ini masih sesuai.",
   "h33": "Di kebun",
-  "h34": "<b>Cantuman dan cantuman mata tunas</b> memerlukan kambium. Jadi ia berjaya pada pokok dikotiledon seperti durian, mangga dan getah, tetapi tidak pada pokok palma.",
-  "h35": "<b>Pokok palma hanya ada satu titik tumbuh.</b> Jika umbut kelapa sawit atau kelapa mati, seluruh pokok akan mati.",
+  "h34": "<b>Cantuman dan cantuman mata tunas</b> memerlukan kambium. Jadi ia berjaya pada pokok dikotiledon seperti durian dan mangga, tetapi tidak pada pokok palma, yang tiada kambium.[[umn_graft]][[chau_durian]][[broschat_palm]]",
+  "h35": "<b>Pokok palma hanya ada satu titik tumbuh.</b> Jika umbut kelapa sawit atau kelapa mati, seluruh pokok akan mati.[[broschat_palm]]",
   "h36": "<b>Sesetengah racun rumpai bersifat memilih.</b> Racun jenis auksin seperti 2,4-D jauh lebih kuat kesannya pada rumpai berdaun lebar (dikotiledon) berbanding rumput. Sebab itu ia boleh digunakan dalam tanaman padi dan jagung.[[grossmann]]",
-  "h37": "<b>Akar serabut mencari makanan dekat permukaan tanah.</b> Jadi tanaman monokotiledon cepat bertindak balas terhadap baja tabur permukaan, dan cepat terjejas apabila tanah atas kering.",
+  "h37": "<b>Kedalaman akar bergantung pada jenis tanaman dan tanah,</b> lebih daripada kumpulan monokotiledon atau dikotiledon. Tanaman berakar cetek seperti padi sawah mengambil makanan terutamanya dari tanah atas, jadi ia cepat terjejas apabila tanah atas kering, manakala jagung dan tebu boleh berakar jauh lebih dalam.[[fao56]]",
   "h38": "Pelajaran 2",
   "h39": "Fotosintesis: cara daun membuat makanan",
   "h40": "Dalam fotosintesis, daun menggunakan cahaya matahari untuk menukar karbon dioksida dari udara dan air dari tanah menjadi gula, lalu membebaskan oksigen. Gula inilah yang membina bijian, buah, akar dan ubi.",
@@ -92,11 +92,11 @@
   "h90": "Daun matang ialah <b>sumber</b>. Akar, hujung pucuk, bunga, buah, biji dan ubi ialah <b>sinki</b>. Daun memuatkan gula ke dalam floem, air mengikut masuk secara osmosis, dan tekanan itu menolak sap bergula ke arah sinki, lalu gula dipunggah di situ.[[knoblauch]]",
   "h91": "Sinki saling bersaing. Hasil bergantung pada banyaknya gula yang dibuat oleh daun dan juga cara gula itu dibahagikan antara bahagian yang anda tuai.[[lemoine]][[smith]]",
   "h92": "Di kebun",
-  "h93": "<b>Jarangkan buah</b> apabila pokok berbuah lebih banyak daripada yang mampu ditampung oleh daunnya. Anda mendapat buah yang kurang bilangannya tetapi lebih besar.",
-  "h94": "<b>Lindungi daun yang paling dekat dengan buah</b> semasa buah membesar. Daun itulah yang membekalkan sebahagian besar gulanya.",
-  "h95": "<b>Tut (marcotting)</b> berjaya kerana membuang segelang kulit kayu memutuskan floem. Gula dan hormon terkumpul di atas potongan itu, dan akar baharu tumbuh di situ.",
-  "h96": "<b>Kulit batang yang rosak segelang</b> kerana alatan, dawai atau haiwan menyebabkan akar kebuluran dan boleh membunuh pokok, walaupun air masih naik ke atas.",
-  "h97": "<b>Buang sulur dan tunas air</b> yang tidak dikehendaki. Ia ialah sinki yang mengambil gula daripada hasil tanaman.",
+  "h93": "<b>Jarangkan buah</b> apabila pokok berbuah lebih banyak daripada yang mampu ditampung oleh daunnya. Anda mendapat buah yang kurang bilangannya tetapi lebih besar.[[rossouw]]",
+  "h94": "<b>Lindungi daun yang dekat dengan buah</b> semasa buah membesar. Buah mendapat makanan terutamanya daripada daun yang paling dekat, dan menggunakan simpanan pokok apabila daun itu hilang.[[rossouw]]",
+  "h95": "<b>Tut (marcotting)</b> berjaya kerana membuang segelang kulit kayu memutuskan floem. Gula dan hormon terkumpul di atas potongan itu, dan akar baharu tumbuh di situ.[[propg]][[lemoine]]",
+  "h96": "<b>Kulit batang yang rosak segelang</b> kerana alatan, dawai atau haiwan menyebabkan akar kebuluran dan boleh membunuh pokok, walaupun pada mulanya air masih naik ke atas.[[lopez_girdle]][[umn_graft]]",
+  "h97": "<b>Buang sulur dan tunas air</b> yang tidak dikehendaki. Ia ialah sinki yang mengambil gula daripada hasil tanaman.[[rossouw]][[promusa]]",
   "h98": "Pelajaran 6",
   "h99": "Nutrien: makanan pokok",
   "h100": "Tumbuhan memerlukan 17 unsur. Tiga datang dari udara dan air. Empat belas lagi datang dari tanah, dan kekurangan mana-mana satu unsur akan mengehadkan seluruh tanaman.[[msu2]]",
@@ -115,9 +115,9 @@
   "h113": "Tumbuhan tidak mempunyai saraf. Sebaliknya, ia menghantar pesanan kimia yang dipanggil hormon. Lima hormon klasik menentukan masa untuk membesar, bercabang, masak, berehat atau berhenti, dan sekurang-kurangnya lima jenis lagi telah ditemui sejak itu.[[santner]][[davies]]",
   "h114": "Pilih satu amalan kebun. Lihat pesanan yang anda hantar. <span class=\"tag\">Ketik untuk cuba</span>",
   "h115": "Di kebun",
-  "h116": "Banyak perkara yang sudah lama diamalkan petani, seperti memangkas, mencantas pucuk dan bilik pemeraman, berkesan kerana mengubah imbangan hormon.",
+  "h116": "Banyak perkara yang sudah lama diamalkan petani, seperti memangkas, mencantas pucuk dan bilik pemeraman, berkesan kerana mengubah imbangan hormon.[[openstax]]",
   "h117": "Jauhkan buah yang masak atau rosak daripada hasil yang hendak disimpan. Gas pemasak buah, etilena, merebak melalui udara.[[barry]]",
-  "h118": "Pengawal atur tumbesaran komersial ialah hormon yang pekat. Ikut kadar dan masa pada label dengan tepat.",
+  "h118": "Pengawal atur tumbesaran komersial mengandungi hormon atau bahan kimia buatan yang bertindak seperti hormon, dan berkesan pada dos yang sangat kecil. Ikut kadar dan masa pada label dengan tepat.[[openstax]][[propg]]",
   "h119": "Pelajaran 8",
   "h120": "Tekanan: apabila kilang menjadi perlahan",
   "h121": "Kemarau, panas, banjir, garam dan teduhan yang teruk semuanya mengurangkan hasil, selalunya sebelum anda nampak apa-apa yang tidak kena. Apabila anda tahu apa yang sedang berlaku dalam pokok, anda boleh bertindak awal.",
@@ -537,53 +537,53 @@
    "hormones": [
     [
      "Auksin",
-     "Dihasilkan di hujung pucuk dan daun muda. Menyuruh sel memanjang, memulakan akar baharu, dan memastikan tunas sisi terus tidur."
+     "Dihasilkan di hujung pucuk dan daun muda. Menyuruh sel memanjang, memulakan akar baharu, dan memastikan tunas sisi terus tidur.[[openstax]][[propg]]"
     ],
     [
      "Sitokinin",
-     "Dihasilkan kebanyakannya di akar. Menggalakkan pembahagian sel, membangunkan tunas sisi dan mengekalkan daun hijau lebih lama."
+     "Dihasilkan di akar dan pucuk, dan akar menghantarnya naik ke daun. Menggalakkan pembahagian sel, membangunkan tunas sisi dan mengekalkan daun hijau lebih lama.[[openstax]][[osugi]]"
     ],
     [
      "Giberelin",
-     "Memanjangkan batang, membangunkan biji benih daripada dormansi dan boleh membesarkan buah."
+     "Memanjangkan batang, membangunkan biji benih daripada dormansi dan boleh membesarkan buah.[[openstax]]"
     ],
     [
      "Asid absisik (ABA)",
-     "Isyarat tekanan. Menutup liang daun apabila air kurang dan mengekalkan biji benih serta tunas dalam keadaan dorman."
+     "Isyarat tekanan. Menutup liang daun apabila air kurang dan mengekalkan biji benih serta tunas dalam keadaan dorman.[[openstax]][[propg]]"
     ],
     [
      "Etilena",
-     "Sejenis gas. Mencetuskan pemasakan buah seperti pisang, mangga dan tomato, dan mempercepat keguguran daun dan buah."
+     "Sejenis gas. Mencetuskan pemasakan buah seperti pisang, mangga dan tomato, dan mempercepat keguguran daun dan buah.[[openstax]][[kitinoja]]"
     ]
    ],
    "prac": [
     [
      "Mencantas hujung pucuk",
-     "Membuang hujung pucuk bermakna membuang sumber utama auksin. Tunas sisi terlepas dan pokok menjadi lebih rimbun, dibantu oleh sitokinin dari akar."
+     "Membuang hujung pucuk bermakna membuang sumber utama auksin. Tunas sisi terlepas dan pokok menjadi lebih rimbun, dibantu oleh sitokinin dari akar.[[openstax]][[osugi]]"
     ],
     [
      "Mencelup keratan dalam serbuk pengakaran",
-     "Serbuk pengakaran mengandungi sejenis auksin, yang menyuruh batang yang dipotong mengeluarkan akar baharu."
+     "Serbuk pengakaran mengandungi sejenis auksin, yang menyuruh batang yang dipotong mengeluarkan akar baharu.[[propg]][[openstax]]"
     ],
     [
      "Memeram pisang di sebelah buah masak",
-     "Buah masak mengeluarkan gas etilena, yang menghidupkan proses pemasakan pada buah di sebelahnya."
+     "Buah masak mengeluarkan gas etilena, yang menghidupkan proses pemasakan pada buah di sebelahnya.[[openstax]][[kitinoja]]"
     ],
     [
      "Tanaman layu dan menutup liang semasa musim kering",
-     "Akar dan daun yang mengering menghasilkan ABA, yang menutup liang daun untuk menjimatkan air."
+     "Apabila tanah mengering, pokok menghasilkan lebih banyak ABA, yang menutup liang daun untuk menjimatkan air.[[openstax]][[propg]]"
     ],
     [
      "Menyembur anggur untuk mendapat buah lebih besar",
-     "Semburan giberelin memanjangkan tangkai gugusan dan membesarkan buah anggur tanpa biji."
+     "Semburan giberelin memanjangkan tangkai gugusan dan membesarkan buah anggur tanpa biji.[[openstax]]"
     ],
     [
      "Merendam biji benih yang sukar bercambah",
-     "Giberelin menyuruh biji benih menguraikan makanan simpanannya dan mula tumbuh. ABA berbuat sebaliknya."
+     "Giberelin membangunkan biji benih daripada dormansi dan memulakan pertumbuhannya. ABA berbuat sebaliknya dan mengekalkannya dorman.[[openstax]]"
     ],
     [
      "Akar sihat mengekalkan daun hijau lebih lama",
-     "Akar menghantar sitokinin naik ke daun, yang melambatkan daun menguning. Akar yang rosak bermakna daun cepat tua."
+     "Akar menghantar sitokinin naik ke pucuk, dan sitokinin melambatkan daun menguning. Akar yang sihat membantu mengekalkan daun hijau.[[osugi]][[openstax]]"
     ]
    ]
   },
