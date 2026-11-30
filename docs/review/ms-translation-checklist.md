@@ -1,6 +1,6 @@
 # Bahasa Melayu translation review checklist
 
-For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 617 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 621 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *Ringkasan: senarai semak ini untuk penyemak bahasa. Setiap item menunjukkan teks Inggeris dan terjemahan Bahasa Melayu yang digunakan sekarang. Tandakan item yang betul; jika perlu dibetulkan, tulis ayat yang betul di bawahnya. Mulakan dengan istilah utama dan nasihat keselamatan.*
 
@@ -694,6 +694,18 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.ui.iosHint`
   - EN: To keep this app on your iPhone or iPad: tap the Share button, then “Add to Home Screen”. It then works without internet.
   - BM: Untuk menyimpan aplikasi ini di iPhone atau iPad: tekan butang Kongsi, kemudian “Tambah ke Skrin Utama”. Selepas itu ia boleh digunakan tanpa internet.
+- [ ] `j.ui.replay`
+  - EN: Play again
+  - BM: Main semula
+- [ ] `j.ui.resetAll`
+  - EN: Reset all progress
+  - BM: Set semula semua kemajuan
+- [ ] `j.ui.resetConfirm`
+  - EN: Tap again to reset
+  - BM: Tekan sekali lagi untuk set semula
+- [ ] `j.ui.resetDone`
+  - EN: Progress reset. All missions are open again.
+  - BM: Kemajuan telah diset semula. Semua misi boleh dimainkan semula.
 - [ ] `j.views.0.0` · *label*
   - EN: Start
   - BM: Mula

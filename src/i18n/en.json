@@ -188,7 +188,11 @@
    "update": "A new version is ready",
    "refresh": "Refresh",
    "install": "Install app",
-   "iosHint": "To keep this app on your iPhone or iPad: tap the Share button, then “Add to Home Screen”. It then works without internet."
+   "iosHint": "To keep this app on your iPhone or iPad: tap the Share button, then “Add to Home Screen”. It then works without internet.",
+   "replay": "Play again",
+   "resetAll": "Reset all progress",
+   "resetConfirm": "Tap again to reset",
+   "resetDone": "Progress reset. All missions are open again."
   },
   "views": [
    [

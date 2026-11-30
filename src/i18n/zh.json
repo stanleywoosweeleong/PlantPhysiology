@@ -188,7 +188,11 @@
    "update": "有新版本可用",
    "refresh": "刷新",
    "install": "安装应用",
-   "iosHint": "想把这个应用放在 iPhone 或 iPad 上：点“分享”按钮，再选“添加到主屏幕”。之后没有网络也能使用。"
+   "iosHint": "想把这个应用放在 iPhone 或 iPad 上：点“分享”按钮，再选“添加到主屏幕”。之后没有网络也能使用。",
+   "replay": "再玩一次",
+   "resetAll": "清除全部进度",
+   "resetConfirm": "再点一次确认清除",
+   "resetDone": "进度已清除，所有任务可以重新开始。"
   },
   "views": [
    [

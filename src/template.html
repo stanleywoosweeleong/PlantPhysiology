@@ -63,6 +63,9 @@ section.view{display:flex;flex-direction:column;gap:18px}
 .mission{display:flex;gap:10px;align-items:center;border:2px dashed var(--sun);border-radius:12px;padding:8px 12px;font-weight:600;font-size:.95rem}
 .mission svg{width:26px;height:26px;flex:none}
 .mission.done{border-style:solid;border-color:var(--leaf);background:var(--leaf-soft)}
+.mission span{flex:1;min-width:0}
+.mbtn{flex:none;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--leaf);background:var(--surface);color:var(--leaf);font-weight:700}
+#resetAll.arm{border-color:var(--warn);color:var(--warn)}
 .ctl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px;align-items:center}
 .ctl label{font-weight:600}
 .ctl output{font-variant-numeric:tabular-nums;font-weight:700;text-align:right}
@@ -217,7 +220,7 @@ body.picking{overflow:hidden}
       <p class="eyebrow" data-t="h1">Plant science for farmers</p>
       <h1 data-t="h2">A crop is a living factory. Come and run one.</h1>
       <p class="lede" data-t="h3">Eight short lessons that follow the plant science chapter of the Form 5 agriculture syllabus (Sains Tumbuhan). Play with a living picture, read what it means on your farm, and finish a mission to earn a star.</p>
-      <div class="row"><button class="btn" id="installBtn" hidden></button><a class="btn primary" href="#plant" style="text-decoration:none;display:inline-flex;align-items:center" data-t="startBtn">Start lesson 1</a><span class="small" id="startProgress"></span></div>
+      <div class="row"><button class="btn" id="installBtn" hidden></button><a class="btn primary" href="#plant" style="text-decoration:none;display:inline-flex;align-items:center" data-t="startBtn">Start lesson 1</a><span class="small" id="startProgress"></span><button type="button" class="btn" id="resetAll" hidden></button></div>
       <p class="small" id="iosHint" hidden></p>
     </div>
     <svg id="hero" class="scene" viewBox="0 0 360 250" role="img" aria-label="A plant taking in light, carbon dioxide and water, releasing oxygen and moving sugar to its roots"></svg>

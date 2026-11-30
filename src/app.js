@@ -130,9 +130,10 @@ const icon=(k,vb)=>`<svg viewBox="0 0 ${vb||"40 40"}" aria-hidden="true">${IC[k]
 const MKEYS=["plant","light","respiration","water","transport","nutrients","hormones","stress"];
 let stars=store.get("cpfs-stars",{})||{};
 function paintMissions(){
-  MKEYS.forEach(k=>{const m=$("ms-"+k),d=!!stars[k];m.className="mission"+(d?" done":"");
-    m.innerHTML=icon(d?"star":"target")+`<span>${d?S.ui.missionDone:S.ui.mission}${S.missions[k]}</span>`;});
   const n=MKEYS.filter(k=>stars[k]).length;
+  MKEYS.forEach(k=>{const m=$("ms-"+k),d=!!stars[k];m.className="mission"+(d?" done":"");
+    m.innerHTML=icon(d?"star":"target")+`<span>${d?S.ui.missionDone:S.ui.mission}${S.missions[k]}</span>`+(d?`<button type="button" class="mbtn" data-replay="${k}">${S.ui.replay}</button>`:"");});
+  $("resetAll").textContent=S.ui.resetAll;$("resetAll").hidden=!(n||answers.some(a=>a!=null));
   $("starCount").textContent=n+"/8";
   $("startProgress").textContent=n?fill(S.ui.progress,{n}):"";
   document.querySelectorAll("#sheetList a").forEach(a=>{a.querySelector(".st").textContent=stars[a.getAttribute("href").slice(1)]?"★":"";});
@@ -678,7 +679,7 @@ const HPIC=[
  '<circle cx="24" cy="40" r="18" fill="var(--sunny)"/><path d="M24 22q2-10 10-12" stroke="var(--soil)" stroke-width="3" fill="none" stroke-linecap="round"/><g stroke="var(--muted)" stroke-width="3" fill="none" stroke-linecap="round"><path d="M46 30q5-5 0-10q-5-5 0-10M56 36q5-5 0-10q-5-5 0-10"/></g>'];
 /* which hormone (index into S.hor.hormones) each practice works through */
 const PRAC_H=[0,0,4,3,2,2,1];
-let horSel=0;const horSeen={0:1};
+let horSel=0;let horSeen={0:1};
 function drawHor(){
   $("hor-seg").innerHTML=S.hor.prac.map((p,i)=>`<button data-i="${i}" aria-pressed="${i===horSel}">${p[0]}</button>`).join("");
   const hi=PRAC_H[horSel];$("hor-msg").innerHTML="<b>"+S.hor.hormones[hi][0]+".</b> "+cites(S.hor.prac[horSel][1]);
@@ -736,7 +737,31 @@ function drawQuiz(){
 }
 $("quiz").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;const qi=+b.getAttribute("data-q"),a=+b.getAttribute("data-a");answers[qi]=a;
   const r=drawQuiz();if(a===QKEY[qi]&&r.done===r.n&&r.ok>=11)confetti();});
-$("quiz-reset").onclick=()=>{answers=[];drawQuiz();};
+$("quiz-reset").onclick=()=>{answers=[];drawQuiz();paintMissions();};
+
+/* ---------- replaying a mission, and resetting all progress ---------- */
+/* put a lesson's tool back to how it starts, so its mission can be played again */
+function resetTool(k){
+  const back=ids=>ids.forEach(id=>{const e=$(id);e.value=e.defaultValue;});
+  if(k==="plant"){soStreak=0;soOK=0;soN=0;soDone=false;soI=0;drawSort();}
+  if(k==="light"){back(["ps-light","ps-temp","ps-co2"]);setPs("c3");}
+  if(k==="respiration"){back(["rs-light","rs-day","rs-night"]);drawResp();}
+  if(k==="water"){back(["vp-t","vp-rh"]);drawVpd();}
+  if(k==="transport"){back(["tr-l","tr-f"]);drawTrans();}
+  if(k==="nutrients"){back(STAVE_START.map((v,i)=>"bar-"+i));drawBarrel();}
+  if(k==="hormones"){horSeen={0:1};horSel=0;drawHor();}
+  if(k==="stress"){$("sal-crop").value=RICE;back(["sal-ec"]);drawSal();}
+}
+function replay(k){delete stars[k];store.set("cpfs-stars",stars);resetTool(k);paintMissions();}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-replay]");if(b)replay(b.getAttribute("data-replay"));});
+/* reset everything: a second tap within a few seconds confirms (the page cannot show a confirm dialog) */
+let resetArm=null;
+$("resetAll").onclick=()=>{
+  if(!resetArm){$("resetAll").textContent=S.ui.resetConfirm;$("resetAll").classList.add("arm");
+    resetArm=setTimeout(()=>{resetArm=null;$("resetAll").classList.remove("arm");$("resetAll").textContent=S.ui.resetAll;},4000);return;}
+  clearTimeout(resetArm);resetArm=null;$("resetAll").classList.remove("arm");
+  stars={};store.set("cpfs-stars",stars);answers=[];MKEYS.forEach(resetTool);drawQuiz();paintMissions();toast(S.ui.resetDone);
+};
 
 /* ---------- "go deeper" panels: findings taken from the cited sources ---------- */
 function drawDeeper(){

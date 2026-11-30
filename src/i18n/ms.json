@@ -188,7 +188,11 @@
    "update": "Versi baharu sudah sedia",
    "refresh": "Muat semula",
    "install": "Pasang aplikasi",
-   "iosHint": "Untuk menyimpan aplikasi ini di iPhone atau iPad: tekan butang Kongsi, kemudian “Tambah ke Skrin Utama”. Selepas itu ia boleh digunakan tanpa internet."
+   "iosHint": "Untuk menyimpan aplikasi ini di iPhone atau iPad: tekan butang Kongsi, kemudian “Tambah ke Skrin Utama”. Selepas itu ia boleh digunakan tanpa internet.",
+   "replay": "Main semula",
+   "resetAll": "Set semula semua kemajuan",
+   "resetConfirm": "Tekan sekali lagi untuk set semula",
+   "resetDone": "Kemajuan telah diset semula. Semua misi boleh dimainkan semula."
   },
   "views": [
    [
