@@ -81,7 +81,9 @@ const views = p => p.evaluate(() => [...document.querySelectorAll("section.view"
     p = await page(b, L, "investigate");
     await p.click('#inv-potato [data-o="1"]');
     check(`${L} investigation shows result after prediction`, (await p.$("#inv-potato .readout")) !== null);
-    await p.click("#inv-bag [data-tried]"); await p.reload(); await p.waitForTimeout(300);
+    await p.click("#inv-bag [data-tried]");
+    await p.waitForFunction(() => (localStorage.getItem("cpfs-inv") || "").includes("bag"), null, { timeout: 3000 }).catch(() => {});
+    await p.reload(); await p.waitForTimeout(300);
     check(`${L} 'I tried this' survives reload`, await p.evaluate(() => JSON.parse(localStorage.getItem("cpfs-inv") || "{}").bag === 1));
     await p.context().close();
 

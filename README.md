@@ -33,7 +33,7 @@ The app is a Progressive Web App (PWA). Open it once on a phone, with internet, 
 
 There is no version number to change. The service worker (`sw.js`) compares the published `index.html` with the saved copy and offers the update by itself.
 
-Browser tests (need Node and Playwright with Chromium): `node tests/update-test.js .` checks updating and offline loading; `node tests/pwa-test.js . /tmp` checks the language picker, installability and offline use. `node tests/app-test.js` checks every page in all three languages (no sideways scrolling, every citation resolves, no errors) and the main tools: glossary and its lesson links, germination simulator and seed test, flower-to-fruit pause, plant explorer order, investigations, sharing and quiz migration. Run all three before pushing.
+Browser tests (need Node and Playwright with Chromium): `node tests/update-test.js .` checks updating and offline loading; `node tests/pwa-test.js . /tmp` checks the language picker, installability and offline use. `node tests/app-test.js` checks every page in all three languages (no sideways scrolling, every citation resolves, no errors) and the main tools: glossary and its lesson links, germination simulator and seed test, flower-to-fruit pause, plant explorer order, investigations, sharing and quiz migration. `npm install --no-save axe-core && node tests/a11y-test.js` runs the axe-core accessibility audit on every page in all three languages, in light and dark mode. Run all four before pushing.
 
 ## Translation review
 

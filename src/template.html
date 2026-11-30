@@ -5,7 +5,7 @@
 /* Layout: phone first. One column: lesson title, a living picture you can play with, then short notes. Chips on top, back/next dock at the bottom. Two columns from 900px. */
 :root{
   --bg:#f3f8ea; --surface:#ffffff; --sunk:#e6f0d9; --ink:#15230e; --muted:#51624a; --line:#cddbbd;
-  --leaf:#2c7a27; --leaf-soft:#d8efcd; --sun:#a86200; --sunny:#f5b833; --sky:#cfeaf8; --night:#27365f;
+  --leaf:#266b22; --leaf-soft:#d8efcd; --sun:#8f5400; --sunny:#f5b833; --sky:#cfeaf8; --night:#27365f;
   --water:#1a6c9d; --soil:#8b5b37; --warn:#b0391b; --on-leaf:#ffffff;
   --display:"Fredoka","PingFang SC","Microsoft YaHei","Noto Sans SC","Trebuchet MS",system-ui,sans-serif;
   --body:"Source Sans 3","PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -23,7 +23,7 @@
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.5}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
 h1,h2,h3{font-family:var(--display);line-height:1.15;text-wrap:balance;margin:0;font-weight:600}
-h1{font-size:clamp(1.75rem,7vw,2.6rem)} h2{font-size:1.5rem} h3{font-size:1.1rem}
+h1,.herotitle{font-size:clamp(1.75rem,7vw,2.6rem)} h2{font-size:1.5rem} h3{font-size:1.1rem}
 p{margin:0} a{color:var(--leaf)}
 :focus-visible{outline:3px solid var(--sun);outline-offset:2px}
 button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
@@ -32,7 +32,7 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:tra
 header.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--surface);border-bottom:1px solid var(--line)}
 .wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .brand{display:flex;align-items:center;gap:10px;padding-block:8px 2px}
-.brand b{font-family:var(--display);font-size:1.05rem;line-height:1.15;font-weight:600;flex:1;min-width:0}
+.brand .brandname{font-family:var(--display);font-size:1.05rem;line-height:1.15;font-weight:600;flex:1;min-width:0}
 .pill{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:var(--sunk);font-weight:700;font-size:.9rem;font-variant-numeric:tabular-nums}
 .pill svg{width:16px;height:16px}
 .icon-btn{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid var(--line);background:var(--surface);display:grid;place-items:center}
@@ -275,7 +275,7 @@ body.picking{overflow:hidden}
 </style>
 
 <header class="bar"><div class="wrap">
-  <div class="brand"><b data-t="brand">Crop Physiology</b>
+  <div class="brand"><h1 class="brandname" data-t="brand">Crop Physiology</h1>
     <span class="pill" title="Missions completed"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3l5 11 12 1.300-9 8 2.600 11.700L20 29l-10.600 6 2.600-11.700-9-8L15 14z" fill="var(--sunny)"/></svg><span id="starCount">0/8</span></span>
     <select id="langSel" aria-label="Language"><option value="en">EN</option><option value="zh">中文</option><option value="ms">BM</option></select>
     <button class="icon-btn" id="themeBtn" aria-label="Switch between light and dark mode"></button>
@@ -289,7 +289,7 @@ body.picking{overflow:hidden}
   <div class="split">
     <div class="head">
       <p class="eyebrow" data-t="h1">Plant science for farmers</p>
-      <h1 data-t="h2">A crop is a living factory. Come and run one.</h1>
+      <h2 class="herotitle" data-t="h2">A crop is a living factory. Come and run one.</h2>
       <p class="lede" data-t="h3">Nine short lessons that follow the plant science chapter of the Form 5 agriculture syllabus. Play with a living picture, read what it means on your farm, and finish a mission to earn a star.</p>
       <div class="row"><button class="btn" id="installBtn" hidden></button><a class="btn primary" href="#plant" style="text-decoration:none;display:inline-flex;align-items:center" data-t="startBtn">Start lesson 1</a><span class="small" id="startProgress"></span><button type="button" class="btn" id="resetAll" hidden></button></div>
       <p class="small" id="iosHint" hidden></p>
@@ -346,8 +346,8 @@ body.picking{overflow:hidden}
         <g stroke="var(--on-leaf)" stroke-width="1.500" fill="none" opacity=".7"><path d="M410 100V16M410 84l-22-14M410 84l22-14M410 64l-24-12M410 64l24-12M410 44l-16-10M410 44l16-10M394 74l-6-12M426 74l6-12"/></g>
         <text x="120" y="190" text-anchor="middle" style="fill:#fff;font-size:17px;font-weight:700" data-t="mono">Monocot</text><text x="360" y="190" text-anchor="middle" style="fill:#fff;font-size:17px;font-weight:700" data-t="di">Dicot</text>
       </svg>
-      <div class="scroll"><table class="cmp">
-        <tr><th></th><th data-t="h12">Monocot</th><th data-t="h13">Dicot</th></tr>
+      <div class="scroll" tabindex="0" role="region" aria-labelledby="cmp-a cmp-b"><table class="cmp">
+        <tr><td></td><th id="cmp-a" data-t="h12">Monocot</th><th id="cmp-b" data-t="h13">Dicot</th></tr>
         <tr><td data-t="h14"><b>Seed leaves</b></td><td data-t="h15">One</td><td data-t="h16">Two</td></tr>
         <tr><td data-t="h17"><b>Roots</b></td><td data-t="h18">Many thin fibrous roots</td><td data-t="h19">One main taproot with branches</td></tr>
         <tr><td data-t="h20"><b>Leaf veins</b></td><td data-t="h21">Parallel</td><td data-t="h22">Branching net</td></tr>
