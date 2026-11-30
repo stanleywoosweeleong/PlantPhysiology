@@ -184,7 +184,11 @@
     "partial": "Disemak dengan sebahagian teks",
     "abstract": "Disemak dengan ringkasan sahaja",
     "none": "Belum disemak dengan sumber"
-   }
+   },
+   "update": "Versi baharu sudah sedia",
+   "refresh": "Muat semula",
+   "install": "Pasang aplikasi",
+   "iosHint": "Untuk menyimpan aplikasi ini di iPhone atau iPad: tekan butang Kongsi, kemudian “Tambah ke Skrin Utama”. Selepas itu ia boleh digunakan tanpa internet."
   },
   "views": [
    [

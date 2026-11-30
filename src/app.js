@@ -9,9 +9,11 @@ const root=document.documentElement;
 const fill=(s,o)=>s.replace(/\{(\w+)\}/g,(m,k)=>o[k]!=null?o[k]:m);
 
 /* ---------- language ---------- */
-let lang=(function(){const s=store.get("cpfs-lang",null);if(PACKS[s])return s;
-  const n=((navigator.languages&&navigator.languages[0])||navigator.language||"en").toLowerCase();
-  return n.startsWith("zh")?"zh":(n.startsWith("ms")||n.startsWith("id"))?"ms":"en";})();
+/* first launch = no valid saved language: show a picker; behind it, render in the phone's language */
+let lang=store.get("cpfs-lang",null);
+const FIRST_LAUNCH=!PACKS[lang];
+if(FIRST_LAUNCH){const n=((navigator.languages&&navigator.languages[0])||navigator.language||"en").toLowerCase();
+  lang=n.startsWith("zh")?"zh":(n.startsWith("ms")||n.startsWith("id"))?"ms":"en";}
 let S=PACKS[lang].j,H=PACKS[lang].h;
 
 /* ---------- theme ---------- */
@@ -751,10 +753,37 @@ function applyLang(){
   paintNav();paintCrops();drawStress();drawDeeper();wireCites();
   $("chkIntro").textContent=S.ui.chkIntro;document.querySelectorAll("#refs .chk").forEach(e=>{e.textContent=S.ui.chk[e.className.split("chk-")[1]];});
   drawHero();drawPlant();drawSort();drawPhoto();drawTypes();drawResp();drawOsm();drawVpd();drawTrans();drawBarrel();drawSym();drawHor();drawSal();drawQuiz();
+  $("uptoastmsg").textContent=S.ui.update;$("uptoastgo").textContent=S.ui.refresh;
+  $("installBtn").textContent=S.ui.install;$("iosHint").textContent=S.ui.iosHint;
   paintMissions();paintDock();
 }
-$("langSel").onchange=e=>{lang=e.target.value;store.set("cpfs-lang",lang);applyLang();};
+/* one place that saves the language: the header switch and the first-launch picker both use it.
+   It saves even when the choice equals the current language, so picking it is remembered. */
+function setLang(l){if(!PACKS[l])return false;const changed=l!==lang;lang=l;store.set("cpfs-lang",lang);if(changed)applyLang();return true;}
+$("langSel").onchange=e=>setLang(e.target.value);
+function showLangPick(on){$("langpick").hidden=!on;document.body.classList.toggle("picking",on);
+  document.querySelectorAll("header.bar,main,.dock").forEach(n=>{n.inert=on;});}
+$("langpick").onclick=e=>{const b=e.target.closest("button");if(b&&setLang(b.getAttribute("data-lang"))){showLangPick(false);window.scrollTo(0,0);}};
+
+/* ---------- offline app: service worker, update toast, install ---------- */
+$("uptoastgo").onclick=()=>location.reload();
+$("uptoastx").onclick=()=>{$("uptoast").hidden=true;};
+if("serviceWorker" in navigator&&/^https?:$/.test(location.protocol)){
+  const askForUpdate=()=>{if(navigator.onLine===false)return;
+    navigator.serviceWorker.ready.then(reg=>{if(reg.active)reg.active.postMessage("check");}).catch(()=>{});};
+  navigator.serviceWorker.addEventListener("message",e=>{if(e.data==="updated")$("uptoast").hidden=false;});
+  window.addEventListener("load",()=>{navigator.serviceWorker.register("./sw.js").then(askForUpdate).catch(()=>{});});
+  document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")askForUpdate();});
+}
+let installEvt=null;
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();installEvt=e;$("installBtn").hidden=false;});
+window.addEventListener("appinstalled",()=>{installEvt=null;$("installBtn").hidden=true;});
+$("installBtn").onclick=()=>{if(!installEvt)return;installEvt.prompt();installEvt.userChoice.finally(()=>{installEvt=null;$("installBtn").hidden=true;});};
+const standalone=(window.matchMedia&&matchMedia("(display-mode: standalone)").matches)||navigator.standalone===true;
+const iOS=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+$("iosHint").hidden=!(iOS&&!standalone&&/^https?:$/.test(location.protocol));
 
 applyLang();route();
+if(FIRST_LAUNCH){showLangPick(true);$("langpick").focus();}
 ready=true;
 })();

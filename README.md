@@ -14,3 +14,23 @@ It is available in English, Chinese (Simplified) and Bahasa Melayu, switchable f
 - `tools_apply_patch.py` applies a small set of text changes to one language pack.
 
 Facts, equations and parameter values are credited to their sources in the app's Sources tab (DOIs checked against Crossref).
+
+## Installing and offline use
+
+The app is a Progressive Web App (PWA). Open it once on a phone, with internet, and it is saved for offline use.
+
+- **Android (Chrome):** the start page shows an "Install app" button, or use the browser menu, "Add to Home screen".
+- **iPhone / iPad (Safari):** tap Share, then "Add to Home Screen". The start page shows this hint in the reader's language.
+- **First launch:** a screen asks the reader to choose English, 中文 or Bahasa Melayu. The choice is remembered; it can be changed later from the header.
+- **Offline:** every lesson, picture, tool, the quiz and the sources work without internet. Only the web fonts need a connection; offline the phone's own fonts are used.
+- **Updates:** the saved copy opens instantly. When a newer version has been published, a "A new version is ready" bar appears with a Refresh button. If it is dismissed, the new version shows on the next launch.
+
+## Publishing a change
+
+1. Edit `src/template.html`, `src/app.js` or a language pack in `src/i18n/`.
+2. Run `python3 build.py`.
+3. Commit and push to `main`. GitHub Pages publishes in a minute or two.
+
+There is no version number to change. The service worker (`sw.js`) compares the published `index.html` with the saved copy and offers the update by itself.
+
+Browser tests (need Node and Playwright with Chromium): `node tests/update-test.js .` checks updating and offline loading; `node tests/pwa-test.js . /tmp` checks the language picker, installability and offline use.

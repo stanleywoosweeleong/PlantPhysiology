@@ -50,6 +50,15 @@ body = f"{template.rstrip()}\n\n<script>\nconst PACKS={data};\n{js}</script>\n"
 head = (
     '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
     '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
+    '<meta name="description" content="Plant science lessons for farmers, with interactive tools, in English, Chinese and Malay. Works offline.">\n'
+    '<meta name="theme-color" content="#2c7a27" media="(prefers-color-scheme: light)">\n'
+    '<meta name="theme-color" content="#172014" media="(prefers-color-scheme: dark)">\n'
+    '<link rel="manifest" href="manifest.webmanifest">\n'
+    '<link rel="icon" type="image/png" href="icons/favicon-64.png">\n'
+    '<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">\n'
+    '<meta name="apple-mobile-web-app-capable" content="yes">\n'
+    '<meta name="mobile-web-app-capable" content="yes">\n'
+    '<meta name="apple-mobile-web-app-title" content="Crop Physiology">\n'
     "<style>body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>\n"
     "</head>\n<body>\n"
 )

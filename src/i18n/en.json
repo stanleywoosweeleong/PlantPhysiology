@@ -184,7 +184,11 @@
     "partial": "Checked against part of the text",
     "abstract": "Checked against the summary only",
     "none": "Not yet checked against the source"
-   }
+   },
+   "update": "A new version is ready",
+   "refresh": "Refresh",
+   "install": "Install app",
+   "iosHint": "To keep this app on your iPhone or iPad: tap the Share button, then “Add to Home Screen”. It then works without internet."
   },
   "views": [
    [
