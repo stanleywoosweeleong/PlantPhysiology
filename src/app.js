@@ -207,7 +207,7 @@ let plSel=2;
 function drawPlant(){
   $("pl-seg").innerHTML=S.parts.map((p,i)=>`<button data-i="${i}" aria-pressed="${i===plSel}">${p[0]}</button>`).join("");
   const p=S.parts[plSel],svg=$("pl-svg");svg.textContent="";backdrop(svg,300,250,170);svg.appendChild(plantGroup(PART_ORGAN[plSel]));
-  $("pl-name").textContent=p[1];$("pl-what").textContent=p[2];$("pl-farm").textContent=p[3];
+  $("pl-name").textContent=p[1];$("pl-what").innerHTML=cites(p[2]);$("pl-farm").innerHTML=cites(p[3]);wireCites();
 }
 $("pl-seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){plSel=+b.getAttribute("data-i");drawPlant();}});
 
@@ -422,7 +422,7 @@ const SYM=[["N","old","pale"],["P","old","purple"],["K","old","margin"],["Mg","o
 const SYMF=["all","old","young","tip"];let symF="all";
 function drawSym(){
   $("sym-seg").innerHTML=SYMF.map((f,i)=>`<button data-f="${f}" aria-pressed="${f===symF}">${S.sym.filters[i]}</button>`).join("");
-  $("sym-grid").innerHTML=SYM.map((s,i)=>symF==="all"||s[1]===symF?`<div class="card">${leafPic(s[2],i)}<div class="row"><span class="sym">${s[0]}</span><h3>${S.sym.items[i][0]}</h3></div><p>${S.sym.items[i][1]}</p><p class="small">${S.sym.why[s[1]]}</p></div>`:"").join("");
+  $("sym-grid").innerHTML=SYM.map((s,i)=>symF==="all"||s[1]===symF?`<div class="card">${leafPic(s[2],i)}<div class="row"><span class="sym">${s[0]}</span><h3>${S.sym.items[i][0]}</h3></div><p>${cites(S.sym.items[i][1])}</p><p class="small">${cites(S.sym.why[s[1]])}</p></div>`:"").join("");wireCites();
 }
 $("sym-seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){symF=b.getAttribute("data-f");drawSym();}});
 
@@ -438,8 +438,8 @@ const PRAC_H=[0,0,4,3,2,2,1];
 let horSel=0;const horSeen={0:1};
 function drawHor(){
   $("hor-seg").innerHTML=S.hor.prac.map((p,i)=>`<button data-i="${i}" aria-pressed="${i===horSel}">${p[0]}</button>`).join("");
-  const hi=PRAC_H[horSel];$("hor-msg").innerHTML="<b>"+S.hor.hormones[hi][0]+".</b> "+S.hor.prac[horSel][1];
-  $("hor-grid").innerHTML=S.hor.hormones.map((h,i)=>`<div class="card${i===hi?" on":""}"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true">${HPIC[i]}</svg><h3>${h[0]}</h3><p>${h[1]}</p></div>`).join("");
+  const hi=PRAC_H[horSel];$("hor-msg").innerHTML="<b>"+S.hor.hormones[hi][0]+".</b> "+cites(S.hor.prac[horSel][1]);
+  $("hor-grid").innerHTML=S.hor.hormones.map((h,i)=>`<div class="card${i===hi?" on":""}"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true">${HPIC[i]}</svg><h3>${h[0]}</h3><p>${cites(h[1])}</p></div>`).join("");wireCites();
   mission("hormones",Object.keys(horSeen).length>=PRAC_H.length);
 }
 $("hor-seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){horSel=+b.getAttribute("data-i");horSeen[horSel]=1;drawHor();}});
@@ -451,9 +451,8 @@ const SPIC=[
  '<path d="M32 44V16" stroke="var(--leaf)" stroke-width="4" stroke-linecap="round"/><ellipse cx="22" cy="20" rx="11" ry="5" transform="rotate(-20 22 20)" fill="var(--leaf)"/><ellipse cx="43" cy="16" rx="11" ry="5" transform="rotate(20 43 16)" fill="var(--leaf)"/><path d="M2 38q7-7 15 0t15 0 15 0 15 0V60H2z" fill="var(--water)" opacity=".8"/>',
  '<rect x="4" y="38" width="56" height="20" rx="3" fill="var(--soil)"/><g fill="var(--surface)" stroke="var(--ink)" stroke-width="1.500"><rect x="10" y="30" width="9" height="9" transform="rotate(12 14 34)"/><rect x="27" y="27" width="11" height="11" transform="rotate(-8 32 32)"/><rect x="45" y="31" width="8" height="8" transform="rotate(20 49 35)"/></g><path d="M32 26q-2-10 6-18" stroke="#b9a04a" stroke-width="4" fill="none" stroke-linecap="round"/>',
  '<path d="M12 26a10 10 0 0 1 10-12 13 13 0 0 1 25 2 9 9 0 0 1 3 18H14a8 8 0 0 1-2-8z" fill="var(--muted)"/><path d="M32 60V36" stroke="#b9c96a" stroke-width="3" stroke-linecap="round"/><ellipse cx="26" cy="42" rx="6" ry="3" fill="#b9c96a"/><ellipse cx="38" cy="48" rx="6" ry="3" fill="#b9c96a"/>'];
-const STRESS_REF=[["chaves"],["wahid","hatfield"],["bailey"],["munns","fao29"],["taiz"]];
 function drawStress(){
-  $("stress-grid").innerHTML=S.stress.items.map((s,i)=>`<div class="card"><div class="row"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true">${SPIC[i]}</svg><h3>${s[0]}</h3></div><p>${s[1]}${STRESS_REF[i].map(r=>`<a class="cite" data-ref="${r}"></a>`).join("")}</p><p class="small"><b>${S.stress.act}</b> ${s[2]}</p></div>`).join("");
+  $("stress-grid").innerHTML=S.stress.items.map((s,i)=>`<div class="card"><div class="row"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true">${SPIC[i]}</svg><h3>${s[0]}</h3></div><p>${cites(s[1])}</p><p class="small"><b>${S.stress.act}</b> ${cites(s[2])}</p></div>`).join("");
 }
 
 /* ---------- salinity: threshold (dS/m) and % yield lost per dS/m above it ---------- */

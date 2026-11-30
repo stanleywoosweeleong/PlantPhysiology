@@ -3,7 +3,7 @@
   "h1": "Sains tumbuhan untuk petani",
   "h2": "Tanaman ialah kilang yang hidup. Mari cuba kendalikannya.",
   "h3": "Lapan pelajaran ringkas yang mengikut bab Sains Tumbuhan dalam sukatan pelajaran pertanian Tingkatan 5. Cuba gambar hidup, baca maksudnya untuk kebun anda, dan selesaikan misi untuk mendapat bintang.",
-  "h4": "Alat di sini menggunakan model ringkas dengan nilai biasa. Tujuannya untuk mengajar prinsip. Ia tidak menggantikan nasihat tempatan, ujian tanah atau ujian daun untuk tanaman anda sendiri. Setiap fakta dipautkan kepada kajian terbitan yang menjadi sumbernya.",
+  "h4": "Alat di sini menggunakan model ringkas dengan nilai biasa. Tujuannya untuk mengajar prinsip. Ia tidak menggantikan nasihat tempatan, ujian tanah atau ujian daun untuk tanaman anda sendiri. Kenyataan yang bernombor dipautkan kepada sumber yang telah diterbitkan, dan halaman Sumber menunjukkan sejauh mana setiap sumber telah disemak. Petua amali tanpa nombor ialah panduan pertanian umum.",
   "h5": "Pelajaran 1",
   "h6": "Kenali pokok anda: bahagian dan saluran paipnya",
   "h7": "Setiap tanaman dibina daripada beberapa bahagian yang sama. Apabila anda tahu fungsi setiap bahagian, dan tanaman anda termasuk dalam kumpulan besar yang mana satu, banyak amalan harian di kebun menjadi lebih mudah difahami.",
@@ -41,7 +41,7 @@
   "h39": "Fotosintesis: cara daun membuat makanan",
   "h40": "Dalam fotosintesis, daun menggunakan cahaya matahari untuk menukar karbon dioksida dari udara dan air dari tanah menjadi gula, lalu membebaskan oksigen. Gula inilah yang membina bijian, buah, akar dan ubi.",
   "h41": "Simulator daun membuat makanan <span class=\"tag\">Model ilustrasi</span>",
-  "h42": "Bentuk lengkung mengikut Marshall &amp; Biscoe[[marshall]]; kecekapan penggunaan cahaya dan kesan suhu mengikut Ehleringer &amp; Björkman[[ehleringer]] dan Sage &amp; Kubien.[[sage]] Tindak balas terhadap karbon dioksida mengikut Ainsworth &amp; Long.[[ainsworth]] Cahaya matahari penuh waktu tengah hari ialah kira-kira 2000 unit (µmol cahaya bagi setiap m² sesaat).",
+  "h42": "Bentuk lengkung mengikut Marshall &amp; Biscoe[[marshall]]; kecekapan penggunaan cahaya dan kesan suhu mengikut Ehleringer &amp; Björkman[[ehleringer]] dan Sage &amp; Kubien.[[sage]] Tindak balas terhadap karbon dioksida mengikut Ainsworth &amp; Long.[[ainsworth]] Kadar puncak, suhu terbaik, lenturan lengkung dan pemalar karbon dioksida dalam model ini ialah nilai bulat pilihan kami sendiri untuk tujuan mengajar, dipilih supaya lengkung menunjukkan pola yang telah diterbitkan ini. Ia bukan ukuran mana-mana tanaman. Cahaya matahari penuh waktu tengah hari ialah kira-kira 2000 unit (µmol cahaya bagi setiap m² sesaat).",
   "h43": "Lebih banyak cahaya memberi lebih banyak gula, tetapi hanya sampai satu tahap. Sehelai daun mula penuh pada kira-kira satu perempat daripada cahaya matahari penuh.[[zhu]] Selepas itu, ada perkara lain yang menahannya: suhu, air, atau nutrien seperti nitrogen, yang diperlukan daun untuk membina jentera pembuat gulanya.[[farquhar]][[evans]]",
   "h44": "Klorofil, iaitu pigmen hijau, menangkap cahaya. Daun memerlukan nitrogen dan magnesium untuk membina klorofil, dan ferum untuk menghasilkannya. Jadi daun yang pucat ialah kilang yang lemah.[[marschner]] Karbon dioksida ialah bahan mentahnya. Udara hanya mengandungi kira-kira 0.04% karbon dioksida, dan dalam cahaya terang bekalan yang sedikit inilah yang sering menahan daun C3. Dalam ujian di ladang terbuka, menambah karbon dioksida kira-kira separuh lagi menaikkan fotosintesis dalam cahaya terang kira-kira satu pertiga pada tumbuhan C3, tetapi hanya kira-kira satu persepuluh pada tumbuhan C4.[[ainsworth]]",
   "h45": "Tanaman terbahagi kepada dua jenis utama. <b>Tanaman C3</b> (padi, gandum, kacang soya) paling sesuai dengan cuaca sederhana hingga panas. <b>Tanaman C4</b> (jagung, tebu, sorgum) mempunyai pam tambahan yang memekatkan karbon dioksida di dalam daun, jadi ia terus bekerja dalam cahaya terik dan cuaca panas.[[zhu]][[sage]][[ehleringer]]",
@@ -157,7 +157,7 @@
   "h155": "Markah anda",
   "brand": "Fisiologi Tanaman",
   "startBtn": "Mula pelajaran 1",
-  "note": "<b>Cara bahan ini disediakan.</b> Pilihan dan susunan topik mengikut bab 1 (Sains Tumbuhan) dalam sukatan pelajaran KSSM Pertanian Tingkatan 5 Malaysia. Fakta dan persamaan sains bukan milik sesiapa, tetapi penghargaan kerana menemuinya ada pemiliknya, jadi setiap satu disertakan rujukan. Gambar dan carta dilukis oleh aplikasi ini daripada persamaan mudah dan nilai parameter yang telah diterbitkan, dan dilabel sebagai ilustrasi apabila ia dipermudahkan.",
+  "note": "<b>Cara bahan ini disediakan.</b> Pilihan dan susunan topik mengikut bab 1 (Sains Tumbuhan) dalam sukatan pelajaran KSSM Pertanian Tingkatan 5 Malaysia. Fakta dan persamaan sains bukan milik sesiapa, tetapi penghargaan kerana menemuinya ada pemiliknya, jadi sumber dipetik di mana-mana pelajaran menggunakannya. Gambar dan carta dilukis oleh aplikasi ini daripada persamaan mudah. Nilai yang datang daripada terbitan disertakan rujukan; yang lain ialah andaian untuk mengajar dan dilabel sebagai ilustrasi.",
   "cropLbl": "Tanaman",
   "mono": "Monokot",
   "di": "Dikot"
@@ -592,27 +592,27 @@
    "items": [
     [
      "Kemarau",
-     "Antara tindak balas pertama ialah menutup liang daun dan memperlahankan pertumbuhan daun. Ini menjimatkan air tetapi mengurangkan pembuatan makanan, jadi pertumbuhan menjadi perlahan sebelum daun layu.",
+     "Antara tindak balas pertama ialah menutup liang daun dan memperlahankan pertumbuhan daun. Ini menjimatkan air tetapi mengurangkan pembuatan makanan, jadi pertumbuhan menjadi perlahan sebelum daun layu.[[chaves]]",
      "guna sungkupan, utamakan pengairan semasa berbunga dan semasa pengisian bijian atau buah, kawal rumpai yang berebut air."
     ],
     [
      "Panas",
-     "Suhu tinggi menjejaskan fotosintesis, dan malam yang panas membuatkan pokok membakar lebih banyak gulanya dalam respirasi. Debunga ialah bahagian yang paling lemah.",
+     "Suhu tinggi menjejaskan fotosintesis, dan malam yang panas membuatkan pokok membakar lebih banyak gulanya dalam respirasi. Debunga ialah bahagian yang paling lemah.[[wahid]][[hatfield]]",
      "ubah tarikh menanam, pastikan tanaman cukup air supaya dapat menyejukkan dirinya, guna varieti yang tahan panas."
     ],
     [
      "Banjir",
-     "Akar memerlukan oksigen. Dalam tanah bertakung air, oksigen berkurangan dalam masa beberapa jam, akar kekurangan tenaga, dan jika air terus bertakung akar akan mati.",
+     "Akar memerlukan oksigen. Dalam tanah bertakung air, oksigen berkurangan dalam masa beberapa jam, akar kekurangan tenaga, dan jika air terus bertakung akar akan mati.[[bailey]]",
      "saliran, batas tinggi, dan tambahan baja nitrogen selepas air surut."
     ],
     [
      "Garam",
-     "Garam di dalam tanah memegang air, jadi akar sukar menyerapnya. Kemudian garam terkumpul di dalam daun tua dan menghanguskannya dari tepi luar ke tengah.",
+     "Garam di dalam tanah memegang air, jadi akar sukar menyerapnya. Kemudian garam terkumpul di dalam daun tua dan menghanguskannya dari tepi luar ke tengah.[[munns]][[fao29]]",
      "uji air pengairan, larut lesapkan garam dengan air yang baik jika saliran mengizinkan, pilih tanaman yang tahan garam."
     ],
     [
      "Terlalu sedikit cahaya",
-     "Anak benih yang disimpan dalam gelap atau teduhan teruk tumbuh tinggi, kurus dan pucat kerana memanjang mencari cahaya. Ia lemah dan mudah tumbang. Inilah etiolasi.",
+     "Anak benih yang disimpan dalam gelap atau teduhan teruk tumbuh tinggi, kurus dan pucat kerana memanjang mencari cahaya. Ia lemah dan mudah tumbang. Inilah etiolasi.[[taiz]]",
      "beri anak benih di tapak semaian cahaya yang cukup, jarangkan awal, dan lasakkan dalam cahaya yang lebih kuat sebelum diubah ke ladang."
     ]
    ]
