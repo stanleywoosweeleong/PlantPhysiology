@@ -210,6 +210,7 @@ function paintDock(){
 function route(){
   const h=(location.hash||"#start").slice(1);cur=Math.max(0,VIEWS.indexOf(h));
   if(VIEWS[cur]!=="plant"&&ffTimer){ffStop();drawFF();}
+  if(ttsOn&&VIEWS[cur]!==ttsOn)ttsStop();   // stop reading aloud when the learner leaves that lesson
   if(VIEWS[cur]!=="germination"&&gTimer){gStop();drawGerm();}   // pause, keeping the current step, when the learner leaves the lesson
   VIEWS.forEach((v,i)=>{$("view-"+v).hidden=i!==cur});
   paintDock();
@@ -729,6 +730,28 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape")closeGpop();});
 $("gpop-x").onclick=closeGpop;
 $("gpop-go").addEventListener("click",e=>{e.preventDefault();$("gpop").hidden=true;pendingGloss=gpopKey;
   returnTo={view:VIEWS[cur],y:window.scrollY};if($("gl-q").value){$("gl-q").value="";drawGloss();}location.hash="glossary";});
+
+/* ---------- read a lesson aloud with the phone's own voice (hidden when no voice speaks the language) ---------- */
+const TTS="speechSynthesis" in window;let ttsOn=null;
+const ttsVoice=()=>{if(!TTS)return null;const want={en:["en"],zh:["zh","cmn"],ms:["ms","id"]}[lang]||[lang];
+  const v=speechSynthesis.getVoices();for(const w of want){const f=v.find(x=>x.lang.toLowerCase().replace("_","-").startsWith(w));if(f)return f;}return null;};
+function ttsStop(){if(TTS)speechSynthesis.cancel();ttsOn=null;paintListen();}
+function paintListen(){const ok=!!ttsVoice();
+  VIEWS.slice(1,NL+1).forEach(v=>{const head=$("view-"+v).querySelector(".head");let b=head.querySelector(".listen");
+    if(!b){b=document.createElement("button");b.type="button";b.className="btn listen";b.dataset.listen=v;head.appendChild(b);}
+    b.hidden=!ok;b.textContent=ttsOn===v?S.ui.listenStop:S.ui.listen;b.setAttribute("aria-pressed",ttsOn===v);});}
+function ttsRead(v){
+  const voice=ttsVoice();if(!voice)return;speechSynthesis.cancel();
+  const els=[...$("view-"+v).querySelectorAll(".head h2, .head .lede, p[data-t], li[data-t]")].filter(e=>!e.closest(".eyebrow")&&e.offsetParent!==null);
+  const text=els.map(e=>{const c=e.cloneNode(true);c.querySelectorAll(".cite").forEach(x=>x.remove());return c.textContent.trim();}).filter(Boolean);
+  /* speak sentence by sentence: long utterances get cut off on some phones */
+  const parts=text.flatMap(t=>t.match(/[^.!?。！？]+[.!?。！？]*/g)||[t]).map(t=>t.trim()).filter(Boolean);
+  ttsOn=v;paintListen();
+  parts.forEach((t,i)=>{const u=new SpeechSynthesisUtterance(t);u.voice=voice;u.lang=voice.lang;u.rate=.95;
+    if(i===parts.length-1)u.onend=()=>{if(ttsOn===v){ttsOn=null;paintListen();}};speechSynthesis.speak(u);});
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-listen]");if(!b)return;const v=b.dataset.listen;if(ttsOn===v)ttsStop();else ttsRead(v);});
+if(TTS)speechSynthesis.addEventListener?.("voiceschanged",paintListen);
 
 const SORT_TYPE="mdmdmdmdmdmdmdmd";
 let soI=0,soOK=0,soN=0,soDone=false,soStreak=0,soLast=null;
@@ -1298,7 +1321,7 @@ function applyLang(){
   document.querySelectorAll(".farm h3").forEach(h=>h.insertAdjacentHTML("afterbegin",icon("tractor","24 24")));
   paintNav();paintCrops();drawStress();drawDeeper();
   const A=S.aria;[["hero","hero"],["md-svg","md"],["ps-scene","psScene"],["ps-chart","psChart"],["ty-svg","ty"],["rs-scene","rs"],["os-svg","os"],["vp-scene","vp"],["tr-svg","tr"],["barrel","barrel"],["sal-chart","sal"]].forEach(([id,k])=>{const e=$(id);if(e)e.setAttribute("aria-label",A[k]);});
-  drawWJ();drawPF();drawNut();drawDx();drawFF();drawGerm();drawGloss();drawInv();drawShare();linkGloss();$("gt-intro").innerHTML=cites(S.germ.test.intro);["n","k"].forEach(x=>$("gt-l"+x).textContent=S.germ.test[x]);$("gt-lp").textContent=S.germ.test.pct;$("gm-svg").setAttribute("aria-label",S.germ.aria);drawGt();wireCites();
+  drawWJ();drawPF();drawNut();drawDx();drawFF();drawGerm();drawGloss();drawInv();drawShare();linkGloss();if(ttsOn)ttsStop();else paintListen();$("gt-intro").innerHTML=cites(S.germ.test.intro);["n","k"].forEach(x=>$("gt-l"+x).textContent=S.germ.test[x]);$("gt-lp").textContent=S.germ.test.pct;$("gm-svg").setAttribute("aria-label",S.germ.aria);drawGt();wireCites();
   $("chkIntro").textContent=S.ui.chkIntro;document.querySelectorAll("#refs .chk").forEach(e=>{e.textContent=S.ui.chk[e.className.split("chk-")[1]];});
   drawHero();drawPlant();drawSort();drawPhoto();drawTypes();drawResp();drawOsm();drawVpd();drawTrans();drawBarrel();drawSym();drawHor();drawSal();drawQuiz();
   $("uptoastmsg").textContent=S.ui.update;$("uptoastgo").textContent=S.ui.refresh;

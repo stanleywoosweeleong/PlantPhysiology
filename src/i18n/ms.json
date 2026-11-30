@@ -204,7 +204,9 @@
    "resetDone": "Kemajuan telah diset semula. Semua misi boleh dimainkan semula.",
    "backTo": "← Kembali ke {name}",
    "co2": "CO₂",
-   "o2": "O₂"
+   "o2": "O₂",
+   "listen": "🔊 Dengar",
+   "listenStop": "■ Henti mendengar"
   },
   "views": [
    [
