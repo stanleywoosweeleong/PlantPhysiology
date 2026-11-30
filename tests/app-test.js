@@ -1,0 +1,108 @@
+/* Feature tests for the whole app, in English, Chinese and Malay, at phone width.
+   Usage: node tests/app-test.js [path/to/index.html]   (needs Playwright with Chromium)
+   Prints PASS/FAIL lines and exits with code 1 if anything fails. */
+const { chromium } = require("playwright");
+const path = require("path");
+const FILE = "file://" + path.resolve(process.argv[2] || "index.html");
+const LANGS = ["en", "zh", "ms"];
+const PACK = l => require(path.join(__dirname, "..", "src", "i18n", l + ".json"));
+let failed = 0;
+const check = (name, ok, extra) => { if (!ok) failed++; console.log((ok ? "PASS " : "FAIL ") + name + (ok || !extra ? "" : "  -> " + extra)); };
+
+async function page(b, lang, hash, opts = {}) {
+  const c = await b.newContext({ viewport: { width: 390, height: 850 }, permissions: ["clipboard-read", "clipboard-write"], ...opts });
+  await c.addInitScript(([l, seed]) => {
+    if (sessionStorage.getItem("t")) return; sessionStorage.setItem("t", "1");
+    localStorage.clear(); localStorage.setItem("cpfs-lang", JSON.stringify(l));
+    for (const [k, v] of Object.entries(seed || {})) localStorage.setItem(k, JSON.stringify(v));
+  }, [lang, opts.seed]);
+  const p = await c.newPage(); p.errs = []; p.on("pageerror", e => p.errs.push(String(e)));
+  await p.goto(FILE + "#" + hash); await p.waitForTimeout(300); return p;
+}
+const views = p => p.evaluate(() => [...document.querySelectorAll("section.view")].map(s => s.id.slice(5)));
+
+(async () => {
+  const b = await chromium.launch();
+  for (const L of LANGS) {
+    console.log(`--- ${L}`);
+    /* every view: loads, no sideways scroll, every citation resolves to a number */
+    let p = await page(b, L, "start");
+    for (const v of await views(p)) {
+      await p.evaluate(v => location.hash = v, v); await p.waitForTimeout(120);
+      const r = await p.evaluate(v => ({ ov: document.documentElement.scrollWidth - innerWidth,
+        empty: [...document.querySelectorAll(`#view-${v} a.cite`)].filter(a => !a.textContent.trim()).length }), v);
+      check(`${L} ${v}: no overflow, citations resolve`, r.ov <= 0 && r.empty === 0, JSON.stringify(r));
+    }
+    check(`${L} no page errors while visiting every view`, p.errs.length === 0, p.errs.join("; "));
+    await p.context().close();
+
+    /* glossary: entries, search in another language, links from lessons, card and back */
+    p = await page(b, L, "glossary");
+    const n = await p.$$eval("#gl-list .gl", e => e.length);
+    check(`${L} glossary lists every word`, n >= 48, n);
+    await p.fill("#gl-q", "木质部"); check(`${L} glossary search finds xylem by its Chinese name`, await p.$("#gl-xylem") !== null);
+    await p.fill("#gl-q", "");
+    await p.evaluate(() => location.hash = "water"); await p.waitForTimeout(200);
+    const links = await p.evaluate(() => [...document.querySelectorAll("#view-water a.gw")].map(a => a.dataset.g));
+    check(`${L} water lesson links glossary words once each`, links.length >= 4 && new Set(links).size === links.length, links.join(","));
+    await p.click("#view-water a.gw"); check(`${L} tapping a word opens its card`, !(await p.evaluate(() => document.querySelector("#gpop").hidden)));
+    await p.click("#gpop-go"); await p.waitForTimeout(300);
+    check(`${L} card opens the glossary on that word`, await p.evaluate(() => location.hash === "#glossary" && !!document.querySelector(".gl.hit")));
+    await p.click("#backBtn"); await p.waitForTimeout(200);
+    check(`${L} Back returns to the lesson`, await p.evaluate(() => location.hash === "#water"));
+    await p.context().close();
+
+    /* germination simulator: outcomes, flooded rice, mission */
+    p = await page(b, L, "germination");
+    const sow = async () => { await p.click("#gm-play"); await p.waitForFunction(() => !/■/.test(document.querySelector("#gm-play").textContent), null, { timeout: 9000 }); return p.textContent("#gm-name"); };
+    const pick = (g, i) => p.click(`#${g} button:nth-child(${i + 1})`);
+    const G = PACK(L).j.germ.end;
+    await pick("gm-water", 0); check(`${L} dry soil: nothing happens`, (await sow()) === G.dry[0]);
+    await pick("gm-water", 2); check(`${L} flooded maize rots`, (await sow()) === G.flood[0]);
+    await pick("gm-seed", 2); check(`${L} flooded rice starts under water`, (await sow()) === G.riceFlood[0]);
+    await pick("gm-water", 1); await pick("gm-seed", 3); await pick("gm-depth", 1); check(`${L} small seed sown too deep runs out of food`, (await sow()) === G.deepSmall[0]);
+    await pick("gm-depth", 0);
+    for (const s of [0, 1, 2, 3]) { await pick("gm-seed", s); await sow(); }
+    check(`${L} germination mission completes`, await p.evaluate(() => !!JSON.parse(localStorage.getItem("cpfs-stars") || "{}").germination));
+    await p.fill("#gt-k", "35"); check(`${L} seed test calculator gives 70%`, (await p.textContent("#gt-pct")) === "70%");
+    await p.context().close();
+
+    /* flower-to-fruit playback pauses when the learner leaves the lesson */
+    p = await page(b, L, "plant");
+    await p.click("#ff-play"); await p.waitForTimeout(300);
+    const step = await p.textContent("#ff-name");
+    await p.evaluate(() => location.hash = "quiz"); await p.waitForTimeout(4200); await p.evaluate(() => location.hash = "plant"); await p.waitForTimeout(200);
+    check(`${L} flower playback pauses off-lesson`, (await p.textContent("#ff-name")) === step);
+    const parts = await p.$$eval("#pl-seg button", e => e.map(x => +x.dataset.i));
+    check(`${L} plant explorer: organs then tissues outside-in`, parts.join() === "0,1,2,3,8,4,9,6,7,5", parts.join());
+    await p.context().close();
+
+    /* investigations: predict, result, tried marker survives reload */
+    p = await page(b, L, "investigate");
+    await p.click('#inv-potato [data-o="1"]');
+    check(`${L} investigation shows result after prediction`, (await p.$("#inv-potato .readout")) !== null);
+    await p.click("#inv-bag [data-tried]"); await p.reload(); await p.waitForTimeout(300);
+    check(`${L} 'I tried this' survives reload`, await p.evaluate(() => JSON.parse(localStorage.getItem("cpfs-inv") || "{}").bag === 1));
+    await p.context().close();
+
+    /* share card: WhatsApp link and copy */
+    p = await page(b, L, "start");
+    const wa = await p.getAttribute("#sh-wa", "href");
+    check(`${L} WhatsApp link carries the app address`, wa.startsWith("https://wa.me/?text=") && decodeURIComponent(wa).includes("stanleywoosweeleong.github.io/PlantPhysiology/"));
+    await p.click("#sh-copy"); await p.waitForTimeout(200);
+    check(`${L} Copy link puts the address on the clipboard`, (await p.evaluate(() => navigator.clipboard.readText())) === "https://stanleywoosweeleong.github.io/PlantPhysiology/");
+    await p.context().close();
+  }
+
+  /* quiz: old saves migrate, question 4 cleared */
+  let p = await page(b, "en", "quiz", { seed: { "cpfs-quiz2": [0, 1, null, 1, 0] } });
+  const saved = await p.evaluate(() => JSON.parse(localStorage.getItem("cpfs-quiz3") || "{}"));
+  check("quiz: old answers migrate, question 4 cleared", saved.q1 === 0 && saved.q2 === 1 && saved.q5 === 0 && !("q4b" in saved), JSON.stringify(saved));
+  const qn = await p.$$eval("#quiz .q", e => e.length);
+  check("quiz: every question renders", qn === PACK("en").j.quiz.items.length, qn);
+  await p.context().close();
+
+  await b.close();
+  console.log(failed ? `\n${failed} check(s) failed` : "\nAll checks passed");
+  process.exit(failed ? 1 : 0);
+})();
