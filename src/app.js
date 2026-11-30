@@ -98,6 +98,7 @@ function paintMissions(){
   const n=MKEYS.filter(k=>stars[k]).length;
   $("starCount").textContent=n+"/8";
   $("startProgress").textContent=n?fill(S.ui.progress,{n}):"";
+  document.querySelectorAll("#sheetList a").forEach(a=>{a.querySelector(".st").textContent=stars[a.getAttribute("href").slice(1)]?"★":"";});
   document.querySelectorAll("#lessonCards a").forEach(a=>{const k=a.getAttribute("href").slice(1);a.classList.toggle("done",!!stars[k]);a.querySelector(".star").textContent=stars[k]?S.ui.cardDone:"";});
 }
 let ready=false,toastT;
@@ -112,24 +113,38 @@ const VIEWS=["start","plant","light","respiration","water","transport","nutrient
 let cur=0;
 function paintNav(){
   $("nav").innerHTML=VIEWS.map((v,i)=>`<a href="#${v}">${S.views[i][0]}</a>`).join("");
+  $("sheetTitle").textContent=S.ui.menu;$("sheetClose").setAttribute("aria-label",S.ui.close);
+  $("sheetList").innerHTML=VIEWS.map((v,i)=>(i===1||i===9?"<hr>":"")+`<a href="#${v}"><span class="num">${i>=1&&i<=8?i:""}</span><span>${S.views[i][0]}</span><span class="st"></span></a>`).join("");
   $("lessonCards").innerHTML=VIEWS.map((v,i)=>S.views[i][1]?`<a href="#${v}">${icon(v)}<h3>${i}. ${S.views[i][0]}</h3><span>${S.views[i][1]}</span><span class="star"></span></a>`:"").join("");
 }
 function paintDock(){
-  [...$("nav").children].forEach((a,i)=>{if(i===cur)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
+  [...$("nav").children,...$("sheetList").querySelectorAll("a")].forEach(a=>{if(a.getAttribute("href")==="#"+VIEWS[cur])a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
   $("prevBtn").disabled=cur===0;$("nextBtn").disabled=cur===VIEWS.length-1;
   $("prevBtn").textContent=S.ui.back;$("nextBtn").textContent=cur===0?S.ui.begin:S.ui.next;
-  $("whereLbl").textContent=cur>=1&&cur<=8?fill(S.ui.lessonOf,{n:cur}):S.views[cur][0];
+  $("whereLbl").textContent=(cur>=1&&cur<=8?cur+". ":"")+S.views[cur][0];
+  $("whereBtn").setAttribute("aria-label",S.ui.menu+": "+(cur>=1&&cur<=8?fill(S.ui.lessonOf,{n:cur})+", ":"")+S.views[cur][0]);
 }
 function route(){
   const h=(location.hash||"#start").slice(1);cur=Math.max(0,VIEWS.indexOf(h));
   VIEWS.forEach((v,i)=>{$("view-"+v).hidden=i!==cur});
-  paintDock();
+  paintDock();sheet(false);
   const a=$("nav").children[cur];if(a&&a.scrollIntoView)a.scrollIntoView({block:"nearest",inline:"center"});
   document.querySelectorAll("li.hit").forEach(l=>l.classList.remove("hit"));
   if(VIEWS[cur]==="sources"&&pendingRef){const li=$("ref-"+pendingRef);li.classList.add("hit");li.scrollIntoView({block:"center"});pendingRef=null;}
   else window.scrollTo(0,0);
 }
 window.addEventListener("hashchange",route);
+/* lesson menu: a sheet that slides over the page from the bottom bar */
+function sheet(open){
+  const was=!$("sheet").hidden;if(open===was)return;
+  $("sheet").hidden=$("sheetBack").hidden=!open;$("whereBtn").setAttribute("aria-expanded",open);
+  if(open){const a=$("sheetList").querySelector('[aria-current="page"]');if(a){a.focus();a.scrollIntoView({block:"nearest"});}}
+  else if(document.activeElement&&$("sheet").contains(document.activeElement))$("whereBtn").focus();
+}
+$("whereBtn").onclick=()=>sheet($("sheet").hidden);
+$("sheetClose").onclick=$("sheetBack").onclick=()=>sheet(false);
+$("sheetList").addEventListener("click",e=>{if(e.target.closest("a"))sheet(false);});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")sheet(false);});
 $("prevBtn").onclick=()=>{if(cur>0)location.hash=VIEWS[cur-1]};
 $("nextBtn").onclick=()=>{if(cur<VIEWS.length-1)location.hash=VIEWS[cur+1]};
 

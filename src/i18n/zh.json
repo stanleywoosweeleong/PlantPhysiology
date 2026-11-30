@@ -173,7 +173,9 @@
    "missionDone": "任务完成。",
    "cardDone": "★ 任务完成",
    "toast": "任务完成！您赢得了一颗星。",
-   "seeSource": "查看资料来源 {n}"
+   "seeSource": "查看资料来源 {n}",
+   "menu": "全部课程",
+   "close": "关闭"
   },
   "views": [
    [

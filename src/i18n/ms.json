@@ -173,7 +173,9 @@
    "missionDone": "Misi selesai. ",
    "cardDone": "★ Misi selesai",
    "toast": "Misi selesai! Anda mendapat satu bintang.",
-   "seeSource": "Lihat sumber {n}"
+   "seeSource": "Lihat sumber {n}",
+   "menu": "Semua pelajaran",
+   "close": "Tutup"
   },
   "views": [
    [

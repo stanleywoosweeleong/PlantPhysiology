@@ -173,7 +173,9 @@
    "missionDone": "Mission complete. ",
    "cardDone": "★ Mission complete",
    "toast": "Mission complete! You earned a star.",
-   "seeSource": "See source {n}"
+   "seeSource": "See source {n}",
+   "menu": "All lessons",
+   "close": "Close"
   },
   "views": [
    [

@@ -40,6 +40,7 @@ header.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background
 #langSel{-webkit-appearance:none;appearance:none;width:auto;min-width:56px;flex:none;padding:6px 12px;min-height:44px;border-radius:999px;font-weight:700;background:var(--surface);text-align:center;text-align-last:center;cursor:pointer}
 nav{display:flex;gap:6px;overflow-x:auto;padding-block:6px 10px;scrollbar-width:none}
 nav::-webkit-scrollbar{display:none}
+@media (max-width:899px){nav{display:none}.brand{padding-block:8px}}
 nav a{flex:none;text-decoration:none;color:var(--ink);padding:8px 14px;border-radius:999px;border:1px solid var(--line);font-weight:600;font-size:.95rem;min-height:40px;display:flex;align-items:center}
 nav a[aria-current="page"]{background:var(--leaf);color:var(--on-leaf);border-color:var(--leaf)}
 
@@ -117,8 +118,21 @@ table.cmp th{font-family:var(--display);font-weight:600}
 /* dock */
 .dock{position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--surface);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
 .dock .wrap{display:flex;align-items:center;gap:10px;padding-block:8px}
-.dock .where{flex:1;text-align:center;font-weight:700;font-size:.92rem;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.dock .btn{min-width:92px}
+.dock .where{flex:1;min-width:0;min-height:44px;display:flex;align-items:center;justify-content:center;gap:8px;padding:0 10px;border:1px solid var(--line);border-radius:12px;background:var(--surface);font-weight:700;font-size:.95rem}
+.dock .where svg{width:20px;height:20px;flex:none}
+.dock .where span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sheet-back{position:fixed;inset:0;background:#000;opacity:.5;z-index:24}
+.sheet{position:fixed;left:50%;bottom:0;transform:translateX(-50%);width:min(100%,520px);max-height:82%;overflow-y:auto;z-index:25;background:var(--surface);border-radius:22px 22px 0 0;padding:10px max(14px,env(safe-area-inset-right,0px)) calc(14px + env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px));box-shadow:0 -6px 30px rgba(0,0,0,.25)}
+.sheet-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:4px 4px 8px 8px;position:sticky;top:-10px;background:var(--surface)}
+#sheetList{display:flex;flex-direction:column;gap:4px}
+#sheetList a{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:center;min-height:50px;padding:6px 12px 6px 8px;border-radius:14px;text-decoration:none;color:var(--ink);font-weight:600}
+#sheetList a[aria-current="page"]{background:var(--leaf);color:var(--on-leaf)}
+#sheetList .num{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--sunk);color:var(--ink);font-family:var(--display);font-weight:600}
+#sheetList .num:empty{background:none}
+#sheetList .st{color:var(--sun);font-size:1.1rem}
+#sheetList a[aria-current="page"] .st{color:var(--on-leaf)}
+#sheetList hr{border:0;border-top:1px solid var(--line);margin:4px 8px}
+.dock .btn{min-width:84px}
 .toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--leaf);color:var(--on-leaf);padding:10px 18px;border-radius:999px;font-weight:700;z-index:20;width:max-content;max-width:calc(100% - 32px);text-align:center}
 .confetti{position:fixed;top:-12px;width:10px;height:14px;z-index:30;pointer-events:none;border-radius:2px}
 
@@ -467,7 +481,12 @@ table.cmp th{font-family:var(--display);font-weight:600}
 
 <div class="dock"><div class="wrap">
   <button class="btn" id="prevBtn">Back</button>
-  <span class="where" id="whereLbl"></span>
+  <button class="where" id="whereBtn" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2.500" stroke-linecap="round"/></svg><span id="whereLbl"></span></button>
   <button class="btn primary" id="nextBtn">Next</button>
 </div></div>
 
+<div class="sheet-back" id="sheetBack" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
+  <div class="sheet-head"><h3 id="sheetTitle"></h3><button class="icon-btn" id="sheetClose"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.500" stroke-linecap="round"/></svg></button></div>
+  <div id="sheetList"></div>
+</div>
