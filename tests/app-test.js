@@ -120,6 +120,9 @@ const views = p => p.evaluate(() => [...document.querySelectorAll("section.view"
     const p = await c.newPage(); await p.goto(FILE + "#water"); await p.waitForTimeout(300);
     const state = () => p.evaluate(() => { const x = document.querySelector("#listenBtn"); return x.hidden ? "hidden" : x.dataset.state; });
     if (!shown) { check(`${L} Listen hidden without a ${L} voice`, (await state()) === "hidden"); await c.close(); continue; }
+    await p.evaluate(() => location.hash = "start"); await p.waitForTimeout(200);
+    check(`${L} Listen also offered on the Start page`, (await state()) === "idle");
+    await p.evaluate(() => location.hash = "water"); await p.waitForTimeout(200);
     await p.click("#listenBtn"); await p.waitForTimeout(300);
     const playing = (await state()) === "playing" && !!(await p.$(".reading"));
     await p.click("#listenBtn"); await p.waitForTimeout(100); const n = await p.evaluate(() => __said.length); await p.waitForTimeout(300);
@@ -130,6 +133,15 @@ const views = p => p.evaluate(() => [...document.querySelectorAll("section.view"
     check(`${L} Listen in the bottom bar plays, pauses, resumes the same sentence and resets on a new lesson`,
       playing && held && resumed && (await state()) === "idle" && !(await p.$(".reading")), JSON.stringify({ playing, held, resumed }));
     await c.close();
+  }
+
+  /* a double tap on Next moves one lesson, not two, and the page cannot be double-tap zoomed */
+  {
+    const p = await page(b, "en", "water");
+    await p.evaluate(() => { const n = document.querySelector("#nextBtn"); n.click(); n.click(); }); await p.waitForTimeout(300);
+    check("double tap on Next moves one lesson", (await p.evaluate(() => location.hash)) === "#transport");
+    check("double-tap zoom is off", (await p.evaluate(() => getComputedStyle(document.documentElement).touchAction)) === "manipulation");
+    await p.context().close();
   }
 
   /* quiz: old saves migrate, question 4 cleared */

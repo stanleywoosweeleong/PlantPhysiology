@@ -20,7 +20,11 @@
   --water:#76c8f0; --soil:#70482b; --warn:#f4937a; --on-leaf:#0e1f0a; color-scheme:dark }
 
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;
+  touch-action:manipulation;   /* no double-tap zoom (it made the page slide sideways); pinch zoom still works */
+  scrollbar-gutter:stable}     /* desktop: keep room for the scrollbar so pages do not jump sideways */
+html,body{overflow-x:clip}
+@supports not (overflow:clip){body{overflow-x:hidden}}
 
 /* ---- Chinese: CJK fonts first for Chinese glyphs (iPhone, Mac, Android, Windows), roomier lines,
    no letter-spacing or capitals on labels, and no label smaller than about 14px ---- */
@@ -1045,8 +1049,10 @@ $("whereBtn").onclick=()=>sheet($("sheet").hidden);
 $("sheetClose").onclick=$("sheetBack").onclick=()=>sheet(false);
 $("sheetList").addEventListener("click",e=>{if(e.target.closest("a"))sheet(false);});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")sheet(false);});
-$("prevBtn").onclick=()=>{if(cur>0)location.hash=VIEWS[cur-1]};
-$("nextBtn").onclick=()=>{if(cur<VIEWS.length-1)location.hash=VIEWS[cur+1]};
+/* one step per tap: a quick second tap (a double tap) within half a second is ignored, so no lesson is skipped */
+let navAt=0;const navOk=()=>{const t=Date.now();if(t-navAt<500)return false;navAt=t;return true;};
+$("prevBtn").onclick=()=>{if(cur>0&&navOk())location.hash=VIEWS[cur-1]};
+$("nextBtn").onclick=()=>{if(cur<VIEWS.length-1&&navOk())location.hash=VIEWS[cur+1]};
 
 /* ---------- svg helpers ---------- */
 function el(tag,attrs,text){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;return e;}
@@ -1537,7 +1543,9 @@ $("gpop-go").addEventListener("click",e=>{e.preventDefault();$("gpop").hidden=tr
 /* ---------- read a lesson aloud, like a player in the bottom bar: tap to read, tap to pause, tap to carry on.
    It reads one sentence at a time, highlights the paragraph being read and keeps it in view.
    The button is hidden when the phone has no voice for the language (an Indonesian voice is accepted for Malay). ---------- */
-const TTS="speechSynthesis" in window;let tts={view:null,parts:[],i:0,playing:false},ttsTok=0;
+const TTS="speechSynthesis" in window;
+const TTS_VIEWS=["start",...MKEYS,"investigate","quiz"];   // pages that can be read aloud (not the glossary or source lists)
+let tts={view:null,parts:[],i:0,playing:false},ttsTok=0;
 const ttsVoice=()=>{if(!TTS)return null;const want={en:["en"],zh:["zh","cmn"],ms:["ms","id"]}[lang]||[lang];
   const v=speechSynthesis.getVoices();for(const w of want){const f=v.find(x=>x.lang.toLowerCase().replace("_","-").startsWith(w));if(f)return f;}return null;};
 function ttsMark(el){document.querySelectorAll(".reading").forEach(e=>e.classList.remove("reading"));if(!el)return;el.classList.add("reading");
@@ -1545,8 +1553,9 @@ function ttsMark(el){document.querySelectorAll(".reading").forEach(e=>e.classLis
   if(r.top<90||r.bottom>innerHeight-dock-16)window.scrollTo({top:scrollY+r.top-innerHeight*.28,behavior:calm?"auto":"smooth"});}
 function ttsStop(){ttsTok++;if(TTS)speechSynthesis.cancel();tts={view:null,parts:[],i:0,playing:false};ttsMark(null);paintListen();}
 function ttsBuild(v){
-  const els=[...$("view-"+v).querySelectorAll(".head h2, .head .lede, p[data-t], li[data-t], .info h3, .info > p, .info dt, .info dd")].filter(e=>!e.closest(".eyebrow")&&e.offsetParent!==null);
-  const parts=[];els.forEach(e=>{const c=e.cloneNode(true);c.querySelectorAll(".cite").forEach(x=>x.remove());const t=c.textContent.trim();if(!t)return;
+  const els=[...$("view-"+v).querySelectorAll(".head h2, .head .lede, p[data-t], li[data-t], .info h3, .info > p, .info dt, .info dd, "+
+    "#lessonCards h3, #lessonCards a > span:not(.star), .shtext h3, .shtext > p.small, .inv h3, .inv > p, .inv li, .inv .readout p, #quiz .q h3, #quiz .opts button, #quiz .q > p")].filter(e=>!e.closest(".eyebrow")&&!e.closest("details:not([open])")&&e.offsetParent!==null);
+  const parts=[];els.forEach(e=>{const c=e.cloneNode(true);c.querySelectorAll(".cite").forEach(x=>x.remove());const t=c.textContent.trim().replace(/^(\d+)\.\s*/,"$1 ");if(!t)return;   // "1. The plant" is read as one phrase
     (t.match(/[^.!?。！？]+[.!?。！？]*/g)||[t]).map(x=>x.trim()).filter(Boolean).forEach(x=>parts.push({el:e,text:x}));});
   return parts;
 }
@@ -1560,7 +1569,7 @@ function ttsNext(){
   speechSynthesis.speak(u);
 }
 function paintListen(){
-  const b=$("listenBtn"),on=cur>=1&&cur<=NL&&!!ttsVoice();b.hidden=!on;
+  const b=$("listenBtn"),on=TTS_VIEWS.includes(VIEWS[cur])&&!!ttsVoice();b.hidden=!on;
   const st=tts.view===VIEWS[cur]?(tts.playing?"playing":"paused"):"idle";b.dataset.state=st;
   const l=st==="playing"?S.ui.listenPause:st==="paused"?S.ui.listenResume:S.ui.listenPlay;b.setAttribute("aria-label",l);b.title=l;
 }

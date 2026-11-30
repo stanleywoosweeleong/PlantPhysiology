@@ -20,7 +20,11 @@
   --water:#76c8f0; --soil:#70482b; --warn:#f4937a; --on-leaf:#0e1f0a; color-scheme:dark }
 
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;
+  touch-action:manipulation;   /* no double-tap zoom (it made the page slide sideways); pinch zoom still works */
+  scrollbar-gutter:stable}     /* desktop: keep room for the scrollbar so pages do not jump sideways */
+html,body{overflow-x:clip}
+@supports not (overflow:clip){body{overflow-x:hidden}}
 
 /* ---- Chinese: CJK fonts first for Chinese glyphs (iPhone, Mac, Android, Windows), roomier lines,
    no letter-spacing or capitals on labels, and no label smaller than about 14px ---- */
