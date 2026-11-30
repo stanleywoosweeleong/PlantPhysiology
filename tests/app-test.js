@@ -96,6 +96,31 @@ const views = p => p.evaluate(() => [...document.querySelectorAll("section.view"
     await p.context().close();
   }
 
+  /* read aloud from the bottom bar: play, pause, resume; hidden without a voice for the language */
+  for (const [L, voice, shown] of [["en", "en-GB", true], ["zh", "zh-CN", true], ["ms", "id-ID", true], ["ms", "en-US", false]]) {
+    const c = await b.newContext({ viewport: { width: 390, height: 850 } });
+    await c.addInitScript(([l, v]) => {
+      localStorage.setItem("cpfs-lang", JSON.stringify(l)); window.__said = []; let cur = null;
+      const ss = { getVoices: () => [{ lang: v, name: v }], cancel() { cur = null; }, addEventListener() {},
+        speak(u) { cur = u; window.__said.push(u.text); setTimeout(() => { if (cur === u && u.onend) u.onend(); }, 80); } };
+      Object.defineProperty(window, "speechSynthesis", { value: ss, configurable: true });
+      window.SpeechSynthesisUtterance = function (t) { this.text = t; };
+    }, [L, voice]);
+    const p = await c.newPage(); await p.goto(FILE + "#water"); await p.waitForTimeout(300);
+    const state = () => p.evaluate(() => { const x = document.querySelector("#listenBtn"); return x.hidden ? "hidden" : x.dataset.state; });
+    if (!shown) { check(`${L} Listen hidden without a ${L} voice`, (await state()) === "hidden"); await c.close(); continue; }
+    await p.click("#listenBtn"); await p.waitForTimeout(300);
+    const playing = (await state()) === "playing" && !!(await p.$(".reading"));
+    await p.click("#listenBtn"); await p.waitForTimeout(100); const n = await p.evaluate(() => __said.length); await p.waitForTimeout(300);
+    const held = (await state()) === "paused" && n === (await p.evaluate(() => __said.length));
+    await p.click("#listenBtn"); await p.waitForTimeout(150);
+    const resumed = await p.evaluate(n => __said[n] === __said[n - 1], n);
+    await p.evaluate(() => location.hash = "nutrients"); await p.waitForTimeout(200);
+    check(`${L} Listen in the bottom bar plays, pauses, resumes the same sentence and resets on a new lesson`,
+      playing && held && resumed && (await state()) === "idle" && !(await p.$(".reading")), JSON.stringify({ playing, held, resumed }));
+    await c.close();
+  }
+
   /* quiz: old saves migrate, question 4 cleared */
   let p = await page(b, "en", "quiz", { seed: { "cpfs-quiz2": [0, 1, null, 1, 0] } });
   const saved = await p.evaluate(() => JSON.parse(localStorage.getItem("cpfs-quiz3") || "{}"));

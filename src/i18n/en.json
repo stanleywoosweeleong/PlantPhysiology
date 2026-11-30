@@ -205,8 +205,9 @@
    "backTo": "← Back to {name}",
    "co2": "CO₂",
    "o2": "O₂",
-   "listen": "🔊 Listen",
-   "listenStop": "■ Stop listening"
+   "listenPlay": "Read this lesson aloud",
+   "listenPause": "Pause reading",
+   "listenResume": "Resume reading"
   },
   "views": [
    [

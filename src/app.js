@@ -225,11 +225,12 @@ function paintDock(){
   const nl=cur===0?S.ui.begin:S.ui.next;$("nextBtn").setAttribute("aria-label",nl);$("nextBtn").title=nl;$("nextBtn").classList.toggle("play",cur===0);
   $("whereLbl").textContent=(cur>=1&&cur<=NL?cur+". ":"")+S.views[cur][0];
   $("whereBtn").setAttribute("aria-label",S.ui.menu+": "+(cur>=1&&cur<=NL?fill(S.ui.lessonOf,{n:cur})+", ":"")+S.views[cur][0]);
+  paintListen();
 }
 function route(){
   const h=(location.hash||"#start").slice(1);cur=Math.max(0,VIEWS.indexOf(h));
   if(VIEWS[cur]!=="plant"&&ffTimer){ffStop();drawFF();}
-  if(ttsOn&&VIEWS[cur]!==ttsOn)ttsStop();   // stop reading aloud when the learner leaves that lesson
+  if(tts.view&&VIEWS[cur]!==tts.view)ttsStop();   // stop reading aloud when the learner leaves that lesson
   if(VIEWS[cur]!=="germination"&&gTimer){gStop();drawGerm();}   // pause, keeping the current step, when the learner leaves the lesson
   VIEWS.forEach((v,i)=>{$("view-"+v).hidden=i!==cur});
   paintDock();
@@ -750,26 +751,43 @@ $("gpop-x").onclick=closeGpop;
 $("gpop-go").addEventListener("click",e=>{e.preventDefault();$("gpop").hidden=true;pendingGloss=gpopKey;
   returnTo={view:VIEWS[cur],y:window.scrollY};if($("gl-q").value){$("gl-q").value="";drawGloss();}location.hash="glossary";});
 
-/* ---------- read a lesson aloud with the phone's own voice (hidden when no voice speaks the language) ---------- */
-const TTS="speechSynthesis" in window;let ttsOn=null;
+/* ---------- read a lesson aloud, like a player in the bottom bar: tap to read, tap to pause, tap to carry on.
+   It reads one sentence at a time, highlights the paragraph being read and keeps it in view.
+   The button is hidden when the phone has no voice for the language (an Indonesian voice is accepted for Malay). ---------- */
+const TTS="speechSynthesis" in window;let tts={view:null,parts:[],i:0,playing:false},ttsTok=0;
 const ttsVoice=()=>{if(!TTS)return null;const want={en:["en"],zh:["zh","cmn"],ms:["ms","id"]}[lang]||[lang];
   const v=speechSynthesis.getVoices();for(const w of want){const f=v.find(x=>x.lang.toLowerCase().replace("_","-").startsWith(w));if(f)return f;}return null;};
-function ttsStop(){if(TTS)speechSynthesis.cancel();ttsOn=null;paintListen();}
-function paintListen(){const ok=!!ttsVoice();
-  VIEWS.slice(1,NL+1).forEach(v=>{const head=$("view-"+v).querySelector(".head");let b=head.querySelector(".listen");
-    if(!b){b=document.createElement("button");b.type="button";b.className="btn listen";b.dataset.listen=v;head.appendChild(b);}
-    b.hidden=!ok;b.textContent=ttsOn===v?S.ui.listenStop:S.ui.listen;b.setAttribute("aria-pressed",ttsOn===v);});}
-function ttsRead(v){
-  const voice=ttsVoice();if(!voice)return;speechSynthesis.cancel();
+function ttsMark(el){document.querySelectorAll(".reading").forEach(e=>e.classList.remove("reading"));if(!el)return;el.classList.add("reading");
+  const r=el.getBoundingClientRect(),dock=document.querySelector(".dock").offsetHeight;
+  if(r.top<90||r.bottom>innerHeight-dock-16)window.scrollTo({top:scrollY+r.top-innerHeight*.28,behavior:calm?"auto":"smooth"});}
+function ttsStop(){ttsTok++;if(TTS)speechSynthesis.cancel();tts={view:null,parts:[],i:0,playing:false};ttsMark(null);paintListen();}
+function ttsBuild(v){
   const els=[...$("view-"+v).querySelectorAll(".head h2, .head .lede, p[data-t], li[data-t], .info h3, .info > p, .info dt, .info dd")].filter(e=>!e.closest(".eyebrow")&&e.offsetParent!==null);
-  const text=els.map(e=>{const c=e.cloneNode(true);c.querySelectorAll(".cite").forEach(x=>x.remove());return c.textContent.trim();}).filter(Boolean);
-  /* speak sentence by sentence: long utterances get cut off on some phones */
-  const parts=text.flatMap(t=>t.match(/[^.!?。！？]+[.!?。！？]*/g)||[t]).map(t=>t.trim()).filter(Boolean);
-  ttsOn=v;paintListen();
-  parts.forEach((t,i)=>{const u=new SpeechSynthesisUtterance(t);u.voice=voice;u.lang=voice.lang;u.rate=.95;
-    if(i===parts.length-1)u.onend=()=>{if(ttsOn===v){ttsOn=null;paintListen();}};speechSynthesis.speak(u);});
+  const parts=[];els.forEach(e=>{const c=e.cloneNode(true);c.querySelectorAll(".cite").forEach(x=>x.remove());const t=c.textContent.trim();if(!t)return;
+    (t.match(/[^.!?。！？]+[.!?。！？]*/g)||[t]).map(x=>x.trim()).filter(Boolean).forEach(x=>parts.push({el:e,text:x}));});
+  return parts;
 }
-document.addEventListener("click",e=>{const b=e.target.closest("[data-listen]");if(!b)return;const v=b.dataset.listen;if(ttsOn===v)ttsStop();else ttsRead(v);});
+function ttsNext(){
+  if(!tts.playing)return;
+  if(tts.i>=tts.parts.length){ttsStop();return;}
+  const voice=ttsVoice();if(!voice){ttsStop();return;}
+  const p=tts.parts[tts.i],tok=++ttsTok,u=new SpeechSynthesisUtterance(p.text);u.voice=voice;u.lang=voice.lang;u.rate=.95;
+  ttsMark(p.el);
+  u.onend=()=>{if(tok!==ttsTok||!tts.playing)return;tts.i++;ttsNext();};
+  speechSynthesis.speak(u);
+}
+function paintListen(){
+  const b=$("listenBtn"),on=cur>=1&&cur<=NL&&!!ttsVoice();b.hidden=!on;
+  const st=tts.view===VIEWS[cur]?(tts.playing?"playing":"paused"):"idle";b.dataset.state=st;
+  const l=st==="playing"?S.ui.listenPause:st==="paused"?S.ui.listenResume:S.ui.listenPlay;b.setAttribute("aria-label",l);b.title=l;
+}
+$("listenBtn").onclick=()=>{
+  const v=VIEWS[cur];
+  if(tts.view!==v){ttsStop();tts={view:v,parts:ttsBuild(v),i:0,playing:true};}
+  else if(tts.playing){tts.playing=false;ttsTok++;speechSynthesis.cancel();}          // pause: remember the sentence
+  else tts.playing=true;                                                          // carry on from the same sentence
+  paintListen();if(tts.playing)ttsNext();
+};
 if(TTS)speechSynthesis.addEventListener?.("voiceschanged",paintListen);
 
 /* ---------- syllabus cards: short titled lists filled from the language pack ---------- */
@@ -1377,7 +1395,7 @@ function applyLang(){
   document.querySelectorAll(".farm h3").forEach(h=>h.insertAdjacentHTML("afterbegin",icon("tractor","24 24")));
   paintNav();paintCrops();drawStress();drawDeeper();
   const A=S.aria;[["hero","hero"],["md-svg","md"],["ps-scene","psScene"],["ps-chart","psChart"],["ty-svg","ty"],["rs-scene","rs"],["os-svg","os"],["vp-scene","vp"],["tr-svg","tr"],["barrel","barrel"],["sal-chart","sal"]].forEach(([id,k])=>{const e=$(id);if(e)e.setAttribute("aria-label",A[k]);});
-  drawWJ();drawPF();drawNut();drawDx();drawFF();drawGerm();drawGloss();drawInv();drawShare();drawInfo();linkGloss();if(ttsOn)ttsStop();else paintListen();$("gt-intro").innerHTML=cites(S.germ.test.intro);["n","k"].forEach(x=>$("gt-l"+x).textContent=S.germ.test[x]);$("gt-lp").textContent=S.germ.test.pct;$("gm-svg").setAttribute("aria-label",S.germ.aria);drawGt();wireCites();
+  drawWJ();drawPF();drawNut();drawDx();drawFF();drawGerm();drawGloss();drawInv();drawShare();drawInfo();linkGloss();ttsStop();$("gt-intro").innerHTML=cites(S.germ.test.intro);["n","k"].forEach(x=>$("gt-l"+x).textContent=S.germ.test[x]);$("gt-lp").textContent=S.germ.test.pct;$("gm-svg").setAttribute("aria-label",S.germ.aria);drawGt();wireCites();
   $("chkIntro").textContent=S.ui.chkIntro;document.querySelectorAll("#refs .chk").forEach(e=>{e.textContent=S.ui.chk[e.className.split("chk-")[1]];});
   drawHero();drawPlant();drawSort();drawPhoto();drawTypes();drawResp();drawOsm();drawVpd();drawTrans();drawBarrel();drawSym();drawHor();drawSal();drawQuiz();
   $("uptoastmsg").textContent=S.ui.update;$("uptoastgo").textContent=S.ui.refresh;
