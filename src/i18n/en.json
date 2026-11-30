@@ -1911,7 +1911,9 @@
    "copyFail": "Could not copy. Press and hold the link to copy it.",
    "more": "More…",
    "qr": "QR code that opens the Crop Physiology app",
-   "msg": "Crop Physiology: a free app that shows how crops grow, in English, Chinese and Malay. It works offline once opened."
+   "msg": "Crop Physiology: a free app that shows how crops grow, in English, Chinese and Malay. It works offline once opened.",
+   "shareLesson": "Share this lesson",
+   "lessonMsg": "Crop Physiology, Lesson {n}: {name}. A free lesson in English, Chinese and Malay."
   },
   "info": {
    "flower": {

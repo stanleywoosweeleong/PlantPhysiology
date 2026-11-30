@@ -1,6 +1,6 @@
 # Bahasa Melayu translation review checklist
 
-For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 1370 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 1372 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *Ringkasan: senarai semak ini untuk penyemak bahasa. Setiap item menunjukkan teks Inggeris dan terjemahan Bahasa Melayu yang digunakan sekarang. Tandakan item yang betul; jika perlu dibetulkan, tulis ayat yang betul di bawahnya. Mulakan dengan istilah utama dan nasihat keselamatan.*
 
@@ -958,6 +958,12 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.share.msg`
   - EN: Crop Physiology: a free app that shows how crops grow, in English, Chinese and Malay. It works offline once opened.
   - BM: Fisiologi Tanaman: aplikasi percuma tentang cara tanaman tumbuh, dalam bahasa Inggeris, Cina dan Melayu. Ia berfungsi di luar talian selepas dibuka sekali.
+- [ ] `j.share.shareLesson`
+  - EN: Share this lesson
+  - BM: Kongsi pelajaran ini
+- [ ] `j.share.lessonMsg`
+  - EN: Crop Physiology, Lesson {n}: {name}. A free lesson in English, Chinese and Malay.
+  - BM: Fisiologi Tanaman, Pelajaran {n}: {name}. Pelajaran percuma dalam bahasa Inggeris, Cina dan Melayu.
 
 ### Lesson 1 · Plant explorer, close-up labels and crop sorter
 

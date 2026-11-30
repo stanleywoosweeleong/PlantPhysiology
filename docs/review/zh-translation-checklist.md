@@ -1,6 +1,6 @@
 # Chinese (Simplified) translation review checklist
 
-For the reviewer of the Chinese (Simplified) text in **Crop Physiology**. It covers all 1370 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Chinese (Simplified) text in **Crop Physiology**. It covers all 1372 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *摘要：这份清单供中文审稿人使用。每一项都并列英文原文和目前的中文译文。确认无误就打勾；需要修改的，请把正确的写法写在下面。请先处理“关键术语”和“与安全有关的建议”。*
 
@@ -946,6 +946,12 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
 - [ ] `j.share.msg`
   - EN: Crop Physiology: a free app that shows how crops grow, in English, Chinese and Malay. It works offline once opened.
   - 中文: 《作物生理》：免费学习作物怎样生长的应用，有英文、中文和马来文。打开一次后就能离线使用。
+- [ ] `j.share.shareLesson`
+  - EN: Share this lesson
+  - 中文: 分享这一课
+- [ ] `j.share.lessonMsg`
+  - EN: Crop Physiology, Lesson {n}: {name}. A free lesson in English, Chinese and Malay.
+  - 中文: 《作物生理》第 {n} 课：{name}。免费课程，有英文、中文和马来文。
 
 ### Lesson 1 · Plant explorer, close-up labels and crop sorter
 

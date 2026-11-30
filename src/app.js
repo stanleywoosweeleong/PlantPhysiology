@@ -202,7 +202,7 @@ function paintMissions(){
   const n=MKEYS.filter(k=>stars[k]).length;
   MKEYS.forEach(k=>{const m=$("ms-"+k),d=!!stars[k];m.className="mission"+(d?" done":"");
     m.innerHTML=icon(d?"star":"target")+`<span>${d?S.ui.missionDone:S.ui.mission}${S.missions[k]}</span>`+(d?`<button type="button" class="mbtn" data-replay="${k}">${S.ui.replay}</button>`:"");});
-  $("resetAll").textContent=S.ui.resetAll;$("resetAll").hidden=!(n||answers.some(a=>a!=null));
+  $("resetAll").textContent=S.ui.resetAll;$("resetAll").hidden=!(n||answers.some(a=>a!=null)||Object.keys(invTried).length);
   $("starCount").textContent=n+"/"+NL;
   $("startProgress").textContent=n?fill(S.ui.progress,{n}):"";
   document.querySelectorAll("#sheetList a").forEach(a=>{a.querySelector(".st").textContent=stars[a.getAttribute("href").slice(1)]?"★":"";});
@@ -697,7 +697,7 @@ function drawInv(){
 $("inv-list").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset;
   if(d.inv!=null)invPick[d.inv]=+d.o;
   else if(d.invagain)delete invPick[d.invagain];
-  else if(d.tried){if(invTried[d.tried])delete invTried[d.tried];else invTried[d.tried]=1;store.set("cpfs-inv",invTried);}
+  else if(d.tried){if(invTried[d.tried])delete invTried[d.tried];else invTried[d.tried]=1;store.set("cpfs-inv",invTried);paintMissions();}
   else return;
   drawInv();});
 
@@ -712,6 +712,14 @@ async function copyLink(){
     const ok=document.execCommand("copy");t.remove();toast(ok?S.share.copied:S.share.copyFail);}catch(e){toast(S.share.copyFail);}
 }
 $("sh-copy").onclick=copyLink;
+/* a WhatsApp button under each lesson's introduction, sending that lesson's title and its own link */
+const WA_ICON='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round"/><path d="M8.600 8.200c.3-.6.6-.6.9-.6h.6c.2 0 .4.1.5.4l.8 1.900c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.5.9 1.300 1.700 2.300 2.200.2.1.4.1.5 0l.6-.7c.2-.2.4-.2.6-.1l1.800.9c.2.1.3.3.3.5 0 .6-.3 1.500-1.400 1.800-1 .3-2.800-.2-4.500-1.700-1.700-1.500-2.500-3.200-2.400-4.300z" fill="currentColor"/></svg>';
+function paintLessonShare(){
+  VIEWS.slice(1,NL+1).forEach((v,i)=>{const head=$("view-"+v).querySelector(".head");let a=head.querySelector(".lshare");
+    if(!a){a=document.createElement("a");a.className="btn lshare";a.target="_blank";a.rel="noopener";head.appendChild(a);}
+    const n=i+1,msg=fill(S.share.lessonMsg,{n,name:S.views[n][0]});
+    a.href="https://wa.me/?text="+encodeURIComponent(msg+"\n"+APP_URL+"#"+v);a.innerHTML=WA_ICON+"<span>"+S.share.shareLesson+"</span>";});
+}
 $("sh-more").onclick=()=>{navigator.share({title:document.title,text:S.share.msg,url:APP_URL}).catch(()=>{});};
 
 /* printing: open closed "go deeper" panels so their findings print, then restore them */
@@ -1438,7 +1446,7 @@ function applyLang(){
   document.querySelectorAll(".farm h3").forEach(h=>h.insertAdjacentHTML("afterbegin",icon("tractor","24 24")));
   paintNav();paintCrops();drawStress();drawDeeper();
   const A=S.aria;[["hero","hero"],["md-svg","md"],["ps-scene","psScene"],["ps-chart","psChart"],["ty-svg","ty"],["rs-scene","rs"],["os-svg","os"],["vp-scene","vp"],["tr-svg","tr"],["barrel","barrel"],["sal-chart","sal"]].forEach(([id,k])=>{const e=$(id);if(e)e.setAttribute("aria-label",A[k]);});
-  drawWJ();drawPF();drawNut();drawDx();drawFF();drawGerm();drawGloss();drawInv();drawShare();drawInfo();linkGloss();ttsStop();$("gt-intro").innerHTML=cites(S.germ.test.intro);["n","k"].forEach(x=>$("gt-l"+x).textContent=S.germ.test[x]);$("gt-lp").textContent=S.germ.test.pct;$("gm-svg").setAttribute("aria-label",S.germ.aria);drawGt();wireCites();
+  drawWJ();drawPF();drawNut();drawDx();drawFF();drawGerm();drawGloss();drawInv();drawShare();paintLessonShare();drawInfo();linkGloss();ttsStop();$("gt-intro").innerHTML=cites(S.germ.test.intro);["n","k"].forEach(x=>$("gt-l"+x).textContent=S.germ.test[x]);$("gt-lp").textContent=S.germ.test.pct;$("gm-svg").setAttribute("aria-label",S.germ.aria);drawGt();wireCites();
   $("chkIntro").textContent=S.ui.chkIntro;document.querySelectorAll("#refs .chk").forEach(e=>{e.textContent=S.ui.chk[e.className.split("chk-")[1]];});
   drawHero();drawPlant();drawSort();drawPhoto();drawTypes();drawResp();drawOsm();drawVpd();drawTrans();drawBarrel();drawSym();drawHor();drawSal();drawQuiz();
   const LB=S.ui.labels;$("starPill").title=LB.stars;$("starPill").setAttribute("aria-label",LB.stars);$("themeBtn").setAttribute("aria-label",LB.theme);$("themeBtn").title=LB.theme;

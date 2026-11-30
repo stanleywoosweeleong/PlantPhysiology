@@ -186,6 +186,21 @@ const views = p => p.evaluate(() => [...document.querySelectorAll("section.view"
     await p.context().close();
   }
 
+  /* link previews for WhatsApp and others; per-lesson WhatsApp links; reset offered after only an investigation */
+  {
+    const html = fs.readFileSync(path.resolve(process.argv[2] || "index.html"), "utf8");
+    const img = (html.match(/property="og:image" content="([^"]+)"/) || [])[1] || "";
+    check("link-preview tags present (title, description, 1200x630 picture)", /og:title/.test(html) && /og:description/.test(html) &&
+      img.endsWith("icons/og-image.png") && fs.existsSync(path.join(ROOT, "icons/og-image.png")));
+    const p = await page(b, "zh", "germination", { http: true });
+    const href = await p.getAttribute("#view-germination .lshare", "href");
+    check("each lesson has a WhatsApp link to itself", decodeURIComponent(href).includes("#germination") && (await p.$$eval(".lshare", e => e.length)) === 9);
+    await p.evaluate(() => location.hash = "investigate"); await p.waitForTimeout(200);
+    await p.$eval("#inv-dye [data-tried]", x => x.click()); await p.evaluate(() => location.hash = "start"); await p.waitForTimeout(200);
+    check("Reset all progress is offered after only an investigation is ticked", !(await p.evaluate(() => document.querySelector("#resetAll").hidden)));
+    await p.context().close();
+  }
+
   /* a double tap on Next moves one lesson, not two, and the page cannot be double-tap zoomed */
   {
     const p = await page(b, "en", "water");
