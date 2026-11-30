@@ -169,7 +169,7 @@
   "h161": "Semai pada kedalaman kira-kira dua kali lebar biji, atau ikut arahan pada paket. Biji kecil disemai dekat permukaan.[[umnseeds]][[openstax322]]",
   "h162": "Pastikan batas semaian lembap tetapi bersaliran baik. Air yang memenuhi liang tanah menolak keluar oksigen yang diperlukan oleh biji dan anak benih.[[wiebold]]",
   "h163": "Biji bercambah lebih cepat dan lebih sihat dalam tanah yang hangat. Tanah yang sejuk dan basah menggalakkan reput rebah, penyakit yang membunuh anak benih di permukaan tanah.[[umnseeds]]",
-  "h164": "Biji benih tahan lebih lama jika disimpan di tempat yang lebih sejuk dan kering.[[faogene]] Simpan dalam bekas kedap udara di tempat sejuk, dan beli hanya jumlah yang akan digunakan dalam dua atau tiga tahun.[[umnseeds]]"
+  "h164": "Biji tanaman seperti jagung dan padi tahan lebih lama jika disimpan di tempat yang lebih sejuk dan kering.[[faogene]] Simpan dalam bekas kedap udara di tempat sejuk, dan beli hanya jumlah yang akan digunakan dalam dua atau tiga tahun.[[umnseeds]] Biji durian, rambutan, manggis, mangga dan nangka berbeza: pengeringan atau kesejukan membunuhnya, jadi tanamlah segera selepas dikutip.[[faotree]]"
  },
  "j": {
   "ui": {
@@ -910,7 +910,7 @@
     "Biji benih dan anak benih sering lebih sensitif terhadap garam berbanding tanaman yang sudah teguh. Kemasinan tanah permukaan melebihi kira-kira 4 dS/m boleh melambatkan atau menghentikan percambahan.[[fao29]]"
    ],
    "germination": [
-    "Pada jagung dan padi, akar pertama keluar dibalut sarung (koleoriza), kemudian pucuk naik di dalam koleoptilnya. Dalam cahaya, koleoptil berhenti memanjang dan daun terbuka. Akar pertama mati tidak lama kemudian, dan akar dari pangkal batang membentuk sistem akar serabut.[[openstax322]]",
+    "Pada jagung dan padi, akar pertama keluar dibalut sarung (koleoriza), kemudian pucuk naik di dalam koleoptilnya. Dalam cahaya, koleoptil berhenti memanjang dan daun terbuka.[[openstax322]] Kemudian, akar yang tumbuh dari pangkal batang menjadi sistem akar utama. Pada jagung, akar pertama boleh terus berfungsi sepanjang hayat pokok.[[hochholdinger]]",
     "Pada kacang, pucuk ditarik naik sebagai cangkuk, yang melindungi hujung yang lembut semasa menembusi tanah. Dalam cahaya, cangkuk itu menjadi lurus.[[openstax322]]",
     "Simpanan makanan bijirin jagung ialah endospermanya. Semasa bercambah, sel aleuron di lapisan luar membebaskan enzim yang memecahkan simpanan itu, dan skutelum menyalurkan makanan kepada embrio.[[openstax322]]",
     "Sesetengah biji kekal dorman walaupun lembap. Kulit biji yang keras mungkin perlu ditoreh atau direndam dalam air panas; biji lain memerlukan tempoh sejuk, cahaya atau api sebelum tumbuh.[[openstax322]]",
@@ -1358,7 +1358,17 @@
     "good": "{p}% ialah biji yang baik. Untuk mendapat 100 pokok, semai kira-kira {s} biji.[[uaexgerm]]",
     "low": "Hanya {p}%. Jika kurang daripada 85%, bahagikan kadar semaian biasa dengan kadar percambahan: untuk mendapat 100 pokok, semai kira-kira {s} biji. Atau beli biji yang lebih baharu.[[uaexgerm]][[umnseeds]]",
     "none": "Tiada yang bercambah. Biji ini mungkin sudah mati. Jangan semai."
-   }
+   },
+   "rice": [
+    [
+     "Sarung memanjang, akar menunggu",
+     "Tanpa oksigen, akar dan daun pertama padi tidak tumbuh, tetapi koleoptil tetap memanjang.[[magneschi]]"
+    ],
+    [
+     "Snorkel menjangkau ke atas",
+     "Koleoptil yang berongga terus tumbuh ke arah air yang lebih banyak udara, seperti snorkel, supaya oksigen sampai ke biji.[[magneschi]]"
+    ]
+   ]
   }
  }
 }

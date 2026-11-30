@@ -1,6 +1,6 @@
 # Bahasa Melayu translation review checklist
 
-For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 925 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 929 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *Ringkasan: senarai semak ini untuk penyemak bahasa. Setiap item menunjukkan teks Inggeris dan terjemahan Bahasa Melayu yang digunakan sekarang. Tandakan item yang betul; jika perlu dibetulkan, tulis ayat yang betul di bawahnya. Mulakan dengan istilah utama dan nasihat keselamatan.*
 
@@ -645,8 +645,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Seeds come up sooner and healthier in warm soil. Cool, wet soil favours damping-off, a disease that kills young seedlings at the soil surface.[umnseeds]
   - BM: Biji bercambah lebih cepat dan lebih sihat dalam tanah yang hangat. Tanah yang sejuk dan basah menggalakkan reput rebah, penyakit yang membunuh anak benih di permukaan tanah.[umnseeds]
 - [ ] `h.h164`
-  - EN: Seed lives longer the cooler and drier it is kept.[faogene] Store it in an airtight container in a cool place, and buy only what you will use in two or three years.[umnseeds]
-  - BM: Biji benih tahan lebih lama jika disimpan di tempat yang lebih sejuk dan kering.[faogene] Simpan dalam bekas kedap udara di tempat sejuk, dan beli hanya jumlah yang akan digunakan dalam dua atau tiga tahun.[umnseeds]
+  - EN: Seeds of crops such as maize and rice live longer the cooler and drier they are kept.[faogene] Store them airtight in a cool place, and buy only what you will use in two or three years.[umnseeds] Seeds of durian, rambutan, mangosteen, mango and jackfruit are different: drying or cold kills them, so plant them soon after collecting.[faotree]
+  - BM: Biji tanaman seperti jagung dan padi tahan lebih lama jika disimpan di tempat yang lebih sejuk dan kering.[faogene] Simpan dalam bekas kedap udara di tempat sejuk, dan beli hanya jumlah yang akan digunakan dalam dua atau tiga tahun.[umnseeds] Biji durian, rambutan, manggis, mangga dan nangka berbeza: pengeringan atau kesejukan membunuhnya, jadi tanamlah segera selepas dikutip.[faotree]
 
 ## 4. Tool text, quiz and research findings
 
@@ -2213,8 +2213,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Seeds and seedlings are often more sensitive to salt than the established crop. Surface-soil salinity above about 4 dS/m can slow or stop germination.[fao29]
   - BM: Biji benih dan anak benih sering lebih sensitif terhadap garam berbanding tanaman yang sudah teguh. Kemasinan tanah permukaan melebihi kira-kira 4 dS/m boleh melambatkan atau menghentikan percambahan.[fao29]
 - [ ] `j.deeper.germination.0`
-  - EN: In maize and rice the first root comes out wrapped in a sheath (the coleorhiza), then the shoot comes up inside its coleoptile. In the light the coleoptile stops growing and the leaves unfold. The first root soon dies, and roots from the stem base form the fibrous root system.[openstax322]
-  - BM: Pada jagung dan padi, akar pertama keluar dibalut sarung (koleoriza), kemudian pucuk naik di dalam koleoptilnya. Dalam cahaya, koleoptil berhenti memanjang dan daun terbuka. Akar pertama mati tidak lama kemudian, dan akar dari pangkal batang membentuk sistem akar serabut.[openstax322]
+  - EN: In maize and rice the first root comes out wrapped in a sheath (the coleorhiza), then the shoot comes up inside its coleoptile. In the light the coleoptile stops growing and the leaves unfold.[openstax322] Later, roots growing from the stem base become the main root system. In maize the first roots can keep working for the plant's whole life.[hochholdinger]
+  - BM: Pada jagung dan padi, akar pertama keluar dibalut sarung (koleoriza), kemudian pucuk naik di dalam koleoptilnya. Dalam cahaya, koleoptil berhenti memanjang dan daun terbuka.[openstax322] Kemudian, akar yang tumbuh dari pangkal batang menjadi sistem akar utama. Pada jagung, akar pertama boleh terus berfungsi sepanjang hayat pokok.[hochholdinger]
 - [ ] `j.deeper.germination.1`
   - EN: In beans the shoot is pulled up as a hook, which shields the delicate tip as it pushes through the soil. In the light the hook straightens.[openstax322]
   - BM: Pada kacang, pucuk ditarik naik sebagai cangkuk, yang melindungi hujung yang lembut semasa menembusi tanah. Dalam cahaya, cangkuk itu menjadi lurus.[openstax322]
@@ -2953,6 +2953,18 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.germ.test.none`
   - EN: None sprouted. This seed is probably dead. Do not sow it.
   - BM: Tiada yang bercambah. Biji ini mungkin sudah mati. Jangan semai.
+- [ ] `j.germ.rice.0.0`
+  - EN: Sheath grows, root waits
+  - BM: Sarung memanjang, akar menunggu
+- [ ] `j.germ.rice.0.1`
+  - EN: Without oxygen the root and first leaf of rice do not grow, but the coleoptile still lengthens.[magneschi]
+  - BM: Tanpa oksigen, akar dan daun pertama padi tidak tumbuh, tetapi koleoptil tetap memanjang.[magneschi]
+- [ ] `j.germ.rice.1.0`
+  - EN: Snorkel reaches up
+  - BM: Snorkel menjangkau ke atas
+- [ ] `j.germ.rice.1.1`
+  - EN: The hollow coleoptile keeps growing up towards the better-aired water, like a snorkel, so oxygen can reach the seed.[magneschi]
+  - BM: Koleoptil yang berongga terus tumbuh ke arah air yang lebih banyak udara, seperti snorkel, supaya oksigen sampai ke biji.[magneschi]
 
 ## Sending corrections
 

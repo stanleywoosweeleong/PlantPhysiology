@@ -56,6 +56,8 @@ const REFS=[
  ["wiebold","Wiebold WJ (2013). <i>Heavy rains exclude oxygen needed for seedling health from soils</i>. Integrated Pest &amp; Crop Management News, University of Missouri.","","https://ipm.missouri.edu/cropPest/2013/5/Heavy-Rains-Exclude-Oxygen-Needed-for-Seedling-Health-from-Soils"],
  ["faogene","FAO (2014). <i>Genebank Standards for Plant Genetic Resources for Food and Agriculture</i>, revised edition. FAO, Rome.","","https://www.fao.org/3/i3704e/i3704e.pdf"],
  ["oecdmaize","OECD (2003). <i>Consensus document on the biology of Zea mays subsp. mays (maize)</i>. Series on Harmonisation of Regulatory Oversight in Biotechnology No. 27, ENV/JM/MONO(2003)11. OECD, Paris.","","https://one.oecd.org/document/ENV/JM/MONO(2003)11/en/pdf"],
+ ["faotree","FAO. <i>Collection, storage and treatment of tree seeds</i>, section 6: Seed storage. Food and Agriculture Organization of the United Nations.","","https://www.fao.org/4/ad226e/AD226E06.htm"],
+ ["hochholdinger","Hochholdinger F, Woll K, Sauer M, Dembinsky D (2004). Genetic dissection of root formation in maize (<i>Zea mays</i>) reveals root-type specific developmental programmes. <i>Annals of Botany</i> 93: 359–368.","10.1093/aob/mch056"],
  ["tyree","Tyree MT (1997). The cohesion–tension theory of sap ascent: current controversies. <i>Journal of Experimental Botany</i> 48: 1753–1765.","10.1093/jxb/48.10.1753"],
  ["grossiord","Grossiord C, Buckley TN, Cernusak LA, Novick KA, Poulter B, Siegwolf RTW, Sperry JS, McDowell NG (2020). Plant responses to rising vapor pressure deficit. <i>New Phytologist</i> 226: 1550–1566.","10.1111/nph.16485"],
  ["white","White PJ, Broadley MR (2003). Calcium in plants. <i>Annals of Botany</i> 92: 487–511.","10.1093/aob/mcg164"],
@@ -121,8 +123,8 @@ const REFS=[
  ["autio","Autio WR, Bramlage WJ. <i>Foliar Calcium Sprays for Apples</i>. Fact sheet F-119R. University of Massachusetts Extension.","","https://www.uvm.edu/~orchard/fruit/treefruit/tf_horticulture/AppleHortBasics/Readings/AutioFoliarCa.pdf"]
 ];
 /* how far the lesson claims citing each source were compared with it (from the citation check) */
-const CHECKED={full:"uaexgerm ucdrag apg ainsworth ehleringer zhu peng buckley grossiord white fao56 knoblauch lemoine smith fao29 chaves hatfield bailey okco2 umncorn umdwilt ugadisease msu2 umnseeds openstax propg broschat_palm umn_graft chau_durian rossouw lopez_girdle osugi promusa openstax305 openstax303 openstax322 mg040 moreno udcalcium autio neumann winterholtum fu2011",
- partial:"oecdmaize magneschi kumarladha ncsudeep wiebold faogene scoffoni amthor maas manik faopostharvest msu9 fatima kitinoja langdale ming marshall07 openstax8",abstract:"gealy hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid postma yang2015 borland winter sage_sultmanis brownhu miwa"};
+const CHECKED={full:"faotree uaexgerm ucdrag apg ainsworth ehleringer zhu peng buckley grossiord white fao56 knoblauch lemoine smith fao29 chaves hatfield bailey okco2 umncorn umdwilt ugadisease msu2 umnseeds openstax propg broschat_palm umn_graft chau_durian rossouw lopez_girdle osugi promusa openstax305 openstax303 openstax322 mg040 moreno udcalcium autio neumann winterholtum fu2011",
+ partial:"hochholdinger oecdmaize magneschi kumarladha ncsudeep wiebold faogene scoffoni amthor maas manik faopostharvest msu9 fatima kitinoja langdale ming marshall07 openstax8",abstract:"gealy hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid postma yang2015 borland winter sage_sultmanis brownhu miwa"};
 const chkOf=k=>Object.keys(CHECKED).find(c=>CHECKED[c].split(" ").includes(k))||"none";
 const refNo={};let pendingRef=null,returnTo=null,pendingScroll=null;
 $("refs").innerHTML=REFS.map((r,i)=>{refNo[r[0]]=i+1;
@@ -563,8 +565,8 @@ function drawGerm(){
     if(st>=4){if(s.mono){line(`M${x-4} ${y}q-22 14 -34 40`,2.5);line(`M${x+4} ${y}q22 14 32 44`,2.5);}
       else{const b=y+ry;[[14,-16],[26,18],[38,-14]].forEach(([d,w])=>line(`M${x-2} ${b+d}l${w} ${Math.abs(w)*.6}`,1.8));}}}
   /* shoot */
-  const top=o.stall?y-46:st>=4?SY-58:o.shootOnly?SY-14:(y+SY)/2;
-  if(st>=3){
+  const top=o.stall?y-46:st>=4?SY-58:o.shootOnly?(st>=3?SY-14:(y+SY)/2):(y+SY)/2;
+  if(st>=3||(o.shootOnly&&st>=2)){
     if(s.mono){const pale=o.stall?"#e2d58a":"#cfe3a0";
       add(svg,"path",{d:`M${x} ${y-ry}L${x} ${Math.max(top,SY-14)}`,stroke:pale,"stroke-width":s.big?6:4,"stroke-linecap":"round",fill:"none"});
       if(st>=4){const leaf=(bx,by,tx,ty,w)=>{const mx=(bx+tx)/2,my=(by+ty)/2,dx=tx-bx,dy=ty-by,L=Math.hypot(dx,dy),px=-dy/L*w,py=dx/L*w;
@@ -581,12 +583,13 @@ function drawGerm(){
   if(o.rot&&st>=1)add(svg,"circle",{cx:x,cy:y,r:rx+12,fill:"#2f2a1d",opacity:.55});
   add(svg,"ellipse",{cx:x,cy:y,rx,ry,fill:o.rot&&st>=1?"#6d5a3a":sc,stroke:"#3a2a1a","stroke-width":1.2});
   /* labels */
-  lbl(svg,14,26,`${st+1}. ${G.stages[st]}`,"start");
+  const rs=o.shootOnly&&st>=2?G.rice[st-2]:null,stName=rs?rs[0]:G.stages[st],stText=rs?rs[1]:G.stageText[st];
+  lbl(svg,14,26,`${st+1}. ${stName}`,"start");
   if(gStage>=o.end&&!gTimer){const m=G.end[o.why];lbl(svg,14,50,m[0],"start",o.end===4?"var(--leaf)":"var(--warn)");}
   /* readout */
   const done=gStage>=o.end&&!gTimer;
-  $("gm-name").textContent=done?G.end[o.why][0]:G.stages[st];
-  $("gm-text").innerHTML=done?cites(G.end[o.why][1]):cites(G.stageText[st]);
+  $("gm-name").textContent=done?G.end[o.why][0]:stName;
+  $("gm-text").innerHTML=done?cites(G.end[o.why][1]):cites(stText);
   wireCites();
   if(done&&o.end===4&&!gWon[s.k]){gWon[s.k]=1;store.set("cpfs-germ",gWon);drawGerm();}
   mission("germination",GSEEDS.every(q=>gWon[q.k]));

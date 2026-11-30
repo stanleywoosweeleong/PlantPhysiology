@@ -169,7 +169,7 @@
   "h161": "Sow at about twice the seed's width, or as the packet says. Small seeds go near the surface.[[umnseeds]][[openstax322]]",
   "h162": "Keep the seedbed moist but drained. Water that fills the soil pores pushes out the oxygen seeds and seedlings need.[[wiebold]]",
   "h163": "Seeds come up sooner and healthier in warm soil. Cool, wet soil favours damping-off, a disease that kills young seedlings at the soil surface.[[umnseeds]]",
-  "h164": "Seed lives longer the cooler and drier it is kept.[[faogene]] Store it in an airtight container in a cool place, and buy only what you will use in two or three years.[[umnseeds]]"
+  "h164": "Seeds of crops such as maize and rice live longer the cooler and drier they are kept.[[faogene]] Store them airtight in a cool place, and buy only what you will use in two or three years.[[umnseeds]] Seeds of durian, rambutan, mangosteen, mango and jackfruit are different: drying or cold kills them, so plant them soon after collecting.[[faotree]]"
  },
  "j": {
   "ui": {
@@ -910,7 +910,7 @@
     "Seeds and seedlings are often more sensitive to salt than the established crop. Surface-soil salinity above about 4 dS/m can slow or stop germination.[[fao29]]"
    ],
    "germination": [
-    "In maize and rice the first root comes out wrapped in a sheath (the coleorhiza), then the shoot comes up inside its coleoptile. In the light the coleoptile stops growing and the leaves unfold. The first root soon dies, and roots from the stem base form the fibrous root system.[[openstax322]]",
+    "In maize and rice the first root comes out wrapped in a sheath (the coleorhiza), then the shoot comes up inside its coleoptile. In the light the coleoptile stops growing and the leaves unfold.[[openstax322]] Later, roots growing from the stem base become the main root system. In maize the first roots can keep working for the plant's whole life.[[hochholdinger]]",
     "In beans the shoot is pulled up as a hook, which shields the delicate tip as it pushes through the soil. In the light the hook straightens.[[openstax322]]",
     "A maize grain's food store is its endosperm. When it germinates, the outer aleurone cells release enzymes that break the store down, and the scutellum passes the food to the embryo.[[openstax322]]",
     "Some seeds stay dormant even when moist. A hard seed coat may need nicking or a hot-water soak; other seeds need a cold spell, light or even fire before they grow.[[openstax322]]",
@@ -1358,7 +1358,17 @@
     "good": "{p}% is good seed. To raise 100 plants, sow about {s} seeds.[[uaexgerm]]",
     "low": "Only {p}%. Below 85%, divide your normal seeding rate by the germination rate: to raise 100 plants, sow about {s} seeds. Or buy fresher seed.[[uaexgerm]][[umnseeds]]",
     "none": "None sprouted. This seed is probably dead. Do not sow it."
-   }
+   },
+   "rice": [
+    [
+     "Sheath grows, root waits",
+     "Without oxygen the root and first leaf of rice do not grow, but the coleoptile still lengthens.[[magneschi]]"
+    ],
+    [
+     "Snorkel reaches up",
+     "The hollow coleoptile keeps growing up towards the better-aired water, like a snorkel, so oxygen can reach the seed.[[magneschi]]"
+    ]
+   ]
   }
  }
 }
