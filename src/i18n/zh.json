@@ -827,7 +827,21 @@
    "down": "糖 ↓",
    "rootX": "根的横切面",
    "hair": "根毛",
-   "endo": "内皮层"
+   "endo": "内皮层",
+   "leafSec": "叶片横切面",
+   "upEpi": "上表皮",
+   "pal": "栅栏组织",
+   "spg": "海绵组织",
+   "air": "气腔",
+   "vein": "叶脉",
+   "loEpi": "下表皮",
+   "flowerSec": "花的纵切面",
+   "stigma": "柱头",
+   "anther": "花药（花粉）",
+   "petal": "花瓣",
+   "ovule": "胚珠",
+   "ovary": "子房",
+   "sepal": "萼片"
   }
  }
 }

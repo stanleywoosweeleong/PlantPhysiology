@@ -827,7 +827,21 @@
    "down": "gula ↓",
    "rootX": "Keratan rentas akar",
    "hair": "akar rambut",
-   "endo": "endodermis"
+   "endo": "endodermis",
+   "leafSec": "Keratan rentas daun",
+   "upEpi": "epidermis atas",
+   "pal": "sel palisad",
+   "spg": "sel span",
+   "air": "ruang udara",
+   "vein": "urat daun",
+   "loEpi": "epidermis bawah",
+   "flowerSec": "Keratan membujur bunga",
+   "stigma": "stigma",
+   "anther": "anter (debunga)",
+   "petal": "kelopak",
+   "ovule": "ovul",
+   "ovary": "ovari",
+   "sepal": "sepal"
   }
  }
 }

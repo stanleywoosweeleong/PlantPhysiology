@@ -827,7 +827,21 @@
    "down": "sugar ↓",
    "rootX": "Root, cut across",
    "hair": "root hair",
-   "endo": "endodermis"
+   "endo": "endodermis",
+   "leafSec": "Leaf, cut across",
+   "upEpi": "upper epidermis",
+   "pal": "palisade cells",
+   "spg": "spongy cells",
+   "air": "air space",
+   "vein": "vein",
+   "loEpi": "lower epidermis",
+   "flowerSec": "Flower, cut in half",
+   "stigma": "stigma",
+   "anther": "anther (pollen)",
+   "petal": "petal",
+   "ovule": "ovules",
+   "ovary": "ovary",
+   "sepal": "sepal"
   }
  }
 }
