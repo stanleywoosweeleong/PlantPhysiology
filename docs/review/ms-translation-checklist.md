@@ -37,7 +37,7 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 | ☐ | `j.vp.surface` | leaf surface, magnified | permukaan daun, dibesarkan | Picture label, must stay short. |
 | ☐ | `h.h77` | How hard the air pulls depends on its <b>drying power</b> (vapour pressure deficit, VPD): hot, dry air pulls hard; cool, humid air barely pulls. Wind and bright sun increase the pull further.[fao56] When the pull is strong the plant narrows its pores to save water. That also cuts the carbon dioxide coming in, so sugar-making and growth slow down, even when the soil is moist.[grossiord] | Kuat atau lemahnya tarikan udara bergantung pada <b>kuasa pengeringnya</b> (defisit tekanan wap, VPD): udara panas dan kering menarik dengan kuat; udara sejuk dan lembap hampir tidak menarik. Angin dan cahaya terik menguatkan lagi tarikan itu.[fao56] Apabila tarikan kuat, pokok mengecilkan liangnya untuk menjimatkan air. Ini juga mengurangkan karbon dioksida yang masuk, jadi pembuatan gula dan pertumbuhan menjadi perlahan, walaupun tanah lembap.[grossiord] | “Drying power of the air” (kuasa pengering udara), the app’s plain name for VPD. |
 | ☐ | `j.sal.crops.21` | Cowpea | Kacang mata hitam | Cowpea. Is “kacang mata hitam” right for Malaysia, or is another name more familiar to farmers? |
-| ☐ | `h.h95` | <b>Marcotting (air layering)</b> works because removing a ring of bark cuts the phloem. Sugar and hormones collect above the cut and new roots form there.[propg][lemoine] | <b>Tut (marcotting)</b> berjaya kerana membuang segelang kulit kayu memutuskan floem. Gula dan hormon terkumpul di atas potongan itu, dan akar baharu tumbuh di situ.[propg][lemoine] | Marcotting / air layering (tut). Is “tut” the word farmers use? |
+| ☐ | `h.h95` | <b>Marcotting (air layering)</b> works because removing a ring of bark cuts the phloem. Sugar and hormones collect above the cut and new roots form there.[propg][lemoine] | <b>Tut</b> berjaya kerana membuang segelang kulit kayu memutuskan floem. Gula dan hormon terkumpul di atas potongan itu, dan akar baharu tumbuh di situ.[propg][lemoine] | Marcotting / air layering (tut). Is “tut” the word farmers use? |
 | ☐ | `h.h34` | <b>Grafting and budding</b> need cambium, so they work on dicot trees such as durian and mango, but not on palms, which have no cambium.[umn_graft][chau_durian][broschat_palm] | <b>Cantuman dan cantuman mata tunas</b> memerlukan kambium. Jadi ia berjaya pada pokok dikotiledon seperti durian dan mangga, tetapi tidak pada pokok palma, yang tiada kambium.[umn_graft][chau_durian][broschat_palm] | Grafting and budding (cantuman, cantuman mata tunas). |
 | ☐ | `j.parts.7.3` | On the farm: a graft takes only when the cambium of scion and rootstock touch. Line them up carefully. | Di kebun: cantuman hanya menjadi apabila kambium sion dan kambium pokok penanti bersentuhan. Padankan kedua-duanya dengan teliti. | Scion and rootstock (sion, pokok penanti). |
 | ☐ | `h.h37` | <b>Rooting depth depends on the crop and the soil</b> more than on the monocot or dicot group. Shallow-rooted crops such as paddy rice feed mostly in the topsoil, so they suffer quickly when it dries, while maize and sugarcane can root much deeper.[fao56] | <b>Kedalaman akar bergantung pada jenis tanaman dan tanah,</b> lebih daripada kumpulan monokotiledon atau dikotiledon. Tanaman berakar cetek seperti padi sawah mengambil makanan terutamanya dari tanah atas, jadi ia cepat terjejas apabila tanah atas kering, manakala jagung dan tebu boleh berakar jauh lebih dalam.[fao56] | Rooting depth and topsoil wording. |
@@ -111,7 +111,7 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: A crop is a living factory. Come and run one.
   - BM: Tanaman ialah kilang yang hidup. Mari cuba kendalikannya.
 - [ ] `h.h3`
-  - EN: Nine short lessons that follow the plant science chapter of the Form 5 agriculture syllabus (Sains Tumbuhan). Play with a living picture, read what it means on your farm, and finish a mission to earn a star.
+  - EN: Nine short lessons that follow the plant science chapter of the Form 5 agriculture syllabus. Play with a living picture, read what it means on your farm, and finish a mission to earn a star.
   - BM: Sembilan pelajaran ringkas yang mengikut bab Sains Tumbuhan dalam sukatan pelajaran pertanian Tingkatan 5. Cuba gambar hidup, baca maksudnya untuk kebun anda, dan selesaikan misi untuk mendapat bintang.
 - [ ] `h.startBtn`
   - EN: Start lesson 1
@@ -153,7 +153,7 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Next crop
   - BM: Tanaman seterusnya
 - [ ] `h.h11`
-  - EN: Flowering crops fall into two groups. <b>Monocots</b> (monokotiledon) sprout with one seed leaf. <b>Dicots</b> (dikotiledon) sprout with two. The difference runs through the whole plant.[esau]
+  - EN: Flowering crops fall into two groups. <b>Monocots</b> sprout with one seed leaf. <b>Dicots</b> sprout with two. The difference runs through the whole plant.[esau]
   - BM: Tanaman berbunga terbahagi kepada dua kumpulan. <b>Monokotiledon</b> bercambah dengan satu daun benih. <b>Dikotiledon</b> bercambah dengan dua daun benih. Perbezaan ini dapat dilihat pada seluruh pokok.[esau]
 - [ ] `h.mono` · *label*
   - EN: Monocot
@@ -249,7 +249,7 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Photosynthesis: how a leaf makes food
   - BM: Fotosintesis: cara daun membuat makanan
 - [ ] `h.h40`
-  - EN: In photosynthesis (fotosintesis), leaves use sunlight to turn carbon dioxide from the air and water from the soil into sugar, and give off oxygen. Sugar is what builds grain, fruit, roots and tubers.
+  - EN: In photosynthesis, leaves use sunlight to turn carbon dioxide from the air and water from the soil into sugar, and give off oxygen. Sugar is what builds grain, fruit, roots and tubers.
   - BM: Dalam fotosintesis, daun menggunakan cahaya matahari untuk menukar karbon dioksida dari udara dan air dari tanah menjadi gula, lalu membebaskan oksigen. Gula inilah yang membina bijian, buah, akar dan ubi.
 - [ ] `h.h41`
   - EN: Leaf food-making simulator <span class="tag">Illustrative model</span>
@@ -315,7 +315,7 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Respiration: how the plant spends its sugar
   - BM: Respirasi: cara pokok membelanjakan gulanya
 - [ ] `h.h55`
-  - EN: Making sugar is only half the story. Every living cell burns sugar with oxygen to get energy for growth and upkeep. This is respiration (respirasi), and it runs day and night.
+  - EN: Making sugar is only half the story. Every living cell burns sugar with oxygen to get energy for growth and upkeep. This is respiration, and it runs day and night.
   - BM: Membuat gula hanyalah separuh cerita. Setiap sel hidup membakar gula dengan oksigen untuk mendapat tenaga bagi pertumbuhan dan penyelenggaraan. Inilah respirasi, dan ia berjalan siang dan malam.
 - [ ] `h.h56`
   - EN: One day's sugar budget <span class="tag">Illustrative model</span>
@@ -339,7 +339,7 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Only green parts in the light make sugar. Roots, stems, flowers, fruit and seeds all spend it. Over a season a crop uses a large share of the sugar it makes, often a third to a half, just to stay alive and build new tissue.[amthor]
   - BM: Hanya bahagian hijau yang terkena cahaya membuat gula. Akar, batang, bunga, buah dan biji semuanya membelanjakannya. Sepanjang satu musim, tanaman menggunakan sebahagian besar gula yang dibuatnya, selalunya satu pertiga hingga separuh, hanya untuk terus hidup dan membina tisu baharu.[amthor]
 - [ ] `h.h59`
-  - EN: A plant grows only when it makes more than it spends. The light level where the two are equal is the <b>break-even point</b> (titik keseimbangan). You can see it on the chart in Lesson 2, where the curve crosses zero.
+  - EN: A plant grows only when it makes more than it spends. The light level where the two are equal is the <b>break-even point</b>. You can see it on the chart in Lesson 2, where the curve crosses zero.
   - BM: Pokok hanya membesar apabila ia membuat lebih banyak daripada yang dibelanjakan. Aras cahaya ketika kedua-duanya sama ialah <b>titik keseimbangan</b>. Anda boleh melihatnya pada carta dalam Pelajaran 2, di tempat lengkung melintasi sifar.
 - [ ] `h.h60`
   - EN: Respiration speeds up with warmth. A common rule of thumb is a doubling for every 10 °C, though the rise is flatter in hot conditions and plants partly adjust when the warmth lasts.[atkin] Photosynthesis stops at sunset but respiration does not, so warm nights are costly. In a long-running rice trial in the Philippines, dry-season grain yield fell about 10% for each 1 °C rise in night temperature, although the researchers could not say that respiration alone was the cause.[peng]
@@ -372,7 +372,7 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Water: getting it in, and letting it go
   - BM: Air: menyerapnya, dan melepaskannya
 - [ ] `h.h69`
-  - EN: Roots take water in by osmosis (penyerapan). Almost all of it then passes straight through the plant and evaporates from the leaves (transpirasi). That stream cools the leaf and carries nutrients up from the roots.
+  - EN: Roots take water in by osmosis. Almost all of it then passes straight through the plant and evaporates from the leaves. That stream cools the leaf and carries nutrients up from the roots.
   - BM: Akar menyerap air melalui osmosis. Hampir semua air itu kemudian terus melalui pokok dan tersejat dari daun. Inilah transpirasi. Aliran air itu menyejukkan daun dan membawa nutrien naik dari akar.
 - [ ] `h.h70`
   - EN: Root cell in soil water <span class="tag">Osmosis</span>
@@ -438,7 +438,7 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Transport: moving sugar to where it is needed
   - BM: Pengangkutan: menghantar gula ke tempat yang memerlukannya
 - [ ] `h.h86`
-  - EN: A plant has two sets of pipes. One carries water up. The other carries sugar from the leaves to every part that cannot feed itself. Moving sugar is called translocation (translokasi).
+  - EN: A plant has two sets of pipes. One carries water up. The other carries sugar from the leaves to every part that cannot feed itself. Moving sugar is called translocation.
   - BM: Pokok mempunyai dua set saluran. Satu membawa air ke atas. Satu lagi membawa gula dari daun ke setiap bahagian yang tidak dapat membuat makanan sendiri. Pergerakan gula ini dipanggil translokasi.
 - [ ] `h.h87`
   - EN: Leaves and fruit: who gets the sugar? <span class="tag">Illustrative model</span>
@@ -475,7 +475,7 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - BM: <b>Lindungi daun yang dekat dengan buah</b> semasa buah membesar. Buah mendapat makanan terutamanya daripada daun yang paling dekat, dan menggunakan simpanan pokok apabila daun itu hilang.[rossouw]
 - [ ] `h.h95`
   - EN: <b>Marcotting (air layering)</b> works because removing a ring of bark cuts the phloem. Sugar and hormones collect above the cut and new roots form there.[propg][lemoine]
-  - BM: <b>Tut (marcotting)</b> berjaya kerana membuang segelang kulit kayu memutuskan floem. Gula dan hormon terkumpul di atas potongan itu, dan akar baharu tumbuh di situ.[propg][lemoine]
+  - BM: <b>Tut</b> berjaya kerana membuang segelang kulit kayu memutuskan floem. Gula dan hormon terkumpul di atas potongan itu, dan akar baharu tumbuh di situ.[propg][lemoine]
 - [ ] `h.h96`
   - EN: <b>Ring damage to the bark</b> from tools, wire or animals starves the roots and can kill a tree, even though water still moves up at first.[lopez_girdle][umn_graft]
   - BM: <b>Kulit batang yang rosak segelang</b> kerana alatan, dawai atau haiwan menyebabkan akar kebuluran dan boleh membunuh pokok, walaupun pada mulanya air masih naik ke atas.[lopez_girdle][umn_graft]
@@ -612,7 +612,7 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Numbers in the lessons point to this list of published research and reference works.
   - BM: Nombor dalam pelajaran merujuk kepada senarai kajian terbitan dan karya rujukan ini.
 - [ ] `h.note`
-  - EN: <b>How this material was prepared.</b> The choice and order of topics follow chapter 1 (Sains Tumbuhan) of the Malaysian KSSM Pertanian Tingkatan 5 syllabus. Scientific facts and equations are not owned by anyone, but the credit for discovering them is, so sources are cited wherever a lesson draws on them. The pictures and charts are drawn by this app from simple equations. Where a value comes from a publication it is cited; the rest are teaching assumptions and are labelled as illustrative.
+  - EN: <b>How this material was prepared.</b> The choice and order of topics follow chapter 1, Plant Science, of the Malaysian KSSM Form 5 Agriculture syllabus. Scientific facts and equations are not owned by anyone, but the credit for discovering them is, so sources are cited wherever a lesson draws on them. The pictures and charts are drawn by this app from simple equations. Where a value comes from a publication it is cited; the rest are teaching assumptions and are labelled as illustrative.
   - BM: <b>Cara bahan ini disediakan.</b> Pilihan dan susunan topik mengikut bab 1 (Sains Tumbuhan) dalam sukatan pelajaran KSSM Pertanian Tingkatan 5 Malaysia. Fakta dan persamaan sains bukan milik sesiapa, tetapi penghargaan kerana menemuinya ada pemiliknya, jadi sumber dipetik di mana-mana pelajaran menggunakannya. Gambar dan carta dilukis oleh aplikasi ini daripada persamaan mudah. Nilai yang datang daripada terbitan disertakan rujukan; yang lain ialah andaian untuk mengajar dan dilabel sebagai ilustrasi.
 
 ### Other page text (header, picture labels, notes)
@@ -863,7 +863,7 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Root
   - BM: Akar
 - [ ] `j.parts.0.1`
-  - EN: Root (akar)
+  - EN: Root
   - BM: Akar
 - [ ] `j.parts.0.2`
   - EN: Anchors the plant and takes up water and dissolved minerals, mostly through fine root hairs just behind the growing tips. Some roots store food, as in cassava and sweet potato.
@@ -875,7 +875,7 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Stem
   - BM: Batang
 - [ ] `j.parts.1.1`
-  - EN: Stem (batang)
+  - EN: Stem
   - BM: Batang
 - [ ] `j.parts.1.2`
   - EN: Holds the leaves up to the light. It carries water up from the roots, and carries sugar from the leaves to wherever it is needed, up or down. Some stems store food, as in sugarcane and the underground stems of ginger.
@@ -887,7 +887,7 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Leaf
   - BM: Daun
 - [ ] `j.parts.2.1`
-  - EN: Leaf (daun)
+  - EN: Leaf
   - BM: Daun
 - [ ] `j.parts.2.2`
   - EN: The food factory. Green chlorophyll catches light to make sugar. Leaves also breathe and lose water.
@@ -899,7 +899,7 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Flower
   - BM: Bunga
 - [ ] `j.parts.3.1`
-  - EN: Flower and fruit (bunga)
+  - EN: Flower and fruit
   - BM: Bunga dan buah
 - [ ] `j.parts.3.2`
   - EN: The reproductive organ. Pollen from the male part (anther) must land on the female part (stigma): this is pollination. A pollen tube then grows down to the ovules, where fertilisation happens, and the ovary develops into the fruit with seeds inside.[openstax322]
@@ -942,7 +942,7 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - BM: Tiub hidup yang membawa gula dari daun ke akar, pucuk, bunga dan buah. Pada pokok berkayu, floem terletak betul-betul di bawah kulit kayu.
 - [ ] `j.parts.6.3`
   - EN: On the farm: cutting a ring of bark cuts the phloem. This is used on purpose in marcotting, and by accident it can kill a tree.
-  - BM: Di kebun: memotong segelang kulit kayu akan memutuskan floem. Ini dilakukan dengan sengaja dalam tut (marcotting), tetapi jika berlaku tanpa sengaja ia boleh membunuh pokok.
+  - BM: Di kebun: memotong segelang kulit kayu akan memutuskan floem. Ini dilakukan dengan sengaja dalam tut, tetapi jika berlaku tanpa sengaja ia boleh membunuh pokok.
 - [ ] `j.parts.7.0`
   - EN: Cambium
   - BM: Kambium
@@ -1061,31 +1061,31 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: {ok} right out of {n}. Current streak: {s}.
   - BM: {ok} betul daripada {n}. Betul berturut-turut sekarang: {s}.
 - [ ] `j.sort.crops.0.0`
-  - EN: Rice (padi)
+  - EN: Rice
   - BM: Padi
 - [ ] `j.sort.crops.0.1`
   - EN: A grass: fibrous roots and narrow leaves with parallel veins.
   - BM: Sejenis rumput: akar serabut dan daun sempit dengan urat daun selari.
 - [ ] `j.sort.crops.1.0`
-  - EN: Chilli (cili)
+  - EN: Chilli
   - BM: Cili
 - [ ] `j.sort.crops.1.1`
   - EN: Net-veined leaves, a taproot and flower parts in fives.
   - BM: Urat daun jejala, akar tunjang dan bahagian bunga dalam gandaan lima.
 - [ ] `j.sort.crops.2.0`
-  - EN: Oil palm (kelapa sawit)
+  - EN: Oil palm
   - BM: Kelapa sawit
 - [ ] `j.sort.crops.2.1`
   - EN: Palms have a single growing point, fibrous roots and no cambium.
   - BM: Pokok palma mempunyai satu titik tumbuh sahaja, akar serabut dan tiada kambium.
 - [ ] `j.sort.crops.3.0`
-  - EN: Rubber (getah)
+  - EN: Rubber
   - BM: Getah
 - [ ] `j.sort.crops.3.1`
   - EN: A woody trunk that thickens every year thanks to its cambium.
   - BM: Batang berkayu yang menebal setiap tahun kerana ada kambium.
 - [ ] `j.sort.crops.4.0`
-  - EN: Banana (pisang)
+  - EN: Banana
   - BM: Pisang
 - [ ] `j.sort.crops.4.1`
   - EN: Its trunk is really a roll of leaf bases. The true stem is underground.
@@ -1097,61 +1097,61 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: A woody, branching tree that can be grafted.
   - BM: Pokok berkayu dan bercabang yang boleh dicantum.
 - [ ] `j.sort.crops.6.0`
-  - EN: Maize (jagung)
+  - EN: Maize
   - BM: Jagung
 - [ ] `j.sort.crops.6.1`
   - EN: A grass, like rice and sugarcane.
   - BM: Sejenis rumput, seperti padi dan tebu.
 - [ ] `j.sort.crops.7.0`
-  - EN: Groundnut (kacang tanah)
+  - EN: Groundnut
   - BM: Kacang tanah
 - [ ] `j.sort.crops.7.1`
   - EN: A legume. The seed splits into two halves, the two seed leaves.
   - BM: Sejenis kekacang. Bijinya terbelah dua, iaitu dua daun benihnya.
 - [ ] `j.sort.crops.8.0`
-  - EN: Ginger (halia)
+  - EN: Ginger
   - BM: Halia
 - [ ] `j.sort.crops.8.1`
   - EN: Parallel-veined leaves rising from an underground stem.
   - BM: Daun dengan urat selari yang tumbuh dari batang bawah tanah.
 - [ ] `j.sort.crops.9.0`
-  - EN: Papaya (betik)
+  - EN: Papaya
   - BM: Betik
 - [ ] `j.sort.crops.9.1`
   - EN: Broad, net-veined, hand-shaped leaves.
   - BM: Daun lebar berbentuk tapak tangan dengan urat jejala.
 - [ ] `j.sort.crops.10.0`
-  - EN: Pineapple (nanas)
+  - EN: Pineapple
   - BM: Nanas
 - [ ] `j.sort.crops.10.1`
   - EN: Long, parallel-veined leaves in a rosette.
   - BM: Daun panjang dengan urat selari, tersusun dalam roset.
 - [ ] `j.sort.crops.11.0`
-  - EN: Eggplant (terung)
+  - EN: Eggplant
   - BM: Terung
 - [ ] `j.sort.crops.11.1`
   - EN: Same family as chilli and tomato.
   - BM: Sama keluarga dengan cili dan tomato.
 - [ ] `j.sort.crops.12.0`
-  - EN: Coconut (kelapa)
+  - EN: Coconut
   - BM: Kelapa
 - [ ] `j.sort.crops.12.1`
   - EN: A palm, like oil palm.
   - BM: Sejenis palma, seperti kelapa sawit.
 - [ ] `j.sort.crops.13.0`
-  - EN: Cassava (ubi kayu)
+  - EN: Cassava
   - BM: Ubi kayu
 - [ ] `j.sort.crops.13.1`
   - EN: A woody shrub with net-veined, hand-shaped leaves.
   - BM: Pokok renek berkayu dengan daun berbentuk tapak tangan dan urat jejala.
 - [ ] `j.sort.crops.14.0`
-  - EN: Lemongrass (serai)
+  - EN: Lemongrass
   - BM: Serai
 - [ ] `j.sort.crops.14.1`
   - EN: A grass.
   - BM: Sejenis rumput.
 - [ ] `j.sort.crops.15.0`
-  - EN: Long bean (kacang panjang)
+  - EN: Long bean
   - BM: Kacang panjang
 - [ ] `j.sort.crops.15.1`
   - EN: A legume, like groundnut and soybean.
@@ -1944,7 +1944,7 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - BM: Udara yang panas, kering dan bergerak mempunyai kuasa pengering yang tinggi. Pokok menutup liangnya dan mungkin masih layu selama beberapa jam.
 - [ ] `j.quiz.items.6.0`
   - EN: In marcotting, a ring of bark is removed from a branch. Why do roots form above the cut?
-  - BM: Dalam tut (marcotting), segelang kulit kayu dibuang dari dahan. Mengapa akar tumbuh di atas potongan itu?
+  - BM: Dalam tut, segelang kulit kayu dibuang dari dahan. Mengapa akar tumbuh di atas potongan itu?
 - [ ] `j.quiz.items.6.1.0`
   - EN: Water collects there
   - BM: Air terkumpul di situ
@@ -3147,7 +3147,7 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - BM: Bahagian tumbuhan yang menggunakan atau menyimpan gula, seperti akar, hujung pucuk, bunga, buah, biji dan ubi.[knoblauch]
 - [ ] `j.gloss.items.girdling.0`
   - EN: Ring-barking (girdling)
-  - BM: Gelang kulit (girdling)
+  - BM: Gelang kulit
 - [ ] `j.gloss.items.girdling.1`
   - EN: Removing a ring of bark. This cuts the phloem, so sugar cannot pass the cut. Marcotting uses it on purpose.[propg][lemoine]
   - BM: Membuang segelang kulit kayu. Ini memotong floem, jadi gula tidak dapat melepasi potongan itu. Tut menggunakannya dengan sengaja.[propg][lemoine]

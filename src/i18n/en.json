@@ -2,7 +2,7 @@
  "h": {
   "h1": "Plant science for farmers",
   "h2": "A crop is a living factory. Come and run one.",
-  "h3": "Nine short lessons that follow the plant science chapter of the Form 5 agriculture syllabus (Sains Tumbuhan). Play with a living picture, read what it means on your farm, and finish a mission to earn a star.",
+  "h3": "Nine short lessons that follow the plant science chapter of the Form 5 agriculture syllabus. Play with a living picture, read what it means on your farm, and finish a mission to earn a star.",
   "h4": "The tools use simplified models with typical values. They teach the principle. They do not replace local advice, soil tests or leaf tests for your own crop. Statements marked with a number link to a published source, and the Sources page shows how far each source has been checked. Practical tips without a number are general farming guidance.",
   "h5": "Lesson 1",
   "h6": "Know your plant: parts and plumbing",
@@ -10,7 +10,7 @@
   "h8": "Plant explorer <span class=\"tag\">Tap a part</span>",
   "h9": "Structure and function summarised from Esau's Plant Anatomy[[esau]], Taiz et al.[[taiz]] and Hetherington &amp; Woodward on stomata.[[hetherington]]",
   "h10": "Monocot or dicot? <span class=\"tag\">Quick sorter</span>",
-  "h11": "Flowering crops fall into two groups. <b>Monocots</b> (monokotiledon) sprout with one seed leaf. <b>Dicots</b> (dikotiledon) sprout with two. The difference runs through the whole plant.[[esau]]",
+  "h11": "Flowering crops fall into two groups. <b>Monocots</b> sprout with one seed leaf. <b>Dicots</b> sprout with two. The difference runs through the whole plant.[[esau]]",
   "h12": "Monocot",
   "h13": "Dicot",
   "h14": "<b>Seed leaves</b>",
@@ -39,7 +39,7 @@
   "h37": "<b>Rooting depth depends on the crop and the soil</b> more than on the monocot or dicot group. Shallow-rooted crops such as paddy rice feed mostly in the topsoil, so they suffer quickly when it dries, while maize and sugarcane can root much deeper.[[fao56]]",
   "h38": "Lesson 2",
   "h39": "Photosynthesis: how a leaf makes food",
-  "h40": "In photosynthesis (fotosintesis), leaves use sunlight to turn carbon dioxide from the air and water from the soil into sugar, and give off oxygen. Sugar is what builds grain, fruit, roots and tubers.",
+  "h40": "In photosynthesis, leaves use sunlight to turn carbon dioxide from the air and water from the soil into sugar, and give off oxygen. Sugar is what builds grain, fruit, roots and tubers.",
   "h41": "Leaf food-making simulator <span class=\"tag\">Illustrative model</span>",
   "h42": "Curve shape after Marshall &amp; Biscoe[[marshall]]; light-use efficiency and temperature behaviour after Ehleringer &amp; Björkman[[ehleringer]] and Sage &amp; Kubien.[[sage]] Response to carbon dioxide after Ainsworth &amp; Long.[[ainsworth]] The peak rates, best temperatures, curve bend and carbon dioxide constants in this model are our own round teaching values, chosen so that the curves show these published patterns. They are not measurements of any crop. Full midday sun is about 2000 units (µmol of light per m² per second).",
   "h43": "More light gives more sugar, but only up to a point. A single leaf starts to fill up at about a quarter of full sun.[[zhu]] After that, something else is holding it back: temperature, water, or nutrients such as nitrogen, which the leaf needs to build its sugar-making machinery.[[farquhar]][[evans]]",
@@ -54,11 +54,11 @@
   "h52": "In a closed greenhouse, still air can run short of carbon dioxide during the day. Ventilate.[[okco2]]",
   "h53": "Lesson 3",
   "h54": "Respiration: how the plant spends its sugar",
-  "h55": "Making sugar is only half the story. Every living cell burns sugar with oxygen to get energy for growth and upkeep. This is respiration (respirasi), and it runs day and night.",
+  "h55": "Making sugar is only half the story. Every living cell burns sugar with oxygen to get energy for growth and upkeep. This is respiration, and it runs day and night.",
   "h56": "One day's sugar budget <span class=\"tag\">Illustrative model</span>",
   "h57": "A 12-hour day and 12-hour night for a C3 crop such as rice. Whole-plant respiration is scaled so that it falls in the range reported by Amthor[[amthor]], and it rises by the common rule of doubling for every 10 °C. Real plants respond less steeply in heat and adjust to the temperature they grow in.[[atkin]] Units are relative.",
   "h58": "Only green parts in the light make sugar. Roots, stems, flowers, fruit and seeds all spend it. Over a season a crop uses a large share of the sugar it makes, often a third to a half, just to stay alive and build new tissue.[[amthor]]",
-  "h59": "A plant grows only when it makes more than it spends. The light level where the two are equal is the <b>break-even point</b> (titik keseimbangan). You can see it on the chart in Lesson 2, where the curve crosses zero.",
+  "h59": "A plant grows only when it makes more than it spends. The light level where the two are equal is the <b>break-even point</b>. You can see it on the chart in Lesson 2, where the curve crosses zero.",
   "h60": "Respiration speeds up with warmth. A common rule of thumb is a doubling for every 10 °C, though the rise is flatter in hot conditions and plants partly adjust when the warmth lasts.[[atkin]] Photosynthesis stops at sunset but respiration does not, so warm nights are costly. In a long-running rice trial in the Philippines, dry-season grain yield fell about 10% for each 1 °C rise in night temperature, although the researchers could not say that respiration alone was the cause.[[peng]]",
   "h61": "Roots respire too, and they need oxygen from air spaces in the soil. In waterlogged soil they run short of oxygen and have to fall back on a far less efficient way of getting energy.[[bailey]]",
   "h62": "On the farm",
@@ -68,7 +68,7 @@
   "h66": "Expect lower yields in seasons with hot nights, and choose varieties bred for them where available.[[peng]][[hatfield]]",
   "h67": "Lesson 4",
   "h68": "Water: getting it in, and letting it go",
-  "h69": "Roots take water in by osmosis (penyerapan). Almost all of it then passes straight through the plant and evaporates from the leaves (transpirasi). That stream cools the leaf and carries nutrients up from the roots.",
+  "h69": "Roots take water in by osmosis. Almost all of it then passes straight through the plant and evaporates from the leaves. That stream cools the leaf and carries nutrients up from the roots.",
   "h70": "Root cell in soil water <span class=\"tag\">Osmosis</span>",
   "h71": "A teaching sketch of one cell. It shows only the effect of dissolved substances; in a real cell, the pressure of the wall pressing back also decides when water stops moving.[[openstax305]] Salt effects after Munns &amp; Tester.[[munns]]",
   "h72": "Air drying-power meter <span class=\"tag\">FAO-56 formula</span>",
@@ -85,7 +85,7 @@
   "h83": "Very humid air keeps leaves wet and favours fungal disease. Open the canopy for airflow.[[ugadisease]]",
   "h84": "Lesson 5",
   "h85": "Transport: moving sugar to where it is needed",
-  "h86": "A plant has two sets of pipes. One carries water up. The other carries sugar from the leaves to every part that cannot feed itself. Moving sugar is called translocation (translokasi).",
+  "h86": "A plant has two sets of pipes. One carries water up. The other carries sugar from the leaves to every part that cannot feed itself. Moving sugar is called translocation.",
   "h87": "Leaves and fruit: who gets the sugar? <span class=\"tag\">Illustrative model</span>",
   "h88": "Assumes each leaf supplies one unit of sugar, roots and shoots take 30%, and a fruit needs two units to reach full size. Real figures differ for every crop. The principle follows Lemoine et al.[[lemoine]] and Smith et al.[[smith]]",
   "h89": "<b>Xylem</b> carries water and minerals one way, from roots to leaves, pulled by evaporation. <b>Phloem</b> carries sugar, mostly as sucrose, in whichever direction it is needed.[[taiz]]",
@@ -157,7 +157,7 @@
   "h155": "Your score",
   "brand": "Crop Physiology",
   "startBtn": "Start lesson 1",
-  "note": "<b>How this material was prepared.</b> The choice and order of topics follow chapter 1 (Sains Tumbuhan) of the Malaysian KSSM Pertanian Tingkatan 5 syllabus. Scientific facts and equations are not owned by anyone, but the credit for discovering them is, so sources are cited wherever a lesson draws on them. The pictures and charts are drawn by this app from simple equations. Where a value comes from a publication it is cited; the rest are teaching assumptions and are labelled as illustrative.",
+  "note": "<b>How this material was prepared.</b> The choice and order of topics follow chapter 1, Plant Science, of the Malaysian KSSM Form 5 Agriculture syllabus. Scientific facts and equations are not owned by anyone, but the credit for discovering them is, so sources are cited wherever a lesson draws on them. The pictures and charts are drawn by this app from simple equations. Where a value comes from a publication it is cited; the rest are teaching assumptions and are labelled as illustrative.",
   "cropLbl": "Crop",
   "mono": "Monocot",
   "di": "Dicot",
@@ -278,25 +278,25 @@
   "parts": [
    [
     "Root",
-    "Root (akar)",
+    "Root",
     "Anchors the plant and takes up water and dissolved minerals, mostly through fine root hairs just behind the growing tips. Some roots store food, as in cassava and sweet potato.",
     "On the farm: the young fine roots do most of the feeding, so avoid cutting them when weeding or tilling. Hard, compacted or waterlogged soil stops them growing."
    ],
    [
     "Stem",
-    "Stem (batang)",
+    "Stem",
     "Holds the leaves up to the light. It carries water up from the roots, and carries sugar from the leaves to wherever it is needed, up or down. Some stems store food, as in sugarcane and the underground stems of ginger.",
     "On the farm: borers, wounds and tight ties interrupt the pipes inside, so everything above the damage suffers."
    ],
    [
     "Leaf",
-    "Leaf (daun)",
+    "Leaf",
     "The food factory. Green chlorophyll catches light to make sugar. Leaves also breathe and lose water.",
     "On the farm: yield follows healthy leaf area. Old yellow leaves have lost their chlorophyll and contribute little."
    ],
    [
     "Flower",
-    "Flower and fruit (bunga)",
+    "Flower and fruit",
     "The reproductive organ. Pollen from the male part (anther) must land on the female part (stigma): this is pollination. A pollen tube then grows down to the ovules, where fertilisation happens, and the ovary develops into the fruit with seeds inside.[[openstax322]]",
     "On the farm: most fruit and seed crops need pollination, so protect pollinating insects and avoid spraying insecticide on open flowers.[[openstax322]] A few crops, such as cultivated bananas, form fruit without pollination, and their fruit is usually seedless.[[mg040]]"
    ],
@@ -340,23 +340,23 @@
    "score": "{ok} right out of {n}. Current streak: {s}.",
    "crops": [
     [
-     "Rice (padi)",
+     "Rice",
      "A grass: fibrous roots and narrow leaves with parallel veins."
     ],
     [
-     "Chilli (cili)",
+     "Chilli",
      "Net-veined leaves, a taproot and flower parts in fives."
     ],
     [
-     "Oil palm (kelapa sawit)",
+     "Oil palm",
      "Palms have a single growing point, fibrous roots and no cambium."
     ],
     [
-     "Rubber (getah)",
+     "Rubber",
      "A woody trunk that thickens every year thanks to its cambium."
     ],
     [
-     "Banana (pisang)",
+     "Banana",
      "Its trunk is really a roll of leaf bases. The true stem is underground."
     ],
     [
@@ -364,43 +364,43 @@
      "A woody, branching tree that can be grafted."
     ],
     [
-     "Maize (jagung)",
+     "Maize",
      "A grass, like rice and sugarcane."
     ],
     [
-     "Groundnut (kacang tanah)",
+     "Groundnut",
      "A legume. The seed splits into two halves, the two seed leaves."
     ],
     [
-     "Ginger (halia)",
+     "Ginger",
      "Parallel-veined leaves rising from an underground stem."
     ],
     [
-     "Papaya (betik)",
+     "Papaya",
      "Broad, net-veined, hand-shaped leaves."
     ],
     [
-     "Pineapple (nanas)",
+     "Pineapple",
      "Long, parallel-veined leaves in a rosette."
     ],
     [
-     "Eggplant (terung)",
+     "Eggplant",
      "Same family as chilli and tomato."
     ],
     [
-     "Coconut (kelapa)",
+     "Coconut",
      "A palm, like oil palm."
     ],
     [
-     "Cassava (ubi kayu)",
+     "Cassava",
      "A woody shrub with net-veined, hand-shaped leaves."
     ],
     [
-     "Lemongrass (serai)",
+     "Lemongrass",
      "A grass."
     ],
     [
-     "Long bean (kacang panjang)",
+     "Long bean",
      "A legume, like groundnut and soybean."
     ]
    ]

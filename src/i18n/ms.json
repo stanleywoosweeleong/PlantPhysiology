@@ -94,7 +94,7 @@
   "h92": "Di kebun",
   "h93": "<b>Jarangkan buah</b> apabila pokok berbuah lebih banyak daripada yang mampu ditampung oleh daunnya. Anda mendapat buah yang kurang bilangannya tetapi lebih besar.[[rossouw]]",
   "h94": "<b>Lindungi daun yang dekat dengan buah</b> semasa buah membesar. Buah mendapat makanan terutamanya daripada daun yang paling dekat, dan menggunakan simpanan pokok apabila daun itu hilang.[[rossouw]]",
-  "h95": "<b>Tut (marcotting)</b> berjaya kerana membuang segelang kulit kayu memutuskan floem. Gula dan hormon terkumpul di atas potongan itu, dan akar baharu tumbuh di situ.[[propg]][[lemoine]]",
+  "h95": "<b>Tut</b> berjaya kerana membuang segelang kulit kayu memutuskan floem. Gula dan hormon terkumpul di atas potongan itu, dan akar baharu tumbuh di situ.[[propg]][[lemoine]]",
   "h96": "<b>Kulit batang yang rosak segelang</b> kerana alatan, dawai atau haiwan menyebabkan akar kebuluran dan boleh membunuh pokok, walaupun pada mulanya air masih naik ke atas.[[lopez_girdle]][[umn_graft]]",
   "h97": "<b>Buang sulur dan tunas air</b> yang tidak dikehendaki. Ia ialah sinki yang mengambil gula daripada hasil tanaman.[[rossouw]][[promusa]]",
   "h98": "Pelajaran 6",
@@ -316,7 +316,7 @@
     "Floem",
     "Floem",
     "Tiub hidup yang membawa gula dari daun ke akar, pucuk, bunga dan buah. Pada pokok berkayu, floem terletak betul-betul di bawah kulit kayu.",
-    "Di kebun: memotong segelang kulit kayu akan memutuskan floem. Ini dilakukan dengan sengaja dalam tut (marcotting), tetapi jika berlaku tanpa sengaja ia boleh membunuh pokok."
+    "Di kebun: memotong segelang kulit kayu akan memutuskan floem. Ini dilakukan dengan sengaja dalam tut, tetapi jika berlaku tanpa sengaja ia boleh membunuh pokok."
    ],
    [
     "Kambium",
@@ -757,7 +757,7 @@
      "Udara yang panas, kering dan bergerak mempunyai kuasa pengering yang tinggi. Pokok menutup liangnya dan mungkin masih layu selama beberapa jam."
     ],
     [
-     "Dalam tut (marcotting), segelang kulit kayu dibuang dari dahan. Mengapa akar tumbuh di atas potongan itu?",
+     "Dalam tut, segelang kulit kayu dibuang dari dahan. Mengapa akar tumbuh di atas potongan itu?",
      [
       "Air terkumpul di situ",
       "Gula yang turun melalui floem terkumpul di situ",
@@ -1487,7 +1487,7 @@
      "Bahagian tumbuhan yang menggunakan atau menyimpan gula, seperti akar, hujung pucuk, bunga, buah, biji dan ubi.[[knoblauch]]"
     ],
     "girdling": [
-     "Gelang kulit (girdling)",
+     "Gelang kulit",
      "Membuang segelang kulit kayu. Ini memotong floem, jadi gula tidak dapat melepasi potongan itu. Tut menggunakannya dengan sengaja.[[propg]][[lemoine]]"
     ],
     "macro": [
