@@ -2621,8 +2621,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Pollination
   - BM: Pendebungaan
 - [ ] `j.ff.steps.1.1`
-  - EN: Pollen is carried from an anther to a stigma. Bees are the main pollinators of most fruit trees; grasses such as rice and maize are pollinated by wind.[openstax322]
-  - BM: Debunga dibawa dari anter ke stigma. Lebah ialah pendebunga utama kebanyakan pokok buah; rumput seperti padi dan jagung didebungakan oleh angin.[openstax322]
+  - EN: Pollen is carried from an anther to a stigma. Bees are the main pollinators of most fruit trees, and many grasses are pollinated by wind.[openstax322] Rice is mostly self-pollinated: most pollen lands on the stigma of the same flower, and crossing between neighbouring plants in the field is usually below 1%.[gealy]
+  - BM: Debunga dibawa dari anter ke stigma. Lebah ialah pendebunga utama kebanyakan pokok buah, dan banyak rumput didebungakan oleh angin.[openstax322] Padi kebanyakannya mendebunga sendiri: kebanyakan debunga jatuh pada stigma bunga yang sama, dan kacukan antara pokok bersebelahan di sawah biasanya kurang daripada 1%.[gealy]
 - [ ] `j.ff.steps.2.0`
   - EN: The pollen tube grows
   - BM: Tiub debunga tumbuh
@@ -2633,8 +2633,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Fertilisation
   - BM: Persenyawaan
 - [ ] `j.ff.steps.3.1`
-  - EN: In the ovule, one sperm joins the egg to start the seed's embryo. The other joins two more cells to form the endosperm, the seed's food store. This is called double fertilisation.[openstax322]
-  - BM: Di dalam ovul, satu sperma bercantum dengan sel telur untuk memulakan embrio biji. Sperma yang satu lagi bercantum dengan dua sel lain untuk membentuk endosperma, iaitu simpanan makanan biji. Ini dipanggil persenyawaan ganda dua.[openstax322]
+  - EN: In the ovule, one sperm fertilises the egg. This forms the zygote, which grows into the seed's embryo. The other sperm fertilises the central cell, which holds two polar nuclei. This starts the endosperm, the seed's food store. Two fertilisations happen, so it is called double fertilisation.[openstax322]
+  - BM: Di dalam ovul, satu sperma mensenyawakan sel telur. Ini membentuk zigot, yang tumbuh menjadi embrio biji. Sperma yang satu lagi mensenyawakan sel tengah, yang mengandungi dua nukleus kutub. Ini memulakan endosperma, iaitu simpanan makanan biji. Dua persenyawaan berlaku, jadi ia dipanggil persenyawaan ganda dua.[openstax322]
 - [ ] `j.ff.steps.4.0`
   - EN: The fruit sets
   - BM: Buah terbentuk

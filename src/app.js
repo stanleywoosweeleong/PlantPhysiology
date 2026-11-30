@@ -47,6 +47,7 @@ const REFS=[
  ["munns","Munns R, Tester M (2008). Mechanisms of salinity tolerance. <i>Annual Review of Plant Biology</i> 59: 651–681.","10.1146/annurev.arplant.59.032607.092911"],
  ["buckley","Buckley TN (2005). The control of stomata by water balance. <i>New Phytologist</i> 168: 275–292.","10.1111/j.1469-8137.2005.01543.x"],
  ["scoffoni","Scoffoni C, Albuquerque C, Brodersen CR, Townes SV, John GP, Bartlett MK, Buckley TN, McElrone AJ, Sack L (2017). Outside-xylem vulnerability, not xylem embolism, controls leaf hydraulic decline during dehydration. <i>Plant Physiology</i> 173: 1197–1210.","10.1104/pp.16.01643"],
+ ["gealy","Gealy DR (2005). Dynamics of pollen dispersal and confinement in U.S. rice. <i>APHIS Gene Confinement Workshop</i> (meeting abstract). USDA Agricultural Research Service.","","https://www.ars.usda.gov/research/publications/publication/?seqNo115=175279"],
  ["tyree","Tyree MT (1997). The cohesion–tension theory of sap ascent: current controversies. <i>Journal of Experimental Botany</i> 48: 1753–1765.","10.1093/jxb/48.10.1753"],
  ["grossiord","Grossiord C, Buckley TN, Cernusak LA, Novick KA, Poulter B, Siegwolf RTW, Sperry JS, McDowell NG (2020). Plant responses to rising vapor pressure deficit. <i>New Phytologist</i> 226: 1550–1566.","10.1111/nph.16485"],
  ["white","White PJ, Broadley MR (2003). Calcium in plants. <i>Annals of Botany</i> 92: 487–511.","10.1093/aob/mcg164"],
@@ -113,7 +114,7 @@ const REFS=[
 ];
 /* how far the lesson claims citing each source were compared with it (from the citation check) */
 const CHECKED={full:"apg ainsworth ehleringer zhu peng buckley grossiord white fao56 knoblauch lemoine smith fao29 chaves hatfield bailey okco2 umncorn umdwilt ugadisease msu2 umnseeds openstax propg broschat_palm umn_graft chau_durian rossouw lopez_girdle osugi promusa openstax305 openstax303 openstax322 mg040 moreno udcalcium autio neumann winterholtum fu2011",
- partial:"scoffoni amthor maas manik faopostharvest msu9 fatima kitinoja langdale ming marshall07 openstax8",abstract:"hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid postma yang2015 borland winter sage_sultmanis brownhu miwa"};
+ partial:"scoffoni amthor maas manik faopostharvest msu9 fatima kitinoja langdale ming marshall07 openstax8",abstract:"gealy hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid postma yang2015 borland winter sage_sultmanis brownhu miwa"};
 const chkOf=k=>Object.keys(CHECKED).find(c=>CHECKED[c].split(" ").includes(k))||"none";
 const refNo={};let pendingRef=null,returnTo=null,pendingScroll=null;
 $("refs").innerHTML=REFS.map((r,i)=>{refNo[r[0]]=i+1;
@@ -180,6 +181,7 @@ function paintDock(){
 }
 function route(){
   const h=(location.hash||"#start").slice(1);cur=Math.max(0,VIEWS.indexOf(h));
+  if(VIEWS[cur]!=="plant"&&ffTimer){ffStop();drawFF();}   // pause, keeping the current step, when the learner leaves the lesson
   VIEWS.forEach((v,i)=>{$("view-"+v).hidden=i!==cur});
   paintDock();
   if(!$("sheet").hidden){const c=$("sheetList").querySelector('[aria-current="page"]');if(c)c.scrollIntoView({block:"nearest"});}
