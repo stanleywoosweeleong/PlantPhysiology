@@ -1,0 +1,3658 @@
+# Chinese (Simplified) translation review checklist
+
+For the reviewer of the Chinese (Simplified) text in **Crop Physiology**. It covers all 1154 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+
+*摘要：这份清单供中文审稿人使用。每一项都并列英文原文和目前的中文译文。确认无误就打勾；需要修改的，请把正确的写法写在下面。请先处理“关键术语”和“与安全有关的建议”。*
+
+This file is generated from the language packs by `python3 tools/review_checklist.py zh`. Regenerating it does not keep your ticks, so send corrections before the text changes again.
+
+## How to review
+
+Open the app next to this list and switch it to Chinese (Simplified) with the language button in the header, so you can see each sentence where it is used. Work through the four parts in order:
+
+1. **Key terms** below. These choices repeat across the app, so settle them first.
+2. **Safety-relevant advice**. Read these slowly: a wrong word here could lead a farmer to harm a crop.
+3. **Page text**, lesson by lesson.
+4. **Tool text, quiz and research findings**.
+
+## What to check for each item
+
+- **Meaning:** says the same as the English. Nothing added or left out, especially numbers, crop names, “only”, “about”, “not”.
+- **Simplified Chinese as used in Malaysia:** Malaysian names where they differ (黄梨 not 菠萝, 榴梿, 红毛丹, 菜心), full-width punctuation （，。：；）, and no Malay or English words in brackets.
+- **Syllabus terms:** scientific words match Malaysian Chinese-medium biology and agriculture textbooks (光合作用, 呼吸作用, 蒸腾作用, 木质部, 韧皮部, 气孔, 叶绿素…).
+- **Plain for farmers:** short sentences, everyday words where possible, a friendly but not childish tone, used the same way throughout.
+- **Leave these exactly as they are:** numbers and units (°C, %, kPa, dS/m, µmol), C3 / C4 / CAM, CO₂, author names, book and journal titles, and the reference numbers shown here as `[name]` (in the app they appear as [12]). Keep the number in the same sentence it follows now.
+- **Words in curly brackets** such as `{crop}`, `{n}`, `{p}` are filled in by the app with a crop name or a number. Keep them, you may move them within the sentence.
+- **Short labels** (marked *label* below) appear inside small pictures or buttons. Keep them about as short as the English.
+- **Bold words** (`<b>…</b>`) should stay bold; translate the words inside.
+
+## 1. Key terms to decide first
+
+| ✓ | Where | English | Current Chinese (Simplified) | Question |
+|---|---|---|---|---|
+| ☐ | `h.brand` | Crop Physiology | 作物生理 | App name (作物生理). Is this natural, or is 作物生理学 better? |
+| ☐ | `h.h33` | On the farm | 在农场上 | Heading used in every lesson (在农场上). Does it suit estates and smallholdings? |
+| ☐ | `j.views.9.0` | Stress | 逆境 | Lesson 9 title, “Stress” (逆境). Alternatives: 胁迫, 压力。 |
+| ☐ | `h.h59` | A plant grows only when it makes more than it spends. The light level where the two are equal is the <b>break-even point</b>. You can see it on the chart in Lesson 2, where the curve crosses zero. | 植物只有在赚的比花的多时才会生长。两者刚好相等时的光照强度，就是<b>光补偿点</b>。您可以在第 2 课的图上看到它，就是曲线穿过零的地方。 | Break-even / light compensation point (光补偿点). |
+| ☐ | `h.h77` | How hard the air pulls depends on its <b>drying power</b> (vapour pressure deficit, VPD): hot, dry air pulls hard; cool, humid air barely pulls. Wind and bright sun increase the pull further.[fao56] When the pull is strong the plant narrows its pores to save water. That also cuts the carbon dioxide coming in, so sugar-making and growth slow down, even when the soil is moist.[grossiord] | 空气拉得多用力，要看它的<b>干燥力</b>（蒸气压差，VPD）：又热又干的空气拉得很猛；凉爽潮湿的空气几乎不拉。风和烈日会让拉力更大。[fao56] 拉力强时，植物会把气孔收窄来省水。这样进来的二氧化碳也少了，所以制糖和生长都会变慢，就算土壤是湿的也一样。[grossiord] | “Drying power of the air” (干燥力), the app’s plain name for VPD (蒸气压差). |
+| ☐ | `h.h90` | Mature leaves are the <b>sources</b>. Roots, shoot tips, flowers, fruit, seeds and tubers are the <b>sinks</b>. Leaves load sugar into the phloem, water follows by osmosis, and the pressure pushes the sugary sap towards the sinks, where it is unloaded.[knoblauch] | 成熟的叶片是<b>源</b>。根、枝梢顶端、花、果实、种子和块茎是<b>库</b>。叶片把糖装进韧皮部，水靠渗透作用跟着进来，压力就把含糖的汁液推向库，在那里卸下。[knoblauch] | Sources and sinks in sugar transport (源 / 库). |
+| ☐ | `h.h95` | <b>Marcotting (air layering)</b> works because removing a ring of bark cuts the phloem. Sugar and hormones collect above the cut and new roots form there.[propg][lemoine] | <b>高空压条</b>之所以有效，是因为环剥一圈树皮切断了韧皮部。糖和激素积聚在切口上方，新根就在那里长出来。[propg][lemoine] | Marcotting / air layering (高空压条) and ring-barking (环剥). |
+| ☐ | `j.gloss.items.chlorosis.0` | Chlorosis | 黄化 | Chlorosis (黄化). Some texts use 失绿; which do Malaysian Chinese-medium textbooks use? |
+| ☐ | `j.gloss.items.dampingoff.0` | Damping-off | 猝倒病 | Damping-off (猝倒病). |
+| ☐ | `j.gloss.items.coleoptile.0` | Coleoptile | 胚芽鞘 | Coleoptile (胚芽鞘). |
+| ☐ | `j.gloss.items.turgor.0` | Turgor | 膨压 | Turgor (膨压). |
+| ☐ | `j.gloss.items.waterlogging.0` | Waterlogging | 渍水 | Waterlogging (渍水); the lessons also say 积水. |
+| ☐ | `j.gloss.items.minimum.0` | Law of the minimum | 最小养分律 | Law of the minimum (最小养分律). |
+| ☐ | `j.germ.seeds.sawi` | Sawi | 菜心 | Sawi (菜心). Is this the name Malaysian growers use? |
+| ☐ | `j.sort.crops.10.0` | Pineapple | 黄梨 | Pineapple (黄梨), the Malaysian usage rather than 菠萝. |
+| ☐ | `j.sort.crops.15.0` | Long bean | 长豆 | Long bean (长豆). |
+| ☐ | `j.ui.co2` | CO₂ | 二氧化碳 | Carbon dioxide written in full (二氧化碳) in pictures, as requested. |
+| ☐ | `j.quiz.ranks.0` | Master grower. You know how a crop works. | 种植大师。您懂得作物是怎样运作的。 | Quiz ranks, should sound natural and encouraging. |
+
+## 2. Safety-relevant advice
+
+- [ ] **Fertiliser placement and fertiliser burn** · `h.h79`
+  - EN: Never pile fertiliser against the seed, stem or roots. Fertilisers are salts, and a strong dose close to a young plant pulls water out of its roots. This is fertiliser burn. Give small doses, spread out.[fao29]
+  - 中文: 千万不要把肥料堆在种子、茎或根旁边。肥料其实是盐类，靠近幼苗的浓肥会把根里的水拉出来，这就是肥害（烧根）。要少量、分开多次施用。[fao29]
+- [ ] **Growth regulators: follow the label rate and timing** · `h.h118`
+  - EN: Commercial growth regulators contain hormones or man-made chemicals that act like them, and work at very small doses. Follow the label rate and timing exactly.[openstax][propg]
+  - 中文: 市售的植物生长调节剂含有激素，或是作用类似激素的人工合成化学品，用量极小就有效。要严格按照标签上的用量和时间使用。[openstax][propg]
+- [ ] **Nitrogen after flooding: only maize and upland grains that turn pale** · `j.stress.items.2.2`
+  - EN: drainage, raised beds, and, for maize and other upland grain crops that turn pale after the water has gone, a nitrogen top-dressing as soon as you can get onto the field.[manik][umncorn]
+  - 中文: 做好排水，起高畦；玉米和其他旱地谷类作物如果在水退后叶色发淡，一能下田就追施氮肥。[manik][umncorn]
+- [ ] **Salt: test water, leach salts, tolerant crops** · `j.stress.items.3.2`
+  - EN: test irrigation water, leach salts with extra water or rain where drainage allows, choose tolerant crops.[fao29]
+  - 中文: 检测灌溉水，排水条件许可时，用额外的灌溉水或雨水把盐分淋洗掉，选种耐盐作物。[fao29]
+- [ ] **Midday wilting: when to check for waterlogging or root disease** · `h.h81`
+  - EN: Leaves that droop at midday in moist soil and recover by evening are usually reacting to hot, dry or windy air. Short spells do no harm. If they stay wilted, check for waterlogging or root disease.[umdwilt] Windbreaks reduce the pull of the wind.[fao56]
+  - 中文: 土壤湿润，中午叶片下垂、傍晚又恢复，通常是对炎热、干燥或有风的空气的反应，短时间不要紧。如果一直萎蔫，就要检查是否积水或根部有病。[umdwilt] 防风林可以减弱风的拉力。[fao56]
+- [ ] **When and how to water** · `h.h80`
+  - EN: Water in the morning, and water the soil rather than the leaves. Leaves wetted in the morning sun dry quickly, which keeps disease down.[ugadisease]
+  - 中文: 在早上浇水，浇在土上而不是叶上。早上被淋湿的叶片在阳光下很快就干，可以减少病害。[ugadisease]
+- [ ] **Storing harvested produce** · `h.h65`
+  - EN: Harvested fruit, vegetables and root crops are still alive and still burning sugar. Keep them cool, shaded and aired to slow the loss.[faopostharvest]
+  - 中文: 采收后的水果、蔬菜和薯类还活着，还在烧糖。把它们放在阴凉、通风的地方，可以减慢损耗。[faopostharvest]
+- [ ] **Confirm nutrient symptoms with a soil or leaf test** · `h.h108`
+  - EN: Symptoms can look like disease, herbicide damage or waterlogging. Confirm with a soil or leaf test.[msu9]
+  - 中文: 症状可能看起来像病害、除草剂药害或积水。要用土壤检测或叶片检测来确认。[msu9]
+- [ ] **The tools teach principles and do not replace local advice** · `h.h4`
+  - EN: The tools use simplified models with typical values. They teach the principle. They do not replace local advice, soil tests or leaf tests for your own crop. Statements marked with a number link to a published source, and the Sources page shows how far each source has been checked. Practical tips without a number are general farming guidance.
+  - 中文: 这些工具用的是简化模型和典型数值，目的是讲明原理。它们不能代替本地的农业指导，也不能代替您自己作物的土壤检测或叶片检测。带编号的说法都链接到一份已发表的资料，“资料来源”页会标明每份资料核对到什么程度。没有编号的实用建议属于一般的耕作指导。
+- [ ] **Salt calculator messages (numbers are filled in by the app)** · `j.sal.mOk`
+  - EN: {crop} tolerates salt up to about {t} dS/m. No loss is expected yet.
+  - 中文: {crop}能耐受大约 {t} dS/m 以内的盐分。目前预计不会减产。
+- [ ] **continued** · `j.sal.mLoss`
+  - EN: Above {t} dS/m, {cropl} loses about {s}% of yield for each extra dS/m.
+  - 中文: 超过 {t} dS/m 之后，每增加 1 dS/m，{cropl}大约减产 {s}%。
+- [ ] **continued** · `j.sal.mNone`
+  - EN: At this salinity the model predicts no harvest for {cropl}.
+  - 中文: 在这个盐度下，模型预测{cropl}没有收成。
+
+## 3. Page text
+
+### Start page
+
+- [ ] `h.h1`
+  - EN: Plant science for farmers
+  - 中文: 给农民的植物科学
+- [ ] `h.h2`
+  - EN: A crop is a living factory. Come and run one.
+  - 中文: 作物是一座活的工厂。来亲手经营一座吧。
+- [ ] `h.h3`
+  - EN: Nine short lessons that follow the plant science chapter of the Form 5 agriculture syllabus. Play with a living picture, read what it means on your farm, and finish a mission to earn a star.
+  - 中文: 九堂短课，内容跟随中五农业科课程的植物科学一章。动手玩一玩会动的图，读一读它对您的农场有什么意义，再完成一个任务，赢取一颗星。
+- [ ] `h.startBtn`
+  - EN: Start lesson 1
+  - 中文: 开始第 1 课
+- [ ] `h.h4`
+  - EN: The tools use simplified models with typical values. They teach the principle. They do not replace local advice, soil tests or leaf tests for your own crop. Statements marked with a number link to a published source, and the Sources page shows how far each source has been checked. Practical tips without a number are general farming guidance.
+  - 中文: 这些工具用的是简化模型和典型数值，目的是讲明原理。它们不能代替本地的农业指导，也不能代替您自己作物的土壤检测或叶片检测。带编号的说法都链接到一份已发表的资料，“资料来源”页会标明每份资料核对到什么程度。没有编号的实用建议属于一般的耕作指导。
+
+### Lesson 1 · The plant
+
+- [ ] `h.h5`
+  - EN: Lesson 1
+  - 中文: 第 1 课
+- [ ] `h.h6`
+  - EN: Know your plant: parts and plumbing
+  - 中文: 认识您的作物：各个部位和输送管道
+- [ ] `h.h7`
+  - EN: Every crop is built from the same few parts. Knowing what each part does, and which of two big groups your crop belongs to, explains a lot of everyday farm practice.
+  - 中文: 每一种作物都由同样的几个部位组成。知道每个部位的作用，也知道您的作物属于两大类中的哪一类，就能明白许多日常农事的道理。
+- [ ] `h.h8`
+  - EN: Plant explorer <span class="tag">Tap a part</span>
+  - 中文: 植物探索器 <span class="tag">点一个部位</span>
+- [ ] `h.h9`
+  - EN: Structure and function summarised from Esau's Plant Anatomy[esau], Taiz et al.[taiz] and Hetherington &amp; Woodward on stomata.[hetherington]
+  - 中文: 结构与功能摘自 Esau 的植物解剖学专著[esau]、Taiz et al.[taiz] 以及 Hetherington &amp; Woodward 关于气孔的研究。[hetherington]
+- [ ] `h.h10`
+  - EN: Monocot or dicot? <span class="tag">Quick sorter</span>
+  - 中文: 单子叶还是双子叶？ <span class="tag">快速分类</span>
+- [ ] `h.h148`
+  - EN: Which group does this crop belong to?
+  - 中文: 这种作物属于哪一类？
+- [ ] `h.h130`
+  - EN: Monocot
+  - 中文: 单子叶植物
+- [ ] `h.h131`
+  - EN: Dicot
+  - 中文: 双子叶植物
+- [ ] `h.h132`
+  - EN: Next crop
+  - 中文: 下一种作物
+- [ ] `h.h11`
+  - EN: Flowering crops fall into two groups. <b>Monocots</b> sprout with one seed leaf. <b>Dicots</b> sprout with two. The difference runs through the whole plant.[esau][openstax263]
+  - 中文: 开花的作物分成两大类。<b>单子叶植物</b>发芽时只有一片子叶。<b>双子叶植物</b>发芽时有两片。这个差别贯穿整株植物。[esau][openstax263]
+- [ ] `h.mono` · *label*
+  - EN: Monocot
+  - 中文: 单子叶
+- [ ] `h.di` · *label*
+  - EN: Dicot
+  - 中文: 双子叶
+- [ ] `h.h12`
+  - EN: Monocot
+  - 中文: 单子叶植物
+- [ ] `h.h13`
+  - EN: Dicot
+  - 中文: 双子叶植物
+- [ ] `h.h14`
+  - EN: <b>Seed leaves</b>
+  - 中文: <b>子叶</b>
+- [ ] `h.h15`
+  - EN: One
+  - 中文: 一片
+- [ ] `h.h16`
+  - EN: Two
+  - 中文: 两片
+- [ ] `h.h17`
+  - EN: <b>Roots</b>
+  - 中文: <b>根</b>
+- [ ] `h.h18`
+  - EN: Many thin fibrous roots
+  - 中文: 许多细细的须根
+- [ ] `h.h19`
+  - EN: One main taproot with branches
+  - 中文: 一条主根，带有分枝
+- [ ] `h.h20`
+  - EN: <b>Leaf veins</b>
+  - 中文: <b>叶脉</b>
+- [ ] `h.h21`
+  - EN: Parallel
+  - 中文: 平行脉
+- [ ] `h.h22`
+  - EN: Branching net
+  - 中文: 分枝的网状脉
+- [ ] `h.h23`
+  - EN: <b>Flower parts</b>
+  - 中文: <b>花的各部分</b>
+- [ ] `h.h24`
+  - EN: In threes
+  - 中文: 三的倍数
+- [ ] `h.h25`
+  - EN: In fours or fives
+  - 中文: 四或五的倍数
+- [ ] `h.h26`
+  - EN: <b>Stem</b>
+  - 中文: <b>茎</b>
+- [ ] `h.h27`
+  - EN: Pipes scattered, no cambium, does not thicken as wood
+  - 中文: 管道分散排列，没有形成层，不会长粗成木头
+- [ ] `h.h28`
+  - EN: Pipes in a ring with cambium, can thicken every year
+  - 中文: 管道排成一圈，有形成层，可以年年加粗
+- [ ] `h.h29`
+  - EN: <b>Crops</b>
+  - 中文: <b>作物</b>
+- [ ] `h.h30`
+  - EN: Rice, maize, sugarcane, oil palm, coconut, banana, ginger
+  - 中文: 稻、玉米、甘蔗、油棕、椰子、香蕉、姜
+- [ ] `h.h31`
+  - EN: Chilli, eggplant, beans, rubber, durian, papaya, cassava
+  - 中文: 辣椒、茄子、豆类、橡胶、榴梿、木瓜、木薯
+- [ ] `h.h32`
+  - EN: Botanists now split the old dicot group further. Most broadleaf crops are eudicots, while a few, such as black pepper, avocado and soursop, belong to an older branch.[apg] For everyday farm decisions the two-group rule still works well.
+  - 中文: 植物学家现在把旧的双子叶类再细分了。大多数阔叶作物属于真双子叶植物，少数作物，例如胡椒、牛油果和红毛榴莲，属于更古老的一支。[apg] 但在日常的农事决定上，分成两大类的办法仍然很好用。
+- [ ] `h.h33`
+  - EN: On the farm
+  - 中文: 在农场上
+- [ ] `h.h34`
+  - EN: <b>Grafting and budding</b> need cambium, so they work on dicot trees such as durian and mango, but not on palms, which have no cambium.[umn_graft][chau_durian][broschat_palm]
+  - 中文: <b>嫁接和芽接</b>需要形成层，所以适用于榴梿、芒果这类双子叶树木，不适用于没有形成层的棕榈类。[umn_graft][chau_durian][broschat_palm]
+- [ ] `h.h35`
+  - EN: <b>Palms have one growing point.</b> If the crown bud of an oil palm or coconut dies, the whole palm dies.[broschat_palm]
+  - 中文: <b>棕榈类只有一个生长点。</b>油棕或椰子的顶芽一旦死了，整棵树就会死。[broschat_palm]
+- [ ] `h.h36`
+  - EN: <b>Some weedkillers are selective.</b> Auxin-type products such as 2,4-D hit broadleaf (dicot) weeds much harder than grasses, which is why they can be used in rice and maize.[grossmann]
+  - 中文: <b>有些除草剂有选择性。</b>像 2,4-D 这类生长素型药剂，对阔叶（双子叶）杂草的杀伤力比对禾草大得多，所以可以用在稻田和玉米地里。[grossmann]
+- [ ] `h.h37`
+  - EN: <b>Rooting depth depends on the crop and the soil</b> more than on the monocot or dicot group. Shallow-rooted crops such as paddy rice feed mostly in the topsoil, so they suffer quickly when it dries, while maize and sugarcane can root much deeper.[fao56]
+  - 中文: <b>根扎多深，主要看作物和土壤，</b>而不是看它属于单子叶还是双子叶。水稻这类浅根作物主要在表土吸收养分，表土一干就很快受害；玉米和甘蔗的根却能扎得深得多。[fao56]
+
+### Lesson 2 · Photosynthesis
+
+- [ ] `h.h38`
+  - EN: Lesson 2
+  - 中文: 第 2 课
+- [ ] `h.h39`
+  - EN: Photosynthesis: how a leaf makes food
+  - 中文: 光合作用：叶片怎样制造养料
+- [ ] `h.h40`
+  - EN: In photosynthesis, leaves use sunlight to turn carbon dioxide from the air and water from the soil into sugar, and give off oxygen. Sugar is what builds grain, fruit, roots and tubers.[openstax81]
+  - 中文: 在光合作用中，叶片利用阳光，把空气中的二氧化碳和土壤里的水变成糖，并放出氧气。谷粒、果实、根和块茎都是靠糖长成的。[openstax81]
+- [ ] `h.h41`
+  - EN: Leaf food-making simulator <span class="tag">Illustrative model</span>
+  - 中文: 叶片制糖模拟器 <span class="tag">示意模型</span>
+- [ ] `h.h133`
+  - EN: C3 crop (rice, soybean)
+  - 中文: C3作物（稻、大豆）
+- [ ] `h.h134`
+  - EN: C4 crop (maize, sugarcane)
+  - 中文: C4作物（玉米、甘蔗）
+- [ ] `h.h135`
+  - EN: Sunlight on the leaf
+  - 中文: 照在叶片上的阳光
+- [ ] `h.h136`
+  - EN: Leaf temperature
+  - 中文: 叶片温度
+- [ ] `h.h137`
+  - EN: Carbon dioxide in the air
+  - 中文: 空气中的二氧化碳
+- [ ] `h.h149`
+  - EN: Sugar-making rate
+  - 中文: 制糖速率
+- [ ] `h.h42`
+  - EN: Curve shape after Marshall &amp; Biscoe[marshall]; light-use efficiency and temperature behaviour after Ehleringer &amp; Björkman[ehleringer] and Sage &amp; Kubien.[sage] Response to carbon dioxide after Ainsworth &amp; Long.[ainsworth] The peak rates, best temperatures, curve bend and carbon dioxide constants in this model are our own round teaching values, chosen so that the curves show these published patterns. They are not measurements of any crop. Full midday sun is about 2000 units (µmol of light per m² per second).
+  - 中文: 曲线形状参照 Marshall &amp; Biscoe[marshall]；光能利用效率和温度反应参照 Ehleringer &amp; Björkman[ehleringer] 以及 Sage &amp; Kubien。[sage] 对二氧化碳的反应参照 Ainsworth &amp; Long。[ainsworth] 这个模型里的最高速率、最适温度、曲线弯曲程度和二氧化碳常数，都是我们自己选的整数教学值，用来让曲线呈现这些已发表的规律，并不是任何作物的实测数据。正午的全日照大约是 2000 单位（每平方米每秒的光，以 µmol 计）。
+- [ ] `h.h43`
+  - EN: More light gives more sugar, but only up to a point. A single leaf starts to fill up at about a quarter of full sun.[zhu] After that, something else is holding it back: temperature, water, or nutrients such as nitrogen, which the leaf needs to build its sugar-making machinery.[farquhar][evans]
+  - 中文: 光越多，糖越多，但只到一定程度。单片叶子在大约四分之一的全日照下就开始“吃饱”了。[zhu] 再往后，拖住它的是别的因素：温度、水，或者氮这类养分，叶片要靠它来建造制糖的机器。[farquhar][evans]
+- [ ] `h.h44`
+  - EN: The green pigment chlorophyll catches the light. A leaf needs nitrogen and magnesium to build chlorophyll and iron to make it, so a pale leaf is a weak factory.[marschner] Carbon dioxide is the raw material. Air holds only about 0.04% of it, and in bright light that small supply is often what holds a C3 leaf back. In open-field trials, raising it by about half lifted bright-light photosynthesis by about a third in C3 plants, but by only about a tenth in C4 plants.[ainsworth]
+  - 中文: 绿色的色素叶绿素负责捕捉光。叶片需要氮和镁来构成叶绿素，还需要铁来合成它，所以叶色发淡就是工厂乏力。[marschner] 二氧化碳是原料。空气中只含大约 0.04%，在强光下，拖住 C3 叶片的往往就是这一点点供应。在露天田间试验中，把二氧化碳提高大约一半，C3 植物在强光下的光合作用提高了大约三分之一，C4 植物却只提高了大约十分之一。[ainsworth]
+- [ ] `h.h45`
+  - EN: Crops make sugar in one of three ways. Most are <b>C3 crops</b> (rice, wheat, soybean), which do best in mild to warm weather. <b>C4 crops</b> (maize, sugarcane, sorghum) have an extra pump that concentrates carbon dioxide inside the leaf, so they keep working in strong sun and heat.[zhu][sage][ehleringer] A few, such as pineapple, use a third way called <b>CAM</b> and take in carbon dioxide at night. The comparison below shows all three.[ming]
+  - 中文: 作物制造糖的方式有三种。大多数是<b>C3作物</b>（稻、小麦、大豆），在温和到温暖的天气里长得最好。<b>C4作物</b>（玉米、甘蔗、高粱）多了一个泵，能把二氧化碳浓缩在叶片里，所以在烈日和高温下还能照常工作。[zhu][sage][ehleringer] 还有少数作物，例如黄梨，用第三种方式 <b>CAM</b>，在夜里吸收二氧化碳。下面的比较把三种都列了出来。[ming]
+- [ ] `h.h46`
+  - EN: Even a healthy crop turns only a few percent of the sunlight it receives into plant material, so every lost leaf-day counts.[zhu]
+  - 中文: 就算是健康的作物，也只能把接收到的阳光的百分之几变成植物体，所以每损失一片叶子一天的工作，都是损失。[zhu]
+- [ ] `h.h47`
+  - EN: On the farm
+  - 中文: 在农场上
+- [ ] `h.h48`
+  - EN: Plant at a spacing that lets the canopy close quickly but does not leave lower leaves in deep shade.[postma]
+  - 中文: 种植的株行距要让叶冠尽快封行，又不让下层叶片落在浓荫里。[postma]
+- [ ] `h.h49`
+  - EN: Protect leaves from pests and disease. They live on the sugar the plant makes.[lemoine]
+  - 中文: 保护叶片不受病虫害。病虫靠植物制造的糖为生。[lemoine]
+- [ ] `h.h50`
+  - EN: Pale leaves short of nitrogen make less sugar from the light they receive.[evans][umncorn]
+  - 中文: 缺氮发淡的叶片，用接收到的光制造的糖比较少。[evans][umncorn]
+- [ ] `h.h51`
+  - EN: In open, hot, sunny fields C4 crops such as maize and sugarcane make the most of the light.[ehleringer]
+  - 中文: 在开阔、炎热、阳光充足的田里，玉米和甘蔗这类C4作物最能利用光。[ehleringer]
+- [ ] `h.h52`
+  - EN: In a closed greenhouse, still air can run short of carbon dioxide during the day. Ventilate.[okco2]
+  - 中文: 在密闭的温室里，不流通的空气在白天可能就缺二氧化碳了。要通风。[okco2]
+
+### Lesson 3 · Respiration
+
+- [ ] `h.h53`
+  - EN: Lesson 3
+  - 中文: 第 3 课
+- [ ] `h.h54`
+  - EN: Respiration: how the plant spends its sugar
+  - 中文: 呼吸作用：植物怎样花掉它的糖
+- [ ] `h.h55`
+  - EN: Making sugar is only half the story. Every living cell burns sugar with oxygen to get energy for growth and upkeep. This is respiration, and it runs day and night.
+  - 中文: 制造糖只是事情的一半。每一个活细胞都要用氧气把糖“烧”掉，取得能量来生长和维持生命。这就是呼吸作用，白天黑夜都不停。
+- [ ] `h.h56`
+  - EN: One day's sugar budget <span class="tag">Illustrative model</span>
+  - 中文: 一天的糖收支 <span class="tag">示意模型</span>
+- [ ] `h.h138`
+  - EN: Average daylight on the leaf
+  - 中文: 叶片上的平均日间光照
+- [ ] `h.h139`
+  - EN: Day temperature
+  - 中文: 白天温度
+- [ ] `h.h140`
+  - EN: Night temperature
+  - 中文: 夜间温度
+- [ ] `h.h150`
+  - EN: Sugar kept for growth and yield
+  - 中文: 留给生长和产量的糖
+- [ ] `h.h57`
+  - EN: A 12-hour day and 12-hour night for a C3 crop such as rice. Whole-plant respiration is scaled so that it falls in the range reported by Amthor[amthor], and it rises by the common rule of doubling for every 10 °C. Real plants respond less steeply in heat and adjust to the temperature they grow in.[atkin] Units are relative.
+  - 中文: 以稻这类C3作物为例，白天 12 小时，夜晚 12 小时。整株呼吸量经过调整，落在 Amthor[amthor] 报告的范围内，并按常用的规则计算：每升高 10 °C 加快一倍。真实的植物在高温下反应没有这么陡，而且会适应自己生长环境的温度。[atkin] 单位为相对值。
+- [ ] `h.h58`
+  - EN: Only green parts in the light make sugar. Roots, stems, flowers, fruit and seeds all spend it. Over a season a crop uses a large share of the sugar it makes, often a third to a half, just to stay alive and build new tissue.[amthor]
+  - 中文: 只有见光的绿色部位会制造糖。根、茎、花、果实和种子全都在花糖。一季下来，作物光是为了活着和长出新组织，就用掉它所制造的糖的一大部分，常常是三分之一到一半。[amthor]
+- [ ] `h.h59`
+  - EN: A plant grows only when it makes more than it spends. The light level where the two are equal is the <b>break-even point</b>. You can see it on the chart in Lesson 2, where the curve crosses zero.
+  - 中文: 植物只有在赚的比花的多时才会生长。两者刚好相等时的光照强度，就是<b>光补偿点</b>。您可以在第 2 课的图上看到它，就是曲线穿过零的地方。
+- [ ] `h.h60`
+  - EN: Respiration speeds up with warmth. A common rule of thumb is a doubling for every 10 °C, though the rise is flatter in hot conditions and plants partly adjust when the warmth lasts.[atkin] Photosynthesis stops at sunset but respiration does not, so warm nights are costly. In a long-running rice trial in the Philippines, dry-season grain yield fell about 10% for each 1 °C rise in night temperature, although the researchers could not say that respiration alone was the cause.[peng]
+  - 中文: 天气越暖，呼吸作用越快。常用的经验法则是每升高 10 °C 加快一倍，不过在炎热条件下升得比较平缓，暖热持续下去时，植物也会部分适应。[atkin] 太阳下山后光合作用就停了，呼吸作用却不停，所以夜里暖和代价很高。在菲律宾一项长期的水稻试验中，夜间温度每升高 1 °C，旱季稻谷产量大约下降 10%，不过研究人员无法断定原因只是呼吸作用。[peng]
+- [ ] `h.h61`
+  - EN: Roots respire too, and they need oxygen from air spaces in the soil. In waterlogged soil they run short of oxygen and have to fall back on a far less efficient way of getting energy.[bailey]
+  - 中文: 根也要呼吸，需要土壤空隙里的氧气。在积水的土壤里，根的氧气不够用，只好改用一种效率低得多的方式来取得能量。[bailey]
+- [ ] `h.h62`
+  - EN: On the farm
+  - 中文: 在农场上
+- [ ] `h.h63`
+  - EN: Keep soil open and drained so roots can breathe. Raised beds help in wet seasons.[manik][umdwilt]
+  - 中文: 保持土壤疏松、排水良好，让根能呼吸。雨季里做高畦有帮助。[manik][umdwilt]
+- [ ] `h.h64`
+  - EN: Avoid heavy shade and crowding.[postma] Leaves below the break-even light cost the plant more than they earn.
+  - 中文: 避免过度遮荫和种得太密。[postma] 光照低于光补偿点的叶片，让植物花的比赚的多。
+- [ ] `h.h65`
+  - EN: Harvested fruit, vegetables and root crops are still alive and still burning sugar. Keep them cool, shaded and aired to slow the loss.[faopostharvest]
+  - 中文: 采收后的水果、蔬菜和薯类还活着，还在烧糖。把它们放在阴凉、通风的地方，可以减慢损耗。[faopostharvest]
+- [ ] `h.h66`
+  - EN: Expect lower yields in seasons with hot nights, and choose varieties bred for them where available.[peng][hatfield]
+  - 中文: 夜里炎热的季节，要有产量偏低的准备；如果有为此培育的品种，就选用它们。[peng][hatfield]
+
+### Lesson 4 · Water
+
+- [ ] `h.h67`
+  - EN: Lesson 4
+  - 中文: 第 4 课
+- [ ] `h.h68`
+  - EN: Water: getting it in, and letting it go
+  - 中文: 水：吸进来，再放出去
+- [ ] `h.h69`
+  - EN: Roots take water in by osmosis. Almost all of it then passes straight through the plant and evaporates from the leaves. That stream cools the leaf and carries nutrients up from the roots.
+  - 中文: 根靠渗透作用吸水。几乎所有的水随后直接穿过植物，从叶片蒸发出去，这就是蒸腾作用。这股水流给叶片降温，也把养分从根部带上来。
+- [ ] `h.h70`
+  - EN: Root cell in soil water <span class="tag">Osmosis</span>
+  - 中文: 土壤水中的根细胞 <span class="tag">渗透作用</span>
+- [ ] `h.h141`
+  - EN: Salts and fertiliser in the soil water
+  - 中文: 土壤水中的盐分和肥料
+- [ ] `h.h71`
+  - EN: A teaching sketch of one cell. It shows only the effect of dissolved substances; in a real cell, the pressure of the wall pressing back also decides when water stops moving.[openstax305] Salt effects after Munns &amp; Tester.[munns]
+  - 中文: 这是一个细胞的教学示意图，只表现溶解物质的作用；真实的细胞里，细胞壁往回压的压力也决定水什么时候停止流动。[openstax305] 盐分的作用参照 Munns &amp; Tester。[munns]
+- [ ] `h.h72`
+  - EN: Air drying-power meter <span class="tag">FAO-56 formula</span>
+  - 中文: 空气干燥力测量表 <span class="tag">FAO-56 公式</span>
+- [ ] `h.h142`
+  - EN: Air temperature
+  - 中文: 气温
+- [ ] `h.h143`
+  - EN: Relative humidity
+  - 中文: 相对湿度
+- [ ] `h.h151`
+  - EN: Drying power of the air (VPD)
+  - 中文: 空气的干燥力（VPD）
+- [ ] `h.h73`
+  - EN: Calculated with the saturation vapour pressure equation in FAO Irrigation and Drainage Paper 56.[fao56] The coloured bands are our own rules of thumb for teaching, not measured limits. How strongly a plant reacts to dry air differs between species and even between varieties.[grossiord]
+  - 中文: 用联合国粮农组织（FAO）《灌溉与排水丛书》第 56 号中的饱和水汽压公式计算。[fao56] 彩色区段只是我们自己定的教学用经验值，不是实测的界限。植物对干燥空气的反应有多强，不同物种不一样，连不同品种也不一样。[grossiord]
+- [ ] `h.h74`
+  - EN: Water moves towards lower water potential. Two things set it: dissolved sugars and salts lower it, and pressure raises it. Root cells usually hold more dissolved material than the soil water, so water flows in. As the cell fills, its wall presses back, and that pressure stops more water entering before the inside and outside become equally concentrated.[openstax305][maurel] If the soil water is salty, roots find it harder to draw water in, and the plant's first response is to slow the growth of its young leaves.[munns]
+  - 中文: 水总是流向水势较低的地方。水势由两样东西决定：溶解的糖和盐会降低它，压力会提高它。根细胞里溶解的物质通常比土壤水多，所以水流进来。细胞装满时，细胞壁会往回压，这股压力在里外浓度变得一样之前，就让水停止进入。[openstax305][maurel] 如果土壤水含盐多，根就较难把水吸进来，植物的第一个反应是放慢嫩叶的生长。[munns]
+- [ ] `h.h75`
+  - EN: Water leaves through tiny pores called <b>stomata</b>. The same pores let carbon dioxide in. So the plant faces a trade: open pores to feed, or closed pores to save water. It cannot do both.[buckley][taiz]
+  - 中文: 水从叫做<b>气孔</b>的微小孔口离开。二氧化碳也从同样的孔口进来。所以植物要做取舍：打开气孔来进食，或者关上气孔来省水。两样不能兼得。[buckley][taiz]
+- [ ] `h.h76`
+  - EN: Evaporation from the leaf pulls water up from the roots in unbroken threads inside the stem. No pump is needed. When the plant loses water faster than its roots take it up, its cells lose pressure and the leaves wilt.[scoffoni] In a severe drought, air bubbles can also get into the water tubes and block the flow.[tyree]
+  - 中文: 叶片的蒸发把水从根部往上拉，水在茎里连成不断的细丝。不需要泵。当植物失水比根吸水快时，细胞失去压力，叶片就萎蔫。[scoffoni]严重干旱时，气泡还可能进入输水的管道，阻断水流。[tyree]
+- [ ] `h.h77`
+  - EN: How hard the air pulls depends on its <b>drying power</b> (vapour pressure deficit, VPD): hot, dry air pulls hard; cool, humid air barely pulls. Wind and bright sun increase the pull further.[fao56] When the pull is strong the plant narrows its pores to save water. That also cuts the carbon dioxide coming in, so sugar-making and growth slow down, even when the soil is moist.[grossiord]
+  - 中文: 空气拉得多用力，要看它的<b>干燥力</b>（蒸气压差，VPD）：又热又干的空气拉得很猛；凉爽潮湿的空气几乎不拉。风和烈日会让拉力更大。[fao56] 拉力强时，植物会把气孔收窄来省水。这样进来的二氧化碳也少了，所以制糖和生长都会变慢，就算土壤是湿的也一样。[grossiord]
+- [ ] `h.h78`
+  - EN: On the farm
+  - 中文: 在农场上
+- [ ] `h.h79`
+  - EN: Never pile fertiliser against the seed, stem or roots. Fertilisers are salts, and a strong dose close to a young plant pulls water out of its roots. This is fertiliser burn. Give small doses, spread out.[fao29]
+  - 中文: 千万不要把肥料堆在种子、茎或根旁边。肥料其实是盐类，靠近幼苗的浓肥会把根里的水拉出来，这就是肥害（烧根）。要少量、分开多次施用。[fao29]
+- [ ] `h.h80`
+  - EN: Water in the morning, and water the soil rather than the leaves. Leaves wetted in the morning sun dry quickly, which keeps disease down.[ugadisease]
+  - 中文: 在早上浇水，浇在土上而不是叶上。早上被淋湿的叶片在阳光下很快就干，可以减少病害。[ugadisease]
+- [ ] `h.h81`
+  - EN: Leaves that droop at midday in moist soil and recover by evening are usually reacting to hot, dry or windy air. Short spells do no harm. If they stay wilted, check for waterlogging or root disease.[umdwilt] Windbreaks reduce the pull of the wind.[fao56]
+  - 中文: 土壤湿润，中午叶片下垂、傍晚又恢复，通常是对炎热、干燥或有风的空气的反应，短时间不要紧。如果一直萎蔫，就要检查是否积水或根部有病。[umdwilt] 防风林可以减弱风的拉力。[fao56]
+- [ ] `h.h82`
+  - EN: Calcium travels only with the water stream and cannot be moved later out of old leaves. Parts that lose little water, such as fruit and young inner leaves, can run short. This is one cause of blossom-end rot and tip burn.[white]
+  - 中文: 钙只跟着水流走，而且进了老叶以后就不能再调出来。果实和里层嫩叶这些失水少的部位，可能会缺钙。这是脐腐病和叶尖烧焦的原因之一。[white]
+- [ ] `h.h83`
+  - EN: Very humid air keeps leaves wet and favours fungal disease. Open the canopy for airflow.[ugadisease]
+  - 中文: 空气太潮湿，叶片一直是湿的，容易发生真菌病害。把叶冠疏开，让空气流通。[ugadisease]
+
+### Lesson 5 · Transport
+
+- [ ] `h.h84`
+  - EN: Lesson 5
+  - 中文: 第 5 课
+- [ ] `h.h85`
+  - EN: Transport: moving sugar to where it is needed
+  - 中文: 运输：把糖送到需要的地方
+- [ ] `h.h86`
+  - EN: A plant has two sets of pipes. One carries water up. The other carries sugar from the leaves to every part that cannot feed itself. Moving sugar is called translocation.
+  - 中文: 植物有两套管道。一套把水往上送。另一套把糖从叶片送到所有不能自己制造养料的部位。糖的运送叫做转运。
+- [ ] `h.h87`
+  - EN: Leaves and fruit: who gets the sugar? <span class="tag">Illustrative model</span>
+  - 中文: 叶片和果实：糖归谁？ <span class="tag">示意模型</span>
+- [ ] `h.h144`
+  - EN: Healthy leaves (sources)
+  - 中文: 健康的叶片（源）
+- [ ] `h.h145`
+  - EN: Fruits on the plant (sinks)
+  - 中文: 植株上的果实（库）
+- [ ] `h.h152`
+  - EN: Size each fruit can reach
+  - 中文: 每个果实能长到的大小
+- [ ] `h.h88`
+  - EN: Assumes each leaf supplies one unit of sugar, roots and shoots take 30%, and a fruit needs two units to reach full size. Real figures differ for every crop. The principle follows Lemoine et al.[lemoine] and Smith et al.[smith]
+  - 中文: 假设每片叶子供应一个单位的糖，根和枝梢拿走 30%，一个果实需要两个单位才能长到足够大。每种作物的实际数字都不同。原理依据 Lemoine et al.[lemoine] 和 Smith et al.[smith]
+- [ ] `h.h89`
+  - EN: <b>Xylem</b> carries water and minerals one way, from roots to leaves, pulled by evaporation. <b>Phloem</b> carries sugar, mostly as sucrose, in whichever direction it is needed.[taiz][openstax305]
+  - 中文: <b>木质部</b>单向输送水和矿物质，从根到叶，靠蒸发来拉动。<b>韧皮部</b>输送糖，主要是蔗糖，哪里需要就往哪里送。[taiz][openstax305]
+- [ ] `h.h90`
+  - EN: Mature leaves are the <b>sources</b>. Roots, shoot tips, flowers, fruit, seeds and tubers are the <b>sinks</b>. Leaves load sugar into the phloem, water follows by osmosis, and the pressure pushes the sugary sap towards the sinks, where it is unloaded.[knoblauch]
+  - 中文: 成熟的叶片是<b>源</b>。根、枝梢顶端、花、果实、种子和块茎是<b>库</b>。叶片把糖装进韧皮部，水靠渗透作用跟着进来，压力就把含糖的汁液推向库，在那里卸下。[knoblauch]
+- [ ] `h.h91`
+  - EN: Sinks compete. Yield depends on both how much sugar the leaves make and how it is shared out among the parts you harvest.[lemoine][smith]
+  - 中文: 各个库互相竞争。产量既要看叶片制造多少糖，也要看这些糖怎样分给您要收成的部位。[lemoine][smith]
+- [ ] `h.h92`
+  - EN: On the farm
+  - 中文: 在农场上
+- [ ] `h.h93`
+  - EN: <b>Thin fruit</b> when a tree sets more than its leaves can feed. You get fewer, larger fruits.[rossouw]
+  - 中文: 树上结的果超过叶片能养活的数量时，要<b>疏果</b>。果实少一些，但个头更大。[rossouw]
+- [ ] `h.h94`
+  - EN: <b>Protect the leaves near the fruit</b> during filling. Fruit is fed mainly by the nearest leaves, and draws on stored reserves when those leaves are lost.[rossouw]
+  - 中文: 果实膨大期间，<b>保护果实附近的叶片</b>。果实主要靠最近的叶片供养，这些叶片没了，就要动用树体储存的养分。[rossouw]
+- [ ] `h.h95`
+  - EN: <b>Marcotting (air layering)</b> works because removing a ring of bark cuts the phloem. Sugar and hormones collect above the cut and new roots form there.[propg][lemoine]
+  - 中文: <b>高空压条</b>之所以有效，是因为环剥一圈树皮切断了韧皮部。糖和激素积聚在切口上方，新根就在那里长出来。[propg][lemoine]
+- [ ] `h.h96`
+  - EN: <b>Ring damage to the bark</b> from tools, wire or animals starves the roots and can kill a tree, even though water still moves up at first.[lopez_girdle][umn_graft]
+  - 中文: 工具、铁线或动物造成的<b>树皮环状损伤</b>会饿死根部，可能让整棵树死掉，尽管起初水还能往上走。[lopez_girdle][umn_graft]
+- [ ] `h.h97`
+  - EN: <b>Remove suckers and water shoots</b> you do not want. They are sinks that take sugar from the crop.[rossouw][promusa]
+  - 中文: <b>除掉</b>不需要的吸芽和徒长枝。它们是库，会抢走作物的糖。[rossouw][promusa]
+
+### Lesson 6 · Nutrients
+
+- [ ] `h.h98`
+  - EN: Lesson 6
+  - 中文: 第 6 课
+- [ ] `h.h99`
+  - EN: Nutrients: what the plant eats
+  - 中文: 养分：植物吃什么
+- [ ] `h.h100`
+  - EN: Plants need 17 elements. Three come from air and water. The other fourteen come from the soil, and a shortage of any single one limits the whole crop.[msu2]
+  - 中文: 植物需要 17 种元素。三种来自空气和水。另外十四种来自土壤，其中任何一种不足，都会限制整个作物。[msu2]
+- [ ] `h.h101`
+  - EN: The barrel: what is holding your yield back? <span class="tag">Law of the minimum</span>
+  - 中文: 木桶：是什么拖住了您的产量？ <span class="tag">最小养分律</span>
+- [ ] `h.h153`
+  - EN: Yield the crop can reach
+  - 中文: 作物能达到的产量
+- [ ] `h.h102`
+  - EN: An element is called essential when the plant cannot complete its life without it and no other element can take its place.[arnon][openstax311] Nickel is the most recent addition: it was shown to be essential in 1987.[brown]
+  - 中文: 一种元素，如果植物缺了它就无法完成一生，而且没有别的元素可以代替，就叫做必需元素。[arnon][openstax311] 镍是最近才加入名单的：它在 1987 年被证实是必需元素。[brown]
+- [ ] `h.h103`
+  - EN: The old <b>law of the minimum</b>, first stated by Carl Sprengel in 1828 and made famous by Liebig, says yield is set by the nutrient in shortest supply.[ploeg] It is often pictured as a barrel that can only fill to its shortest stave. It is a simplification, because nutrients also affect one another, but it is a good first rule.
+  - 中文: 古老的<b>最小养分律</b>最早由 Carl Sprengel 在 1828 年提出，后来因 Liebig 而广为人知。它说，产量由最缺的那种养分决定。[ploeg] 人们常把它比作木桶：木桶只能装到最短那块木板的高度。这是简化的说法，因为养分之间也会互相影响，但作为入门规则很好用。
+- [ ] `h.h104`
+  - EN: Soil pH affects how much of each nutrient the roots can reach, but not in a simple way. A recent review argues that the popular chart of nutrient availability against pH has too many exceptions to rely on, so a soil test is worth more than the chart.[hartemink]
+  - 中文: 土壤 pH 会影响根能吸收到的每种养分的多少，但关系并不简单。近年一篇综述指出，常见的那张养分有效性与 pH 关系图例外太多，不能依赖，所以做一次土壤检测比看图更有价值。[hartemink]
+- [ ] `h.h105`
+  - EN: On the farm
+  - 中文: 在农场上
+- [ ] `h.h106`
+  - EN: Find the shortest stave before buying fertiliser. Extra nitrogen will not fix a potassium shortage.[msu2]
+  - 中文: 买肥料之前，先找出最短的那块木板。多施氮解决不了缺钾。[msu2]
+- [ ] `h.h107`
+  - EN: Look at <b>where</b> symptoms appear. Some nutrients can move inside the plant, so the plant strips old leaves to feed new ones. Others cannot move, so young leaves suffer first.[marschner][msu9]
+  - 中文: 留意症状出现在<b>哪里</b>。有些养分能在植物体内移动，所以植物会从老叶抽走养分去供应新叶。另一些不能移动，所以嫩叶最先受害。[marschner][msu9]
+- [ ] `h.h108`
+  - EN: Symptoms can look like disease, herbicide damage or waterlogging. Confirm with a soil or leaf test.[msu9]
+  - 中文: 症状可能看起来像病害、除草剂药害或积水。要用土壤检测或叶片检测来确认。[msu9]
+- [ ] `h.h109`
+  - EN: Symptom finder <span class="tag">Where does it show first?</span>
+  - 中文: 症状查找器 <span class="tag">最先出现在哪里？</span>
+- [ ] `h.h110`
+  - EN: Typical symptoms summarised from Marschner's Mineral Nutrition of Higher Plants[marschner] and Taiz et al.[taiz] The leaf drawings are simplified. Appearance varies with crop and variety.
+  - 中文: 典型症状摘自 Marschner 的高等植物矿质营养专著[marschner] 和 Taiz et al.[taiz] 叶片图经过简化。外观会因作物和品种而不同。
+
+### Lesson 7 · Hormones
+
+- [ ] `h.h111`
+  - EN: Lesson 7
+  - 中文: 第 7 课
+- [ ] `h.h112`
+  - EN: Hormones: the plant's internal messages
+  - 中文: 激素：植物体内的信息
+- [ ] `h.h113`
+  - EN: Plants have no nerves. They send chemical messages called hormones instead. The five classic ones decide when to grow, branch, ripen, rest or shut down, and at least five more kinds have been found since.[santner][davies]
+  - 中文: 植物没有神经。它们改用叫做激素的化学信息来传话。五种经典激素决定什么时候生长、分枝、成熟、休眠或停工，后来又发现了至少五类。[santner][davies]
+- [ ] `h.h114`
+  - EN: Pick a farm practice. See which message you are sending. <span class="tag">Tap to try</span>
+  - 中文: 选一项农事操作，看看您发出的是哪一种信息。 <span class="tag">点一下试试</span>
+- [ ] `h.h115`
+  - EN: On the farm
+  - 中文: 在农场上
+- [ ] `h.h116`
+  - EN: Many things farmers have always done, such as pruning, pinching and ripening rooms, work by changing hormone balance.[openstax]
+  - 中文: 农民一向在做的许多事，比如修剪、摘心和催熟房，都是靠改变激素平衡来起作用的。[openstax]
+- [ ] `h.h117`
+  - EN: Keep ripe or damaged fruit away from produce you want to store. The ripening gas ethylene spreads through the air.[barry]
+  - 中文: 成熟或受伤的水果，要和打算储存的农产品分开放。催熟气体乙烯会在空气中扩散。[barry]
+- [ ] `h.h118`
+  - EN: Commercial growth regulators contain hormones or man-made chemicals that act like them, and work at very small doses. Follow the label rate and timing exactly.[openstax][propg]
+  - 中文: 市售的植物生长调节剂含有激素，或是作用类似激素的人工合成化学品，用量极小就有效。要严格按照标签上的用量和时间使用。[openstax][propg]
+
+### Lesson 8 · Germination
+
+- [ ] `h.h156`
+  - EN: Lesson 8
+  - 中文: 第 8 课
+- [ ] `h.h157`
+  - EN: Germination: waking a seed
+  - 中文: 发芽：唤醒一粒种子
+- [ ] `h.h158`
+  - EN: A seed is a resting baby plant packed with its own food. When it gets water and warmth it wakes, pushes a root down and a shoot up, and lives on that stored food until its first leaves can make their own.[openstax322]
+  - 中文: 种子是一株在休息的小植物，还带着自己的口粮。得到水分和温暖后，它醒过来，向下伸根、向上长芽，靠储存的养料生活，直到第一批叶子能自己制造养料。[openstax322]
+- [ ] `h.h159`
+  - EN: Choose a seed and the conditions, then press Sow and watch what happens.
+  - 中文: 选一种种子和条件，然后按「播种」，看看会发生什么。
+- [ ] `h.h160`
+  - EN: Test your seed before you sow
+  - 中文: 播种前先测试种子
+- [ ] `h.h115`
+  - EN: On the farm
+  - 中文: 在农场上
+- [ ] `h.h161`
+  - EN: Sow at about twice the seed's width, or as the packet says. Small seeds go near the surface.[umnseeds][openstax322]
+  - 中文: 播种深度约为种子宽度的两倍，或按种子包装上的说明。小粒种子要播在接近表土的地方。[umnseeds][openstax322]
+- [ ] `h.h162`
+  - EN: Keep the seedbed moist but drained. Water that fills the soil pores pushes out the oxygen seeds and seedlings need.[wiebold]
+  - 中文: 苗床要保持湿润，但要排水良好。水把土壤孔隙填满，就会把种子和幼苗需要的氧气赶出去。[wiebold]
+- [ ] `h.h163`
+  - EN: Seeds come up sooner and healthier in warm soil. Cool, wet soil favours damping-off, a disease that kills young seedlings at the soil surface.[umnseeds]
+  - 中文: 土壤温暖时，种子出苗更快、更健康。又冷又湿的土壤容易引发猝倒病，这种病会在土表处杀死幼苗。[umnseeds]
+- [ ] `h.h164`
+  - EN: Seeds of crops such as maize and rice live longer the cooler and drier they are kept.[faogene] Store them airtight in a cool place, and buy only what you will use in two or three years.[umnseeds] Seeds of durian, rambutan, mangosteen, mango and jackfruit are different: drying or cold kills them, so plant them soon after collecting.[faotree]
+  - 中文: 玉米、水稻等作物的种子，保存得越凉爽、越干燥，寿命越长。[faogene]把种子放在密封容器里，存放在阴凉处，只买两三年内用得完的量。[umnseeds]榴梿、红毛丹、山竹、芒果和菠萝蜜的种子却不同：干燥或低温会杀死它们，所以采收后要尽快播种。[faotree]
+
+### Lesson 9 · Stress
+
+- [ ] `h.h119`
+  - EN: Lesson 9
+  - 中文: 第 9 课
+- [ ] `h.h120`
+  - EN: Stress: when the factory slows down
+  - 中文: 逆境：工厂慢下来的时候
+- [ ] `h.h121`
+  - EN: Drought, heat, flooding, salt and deep shade all cut yield, often before you can see anything wrong. Knowing what the plant is doing helps you act early.
+  - 中文: 干旱、高温、水淹、盐害和浓荫都会减产，而且往往在您看出问题之前就开始了。知道植物正在做什么，能帮您及早行动。
+- [ ] `h.h122`
+  - EN: Salt and yield calculator <span class="tag">Maas–Hoffman model</span>
+  - 中文: 盐分与产量计算器 <span class="tag">Maas–Hoffman 模型</span>
+- [ ] `h.cropLbl`
+  - EN: Crop
+  - 中文: 作物
+- [ ] `h.h146`
+  - EN: Soil salinity
+  - 中文: 土壤盐度
+- [ ] `h.h154`
+  - EN: Expected yield compared with non-salty soil
+  - 中文: 与无盐害土壤相比的预期产量
+- [ ] `h.h123`
+  - EN: Salinity is the electrical conductivity of a saturated soil extract. Each crop tolerates salt up to a threshold, then loses a fixed share of yield for every extra unit. The thresholds are tabulated in FAO Irrigation and Drainage Paper 29[fao29], and the slopes are the Maas &amp; Hoffman values that reproduce that table.[maas] Real losses also depend on climate, soil and variety.
+  - 中文: 盐度是指土壤饱和浸提液的电导率。每种作物能耐受的盐分有一个临界值，超过之后，每多一个单位就损失固定比例的产量。临界值列在联合国粮农组织（FAO）《灌溉与排水丛书》第 29 号的表中[fao29]，斜率则采用能算出该表数据的 Maas &amp; Hoffman 数值。[maas] 实际损失还要看气候、土壤和品种。
+
+### Quiz
+
+- [ ] `h.h124`
+  - EN: Check yourself
+  - 中文: 考考自己
+- [ ] `h.h125`
+  - EN: Field quiz
+  - 中文: 田间小测验
+- [ ] `h.h126`
+  - EN: Questions from all nine lessons. Tap an answer to see whether it is right and why.
+  - 中文: 题目来自全部九课。点一个答案，看看对不对，以及为什么。
+- [ ] `h.h155`
+  - EN: Your score
+  - 中文: 您的得分
+- [ ] `h.h147`
+  - EN: Start again
+  - 中文: 重新开始
+
+### Sources
+
+- [ ] `h.h127`
+  - EN: Where the facts come from
+  - 中文: 这些事实的出处
+- [ ] `h.h128`
+  - EN: Sources
+  - 中文: 资料来源
+- [ ] `h.h129`
+  - EN: Numbers in the lessons point to this list of published research and reference works.
+  - 中文: 课文中的编号对应这份已发表研究和参考书目的清单。
+- [ ] `h.note`
+  - EN: <b>How this material was prepared.</b> The choice and order of topics follow chapter 1, Plant Science, of the Malaysian KSSM Form 5 Agriculture syllabus. Scientific facts and equations are not owned by anyone, but the credit for discovering them is, so sources are cited wherever a lesson draws on them. The pictures and charts are drawn by this app from simple equations. Where a value comes from a publication it is cited; the rest are teaching assumptions and are labelled as illustrative.
+  - 中文: <b>这份教材是怎样编写的。</b>课题的选择和顺序跟随马来西亚 KSSM 中五农业科课程的第 1 章“植物科学”。科学事实和公式不属于任何人，但发现它们的功劳属于发现者，所以凡是课程引用到的地方都注明了出处。图画和图表由本应用根据简单公式绘制。来自出版物的数值都注明出处，其余的是教学假设，并标明为示意。
+
+### Other page text (header, picture labels, notes)
+
+- [ ] `h.brand`
+  - EN: Crop Physiology
+  - 中文: 作物生理
+
+## 4. Tool text, quiz and research findings
+
+### Header, menus, buttons and messages
+
+- [ ] `j.ui.back`
+  - EN: Back
+  - 中文: 上一步
+- [ ] `j.ui.next`
+  - EN: Next
+  - 中文: 下一步
+- [ ] `j.ui.begin`
+  - EN: Begin
+  - 中文: 开始
+- [ ] `j.ui.lessonOf`
+  - EN: Lesson {n} of 9
+  - 中文: 第 {n} 课，共 9 课
+- [ ] `j.ui.progress`
+  - EN: {n} of 9 missions complete
+  - 中文: 已完成 {n} 个任务，共 9 个
+- [ ] `j.ui.mission`
+  - EN: Mission: 
+  - 中文: 任务：
+- [ ] `j.ui.missionDone`
+  - EN: Mission complete. 
+  - 中文: 任务完成。
+- [ ] `j.ui.cardDone`
+  - EN: ★ Mission complete
+  - 中文: ★ 任务完成
+- [ ] `j.ui.toast`
+  - EN: Mission complete! You earned a star.
+  - 中文: 任务完成！您赢得了一颗星。
+- [ ] `j.ui.seeSource`
+  - EN: See source {n}
+  - 中文: 查看资料来源 {n}
+- [ ] `j.ui.menu`
+  - EN: All lessons
+  - 中文: 全部课程
+- [ ] `j.ui.close`
+  - EN: Close
+  - 中文: 关闭
+- [ ] `j.ui.deeper`
+  - EN: Go deeper: what the research found
+  - 中文: 深入了解：研究发现了什么
+- [ ] `j.ui.deeperNote`
+  - EN: These figures come from the cited studies. They apply to the crops and places where they were measured.
+  - 中文: 这些数字来自所引用的研究，只适用于当时测量的作物和地点。
+- [ ] `j.ui.chkIntro`
+  - EN: Each source is marked to show how far the lesson claims that cite it have been compared with it.
+  - 中文: 每项资料来源都有标记，说明引用它的课文内容已经和原文核对到什么程度。
+- [ ] `j.ui.chk.full`
+  - EN: Checked against the full text
+  - 中文: 已对照全文核对
+- [ ] `j.ui.chk.partial`
+  - EN: Checked against part of the text
+  - 中文: 已对照部分原文核对
+- [ ] `j.ui.chk.abstract`
+  - EN: Checked against the summary only
+  - 中文: 只对照摘要核对
+- [ ] `j.ui.chk.none`
+  - EN: Not yet checked against the source
+  - 中文: 尚未对照原文核对
+- [ ] `j.ui.update`
+  - EN: A new version is ready
+  - 中文: 有新版本可用
+- [ ] `j.ui.refresh`
+  - EN: Refresh
+  - 中文: 刷新
+- [ ] `j.ui.install`
+  - EN: Install app
+  - 中文: 安装应用
+- [ ] `j.ui.iosHint`
+  - EN: To keep this app on your iPhone or iPad: tap the Share button, then “Add to Home Screen”. It then works without internet.
+  - 中文: 想把这个应用放在 iPhone 或 iPad 上：点“分享”按钮，再选“添加到主屏幕”。之后没有网络也能使用。
+- [ ] `j.ui.replay`
+  - EN: Play again
+  - 中文: 再玩一次
+- [ ] `j.ui.resetAll`
+  - EN: Reset all progress
+  - 中文: 清除全部进度
+- [ ] `j.ui.resetConfirm`
+  - EN: Tap again to reset
+  - 中文: 再点一次确认清除
+- [ ] `j.ui.resetDone`
+  - EN: Progress reset. All missions are open again.
+  - 中文: 进度已清除，所有任务可以重新开始。
+- [ ] `j.ui.backTo`
+  - EN: ← Back to {name}
+  - 中文: ← 返回 {name}
+- [ ] `j.ui.co2`
+  - EN: CO₂
+  - 中文: 二氧化碳
+- [ ] `j.ui.o2`
+  - EN: O₂
+  - 中文: 氧气
+- [ ] `j.views.0.0` · *label*
+  - EN: Start
+  - 中文: 开始
+- [ ] `j.views.1.0` · *label*
+  - EN: The plant
+  - 中文: 植物
+- [ ] `j.views.1.1`
+  - EN: Parts, plumbing, monocots and dicots
+  - 中文: 部位、管道、单子叶和双子叶
+- [ ] `j.views.2.0` · *label*
+  - EN: Photosynthesis
+  - 中文: 光合作用
+- [ ] `j.views.2.1`
+  - EN: How a leaf makes food
+  - 中文: 叶片怎样制造养料
+- [ ] `j.views.3.0` · *label*
+  - EN: Respiration
+  - 中文: 呼吸作用
+- [ ] `j.views.3.1`
+  - EN: How the plant spends its sugar
+  - 中文: 植物怎样花掉它的糖
+- [ ] `j.views.4.0` · *label*
+  - EN: Water
+  - 中文: 水
+- [ ] `j.views.4.1`
+  - EN: Getting it in and letting it go
+  - 中文: 吸进来，再放出去
+- [ ] `j.views.5.0` · *label*
+  - EN: Transport
+  - 中文: 运输
+- [ ] `j.views.5.1`
+  - EN: Moving sugar to fruit and roots
+  - 中文: 把糖送到果实和根
+- [ ] `j.views.6.0` · *label*
+  - EN: Nutrients
+  - 中文: 养分
+- [ ] `j.views.6.1`
+  - EN: What the plant eats, and hunger signs
+  - 中文: 植物吃什么，以及缺肥的迹象
+- [ ] `j.views.7.0` · *label*
+  - EN: Hormones
+  - 中文: 激素
+- [ ] `j.views.7.1`
+  - EN: The messages behind pruning and ripening
+  - 中文: 修剪和催熟背后的信息
+- [ ] `j.views.8.0` · *label*
+  - EN: Germination
+  - 中文: 发芽
+- [ ] `j.views.8.1`
+  - EN: How a seed wakes up and comes up
+  - 中文: 种子怎样醒来、破土而出
+- [ ] `j.views.9.0` · *label*
+  - EN: Stress
+  - 中文: 逆境
+- [ ] `j.views.9.1`
+  - EN: Drought, heat, flood, salt and shade
+  - 中文: 干旱、高温、水淹、盐害和遮荫
+- [ ] `j.views.10.0` · *label*
+  - EN: Try it yourself
+  - 中文: 动手试试
+- [ ] `j.views.11.0` · *label*
+  - EN: Quiz
+  - 中文: 测验
+- [ ] `j.views.12.0` · *label*
+  - EN: Glossary
+  - 中文: 词汇表
+- [ ] `j.views.13.0` · *label*
+  - EN: Sources
+  - 中文: 资料来源
+- [ ] `j.missions.plant`
+  - EN: Sort 5 crops in a row without a mistake.
+  - 中文: 连续分对 5 种作物，一次都不出错。
+- [ ] `j.missions.light`
+  - EN: Push a C3 leaf above 30. Light alone will not get you there.
+  - 中文: 让C3叶片的数值超过 30。光靠加光是做不到的。
+- [ ] `j.missions.respiration`
+  - EN: Keep at least 75% of the day's sugar.
+  - 中文: 留住当天至少 75% 的糖。
+- [ ] `j.missions.water`
+  - EN: It is a hot day. Set 34 °C or more and still get the needle into the green band.
+  - 中文: 今天很热。把温度设在 34 °C 或以上，还要让指针进入绿色区段。
+- [ ] `j.missions.transport`
+  - EN: Grow at least 12 fruits, all at full size.
+  - 中文: 结出至少 12 个果实，而且全部长到足够大。
+- [ ] `j.missions.nutrients`
+  - EN: Fill the barrel to the brim.
+  - 中文: 把木桶装到满。
+- [ ] `j.missions.hormones`
+  - EN: Pick the right hormone for 3 farm practices in a row.
+  - 中文: 连续为 3 项农事操作选对激素。
+- [ ] `j.missions.stress`
+  - EN: Find the salinity where rice loses half its yield.
+  - 中文: 找出让水稻减产一半的盐度。
+- [ ] `j.missions.germination`
+  - EN: Bring up a healthy seedling from all four seeds.
+  - 中文: 让四种种子都长出健康的幼苗。
+
+### Start page picture
+
+- [ ] `j.hero.light` · *label*
+  - EN: light
+  - 中文: 光
+- [ ] `j.hero.co2` · *label*
+  - EN: CO₂ in
+  - 中文: 二氧化碳进
+- [ ] `j.hero.o2` · *label*
+  - EN: O₂ out
+  - 中文: 氧气出
+- [ ] `j.hero.water1` · *label*
+  - EN: water and
+  - 中文: 水和
+- [ ] `j.hero.water2` · *label*
+  - EN: minerals up
+  - 中文: 矿物质向上
+- [ ] `j.hero.sugar` · *label*
+  - EN: sugar to roots
+  - 中文: 糖送到根
+
+### Start page · Share card
+
+- [ ] `j.share.title`
+  - EN: Share this app
+  - 中文: 分享这个应用
+- [ ] `j.share.text`
+  - EN: Scan the code with a phone camera, or send the link.
+  - 中文: 用手机相机扫描二维码，或者把链接发出去。
+- [ ] `j.share.whatsapp`
+  - EN: Share on WhatsApp
+  - 中文: 通过 WhatsApp 分享
+- [ ] `j.share.copy`
+  - EN: Copy link
+  - 中文: 复制链接
+- [ ] `j.share.copied`
+  - EN: Link copied
+  - 中文: 链接已复制
+- [ ] `j.share.copyFail`
+  - EN: Could not copy. Press and hold the link to copy it.
+  - 中文: 无法复制。请长按链接来复制。
+- [ ] `j.share.more`
+  - EN: More…
+  - 中文: 更多…
+- [ ] `j.share.qr`
+  - EN: QR code that opens the Crop Physiology app
+  - 中文: 打开《作物生理》应用的二维码
+- [ ] `j.share.msg`
+  - EN: Crop Physiology: a free app that shows how crops grow, in English, Chinese and Malay. It works offline once opened.
+  - 中文: 《作物生理》：免费学习作物怎样生长的应用，有英文、中文和马来文。打开一次后就能离线使用。
+
+### Lesson 1 · Plant explorer, close-up labels and crop sorter
+
+- [ ] `j.parts.0.0`
+  - EN: Root
+  - 中文: 根
+- [ ] `j.parts.0.1`
+  - EN: Root
+  - 中文: 根
+- [ ] `j.parts.0.2`
+  - EN: Anchors the plant and takes up water and dissolved minerals, mostly through fine root hairs just behind the growing tips. Some roots store food, as in cassava and sweet potato.
+  - 中文: 固定植株，吸收水分和溶解的矿物质，主要靠生长尖端后面的细根毛。有些根会储存养料，比如木薯和番薯。
+- [ ] `j.parts.0.3`
+  - EN: On the farm: the young fine roots do most of the feeding, so avoid cutting them when weeding or tilling. Hard, compacted or waterlogged soil stops them growing.
+  - 中文: 在农场上：幼嫩的细根负责大部分的吸收，所以除草或翻土时要避免切断它们。坚硬、板结或积水的土壤会让它们停止生长。
+- [ ] `j.parts.1.0`
+  - EN: Stem
+  - 中文: 茎
+- [ ] `j.parts.1.1`
+  - EN: Stem
+  - 中文: 茎
+- [ ] `j.parts.1.2`
+  - EN: Holds the leaves up to the light. It carries water up from the roots, and carries sugar from the leaves to wherever it is needed, up or down. Some stems store food, as in sugarcane and the underground stems of ginger.
+  - 中文: 把叶片撑向阳光。它把水从根往上运，也把糖从叶片运到需要的地方，往上或往下都有。有些茎会储存养料，例如甘蔗和姜的地下茎。
+- [ ] `j.parts.1.3`
+  - EN: On the farm: borers, wounds and tight ties interrupt the pipes inside, so everything above the damage suffers.
+  - 中文: 在农场上：蛀虫、伤口和绑得太紧的绳子会阻断里面的管道，受损处以上的部分都会遭殃。
+- [ ] `j.parts.2.0`
+  - EN: Leaf
+  - 中文: 叶
+- [ ] `j.parts.2.1`
+  - EN: Leaf
+  - 中文: 叶
+- [ ] `j.parts.2.2`
+  - EN: The food factory. Green chlorophyll catches light to make sugar. Leaves also breathe and lose water.
+  - 中文: 制造养料的工厂。绿色的叶绿素捕捉光来制造糖。叶片也会呼吸和失水。
+- [ ] `j.parts.2.3`
+  - EN: On the farm: yield follows healthy leaf area. Old yellow leaves have lost their chlorophyll and contribute little.
+  - 中文: 在农场上：产量跟着健康的叶面积走。发黄的老叶已经失去叶绿素，贡献很少。
+- [ ] `j.parts.3.0`
+  - EN: Flower
+  - 中文: 花
+- [ ] `j.parts.3.1`
+  - EN: Flower and fruit
+  - 中文: 花和果实
+- [ ] `j.parts.3.2`
+  - EN: The reproductive organ. Pollen from the male part (anther) must land on the female part (stigma): this is pollination. A pollen tube then grows down to the ovules, where fertilisation happens, and the ovary develops into the fruit with seeds inside.[openstax322]
+  - 中文: 繁殖器官。雄性部分（花药）的花粉要落到雌性部分（柱头）上，这叫授粉。接着花粉管向下长到胚珠，在那里完成受精，子房再发育成里面有种子的果实。[openstax322]
+- [ ] `j.parts.3.3`
+  - EN: On the farm: most fruit and seed crops need pollination, so protect pollinating insects and avoid spraying insecticide on open flowers.[openstax322] A few crops, such as cultivated bananas, form fruit without pollination, and their fruit is usually seedless.[mg040]
+  - 中文: 在农场上：大多数果实和种子作物需要授粉，所以要保护授粉昆虫，避免对着盛开的花喷杀虫剂。[openstax322] 少数作物，例如栽培的香蕉，不授粉也能结果，果实通常没有种子。[mg040]
+- [ ] `j.parts.4.0`
+  - EN: Stomata
+  - 中文: 气孔
+- [ ] `j.parts.4.1`
+  - EN: Stomata
+  - 中文: 气孔
+- [ ] `j.parts.4.2`
+  - EN: Tiny pores, mostly on the underside of leaves. Each has two guard cells that swell to open the pore and go limp to close it. Carbon dioxide enters and water vapour leaves through them.
+  - 中文: 微小的孔口，大多在叶片背面。每个气孔有两个保卫细胞，它们鼓胀时气孔打开，变软时气孔关闭。二氧化碳从这里进来，水汽从这里出去。
+- [ ] `j.parts.4.3`
+  - EN: On the farm: pores close in drought and darkness. Many leaf sprays work better when they reach the underside.
+  - 中文: 在农场上：干旱和黑暗时气孔会关闭。许多叶面喷剂喷到叶背效果更好。
+- [ ] `j.parts.5.0`
+  - EN: Xylem
+  - 中文: 木质部
+- [ ] `j.parts.5.1`
+  - EN: Xylem
+  - 中文: 木质部
+- [ ] `j.parts.5.2`
+  - EN: Hollow tubes of dead cells that carry water and minerals one way, from roots to leaves. Their thick walls also give stems and wood their strength.
+  - 中文: 由死细胞构成的空心管，单向输送水和矿物质，从根到叶。它们厚厚的管壁也让茎和木材变得坚固。
+- [ ] `j.parts.5.3`
+  - EN: On the farm: wilt diseases block these tubes, which is why a plant can wilt in wet soil.
+  - 中文: 在农场上：萎蔫病会堵塞这些管子，所以植物在湿土里也会萎蔫。
+- [ ] `j.parts.6.0`
+  - EN: Phloem
+  - 中文: 韧皮部
+- [ ] `j.parts.6.1`
+  - EN: Phloem
+  - 中文: 韧皮部
+- [ ] `j.parts.6.2`
+  - EN: Living tubes that carry sugar from the leaves to roots, shoots, flowers and fruit. In trees they lie just under the bark.
+  - 中文: 活的管道，把糖从叶片送到根、枝梢、花和果实。在树木里，它们就在树皮底下。
+- [ ] `j.parts.6.3`
+  - EN: On the farm: cutting a ring of bark cuts the phloem. This is used on purpose in marcotting, and by accident it can kill a tree.
+  - 中文: 在农场上：环割一圈树皮就切断了韧皮部。高空压条是故意这样做的，但意外造成时可能让树死掉。
+- [ ] `j.parts.7.0`
+  - EN: Cambium
+  - 中文: 形成层
+- [ ] `j.parts.7.1`
+  - EN: Cambium
+  - 中文: 形成层
+- [ ] `j.parts.7.2`
+  - EN: A thin layer of dividing cells between xylem and phloem. It adds new pipes each year and makes dicot stems thicker. Monocots lack it.
+  - 中文: 木质部和韧皮部之间一层薄薄的、不断分裂的细胞。它每年增加新的管道，让双子叶植物的茎变粗。单子叶植物没有这一层。
+- [ ] `j.parts.7.3`
+  - EN: On the farm: a graft takes only when the cambium of scion and rootstock touch. Line them up carefully.
+  - 中文: 在农场上：只有接穗和砧木的形成层贴在一起，嫁接才会成活。要仔细对齐。
+- [ ] `j.parts.8.0`
+  - EN: Epidermis
+  - 中文: 表皮
+- [ ] `j.parts.8.1`
+  - EN: Epidermis
+  - 中文: 表皮
+- [ ] `j.parts.8.2`
+  - EN: The plant's skin, a single layer of cells covered with a waxy coat that keeps water in and germs out.
+  - 中文: 植物的皮肤，只有一层细胞，外面盖着一层蜡质，把水留在里面，把病菌挡在外面。
+- [ ] `j.parts.8.3`
+  - EN: On the farm: wounds are open doors for disease. The waxy coat makes spray bead up, so a wetting agent helps it spread.
+  - 中文: 在农场上：伤口是病害的入口。蜡质层会让药液聚成水珠，加展着剂能帮助药液铺开。
+- [ ] `j.parts.9.0`
+  - EN: Cortex
+  - 中文: 皮层
+- [ ] `j.parts.9.1`
+  - EN: Cortex
+  - 中文: 皮层
+- [ ] `j.parts.9.2`
+  - EN: The layer of cells between the skin (epidermis) and the pipes in the centre of a stem or root. In roots, water and minerals cross it on their way to the xylem. In stems it gives support and can store food.[esau][openstax302][openstax303]
+  - 中文: 茎或根里，介于表皮和中央管道之间的一层细胞。在根里，水和矿物质要穿过皮层才到达木质部；在茎里，皮层起支撑作用，也能储存养料。[esau][openstax302][openstax303]
+- [ ] `j.parts.9.3`
+  - EN: On the farm: water and dissolved nutrients cross the root cortex, then pass a waxy screen at the endodermis before they enter the xylem.[openstax303] Damaged roots take up less.
+  - 中文: 在农场上：水和溶解的养分先穿过根的皮层，再经过内皮层的蜡质屏障，才进入木质部。[openstax303]根受损，吸收就会减少。
+- [ ] `j.plx.stemX` · *label*
+  - EN: Stem, cut across
+  - 中文: 茎的横切面
+- [ ] `j.plx.leafX` · *label*
+  - EN: Underside of a leaf
+  - 中文: 叶片背面
+- [ ] `j.plx.pith` · *label*
+  - EN: pith
+  - 中文: 髓
+- [ ] `j.plx.cortex` · *label*
+  - EN: cortex
+  - 中文: 皮层
+- [ ] `j.plx.guard` · *label*
+  - EN: guard cells
+  - 中文: 保卫细胞
+- [ ] `j.plx.pore` · *label*
+  - EN: pore
+  - 中文: 气孔开口
+- [ ] `j.plx.up` · *label*
+  - EN: water ↑
+  - 中文: 水 ↑
+- [ ] `j.plx.down` · *label*
+  - EN: sugar ↓
+  - 中文: 糖 ↓
+- [ ] `j.plx.rootX` · *label*
+  - EN: Root, cut across
+  - 中文: 根的横切面
+- [ ] `j.plx.hair` · *label*
+  - EN: root hair
+  - 中文: 根毛
+- [ ] `j.plx.endo` · *label*
+  - EN: endodermis
+  - 中文: 内皮层
+- [ ] `j.plx.leafSec` · *label*
+  - EN: Leaf, cut across
+  - 中文: 叶片横切面
+- [ ] `j.plx.upEpi` · *label*
+  - EN: upper epidermis
+  - 中文: 上表皮
+- [ ] `j.plx.pal` · *label*
+  - EN: palisade cells
+  - 中文: 栅栏组织
+- [ ] `j.plx.spg` · *label*
+  - EN: spongy cells
+  - 中文: 海绵组织
+- [ ] `j.plx.air` · *label*
+  - EN: air space
+  - 中文: 气腔
+- [ ] `j.plx.vein` · *label*
+  - EN: vein
+  - 中文: 叶脉
+- [ ] `j.plx.loEpi` · *label*
+  - EN: lower epidermis
+  - 中文: 下表皮
+- [ ] `j.plx.flowerSec` · *label*
+  - EN: Flower, cut in half
+  - 中文: 花的纵切面
+- [ ] `j.plx.stigma` · *label*
+  - EN: stigma
+  - 中文: 柱头
+- [ ] `j.plx.anther` · *label*
+  - EN: anther (pollen)
+  - 中文: 花药（花粉）
+- [ ] `j.plx.petal` · *label*
+  - EN: petal
+  - 中文: 花瓣
+- [ ] `j.plx.ovule` · *label*
+  - EN: ovules
+  - 中文: 胚珠
+- [ ] `j.plx.ovary` · *label*
+  - EN: ovary
+  - 中文: 子房
+- [ ] `j.plx.sepal` · *label*
+  - EN: sepal
+  - 中文: 萼片
+- [ ] `j.sort.choose`
+  - EN: Choose a group.
+  - 中文: 请选择一类。
+- [ ] `j.sort.correct`
+  - EN: Correct.
+  - 中文: 答对了。
+- [ ] `j.sort.notQuite`
+  - EN: Not quite.
+  - 中文: 不太对。
+- [ ] `j.sort.isM`
+  - EN: It is a monocot.
+  - 中文: 它是单子叶植物。
+- [ ] `j.sort.isD`
+  - EN: It is a dicot.
+  - 中文: 它是双子叶植物。
+- [ ] `j.sort.score`
+  - EN: {ok} right out of {n}. Current streak: {s}.
+  - 中文: 答对 {ok} 题，共 {n} 题。目前连续答对：{s}。
+- [ ] `j.sort.crops.0.0`
+  - EN: Rice
+  - 中文: 稻
+- [ ] `j.sort.crops.0.1`
+  - EN: A grass: fibrous roots and narrow leaves with parallel veins.
+  - 中文: 禾草类：须根，叶片狭长，叶脉平行。
+- [ ] `j.sort.crops.1.0`
+  - EN: Chilli
+  - 中文: 辣椒
+- [ ] `j.sort.crops.1.1`
+  - EN: Net-veined leaves, a taproot and flower parts in fives.
+  - 中文: 网状脉的叶片，有主根，花的各部分是五的倍数。
+- [ ] `j.sort.crops.2.0`
+  - EN: Oil palm
+  - 中文: 油棕
+- [ ] `j.sort.crops.2.1`
+  - EN: Palms have a single growing point, fibrous roots and no cambium.
+  - 中文: 棕榈类只有一个生长点，长须根，没有形成层。
+- [ ] `j.sort.crops.3.0`
+  - EN: Rubber
+  - 中文: 橡胶
+- [ ] `j.sort.crops.3.1`
+  - EN: A woody trunk that thickens every year thanks to its cambium.
+  - 中文: 木质的树干，靠形成层年年加粗。
+- [ ] `j.sort.crops.4.0`
+  - EN: Banana
+  - 中文: 香蕉
+- [ ] `j.sort.crops.4.1`
+  - EN: Its trunk is really a roll of leaf bases. The true stem is underground.
+  - 中文: 它的“树干”其实是一卷叶鞘。真正的茎在地下。
+- [ ] `j.sort.crops.5.0`
+  - EN: Durian
+  - 中文: 榴梿
+- [ ] `j.sort.crops.5.1`
+  - EN: A woody, branching tree that can be grafted.
+  - 中文: 木质、多分枝的树，可以嫁接。
+- [ ] `j.sort.crops.6.0`
+  - EN: Maize
+  - 中文: 玉米
+- [ ] `j.sort.crops.6.1`
+  - EN: A grass, like rice and sugarcane.
+  - 中文: 禾草类，和稻、甘蔗一样。
+- [ ] `j.sort.crops.7.0`
+  - EN: Groundnut
+  - 中文: 花生
+- [ ] `j.sort.crops.7.1`
+  - EN: A legume. The seed splits into two halves, the two seed leaves.
+  - 中文: 豆科作物。种子分成两瓣，就是两片子叶。
+- [ ] `j.sort.crops.8.0`
+  - EN: Ginger
+  - 中文: 姜
+- [ ] `j.sort.crops.8.1`
+  - EN: Parallel-veined leaves rising from an underground stem.
+  - 中文: 平行脉的叶片，从地下茎长出来。
+- [ ] `j.sort.crops.9.0`
+  - EN: Papaya
+  - 中文: 木瓜
+- [ ] `j.sort.crops.9.1`
+  - EN: Broad, net-veined, hand-shaped leaves.
+  - 中文: 宽大、网状脉、手掌形的叶片。
+- [ ] `j.sort.crops.10.0`
+  - EN: Pineapple
+  - 中文: 黄梨
+- [ ] `j.sort.crops.10.1`
+  - EN: Long, parallel-veined leaves in a rosette.
+  - 中文: 长长的平行脉叶片，排成莲座状。
+- [ ] `j.sort.crops.11.0`
+  - EN: Eggplant
+  - 中文: 茄子
+- [ ] `j.sort.crops.11.1`
+  - EN: Same family as chilli and tomato.
+  - 中文: 和辣椒、番茄同一科。
+- [ ] `j.sort.crops.12.0`
+  - EN: Coconut
+  - 中文: 椰子
+- [ ] `j.sort.crops.12.1`
+  - EN: A palm, like oil palm.
+  - 中文: 棕榈类，和油棕一样。
+- [ ] `j.sort.crops.13.0`
+  - EN: Cassava
+  - 中文: 木薯
+- [ ] `j.sort.crops.13.1`
+  - EN: A woody shrub with net-veined, hand-shaped leaves.
+  - 中文: 木质灌木，叶片网状脉、手掌形。
+- [ ] `j.sort.crops.14.0`
+  - EN: Lemongrass
+  - 中文: 香茅
+- [ ] `j.sort.crops.14.1`
+  - EN: A grass.
+  - 中文: 禾草类。
+- [ ] `j.sort.crops.15.0`
+  - EN: Long bean
+  - 中文: 长豆
+- [ ] `j.sort.crops.15.1`
+  - EN: A legume, like groundnut and soybean.
+  - 中文: 豆科作物，和花生、大豆一样。
+
+### Lesson 1 · From flower to fruit
+
+- [ ] `j.ff.title`
+  - EN: From flower to fruit
+  - 中文: 从花到果实
+- [ ] `j.ff.tag`
+  - EN: Step by step
+  - 中文: 一步一步看
+- [ ] `j.ff.play`
+  - EN: ▶ Play
+  - 中文: ▶ 播放
+- [ ] `j.ff.stop`
+  - EN: ■ Stop
+  - 中文: ■ 停止
+- [ ] `j.ff.seedless`
+  - EN: Seedless bananas
+  - 中文: 无籽香蕉
+- [ ] `j.ff.steps.0.0`
+  - EN: The flower opens
+  - 中文: 花朵开放
+- [ ] `j.ff.steps.0.1`
+  - EN: The flower opens and the anthers release pollen.[openstax322]
+  - 中文: 花朵开放，花药放出花粉。[openstax322]
+- [ ] `j.ff.steps.1.0`
+  - EN: Pollination
+  - 中文: 授粉
+- [ ] `j.ff.steps.1.1`
+  - EN: Pollen is carried from an anther to a stigma. Bees are the main pollinators of most fruit trees, and many grasses are pollinated by wind.[openstax322] Rice is mostly self-pollinated: most pollen lands on the stigma of the same flower, and crossing between neighbouring plants in the field is usually below 1%.[gealy] Maize is the opposite: wind carries pollen from the tassels of other plants to the silks, so most of its seed comes from cross-pollination.[oecdmaize]
+  - 中文: 花粉从花药被带到柱头上。大多数果树主要靠蜜蜂授粉，许多禾本科植物靠风授粉。[openstax322]水稻主要是自花授粉：大部分花粉落在同一朵花的柱头上，田间相邻植株之间的异交率通常低于 1%。[gealy]玉米正好相反：风把其他植株雄穗上的花粉吹到花丝上，所以玉米的种子大多来自异花授粉。[oecdmaize]
+- [ ] `j.ff.steps.2.0`
+  - EN: The pollen tube grows
+  - 中文: 花粉管生长
+- [ ] `j.ff.steps.2.1`
+  - EN: A pollen grain on the stigma grows a tube down through the style to an ovule. The tube carries two sperm cells.[openstax322]
+  - 中文: 落在柱头上的花粉粒长出一条花粉管，穿过花柱向下长到胚珠。花粉管里带着两个精细胞。[openstax322]
+- [ ] `j.ff.steps.3.0`
+  - EN: Fertilisation
+  - 中文: 受精
+- [ ] `j.ff.steps.3.1`
+  - EN: In the ovule, one sperm fertilises the egg. This forms the zygote, which grows into the seed's embryo. The other sperm fertilises the central cell, which holds two polar nuclei. This starts the endosperm, the seed's food store. Two fertilisations happen, so it is called double fertilisation.[openstax322]
+  - 中文: 在胚珠里，一个精细胞使卵细胞受精，形成合子，合子发育成种子的胚。另一个精细胞使中央细胞受精，中央细胞里有两个极核，由此开始形成胚乳，也就是种子的养料库。因为发生了两次受精，所以叫双受精。[openstax322]
+- [ ] `j.ff.steps.4.0`
+  - EN: The fruit sets
+  - 中文: 坐果
+- [ ] `j.ff.steps.4.1`
+  - EN: Each fertilised ovule grows into a seed, and the ovary around them swells into the fruit.[openstax322]
+  - 中文: 每个受了精的胚珠长成一粒种子，包着它们的子房膨大成果实。[openstax322]
+- [ ] `j.ff.steps.5.0`
+  - EN: The fruit ripens
+  - 中文: 果实成熟
+- [ ] `j.ff.steps.5.1`
+  - EN: The fruit ripens around its seeds. In banana, mango and tomato, ripening is switched on by ethylene (Lesson 7).[openstax][kitinoja]
+  - 中文: 果实围绕着种子成熟。香蕉、芒果和番茄的成熟是由乙烯启动的（第 7 课）。[openstax][kitinoja]
+- [ ] `j.ff.seedlessText`
+  - EN: Some crops skip pollination. In cultivated bananas the ovary grows into fruit without it, so the fruit is usually seedless.[mg040]
+  - 中文: 有些作物跳过授粉。栽培的香蕉，子房不经授粉就长成果实，所以果实通常没有种子。[mg040]
+- [ ] `j.ff.farm`
+  - EN: On the farm: poor fruit set often means trouble at step 2 or 3. Too few pollinating insects means fewer flowers are pollinated,[openstax322] and heat at flowering can kill pollen (Lesson 8).[hatfield]
+  - 中文: 在农场上：坐果不好，往往是第 2 步或第 3 步出了问题。授粉昆虫太少，被授粉的花就少；[openstax322]开花时高温会杀死花粉（第 8 课）。[hatfield]
+- [ ] `j.ff.lab.anther`
+  - EN: anther
+  - 中文: 花药
+- [ ] `j.ff.lab.pollen`
+  - EN: pollen
+  - 中文: 花粉
+- [ ] `j.ff.lab.stigma`
+  - EN: stigma
+  - 中文: 柱头
+- [ ] `j.ff.lab.style`
+  - EN: style
+  - 中文: 花柱
+- [ ] `j.ff.lab.ovule`
+  - EN: ovule
+  - 中文: 胚珠
+- [ ] `j.ff.lab.ovary`
+  - EN: ovary
+  - 中文: 子房
+- [ ] `j.ff.lab.bee`
+  - EN: bee
+  - 中文: 蜜蜂
+- [ ] `j.ff.lab.tube`
+  - EN: pollen tube
+  - 中文: 花粉管
+- [ ] `j.ff.lab.egg`
+  - EN: egg
+  - 中文: 卵细胞
+- [ ] `j.ff.lab.sperm`
+  - EN: sperm
+  - 中文: 精细胞
+- [ ] `j.ff.lab.embryo`
+  - EN: embryo
+  - 中文: 胚
+- [ ] `j.ff.lab.endo`
+  - EN: endosperm
+  - 中文: 胚乳
+- [ ] `j.ff.lab.seed`
+  - EN: seed
+  - 中文: 种子
+- [ ] `j.ff.lab.fruit`
+  - EN: fruit
+  - 中文: 果实
+- [ ] `j.ff.lab.noseed`
+  - EN: no seeds
+  - 中文: 没有种子
+
+### Lesson 2 · Leaf simulator and C3 / C4 / CAM comparison
+
+- [ ] `j.ps.fullSun`
+  - EN: {p}% of full sun
+  - 中文: 全日照的 {p}%
+- [ ] `j.ps.todayAir`
+  - EN:  (today's air)
+  - 中文: （今天的空气）
+- [ ] `j.ps.axisX`
+  - EN: Sunlight on the leaf (µmol m⁻² s⁻¹)
+  - 中文: 照在叶片上的阳光 (µmol m⁻² s⁻¹)
+- [ ] `j.ps.axisY`
+  - EN: Sugar-making rate
+  - 中文: 制糖速率
+- [ ] `j.ps.c3` · *label*
+  - EN: C3 crop
+  - 中文: C3作物
+- [ ] `j.ps.c4` · *label*
+  - EN: C4 crop
+  - 中文: C4作物
+- [ ] `j.ps.breakEven` · *label*
+  - EN: break-even
+  - 中文: 光补偿点
+- [ ] `j.ps.unit`
+  - EN: µmol CO₂ per m² per second
+  - 中文: 每平方米每秒吸收的二氧化碳（µmol）
+- [ ] `j.ps.sugar` · *label*
+  - EN: sugar
+  - 中文: 糖
+- [ ] `j.ps.noSugar` · *label*
+  - EN: no spare sugar
+  - 中文: 没有余糖
+- [ ] `j.ps.mNeg`
+  - EN: The leaf is using more sugar than it makes. It is below its break-even point: too dark, or too hot, to grow.
+  - 中文: 叶片用掉的糖比制造的多。它低于光补偿点：太暗，或者太热，没法生长。
+- [ ] `j.ps.mLight`
+  - EN: Light is the limit here. More light would give more food. This is what shaded lower leaves experience.
+  - 中文: 这里的限制是光。光多一点，养料就多一点。被遮住的下层叶片就是这种情况。
+- [ ] `j.ps.mFilling`
+  - EN: The leaf is starting to fill up. Extra light now gives a smaller and smaller gain.
+  - 中文: 叶片开始“吃饱”了。现在再加光，增加的越来越少。
+- [ ] `j.ps.mFull`
+  - EN: The leaf is full. More light will not help. Carbon dioxide, temperature, water or nutrients now set the pace.
+  - 中文: 叶片已经“吃饱”。再加光也没有用。现在由二氧化碳、温度、水或养分决定快慢。
+- [ ] `j.ps.be`
+  - EN: Break-even light for this leaf is about {x} units.
+  - 中文: 这片叶子的光补偿点大约是 {x} 单位。
+- [ ] `j.ps.far`
+  - EN: The temperature is far from this crop type's comfort zone, which pulls the whole curve down.
+  - 中文: 温度离这类作物的舒适范围太远，把整条曲线都拉低了。
+- [ ] `j.ps.co2c3`
+  - EN: Extra carbon dioxide lifts a C3 leaf a lot.
+  - 中文: 增加二氧化碳能让C3叶片提高很多。
+- [ ] `j.ps.co2c4`
+  - EN: Extra carbon dioxide does little for a C4 leaf, which already concentrates its own.
+  - 中文: 增加二氧化碳对C4叶片帮助不大，因为它本来就会自己浓缩二氧化碳。
+- [ ] `j.ps.betterC4`
+  - EN: A C4 crop would do better in these conditions.
+  - 中文: 在这种条件下，C4作物会表现得更好。
+- [ ] `j.ps.betterC3`
+  - EN: A C3 crop would do better in these conditions.
+  - 中文: 在这种条件下，C3作物会表现得更好。
+- [ ] `j.types.title`
+  - EN: C3, C4 or CAM? Three ways to make sugar
+  - 中文: C3、C4 还是 CAM？制造糖的三种方式
+- [ ] `j.types.tag`
+  - EN: Compare
+  - 中文: 比较
+- [ ] `j.types.btn.0` · *label*
+  - EN: C3
+  - 中文: C3
+- [ ] `j.types.btn.1` · *label*
+  - EN: C4
+  - 中文: C4
+- [ ] `j.types.btn.2` · *label*
+  - EN: CAM
+  - 中文: CAM
+- [ ] `j.types.name.0`
+  - EN: C3: the ordinary way
+  - 中文: C3：普通方式
+- [ ] `j.types.name.1`
+  - EN: C4: the carbon dioxide pump
+  - 中文: C4：二氧化碳泵
+- [ ] `j.types.name.2`
+  - EN: CAM: the night shift
+  - 中文: CAM：上夜班
+- [ ] `j.types.lblHow`
+  - EN: How it works
+  - 中文: 怎样运作
+- [ ] `j.types.lblCrops`
+  - EN: Crops
+  - 中文: 作物
+- [ ] `j.types.lblGood`
+  - EN: Where it does well
+  - 中文: 适合的条件
+- [ ] `j.types.how.0`
+  - EN: Pores open by day. The leaf fixes carbon dioxide straight into sugar. Most plants work this way.[langdale]
+  - 中文: 白天气孔打开。叶片直接把二氧化碳固定成糖。大多数植物都用这种方式。[langdale]
+- [ ] `j.types.how.1`
+  - EN: Pores open by day. An extra step pumps carbon dioxide into a ring of cells around each vein, where the sugar is made.[langdale]
+  - 中文: 白天气孔打开。多出来的一步把二氧化碳泵进每条叶脉周围的一圈细胞，糖就在那里制造。[langdale]
+- [ ] `j.types.how.2`
+  - EN: Pores open at night, when it is cooler, and stay closed in the hot day. The leaf stores carbon dioxide overnight as malic acid and turns it into sugar in daylight.[openstax8][ming]
+  - 中文: 夜里比较凉时打开气孔，炎热的白天关上。叶片在夜里把二氧化碳以苹果酸的形式储存起来，到白天有光时再变成糖。[openstax8][ming]
+- [ ] `j.types.crops.0`
+  - EN: Rice, wheat and soybean,[zhu] and almost all trees, including fruit trees such as mango, durian and rambutan.[sage_sultmanis]
+  - 中文: 稻、小麦和大豆，[zhu]以及几乎所有树木，包括芒果、榴梿和红毛丹等果树。[sage_sultmanis]
+- [ ] `j.types.crops.1`
+  - EN: Maize, sugarcane and sorghum. Most C4 plants are grasses and sedges from hot places.[langdale][sage_sultmanis]
+  - 中文: 玉米、甘蔗和高粱。大多数 C4 植物是来自炎热地方的禾草和莎草。[langdale][sage_sultmanis]
+- [ ] `j.types.crops.2`
+  - EN: Pineapple, the most valuable CAM crop, and also agave and prickly pear cactus.[ming][yang2015]
+  - 中文: 黄梨（最有经济价值的 CAM 作物），还有龙舌兰和仙人掌果。[ming][yang2015]
+- [ ] `j.types.good.0`
+  - EN: Does best in mild to warm weather, and loses efficiency in strong heat.[ehleringer]
+  - 中文: 在温和到温暖的天气里表现最好，高温下效率会下降。[ehleringer]
+- [ ] `j.types.good.1`
+  - EN: Keeps working in strong sun and heat. Only about 3% of plant species are C4, but they do about a quarter of all photosynthesis on land.[langdale]
+  - 中文: 在强光和高温下照样工作。C4 植物只占植物种类的大约 3%，却完成了陆地上大约四分之一的光合作用。[langdale]
+- [ ] `j.types.good.2`
+  - EN: Saves a lot of water. On poor, dry land some CAM crops give yields like the most water-efficient C3 or C4 crops with only about 20% of the water.[borland]
+  - 中文: 非常省水。在贫瘠干旱的土地上，有些 CAM 作物只用大约 20% 的水，就能得到和最省水的 C3 或 C4 作物相近的产量。[borland]
+- [ ] `j.types.open` · *label*
+  - EN: pores open
+  - 中文: 气孔打开
+- [ ] `j.types.acid` · *label*
+  - EN: acid in leaf
+  - 中文: 叶里的酸
+- [ ] `j.types.tellTitle`
+  - EN: How do I know which type my crop is?
+  - 中文: 怎样知道我的作物属于哪一类？
+- [ ] `j.types.tell.0`
+  - EN: The surest way is to look the crop up. Most crops are C3, and the main C4 crops are maize, sugarcane and sorghum.[langdale]
+  - 中文: 最可靠的方法是查资料。大多数作物属于 C3，主要的 C4 作物是玉米、甘蔗和高粱。[langdale]
+- [ ] `j.types.tell.1`
+  - EN: A clue for C4: most C4 plants are grasses and sedges that thrive in hot places.[sage_sultmanis]
+  - 中文: C4 的线索：大多数 C4 植物是在炎热地方长得好的禾草和莎草。[sage_sultmanis]
+- [ ] `j.types.tell.2`
+  - EN: Under a microscope, a C4 leaf cut across shows a wreath of cells around each vein, called Kranz anatomy.[langdale]
+  - 中文: 在显微镜下看 C4 叶片的横切面，每条叶脉周围都有一圈像花环的细胞，叫做花环结构。[langdale]
+- [ ] `j.types.tell.3`
+  - EN: In CAM plants, acid builds up in the leaf cells during the night and is used up again during the day.[marshall07]
+  - 中文: CAM 植物的叶细胞在夜里积累酸，到白天又把酸用掉。[marshall07]
+- [ ] `j.types.tell.4`
+  - EN: A laboratory test of carbon in dried leaves gives useful evidence: about −27 per mil for C3 and about −14 for C4. Typical CAM plants give values close to C4, but plants that do only a little CAM can look like C3, so doubtful cases need a check of night-time carbon dioxide uptake or of leaf acid building up overnight.[marshall07][winterholtum]
+  - 中文: 实验室检测干叶中的碳能提供有用的证据：C3 大约是 −27‰，C4 大约是 −14‰。典型的 CAM 植物数值接近 C4，但只做少量 CAM 的植物可能看起来像 C3，所以有疑问时，还要检查夜间二氧化碳的吸收，或者叶片里的酸是否在夜里增加。[marshall07][winterholtum]
+- [ ] `j.types.tell.5`
+  - EN: Some plants switch on CAM during drought. Most of these are normally C3 plants, but purslane is a C4 plant that adds CAM when it is dry.[winter][moreno]
+  - 中文: 有些植物在干旱时会启动 CAM。这类植物大多平时是 C3，但马齿苋是 C4 植物，干旱时会加上 CAM。[winter][moreno]
+- [ ] `j.cells.meso`
+  - EN: mesophyll cell
+  - 中文: 叶肉细胞
+- [ ] `j.cells.bs`
+  - EN: bundle-sheath cell
+  - 中文: 维管束鞘细胞
+- [ ] `j.cells.vein`
+  - EN: vein
+  - 中文: 叶脉
+- [ ] `j.cells.acid4`
+  - EN: 4-carbon acid
+  - 中文: 四碳酸
+- [ ] `j.cells.malic`
+  - EN: malic acid
+  - 中文: 苹果酸
+- [ ] `j.cells.sugar`
+  - EN: sugar
+  - 中文: 糖
+- [ ] `j.cells.cycle`
+  - EN: sugar-making cycle
+  - 中文: 制糖循环
+- [ ] `j.cells.night`
+  - EN: night
+  - 中文: 夜里
+- [ ] `j.cells.day`
+  - EN: day
+  - 中文: 白天
+- [ ] `j.cells.closed`
+  - EN: pores closed
+  - 中文: 气孔关闭
+- [ ] `j.cells.cap.0`
+  - EN: C3: one kind of cell takes in carbon dioxide and makes sugar.
+  - 中文: C3：同一种细胞吸收二氧化碳并制造糖。
+- [ ] `j.cells.cap.1`
+  - EN: C4: split in space. Outer cells catch carbon dioxide as an acid; inner cells around the vein release it and make sugar.[langdale]
+  - 中文: C4：在空间上分开。外层细胞把二氧化碳抓成酸，叶脉周围的内层细胞再把它释放出来制造糖。[langdale]
+- [ ] `j.cells.cap.2`
+  - EN: CAM: split in time. At night the cell stores carbon dioxide as malic acid; by day it makes sugar with the pores closed.[openstax8]
+  - 中文: CAM：在时间上分开。夜里细胞把二氧化碳以苹果酸储存起来，白天关着气孔制造糖。[openstax8]
+
+### Lesson 3 · Sugar budget
+
+- [ ] `j.rs.day` · *label*
+  - EN: Day
+  - 中文: 白天
+- [ ] `j.rs.night` · *label*
+  - EN: Night
+  - 中文: 夜晚
+- [ ] `j.rs.kept`
+  - EN: Kept
+  - 中文: 留下
+- [ ] `j.rs.burnDay`
+  - EN: Burned by day
+  - 中文: 白天烧掉
+- [ ] `j.rs.burnNight`
+  - EN: Burned at night
+  - 中文: 夜里烧掉
+- [ ] `j.rs.made`
+  - EN: Made
+  - 中文: 制造
+- [ ] `j.rs.unit`
+  - EN: units ({p}% of what was made)
+  - 中文: 单位（占制造量的 {p}%）
+- [ ] `j.rs.mNeg`
+  - EN: The plant spent more than it made today. It is living off its reserves and cannot grow.
+  - 中文: 今天植物花的比赚的多。它在吃老本，没法生长。
+- [ ] `j.rs.mMain`
+  - EN: Each cube is a share of the day's sugar. Respiration burned {p}% of it.
+  - 中文: 每个方块代表当天糖的一份。呼吸作用烧掉了其中的 {p}%。
+- [ ] `j.rs.warm`
+  - EN: The warm night is expensive. Lower the night temperature and watch the red cubes disappear.
+  - 中文: 夜里暖和，代价很高。把夜间温度调低，看红色方块消失。
+- [ ] `j.rs.dull`
+  - EN: In dull light the leaf makes little, so the fixed running costs take a bigger share.
+  - 中文: 光线暗淡时叶片制造得少，固定的日常开销就占了更大的比例。
+- [ ] `j.rs.hot`
+  - EN: At this day temperature the leaf makes less and spends more.
+  - 中文: 在这个白天温度下，叶片赚得少，花得多。
+
+### Lesson 4 · Root cell, drying-power meter and water's journey
+
+- [ ] `j.os.levels.0`
+  - EN: Very little
+  - 中文: 极少
+- [ ] `j.os.levels.1`
+  - EN: Low
+  - 中文: 低
+- [ ] `j.os.levels.2`
+  - EN: Same as the cell
+  - 中文: 和细胞一样
+- [ ] `j.os.levels.3`
+  - EN: High
+  - 中文: 高
+- [ ] `j.os.levels.4`
+  - EN: Very high
+  - 中文: 极高
+- [ ] `j.os.rootCell` · *label*
+  - EN: root cell
+  - 中文: 根细胞
+- [ ] `j.os.store` · *label*
+  - EN: water store
+  - 中文: 储水处
+- [ ] `j.os.in` · *label*
+  - EN: water in
+  - 中文: 水进
+- [ ] `j.os.out` · *label*
+  - EN: water out
+  - 中文: 水出
+- [ ] `j.os.sFirm`
+  - EN: Firm cell, upright plant
+  - 中文: 细胞饱满，植株挺立
+- [ ] `j.os.sBal`
+  - EN: Balanced, plant goes limp
+  - 中文: 进出平衡，植株发软
+- [ ] `j.os.sLimp`
+  - EN: Limp cell, drooping plant
+  - 中文: 细胞松软，植株下垂
+- [ ] `j.os.sShrunk`
+  - EN: Shrunken cell, wilted plant
+  - 中文: 细胞皱缩，植株萎蔫
+- [ ] `j.os.mFirm`
+  - EN: The soil water is more dilute than the cell, so water moves in. The cell swells against its wall and becomes firm; the wall pressing back is what finally stops more water coming in. Firm cells hold leaves and soft stems upright.
+  - 中文: 土壤水比细胞稀，所以水流进细胞。细胞膨胀，顶着细胞壁变得挺实；最终是细胞壁往回压，才让水不再进来。挺实的细胞让叶片和柔软的茎保持挺立。
+- [ ] `j.os.mBal`
+  - EN: In this simple picture, soil water and cell are equally concentrated, so water moves in and out at the same rate. The plant cannot take up the extra water it needs on a hot day. (In a real cell, wall pressure also counts.)
+  - 中文: 在这个简化的图里，土壤水和细胞的浓度一样，所以水进出的速度相同。炎热的日子里，植物吸不到它额外需要的水。（真实的细胞里，细胞壁的压力也要算进去。）
+- [ ] `j.os.mOut`
+  - EN: The soil water is more concentrated than the cell, so water is pulled out. The cell contents shrink away from the wall and the plant wilts even though the soil is wet. This is what too much fertiliser or salty water does to roots.
+  - 中文: 土壤水比细胞里的液体浓，所以水被拉出去。细胞内容物皱缩，离开细胞壁，土壤虽然是湿的，植物还是萎蔫。肥料太多或水太咸，对根就是这样的影响。
+- [ ] `j.vp.mWeak`
+  - EN: Weak pull. The water stream through the plant is slow, leaves stay damp, and calcium delivery to fruit and young leaves drops. Watch for fungal disease.
+  - 中文: 拉力弱。植物体内的水流很慢，叶片一直潮湿，送到果实和嫩叶的钙减少。要留意真菌病害。
+- [ ] `j.vp.mOk`
+  - EN: Comfortable. Pores can stay open, so the plant feeds and cools itself well, provided the soil has water.
+  - 中文: 舒适。气孔可以一直开着，只要土壤有水，植物就能好好进食和降温。
+- [ ] `j.vp.mStrong`
+  - EN: Strong pull. The crop uses water fast. Many crops begin to close their pores around midday, which slows growth.
+  - 中文: 拉力强。作物用水很快。许多作物在中午前后开始关闭气孔，生长因此变慢。
+- [ ] `j.vp.mVery`
+  - EN: Very strong pull. Most crops narrow their pores sharply to save water. Food-making slows right down and leaves heat up, even if the soil is wet.
+  - 中文: 拉力非常强。大多数作物会把气孔大幅收窄来省水。制造养料大大放慢，叶片发烫，就算土壤是湿的也一样。
+- [ ] `j.vp.open` · *label*
+  - EN: Pore open
+  - 中文: 气孔打开
+- [ ] `j.vp.closing` · *label*
+  - EN: Pore closing
+  - 中文: 气孔渐关
+- [ ] `j.vp.shut` · *label*
+  - EN: Pore mostly closed
+  - 中文: 气孔大多关闭
+- [ ] `j.vp.rush` · *label*
+  - EN: water rushing out
+  - 中文: 水大量流失
+- [ ] `j.vp.vapour` · *label*
+  - EN: water vapour out
+  - 中文: 水汽排出
+- [ ] `j.vp.none` · *label*
+  - EN: less CO₂ in, water still lost
+  - 中文: 进来的二氧化碳少了，水还在流失
+- [ ] `j.vp.hardly` · *label*
+  - EN: hardly any water out
+  - 中文: 几乎不失水
+- [ ] `j.vp.surface` · *label*
+  - EN: leaf surface, magnified
+  - 中文: 叶面放大图
+- [ ] `j.wj.title`
+  - EN: Water's journey: from soil to air
+  - 中文: 水的旅程：从土壤到空气
+- [ ] `j.wj.tag`
+  - EN: Follow a drop
+  - 中文: 跟着一滴水走
+- [ ] `j.wj.intro`
+  - EN: Water always moves from where it is held loosely to where it is held tightly (from higher to lower water potential): soil, then root, stem, leaf, and finally the air.[openstax305]
+  - 中文: 水总是从被抓得松的地方流向被抓得紧的地方（从水势高处流向水势低处）：土壤、根、茎、叶，最后到空气。[openstax305]
+- [ ] `j.wj.steps.0`
+  - EN: Soil water enters the root hairs by osmosis.[openstax305]
+  - 中文: 土壤里的水靠渗透作用进入根毛。[openstax305]
+- [ ] `j.wj.steps.1`
+  - EN: It crosses the root's cortex. At the endodermis a waxy band (the Casparian strip) makes it pass through living cells, which screen what gets in.[openstax303]
+  - 中文: 水穿过根的皮层。到了内皮层，一条蜡质带（凯氏带）迫使水穿过活细胞，由它们把关进来的东西。[openstax303]
+- [ ] `j.wj.steps.2`
+  - EN: It enters the xylem and rises up the stem as an unbroken column, held together by cohesion.[openstax305]
+  - 中文: 水进入木质部，在茎里形成一条不断的水柱往上升，靠内聚力连在一起。[openstax305]
+- [ ] `j.wj.steps.3`
+  - EN: In the leaf it evaporates from the cell walls into the air spaces.[openstax305]
+  - 中文: 在叶片里，水从细胞壁蒸发到气腔中。[openstax305]
+- [ ] `j.wj.steps.4`
+  - EN: Vapour leaves through the open stomata. This loss creates the pull that draws more water up from the roots.[openstax305]
+  - 中文: 水汽从张开的气孔离开。这种流失产生拉力，把更多的水从根部往上拉。[openstax305]
+- [ ] `j.wj.lab.air`
+  - EN: air
+  - 中文: 空气
+- [ ] `j.wj.lab.leaf`
+  - EN: leaf
+  - 中文: 叶片
+- [ ] `j.wj.lab.stoma`
+  - EN: stoma
+  - 中文: 气孔
+- [ ] `j.wj.lab.xylem`
+  - EN: xylem
+  - 中文: 木质部
+- [ ] `j.wj.lab.root`
+  - EN: cortex, endodermis
+  - 中文: 皮层、内皮层
+- [ ] `j.wj.lab.hair`
+  - EN: root hair
+  - 中文: 根毛
+- [ ] `j.wj.lab.driest`
+  - EN: air: driest
+  - 中文: 空气：最干
+- [ ] `j.wj.lab.wettest`
+  - EN: soil: wettest
+  - 中文: 土壤：最湿
+- [ ] `j.wj.lab.pull`
+  - EN: pull
+  - 中文: 拉力
+
+### Lesson 5 · Leaves and fruit, sugar flow
+
+- [ ] `j.tr.unit`
+  - EN: % of full size
+  - 中文: % 的足够大小
+- [ ] `j.tr.total`
+  - EN: Total harvest is worth about {x} full-size fruits.
+  - 中文: 总收成大约相当于 {x} 个足够大的果实。
+- [ ] `j.tr.mMany`
+  - EN: There are too many fruits for the leaf area, so all of them stay small. Thinning some would give larger fruit for nearly the same total weight.
+  - 中文: 相对于叶面积，果实太多了，所以个个都长不大。疏掉一些，总重量差不多，果实却更大。
+- [ ] `j.tr.mNear`
+  - EN: The leaves cannot quite fill every fruit. A little thinning, or healthier leaves, would bring them to full size.
+  - 中文: 叶片还差一点才能喂饱每个果实。稍微疏果，或者让叶片更健康，就能让它们长到足够大。
+- [ ] `j.tr.mSurplus`
+  - EN: The leaves make far more sugar than these fruits can take. The surplus goes to roots, shoots and storage, and the plant could carry more fruit.
+  - 中文: 叶片制造的糖远远超过这些果实能用的量。多出来的糖流向根、枝梢和储存部位，植株其实可以多挂一些果。
+- [ ] `j.tr.mBal`
+  - EN: Leaves and fruit are in balance. Ripe red fruit all round.
+  - 中文: 叶片和果实达到平衡。个个都是成熟的红果。
+- [ ] `j.pf.title`
+  - EN: How sugar travels: the pressure flow
+  - 中文: 糖怎样运输：压力流
+- [ ] `j.pf.tag`
+  - EN: Source to sink
+  - 中文: 从源到库
+- [ ] `j.pf.steps.0`
+  - EN: Load: in this example the leaf pumps sugar into the phloem, using energy, as most herbs do. Many trees load passively instead, letting sugar diffuse in.[openstax305][fu2011]
+  - 中文: 装载：在这个例子里，叶片像大多数草本植物一样，消耗能量把糖泵进韧皮部。许多树木则是被动装载，让糖自己扩散进去。[openstax305][fu2011]
+- [ ] `j.pf.steps.1`
+  - EN: Water follows: the sugary sap draws water in from the nearby xylem by osmosis, which builds pressure.[openstax305][knoblauch]
+  - 中文: 水跟进：含糖的汁液靠渗透作用从旁边的木质部吸进水，压力就升高了。[openstax305][knoblauch]
+- [ ] `j.pf.steps.2`
+  - EN: Flow: the pressure pushes the sap to places that use sugar. Upper leaves feed the growing shoot tip; lower leaves feed the roots; fruit and seeds draw from both.[openstax305]
+  - 中文: 流动：压力把汁液推向用糖的地方。上部叶片供应正在生长的枝梢，下部叶片供应根部，果实和种子两边都取用。[openstax305]
+- [ ] `j.pf.steps.3`
+  - EN: Unload: at the sink, sugar is used for growth or stored as starch. Water leaves the phloem and goes back to the xylem.[openstax305]
+  - 中文: 卸载：在库的地方，糖被用来生长或储存成淀粉。水离开韧皮部，回到木质部。[openstax305]
+- [ ] `j.pf.lab.source`
+  - EN: source: mature leaf
+  - 中文: 源：成熟叶片
+- [ ] `j.pf.lab.shoot`
+  - EN: sink: shoot tip
+  - 中文: 库：枝梢
+- [ ] `j.pf.lab.fruit`
+  - EN: sink: fruit
+  - 中文: 库：果实
+- [ ] `j.pf.lab.root`
+  - EN: sink: roots
+  - 中文: 库：根
+- [ ] `j.pf.lab.xylem`
+  - EN: xylem
+  - 中文: 木质部
+- [ ] `j.pf.lab.phloem`
+  - EN: phloem
+  - 中文: 韧皮部
+- [ ] `j.pf.lab.water`
+  - EN: water
+  - 中文: 水
+- [ ] `j.pf.intro`
+  - EN: Sugar travels from sources to sinks. The picture follows one plant that loads its sugar actively.
+  - 中文: 糖从源运到库。图中跟着的是一株主动装载糖分的植物。
+
+### Lesson 6 · Barrel, symptom finder, nutrient table and diagnosis
+
+- [ ] `j.barrel.staves.0` · *label*
+  - EN: Nitrogen
+  - 中文: 氮
+- [ ] `j.barrel.staves.1` · *label*
+  - EN: Phosphorus
+  - 中文: 磷
+- [ ] `j.barrel.staves.2` · *label*
+  - EN: Potassium
+  - 中文: 钾
+- [ ] `j.barrel.staves.3` · *label*
+  - EN: Water
+  - 中文: 水
+- [ ] `j.barrel.staves.4` · *label*
+  - EN: Sunlight
+  - 中文: 阳光
+- [ ] `j.barrel.ofNeed`
+  - EN: {v}% of need
+  - 中文: 需求量的 {v}%
+- [ ] `j.barrel.unit`
+  - EN: % of potential
+  - 中文: % 的潜在产量
+- [ ] `j.barrel.full`
+  - EN: Nothing is short. The barrel is full and the crop can reach its full potential.
+  - 中文: 什么都不缺。木桶是满的，作物可以发挥全部潜力。
+- [ ] `j.barrel.several`
+  - EN: Several staves are equally short.
+  - 中文: 有几块木板一样短。
+- [ ] `j.barrel.shortest`
+  - EN: {name} is the shortest stave, so the yield leaks out there.
+  - 中文: {name}是最短的木板，产量就从那里漏掉。
+- [ ] `j.barrel.rest`
+  - EN: Adding more of anything else will not raise yield until this is fixed.
+  - 中文: 这个问题不解决，其他东西加得再多也提不高产量。
+- [ ] `j.sym.filters.0`
+  - EN: Show all
+  - 中文: 显示全部
+- [ ] `j.sym.filters.1`
+  - EN: Older, lower leaves first
+  - 中文: 先出现在下部老叶
+- [ ] `j.sym.filters.2`
+  - EN: Young, upper leaves first
+  - 中文: 先出现在上部嫩叶
+- [ ] `j.sym.filters.3`
+  - EN: Growing tips and fruit
+  - 中文: 生长点和果实
+- [ ] `j.sym.why.old`
+  - EN: This nutrient can move inside the plant, so old leaves are stripped to feed new growth.
+  - 中文: 这种养分能在植物体内移动，所以老叶的养分被抽走，去供应新长出的部分。
+- [ ] `j.sym.why.young`
+  - EN: This nutrient cannot move much once it is in a leaf, so new growth goes short first.
+  - 中文: 这种养分进了叶片之后就不大能移动，所以新长出的部分最先缺。
+- [ ] `j.sym.why.tip`
+  - EN: This nutrient travels only with the water stream and cannot be re-used, so the newest, fastest-growing parts suffer.
+  - 中文: 这种养分只跟着水流走，不能重复利用，所以最新、长得最快的部位受害。
+- [ ] `j.sym.items.0.0`
+  - EN: Nitrogen
+  - 中文: 氮
+- [ ] `j.sym.items.0.1`
+  - EN: Whole leaf turns pale green then yellow, starting with the oldest leaves. Plants are small and thin.
+  - 中文: 整片叶子变成淡绿色，再变黄，从最老的叶片开始。植株矮小瘦弱。
+- [ ] `j.sym.items.1.0`
+  - EN: Phosphorus
+  - 中文: 磷
+- [ ] `j.sym.items.1.1`
+  - EN: Stunted plants with dark, dull green leaves. Older leaves may turn purple or bronze. Maturity is delayed.
+  - 中文: 植株矮小，叶片暗绿无光泽。老叶可能变成紫色或古铜色。成熟期延迟。
+- [ ] `j.sym.items.2.0`
+  - EN: Potassium
+  - 中文: 钾
+- [ ] `j.sym.items.2.1`
+  - EN: Edges and tips of older leaves turn yellow, then brown and scorched. Weak stems, more lodging.
+  - 中文: 老叶的边缘和叶尖变黄，然后变褐、像被烧焦。茎秆软弱，更容易倒伏。
+- [ ] `j.sym.items.3.0`
+  - EN: Magnesium
+  - 中文: 镁
+- [ ] `j.sym.items.3.1`
+  - EN: Older leaves yellow between the veins while the veins stay green.
+  - 中文: 老叶的叶脉之间变黄，叶脉仍然是绿的。
+- [ ] `j.sym.items.4.0`
+  - EN: Sulfur
+  - 中文: 硫
+- [ ] `j.sym.items.4.1`
+  - EN: Even pale yellowing like nitrogen shortage, but it shows on the young leaves first.
+  - 中文: 像缺氮一样均匀地发淡变黄，但先出现在嫩叶上。
+- [ ] `j.sym.items.5.0`
+  - EN: Iron
+  - 中文: 铁
+- [ ] `j.sym.items.5.1`
+  - EN: Young leaves turn yellow to almost white between sharply green veins. Common on high-pH soils.
+  - 中文: 嫩叶的叶脉之间变黄，甚至近乎白色，叶脉却还是鲜明的绿色。常见于 pH 高的土壤。
+- [ ] `j.sym.items.6.0`
+  - EN: Manganese
+  - 中文: 锰
+- [ ] `j.sym.items.6.1`
+  - EN: Yellowing between veins on younger leaves, often with small dead spots.
+  - 中文: 较嫩的叶片叶脉之间变黄，常带有小块枯斑。
+- [ ] `j.sym.items.7.0`
+  - EN: Zinc
+  - 中文: 锌
+- [ ] `j.sym.items.7.1`
+  - EN: Small, narrow leaves and short internodes, so shoots look bunched like a rosette.
+  - 中文: 叶片又小又窄，节间很短，所以枝梢看起来挤成一簇，像莲座。
+- [ ] `j.sym.items.8.0`
+  - EN: Copper
+  - 中文: 铜
+- [ ] `j.sym.items.8.1`
+  - EN: Young leaf tips wilt, twist or die back. Poor grain set in cereals.
+  - 中文: 嫩叶的叶尖萎蔫、扭曲或枯死。谷类作物结实不良。
+- [ ] `j.sym.items.9.0`
+  - EN: Calcium
+  - 中文: 钙
+- [ ] `j.sym.items.9.1`
+  - EN: Growing points and young leaf edges die. Blossom-end rot in tomato and pepper, tip burn in leafy vegetables.
+  - 中文: 生长点和嫩叶边缘枯死。番茄和辣椒出现脐腐病，叶菜出现叶尖烧焦。
+- [ ] `j.sym.items.10.0`
+  - EN: Boron
+  - 中文: 硼
+- [ ] `j.sym.items.10.1`
+  - EN: Growing tips die, stems and fruit crack or go hollow, flowers drop and fruit set is poor.
+  - 中文: 生长点枯死，茎和果实开裂或空心，落花，坐果差。
+- [ ] `j.sym.items.11.0`
+  - EN: Molybdenum
+  - 中文: 钼
+- [ ] `j.sym.items.11.1`
+  - EN: Looks like nitrogen shortage, especially in legumes. Narrow, strap-like leaves (whiptail) in cauliflower.
+  - 中文: 看起来像缺氮，豆科作物尤其明显。花椰菜的叶片变得狭长如带（鞭尾病）。
+- [ ] `j.sym.healthy.0`
+  - EN: Healthy leaf
+  - 中文: 健康的叶片
+- [ ] `j.sym.healthy.1`
+  - EN: Even green colour and firm. Compare with it before deciding a leaf is sick.
+  - 中文: 颜色均匀翠绿、挺实。判断叶片有没有问题之前，先跟它比一比。
+- [ ] `j.sym.where`
+  - EN: Where it shows
+  - 中文: 出现的位置
+- [ ] `j.sym.close`
+  - EN: Close-up
+  - 中文: 近看
+- [ ] `j.sym.whyB`
+  - EN: In most crops boron moves little once it is in a leaf, so the newest parts suffer first. In some crops it can move, so where the damage shows varies.[brownhu]
+  - 中文: 在大多数作物里，硼进入叶片后就很少移动，所以最新长出的部分先受害。但在某些作物里它能移动，所以受害的位置不一定。[brownhu]
+- [ ] `j.nut.title`
+  - EN: All 17 essential elements
+  - 中文: 全部 17 种必需元素
+- [ ] `j.nut.tag`
+  - EN: Reference
+  - 中文: 参考
+- [ ] `j.nut.intro`
+  - EN: Every crop needs all 17. Three come from air and water; the other fourteen come from the soil. Nitrogen, phosphorus and potassium are the main fertiliser nutrients; calcium, magnesium and sulfur are needed in moderate amounts; the micronutrients are needed only in tiny amounts but are just as essential.[msu2]
+  - 中文: 每种作物都需要全部 17 种。三种来自空气和水，其余十四种来自土壤。氮、磷、钾是主要的肥料养分；钙、镁、硫的需要量中等；微量元素只需要很少，但同样不可缺少。[msu2]
+- [ ] `j.nut.groups.0`
+  - EN: From air and water
+  - 中文: 来自空气和水
+- [ ] `j.nut.groups.1`
+  - EN: Main nutrients (primary)
+  - 中文: 主要养分（大量元素）
+- [ ] `j.nut.groups.2`
+  - EN: Secondary nutrients
+  - 中文: 中量元素
+- [ ] `j.nut.groups.3`
+  - EN: Micronutrients (needed in tiny amounts)
+  - 中文: 微量元素（只需极少量）
+- [ ] `j.nut.rows.C.0`
+  - EN: Carbon
+  - 中文: 碳
+- [ ] `j.nut.rows.C.1`
+  - EN: Building block of sugars; taken in for photosynthesis.
+  - 中文: 糖的基本成分；光合作用时吸收进来。
+- [ ] `j.nut.rows.H.0`
+  - EN: Hydrogen
+  - 中文: 氢
+- [ ] `j.nut.rows.H.1`
+  - EN: Part of sugars; keeps the water balance in cells.
+  - 中文: 糖的成分；维持细胞里的水分平衡。
+- [ ] `j.nut.rows.O.0`
+  - EN: Oxygen
+  - 中文: 氧
+- [ ] `j.nut.rows.O.1`
+  - EN: Part of sugars; needed for respiration.
+  - 中文: 糖的成分；呼吸作用需要它。
+- [ ] `j.nut.rows.N.0`
+  - EN: Nitrogen
+  - 中文: 氮
+- [ ] `j.nut.rows.N.1`
+  - EN: Part of proteins, chlorophyll and DNA.
+  - 中文: 蛋白质、叶绿素和 DNA 的成分。
+- [ ] `j.nut.rows.P.0`
+  - EN: Phosphorus
+  - 中文: 磷
+- [ ] `j.nut.rows.P.1`
+  - EN: Part of DNA and many proteins; key to the plant's energy use.
+  - 中文: DNA 和许多蛋白质的成分；植物利用能量的关键。
+- [ ] `j.nut.rows.K.0`
+  - EN: Potassium
+  - 中文: 钾
+- [ ] `j.nut.rows.K.1`
+  - EN: Helps photosynthesis, moves sugar, builds proteins.
+  - 中文: 帮助光合作用、运送糖、合成蛋白质。
+- [ ] `j.nut.rows.Ca.0`
+  - EN: Calcium
+  - 中文: 钙
+- [ ] `j.nut.rows.Ca.1`
+  - EN: Part of cell walls; keeps cell membranes working.
+  - 中文: 细胞壁的成分；让细胞膜正常工作。
+- [ ] `j.nut.rows.Mg.0`
+  - EN: Magnesium
+  - 中文: 镁
+- [ ] `j.nut.rows.Mg.1`
+  - EN: Centre of the chlorophyll molecule; switches on enzymes.
+  - 中文: 叶绿素分子的中心；启动多种酶。
+- [ ] `j.nut.rows.S.0`
+  - EN: Sulfur
+  - 中文: 硫
+- [ ] `j.nut.rows.S.1`
+  - EN: Part of proteins.
+  - 中文: 蛋白质的成分。
+- [ ] `j.nut.rows.B.0`
+  - EN: Boron
+  - 中文: 硼
+- [ ] `j.nut.rows.B.1`
+  - EN: Helps build and hold cell walls together, which normal growth needs.
+  - 中文: 帮助建造并稳固细胞壁，正常生长少不了它。
+- [ ] `j.nut.rows.Cl.0`
+  - EN: Chlorine
+  - 中文: 氯
+- [ ] `j.nut.rows.Cl.1`
+  - EN: Helps release oxygen in photosynthesis.
+  - 中文: 在光合作用中帮助放出氧气。
+- [ ] `j.nut.rows.Cu.0`
+  - EN: Copper
+  - 中文: 铜
+- [ ] `j.nut.rows.Cu.1`
+  - EN: Helps respiration; part of several enzymes.
+  - 中文: 帮助呼吸作用；几种酶的成分。
+- [ ] `j.nut.rows.Fe.0`
+  - EN: Iron
+  - 中文: 铁
+- [ ] `j.nut.rows.Fe.1`
+  - EN: Needed to make chlorophyll; part of enzymes.
+  - 中文: 合成叶绿素所必需；酶的成分。
+- [ ] `j.nut.rows.Mn.0`
+  - EN: Manganese
+  - 中文: 锰
+- [ ] `j.nut.rows.Mn.1`
+  - EN: Takes part in photosynthesis and enzyme reactions.
+  - 中文: 参与光合作用和酶反应。
+- [ ] `j.nut.rows.Mo.0`
+  - EN: Molybdenum
+  - 中文: 钼
+- [ ] `j.nut.rows.Mo.1`
+  - EN: Needed for nitrogen fixation and for using nitrate.
+  - 中文: 固氮和利用硝酸盐所必需。
+- [ ] `j.nut.rows.Ni.0`
+  - EN: Nickel
+  - 中文: 镍
+- [ ] `j.nut.rows.Ni.1`
+  - EN: Needed by the urease enzyme and for seed germination.
+  - 中文: 脲酶需要它，种子发芽也需要它。
+- [ ] `j.nut.rows.Zn.0`
+  - EN: Zinc
+  - 中文: 锌
+- [ ] `j.nut.rows.Zn.1`
+  - EN: Part of enzymes that control growth.
+  - 中文: 控制生长的酶的成分。
+- [ ] `j.nut.src.air`
+  - EN: from air
+  - 中文: 来自空气
+- [ ] `j.nut.src.water`
+  - EN: from water
+  - 中文: 来自水
+- [ ] `j.nut.src.airwater`
+  - EN: from air and water
+  - 中文: 来自空气和水
+- [ ] `j.nut.src.airsoil`
+  - EN: from air and soil
+  - 中文: 来自空气和土壤
+- [ ] `j.nut.src.soil`
+  - EN: from soil
+  - 中文: 来自土壤
+- [ ] `j.nut.mob.m`
+  - EN: moves to new leaves
+  - 中文: 会移向新叶
+- [ ] `j.nut.mob.i`
+  - EN: stays put
+  - 中文: 留在原处
+- [ ] `j.nut.mob.s`
+  - EN: moves partly
+  - 中文: 部分移动
+- [ ] `j.nut.mob.n`
+  - EN: 
+  - 中文: 
+- [ ] `j.nut.mob.d`
+  - EN: depends on the crop
+  - 中文: 因作物而异
+- [ ] `j.nut.inFinder`
+  - EN: in the symptom finder
+  - 中文: 见症状查找
+- [ ] `j.nut.note`
+  - EN: Moves to new leaves means the plant can take it from old leaves, so a shortage often shows on old leaves first. Stays put means new growth often goes short first.[msu2] Nickel can also move in the phloem,[neumann] and boron moves well in some crops but hardly at all in others,[brownhu] so treat where a symptom shows as a clue, not a rule. Boron's best-known job is linking parts of the cell wall together.[miwa] The symptom finder above covers 12 shortages. Carbon, hydrogen and oxygen come from air and water. For chlorine and nickel, use a plant tissue test rather than leaf signs.[msu9]
+  - 中文: 会移向新叶，表示植物能从老叶抽走它，所以缺乏时往往老叶先出现症状。留在原处，表示新长的部分往往先缺。[msu2] 镍也能经由韧皮部移动，[neumann]而硼在某些作物里移动得很好，在另一些作物里几乎不动，[brownhu]所以症状出现的位置只是线索，不是定律。硼最为人知的作用，是把细胞壁的成分连接起来。[miwa] 上面的症状查找列出了 12 种缺乏症。碳、氢、氧来自空气和水。氯和镍要用植株组织检测来判断，而不是看叶片症状。[msu9]
+- [ ] `j.dx.title`
+  - EN: Leaf trouble? Work it out step by step
+  - 中文: 叶片出问题？一步一步找原因
+- [ ] `j.dx.tag`
+  - EN: Diagnosis guide
+  - 中文: 诊断指南
+- [ ] `j.dx.intro`
+  - EN: Answer what you can. The guide lists what could be causing the problem and what to check next. Leaf colour alone cannot prove a cause: drought, waterlogging, disease, insects, herbicide and hard soil can all look like a nutrient shortage.[msu9]
+  - 中文: 能答的就答。指南会列出可能的原因和下一步该检查什么。单看叶色不能证明原因：干旱、积水、病害、虫害、除草剂和土壤板结都可能看起来像缺养分。[msu9]
+- [ ] `j.dx.q.0`
+  - EN: Where did it start?
+  - 中文: 问题从哪里开始？
+- [ ] `j.dx.q.1`
+  - EN: What does it look like?
+  - 中文: 看起来是什么样子？
+- [ ] `j.dx.q.2`
+  - EN: How wet has the soil been?
+  - 中文: 最近土壤有多湿？
+- [ ] `j.dx.q.3`
+  - EN: What do the roots look like?
+  - 中文: 根看起来怎样？
+- [ ] `j.dx.q.4`
+  - EN: Anything else recently? (tap all that apply)
+  - 中文: 最近还有别的情况吗？（可多选）
+- [ ] `j.dx.where.old`
+  - EN: Older, lower leaves
+  - 中文: 下部的老叶
+- [ ] `j.dx.where.young`
+  - EN: Young, upper leaves
+  - 中文: 上部的嫩叶
+- [ ] `j.dx.where.tips`
+  - EN: Growing tips or fruit
+  - 中文: 生长点或果实
+- [ ] `j.dx.where.whole`
+  - EN: Whole plant, or patches in the field
+  - 中文: 整株，或田里一片片
+- [ ] `j.dx.look.yellow`
+  - EN: Yellow all over
+  - 中文: 整片发黄
+- [ ] `j.dx.look.inter`
+  - EN: Yellow between green veins
+  - 中文: 叶脉绿、叶脉之间发黄
+- [ ] `j.dx.look.edges`
+  - EN: Brown, scorched edges
+  - 中文: 叶缘褐色、像烧焦
+- [ ] `j.dx.look.purple`
+  - EN: Dark or purple
+  - 中文: 颜色深暗或发紫
+- [ ] `j.dx.look.small`
+  - EN: Small, narrow or bunched leaves
+  - 中文: 叶片小、窄或簇生
+- [ ] `j.dx.look.dead`
+  - EN: Dead tips, cracks or rotting fruit ends
+  - 中文: 顶端坏死、开裂或果实末端腐烂
+- [ ] `j.dx.soil.normal`
+  - EN: Normal
+  - 中文: 正常
+- [ ] `j.dx.soil.dry`
+  - EN: Very dry
+  - 中文: 很干
+- [ ] `j.dx.soil.wet`
+  - EN: Waterlogged or flooded
+  - 中文: 积水或被淹
+- [ ] `j.dx.roots.ok`
+  - EN: White and healthy
+  - 中文: 白色、健康
+- [ ] `j.dx.roots.bad`
+  - EN: Brown, few or rotten
+  - 中文: 褐色、稀少或腐烂
+- [ ] `j.dx.roots.unk`
+  - EN: Not checked yet
+  - 中文: 还没检查
+- [ ] `j.dx.hist.herb`
+  - EN: Herbicide sprayed nearby
+  - 中文: 附近喷过除草剂
+- [ ] `j.dx.hist.fert`
+  - EN: Fertiliser or spray just applied
+  - 中文: 刚施过肥或喷过药
+- [ ] `j.dx.hist.pests`
+  - EN: Insects seen
+  - 中文: 看到虫子
+- [ ] `j.dx.hist.hard`
+  - EN: Hard, compacted soil
+  - 中文: 土壤坚硬板结
+- [ ] `j.dx.rNut`
+  - EN: Nutrient shortages that fit
+  - 中文: 可能缺的养分
+- [ ] `j.dx.rOther`
+  - EN: Other causes to rule out
+  - 中文: 要排除的其他原因
+- [ ] `j.dx.rCheck`
+  - EN: What to check next
+  - 中文: 下一步检查什么
+- [ ] `j.dx.noNut`
+  - EN: This guide has no specific match for that combination. That does not rule out a nutrient shortage: check the symptom finder and confirm with a test.
+  - 中文: 这个指南对这种组合没有具体的对应。这并不排除缺养分的可能：请看症状查找，再用检测确认。
+- [ ] `j.dx.pick`
+  - EN: Choose where the problem started and what it looks like to see possible nutrient causes.
+  - 中文: 先选择问题从哪里开始、看起来是什么样子，就会显示可能缺的养分。
+- [ ] `j.dx.other.dry`
+  - EN: Drought: a shortage of water alone can produce signs that look like a nutrient shortage.[msu9]
+  - 中文: 干旱：光是缺水，就可能出现看起来像缺养分的症状。[msu9]
+- [ ] `j.dx.other.wet`
+  - EN: Waterlogging: roots run short of oxygen,[bailey] and too much water can produce signs that look like a nutrient shortage.[msu9]
+  - 中文: 积水：根会缺氧，[bailey]而水太多也可能出现看起来像缺养分的症状。[msu9]
+- [ ] `j.dx.other.bad`
+  - EN: Root disease or root damage: disease can produce signs that look like a nutrient shortage, so check the roots.[msu9]
+  - 中文: 根病或根受伤：病害可能出现看起来像缺养分的症状，所以要检查根。[msu9]
+- [ ] `j.dx.other.herb`
+  - EN: Herbicide injury: drift or residues can produce signs that look like a nutrient shortage.[msu9]
+  - 中文: 除草剂药害：飘移或残留可能出现看起来像缺养分的症状。[msu9]
+- [ ] `j.dx.other.fert`
+  - EN: Fertiliser or spray burn: a strong dose close to the plant can scorch roots and leaves.[fao29][msu9]
+  - 中文: 肥害或药害：靠近植株的浓肥会灼伤根和叶。[fao29][msu9]
+- [ ] `j.dx.other.pests`
+  - EN: Insects: their damage can look like hunger signs.[msu9]
+  - 中文: 虫害：虫子造成的伤害可能看起来像缺养分。[msu9]
+- [ ] `j.dx.other.hard`
+  - EN: Compacted soil: it can also produce signs that look like a nutrient shortage.[msu9]
+  - 中文: 土壤板结：同样可能出现看起来像缺养分的症状。[msu9]
+- [ ] `j.dx.other.whole`
+  - EN: Patches: note where they are. Low spots, slopes and changes in soil can point to water or soil problems rather than one nutrient.[msu9]
+  - 中文: 一片片的问题：记下它们出现在哪里。低洼处、坡地和土质变化的地方，往往说明是水或土壤的问题，而不是缺某一种养分。[msu9]
+- [ ] `j.dx.other.always`
+  - EN: Plant disease is always worth ruling out, and more than one shortage can happen at the same time.[msu9]
+  - 中文: 病害总是值得排除的，而且可能同时缺好几种养分。[msu9]
+- [ ] `j.dx.checks.0`
+  - EN: Compare affected plants with healthy ones of the same crop nearby. Write down the crop, its growth stage, where in the field the problem is, and when it started.[msu9]
+  - 中文: 把有问题的植株和附近同一作物的健康植株比较。记下作物、生长阶段、问题在田里的位置，以及什么时候开始。[msu9]
+- [ ] `j.dx.checks.1`
+  - EN: Dig up one affected plant and one healthy plant and compare the roots.
+  - 中文: 挖出一株有问题的和一株健康的，比较它们的根。
+- [ ] `j.dx.checks.2`
+  - EN: Confirm with a soil test and a plant tissue test. For a tissue test, the youngest mature leaf is usually sampled from 20 to 30 plants.[msu9]
+  - 中文: 用土壤检测和植株组织检测来确认。组织检测通常从 20 到 30 株采最嫩的成熟叶。[msu9]
+- [ ] `j.dx.checks.3`
+  - EN: Remember that a crop can be short of a nutrient before any sign shows, so regular testing catches problems earlier.[msu9]
+  - 中文: 作物可能在出现症状之前就已经缺养分，所以定期检测能更早发现问题。[msu9]
+- [ ] `j.dx.reset`
+  - EN: Start again
+  - 中文: 重新开始
+
+### Lesson 7 · Hormones
+
+- [ ] `j.hor.hormones.0.0`
+  - EN: Auxin
+  - 中文: 生长素
+- [ ] `j.hor.hormones.0.1`
+  - EN: Made in shoot tips and young leaves. Tells cells to lengthen, starts new roots, and keeps side buds asleep.[openstax][propg]
+  - 中文: 在枝梢顶端和嫩叶里制造。它叫细胞伸长，启动新根，并让侧芽保持休眠。[openstax][propg]
+- [ ] `j.hor.hormones.1.0`
+  - EN: Cytokinin
+  - 中文: 细胞分裂素
+- [ ] `j.hor.hormones.1.1`
+  - EN: Made in roots and shoots, and roots send it up to the leaves. Drives cell division, wakes side buds and keeps leaves green for longer.[openstax][osugi]
+  - 中文: 在根和枝梢里制造，根会把它往上送到叶片。它推动细胞分裂，唤醒侧芽，让叶片保持绿色更久。[openstax][osugi]
+- [ ] `j.hor.hormones.2.0`
+  - EN: Gibberellin
+  - 中文: 赤霉素
+- [ ] `j.hor.hormones.2.1`
+  - EN: Makes stems stretch, wakes seeds from dormancy and can enlarge fruit.[openstax]
+  - 中文: 让茎伸长，把种子从休眠中唤醒，还能让果实变大。[openstax]
+- [ ] `j.hor.hormones.3.0`
+  - EN: Abscisic acid (ABA)
+  - 中文: 脱落酸 (ABA)
+- [ ] `j.hor.hormones.3.1`
+  - EN: The stress signal. Closes leaf pores when water is short and keeps seeds and buds dormant.[openstax][propg]
+  - 中文: 逆境信号。缺水时关闭叶片气孔，并让种子和芽保持休眠。[openstax][propg]
+- [ ] `j.hor.hormones.4.0`
+  - EN: Ethylene
+  - 中文: 乙烯
+- [ ] `j.hor.hormones.4.1`
+  - EN: A gas. Triggers ripening in fruit such as banana, mango and tomato, and speeds leaf and fruit drop.[openstax][kitinoja]
+  - 中文: 一种气体。它启动香蕉、芒果、番茄等水果的成熟，并加快落叶和落果。[openstax][kitinoja]
+- [ ] `j.hor.prac.0.0`
+  - EN: Pinching out the shoot tip
+  - 中文: 摘掉枝梢顶端（摘心）
+- [ ] `j.hor.prac.0.1`
+  - EN: Removing the tip removes the main source of auxin. Side buds are released and the plant becomes bushier, helped by cytokinin from the roots.[openstax][osugi]
+  - 中文: 摘掉顶端，就除掉了生长素的主要来源。侧芽被放开，加上来自根部的细胞分裂素帮忙，植株长得更茂密。[openstax][osugi]
+- [ ] `j.hor.prac.1.0`
+  - EN: Dipping cuttings in rooting powder
+  - 中文: 把插条蘸上生根粉
+- [ ] `j.hor.prac.1.1`
+  - EN: Rooting powders contain a form of auxin, which tells the cut stem to start new roots.[propg][openstax]
+  - 中文: 生根粉含有一种生长素，它叫切下的茎长出新根。[propg][openstax]
+- [ ] `j.hor.prac.2.0`
+  - EN: Ripening bananas next to ripe fruit
+  - 中文: 把香蕉放在熟果旁边催熟
+- [ ] `j.hor.prac.2.1`
+  - EN: Ripe fruit gives off ethylene gas, which switches on ripening in the fruit beside it.[openstax][kitinoja]
+  - 中文: 熟果会放出乙烯气体，启动旁边果实的成熟。[openstax][kitinoja]
+- [ ] `j.hor.prac.3.0`
+  - EN: Crop wilts and closes up in a dry spell
+  - 中文: 干旱时作物萎蔫、气孔关闭
+- [ ] `j.hor.prac.3.1`
+  - EN: When the soil dries, the plant makes more ABA, which closes the leaf pores to save water.[openstax][propg]
+  - 中文: 土壤变干时，植物会制造更多 ABA，它关闭叶片气孔来省水。[openstax][propg]
+- [ ] `j.hor.prac.4.0`
+  - EN: Spraying grapes to get larger berries
+  - 中文: 给葡萄喷药让果粒更大
+- [ ] `j.hor.prac.4.1`
+  - EN: Gibberellin sprays lengthen the bunch and enlarge the berries of seedless grapes.[openstax]
+  - 中文: 喷赤霉素能拉长无籽葡萄的果穗，让果粒变大。[openstax]
+- [ ] `j.hor.prac.5.0`
+  - EN: Treating hard-to-sprout seed with gibberellin
+  - 中文: 用赤霉素处理难发芽的种子
+- [ ] `j.hor.prac.5.1`
+  - EN: A gibberellin treatment can wake some dormant seeds and start them growing; ABA keeps seeds dormant.[openstax] Plain soaking in water is different: it only lets the seed take up water. Seeds of different crops wake from dormancy in response to different things, such as moisture, light, cold or a chemical treatment, so no single treatment suits every seed.[openstax322]
+  - 中文: 赤霉素处理能唤醒一些休眠的种子，让它们开始生长；ABA 则让种子保持休眠。[openstax] 只用清水浸泡就不一样了，它只是让种子吸进水分。 不同作物的种子，要靠不同的条件才能从休眠中醒来，例如水分、光、低温或化学处理，所以没有一种处理方法适合所有种子。[openstax322]
+- [ ] `j.hor.prac.6.0`
+  - EN: Healthy roots keep leaves green longer
+  - 中文: 健康的根让叶片绿得更久
+- [ ] `j.hor.prac.6.1`
+  - EN: Roots send cytokinin up to the shoots, and cytokinin delays leaf yellowing. Healthy roots help keep leaves green.[osugi][openstax]
+  - 中文: 根把细胞分裂素往上送到枝叶，而细胞分裂素会延缓叶片变黄。根健康，叶片就容易保持绿色。[osugi][openstax]
+- [ ] `j.hor.ask`
+  - EN: Which hormone is at work? Tap the right card below.
+  - 中文: 是哪一种激素在起作用？点下面正确的卡片。
+- [ ] `j.hor.wrong`
+  - EN: Not this one. Try another card.
+  - 中文: 不是这个，再试另一张卡片。
+- [ ] `j.hor.right`
+  - EN: Right!
+  - 中文: 答对了！
+- [ ] `j.hor.streak`
+  - EN: Right in a row: {n}
+  - 中文: 连续答对：{n}
+- [ ] `j.hor.choose`
+  - EN: This one
+  - 中文: 就是它
+- [ ] `j.hor.before`
+  - EN: Before
+  - 中文: 之前
+- [ ] `j.hor.after`
+  - EN: After
+  - 中文: 之后
+
+### Lesson 8 · Germination simulator and seed test
+
+- [ ] `j.germ.title`
+  - EN: Seed sowing simulator
+  - 中文: 播种模拟器
+- [ ] `j.germ.tag`
+  - EN: Tap to try
+  - 中文: 点一点试试
+- [ ] `j.germ.sow`
+  - EN: ▶ Sow
+  - 中文: ▶ 播种
+- [ ] `j.germ.stop`
+  - EN: ■ Stop
+  - 中文: ■ 停止
+- [ ] `j.germ.aria`
+  - EN: Cross-section of soil showing a seed and, as it germinates, its root and shoot
+  - 中文: 土壤剖面图，显示一粒种子，以及它发芽时长出的根和芽
+- [ ] `j.germ.labels.s`
+  - EN: Seed
+  - 中文: 种子
+- [ ] `j.germ.labels.w`
+  - EN: Soil water
+  - 中文: 土壤水分
+- [ ] `j.germ.labels.t`
+  - EN: Soil warmth
+  - 中文: 土温
+- [ ] `j.germ.labels.d`
+  - EN: Sowing depth
+  - 中文: 播种深度
+- [ ] `j.germ.seeds.maize`
+  - EN: Maize
+  - 中文: 玉米
+- [ ] `j.germ.seeds.bean`
+  - EN: Bean
+  - 中文: 豆
+- [ ] `j.germ.seeds.rice`
+  - EN: Rice
+  - 中文: 水稻
+- [ ] `j.germ.seeds.sawi`
+  - EN: Sawi
+  - 中文: 菜心
+- [ ] `j.germ.water.0`
+  - EN: Dry
+  - 中文: 干
+- [ ] `j.germ.water.1`
+  - EN: Moist
+  - 中文: 湿润
+- [ ] `j.germ.water.2`
+  - EN: Flooded
+  - 中文: 淹水
+- [ ] `j.germ.temp.0`
+  - EN: Cold
+  - 中文: 冷
+- [ ] `j.germ.temp.1`
+  - EN: Warm
+  - 中文: 暖
+- [ ] `j.germ.depth.0`
+  - EN: About 2× its width
+  - 中文: 约种子宽度的 2 倍
+- [ ] `j.germ.depth.1`
+  - EN: Far too deep
+  - 中文: 太深了
+- [ ] `j.germ.stages.0`
+  - EN: Sown
+  - 中文: 播下
+- [ ] `j.germ.stages.1`
+  - EN: Takes up water
+  - 中文: 吸水
+- [ ] `j.germ.stages.2`
+  - EN: Root comes out
+  - 中文: 长出根
+- [ ] `j.germ.stages.3`
+  - EN: Shoot pushes up
+  - 中文: 芽往上钻
+- [ ] `j.germ.stages.4`
+  - EN: Seedling in the light
+  - 中文: 幼苗见光
+- [ ] `j.germ.stageText.0`
+  - EN: Choose a seed and the conditions, then press Sow.
+  - 中文: 选一种种子和条件，然后按「播种」。
+- [ ] `j.germ.stageText.1`
+  - EN: The seed takes up water. The resting embryo inside starts to grow again.[openstax322]
+  - 中文: 种子吸进水分，里面休眠的胚重新开始生长。[openstax322]
+- [ ] `j.germ.stageText.2`
+  - EN: The first root breaks out of the seed and grows down.[openstax322]
+  - 中文: 第一条根破种而出，向下生长。[openstax322]
+- [ ] `j.germ.stageText.3`
+  - EN: The shoot grows up through the soil, fed by the seed's stored food. In maize and rice a sheath (the coleoptile) protects it. In beans the stem bends into a hook that shields the shoot tip.[openstax322]
+  - 中文: 芽靠种子储存的养料穿过土壤往上长。玉米和水稻的芽有一层鞘（胚芽鞘）保护；豆类的茎弯成钩状，护着芽尖。[openstax322]
+- [ ] `j.germ.stageText.4`
+  - EN: The shoot reaches the light. The leaves open and start making food.[openstax322]
+  - 中文: 芽见到了光，叶子张开，开始制造养料。[openstax322]
+- [ ] `j.germ.end.ok.0`
+  - EN: Success: a healthy seedling
+  - 中文: 成功：一株健康的幼苗
+- [ ] `j.germ.end.ok.1`
+  - EN: Water and warmth woke the seed. It lived on its stored food until its first leaves reached the light.[openstax322][umnseeds]
+  - 中文: 水分和温暖唤醒了种子。它靠储存的养料生活，直到第一批叶子见到光。[openstax322][umnseeds]
+- [ ] `j.germ.end.deepBig.0`
+  - EN: Success: a big seed copes
+  - 中文: 成功：大粒种子撑得住
+- [ ] `j.germ.end.deepBig.1`
+  - EN: Big seeds hold enough stored food to push a shoot up from deeper soil.[openstax322] Even so, sowing too deep can delay emergence and weaken seedlings, so sow at the recommended depth.[ncsudeep]
+  - 中文: 大粒种子储存的养料够多，能从较深的土里把芽顶上来。[openstax322]不过播得太深会推迟出苗、让幼苗变弱，所以还是按建议的深度播种。[ncsudeep]
+- [ ] `j.germ.end.dry.0`
+  - EN: Nothing happens
+  - 中文: 什么也没发生
+- [ ] `j.germ.end.dry.1`
+  - EN: Without water the seed stays resting. It is still alive and can wait for rain.[openstax322]
+  - 中文: 没有水，种子就一直休息。它还活着，可以等下雨。[openstax322]
+- [ ] `j.germ.end.flood.0`
+  - EN: The seed rots
+  - 中文: 种子烂了
+- [ ] `j.germ.end.flood.1`
+  - EN: Most seeds cannot germinate without oxygen.[magneschi] Water filling the soil pores pushes the air out,[wiebold] so the seed sits in airless soil and rots.[ucdrag]
+  - 中文: 大多数种子没有氧气就不能发芽。[magneschi]水填满土壤孔隙，把空气赶走，[wiebold]种子泡在缺氧的土里就烂了。[ucdrag]
+- [ ] `j.germ.end.riceFlood.0`
+  - EN: Rice starts under water
+  - 中文: 水稻在水下也能起步
+- [ ] `j.germ.end.riceFlood.1`
+  - EN: Rice is the exception. Without oxygen its seed still germinates: the hollow coleoptile grows long, like a snorkel reaching up towards air, while the root and first leaf wait.[magneschi]
+  - 中文: 水稻是例外。没有氧气，它的种子照样发芽：中空的胚芽鞘像潜水用的通气管一样伸长，向上探向空气，而根和第一片叶子先等着。[magneschi]
+- [ ] `j.germ.end.cold.0`
+  - EN: Slow, and at risk
+  - 中文: 长得慢，还有风险
+- [ ] `j.germ.end.cold.1`
+  - EN: In cold soil the seed is slow to grow, and slow seedlings are more likely to be killed by damping-off.[umnseeds]
+  - 中文: 土壤冷，种子长得慢；长得慢的幼苗更容易死于猝倒病。[umnseeds]
+- [ ] `j.germ.end.deepSmall.0`
+  - EN: The shoot runs out of food
+  - 中文: 芽的养料用光了
+- [ ] `j.germ.end.deepSmall.1`
+  - EN: A small seed carries little stored food. Buried this deep, the shoot uses it all up before it reaches the surface. Sow small seeds shallow.[openstax322][ncsudeep]
+  - 中文: 小粒种子带的养料很少。埋得这么深，芽还没钻出土表，养料就用完了。小粒种子要浅播。[openstax322][ncsudeep]
+- [ ] `j.germ.test.intro`
+  - EN: Count 50 or 100 seeds onto a damp paper towel, roll it up and keep it moist (not soaking) in a plastic bag at room temperature. After 3 to 7 days, depending on the crop, count the seeds that sprouted.[uaexgerm][ucdrag]
+  - 中文: 数 50 或 100 粒种子，摆在湿纸巾上，卷起来，放进塑料袋里保持湿润（不要泡水），放在室温下。3 到 7 天后（视作物而定），数一数发芽的种子。[uaexgerm][ucdrag]
+- [ ] `j.germ.test.n`
+  - EN: Seeds tested
+  - 中文: 测试的种子数
+- [ ] `j.germ.test.k`
+  - EN: Seeds that sprouted
+  - 中文: 发芽的种子数
+- [ ] `j.germ.test.pct`
+  - EN: Germination
+  - 中文: 发芽率
+- [ ] `j.germ.test.good`
+  - EN: {p}% is good seed. To raise 100 plants, sow about {s} seeds.[uaexgerm]
+  - 中文: {p}% 是好种子。想得到 100 株苗，大约播 {s} 粒。[uaexgerm]
+- [ ] `j.germ.test.low`
+  - EN: Only {p}%. Below 85%, divide your normal seeding rate by the germination rate: to raise 100 plants, sow about {s} seeds. Or buy fresher seed.[uaexgerm][umnseeds]
+  - 中文: 只有 {p}%。低于 85% 时，把平常的播种量除以发芽率：想得到 100 株苗，大约要播 {s} 粒。或者买新鲜一些的种子。[uaexgerm][umnseeds]
+- [ ] `j.germ.test.none`
+  - EN: None sprouted. This seed is probably dead. Do not sow it.
+  - 中文: 一粒也没发芽。这批种子大概已经死了，不要播。
+- [ ] `j.germ.rice.0.0`
+  - EN: Sheath grows, root waits
+  - 中文: 芽鞘伸长，根先等着
+- [ ] `j.germ.rice.0.1`
+  - EN: Without oxygen the root and first leaf of rice do not grow, but the coleoptile still lengthens.[magneschi]
+  - 中文: 没有氧气时，水稻的根和第一片叶子不长，但胚芽鞘照样伸长。[magneschi]
+- [ ] `j.germ.rice.1.0`
+  - EN: Snorkel reaches up
+  - 中文: 像通气管一样往上伸
+- [ ] `j.germ.rice.1.1`
+  - EN: The hollow coleoptile keeps growing up towards the better-aired water, like a snorkel, so oxygen can reach the seed.[magneschi]
+  - 中文: 中空的胚芽鞘继续向上，长到含氧较多的水层，像潜水用的通气管一样，让氧气送到种子。[magneschi]
+
+### Lesson 9 · Stress cards and salt calculator
+
+- [ ] `j.stress.act`
+  - EN: Act:
+  - 中文: 对策：
+- [ ] `j.stress.items.0.0`
+  - EN: Drought
+  - 中文: 干旱
+- [ ] `j.stress.items.0.1`
+  - EN: Among the first responses are closing the leaf pores and slowing leaf growth. That saves water but cuts food-making, so growth slows before leaves wilt.[chaves]
+  - 中文: 最先的反应包括关闭叶片气孔和放慢叶片生长。这样能省水，但也减少了制造养料，所以叶片还没萎蔫，生长就已经变慢了。[chaves]
+- [ ] `j.stress.items.0.2`
+  - EN: mulch, irrigate at flowering and grain or fruit fill first, control weeds that compete for water.[fao56][ugadisease]
+  - 中文: 铺覆盖物，优先在开花期和谷粒或果实充实期灌溉，清除抢水的杂草。[fao56][ugadisease]
+- [ ] `j.stress.items.1.0`
+  - EN: Heat
+  - 中文: 高温
+- [ ] `j.stress.items.1.1`
+  - EN: High temperature harms photosynthesis, and warm nights make the plant burn more of its sugar in respiration. Pollen is the weakest link.[wahid][hatfield]
+  - 中文: 高温会损害光合作用，夜里暖和又让植物在呼吸作用中烧掉更多的糖。花粉是最弱的一环。[wahid][hatfield]
+- [ ] `j.stress.items.1.2`
+  - EN: adjust planting date, keep the crop well watered so it can cool itself, use tolerant varieties.[fatima][hatfield]
+  - 中文: 调整种植日期，让作物水分充足以便自己降温，选用耐热品种。[fatima][hatfield]
+- [ ] `j.stress.items.2.0`
+  - EN: Flooding
+  - 中文: 水淹
+- [ ] `j.stress.items.2.1`
+  - EN: Roots need oxygen. In waterlogged soil oxygen runs short within hours, the roots run short of energy, and if the water stays they die.[bailey]
+  - 中文: 根需要氧气。在积水的土壤里，氧气几个小时之内就不够用，根的能量跟着不足，水要是不退，根就会死。[bailey]
+- [ ] `j.stress.items.2.2`
+  - EN: drainage, raised beds, and, for maize and other upland grain crops that turn pale after the water has gone, a nitrogen top-dressing as soon as you can get onto the field.[manik][umncorn]
+  - 中文: 做好排水，起高畦；玉米和其他旱地谷类作物如果在水退后叶色发淡，一能下田就追施氮肥。[manik][umncorn]
+- [ ] `j.stress.items.3.0`
+  - EN: Salt
+  - 中文: 盐害
+- [ ] `j.stress.items.3.1`
+  - EN: Salt in the soil holds on to water, so roots struggle to drink. Later, salt builds up in the older leaves and scorches them from the outer edges inward.[munns][fao29]
+  - 中文: 土壤里的盐会把水抓住，根很难喝到水。之后盐在老叶里越积越多，从叶缘向内把叶片烧焦。[munns][fao29]
+- [ ] `j.stress.items.3.2`
+  - EN: test irrigation water, leach salts with extra water or rain where drainage allows, choose tolerant crops.[fao29]
+  - 中文: 检测灌溉水，排水条件许可时，用额外的灌溉水或雨水把盐分淋洗掉，选种耐盐作物。[fao29]
+- [ ] `j.stress.items.4.0`
+  - EN: Too little light
+  - 中文: 光照不足
+- [ ] `j.stress.items.4.1`
+  - EN: Seedlings kept in the dark or deep shade grow tall, thin and pale as they stretch to find light. They are weak and fall over easily. This is etiolation.[taiz]
+  - 中文: 放在黑暗或浓荫里的幼苗为了找光拼命伸长，长得又高又细又淡。它们很弱，容易倒下。这就是黄化。[taiz]
+- [ ] `j.stress.items.4.2`
+  - EN: give nursery seedlings enough light, thin them early, and harden them in stronger light before transplanting.[umnseeds]
+  - 中文: 给苗圃里的幼苗足够的光，及早间苗，移栽前先放在较强的光下炼苗。[umnseeds]
+- [ ] `j.sal.crops.0` · *label*
+  - EN: Bean
+  - 中文: 菜豆
+- [ ] `j.sal.crops.1` · *label*
+  - EN: Onion
+  - 中文: 洋葱
+- [ ] `j.sal.crops.2` · *label*
+  - EN: Lettuce
+  - 中文: 生菜
+- [ ] `j.sal.crops.3` · *label*
+  - EN: Maize
+  - 中文: 玉米
+- [ ] `j.sal.crops.4` · *label*
+  - EN: Potato
+  - 中文: 马铃薯
+- [ ] `j.sal.crops.5` · *label*
+  - EN: Sugarcane
+  - 中文: 甘蔗
+- [ ] `j.sal.crops.6` · *label*
+  - EN: Cabbage
+  - 中文: 包菜
+- [ ] `j.sal.crops.7` · *label*
+  - EN: Tomato
+  - 中文: 番茄
+- [ ] `j.sal.crops.8` · *label*
+  - EN: Rice (paddy)
+  - 中文: 水稻
+- [ ] `j.sal.crops.9` · *label*
+  - EN: Groundnut
+  - 中文: 花生
+- [ ] `j.sal.crops.10` · *label*
+  - EN: Soybean
+  - 中文: 大豆
+- [ ] `j.sal.crops.11` · *label*
+  - EN: Wheat
+  - 中文: 小麦
+- [ ] `j.sal.crops.12` · *label*
+  - EN: Cotton
+  - 中文: 棉花
+- [ ] `j.sal.crops.13` · *label*
+  - EN: Barley
+  - 中文: 大麦
+- [ ] `j.sal.crops.14` · *label*
+  - EN: Carrot
+  - 中文: 胡萝卜
+- [ ] `j.sal.crops.15` · *label*
+  - EN: Chilli pepper
+  - 中文: 辣椒
+- [ ] `j.sal.crops.16` · *label*
+  - EN: Sweet potato
+  - 中文: 番薯
+- [ ] `j.sal.crops.17` · *label*
+  - EN: Sweet corn
+  - 中文: 甜玉米
+- [ ] `j.sal.crops.18` · *label*
+  - EN: Orange
+  - 中文: 橙
+- [ ] `j.sal.crops.19` · *label*
+  - EN: Spinach
+  - 中文: 菠菜
+- [ ] `j.sal.crops.20` · *label*
+  - EN: Cucumber
+  - 中文: 黄瓜
+- [ ] `j.sal.crops.21` · *label*
+  - EN: Cowpea
+  - 中文: 豇豆
+- [ ] `j.sal.crops.22` · *label*
+  - EN: Sorghum
+  - 中文: 高粱
+- [ ] `j.sal.axisX`
+  - EN: Soil salinity (dS/m)
+  - 中文: 土壤盐度 (dS/m)
+- [ ] `j.sal.axisY`
+  - EN: Yield (%)
+  - 中文: 产量 (%)
+- [ ] `j.sal.mOk`
+  - EN: {crop} tolerates salt up to about {t} dS/m. No loss is expected yet.
+  - 中文: {crop}能耐受大约 {t} dS/m 以内的盐分。目前预计不会减产。
+- [ ] `j.sal.mLoss`
+  - EN: Above {t} dS/m, {cropl} loses about {s}% of yield for each extra dS/m.
+  - 中文: 超过 {t} dS/m 之后，每增加 1 dS/m，{cropl}大约减产 {s}%。
+- [ ] `j.sal.mNone`
+  - EN: At this salinity the model predicts no harvest for {cropl}.
+  - 中文: 在这个盐度下，模型预测{cropl}没有收成。
+- [ ] `j.sal.zero`
+  - EN: Predicted yield reaches zero near {z} dS/m.
+  - 中文: 预测产量在大约 {z} dS/m 时降到零。
+
+### Try it yourself · Investigations
+
+- [ ] `j.inv.eyebrow`
+  - EN: Hands-on
+  - 中文: 动手做
+- [ ] `j.inv.title`
+  - EN: Try it yourself
+  - 中文: 动手试试
+- [ ] `j.inv.lede`
+  - EN: Six simple investigations with things from home or the farm. Make a prediction first, then see whether you were right.
+  - 中文: 六个简单的小实验，用家里或农场上的东西就能做。先预测，再看看自己猜得对不对。
+- [ ] `j.inv.safety`
+  - EN: Ask an adult to help with knives. Wash your hands after handling soil and plants.
+  - 中文: 用刀时请大人帮忙。接触泥土和植物后要洗手。
+- [ ] `j.inv.how`
+  - EN: How to do it
+  - 中文: 怎么做
+- [ ] `j.inv.need`
+  - EN: You need
+  - 中文: 需要准备
+- [ ] `j.inv.steps`
+  - EN: Steps
+  - 中文: 步骤
+- [ ] `j.inv.predict`
+  - EN: Predict:
+  - 中文: 预测：
+- [ ] `j.inv.right`
+  - EN: Good prediction.
+  - 中文: 预测得好。
+- [ ] `j.inv.notQuite`
+  - EN: Not quite.
+  - 中文: 不太对。
+- [ ] `j.inv.why`
+  - EN: Why it happens:
+  - 中文: 为什么会这样：
+- [ ] `j.inv.tried`
+  - EN: I tried this
+  - 中文: 我做过了
+- [ ] `j.inv.triedDone`
+  - EN: Tried ✓
+  - 中文: 做过了 ✓
+- [ ] `j.inv.again`
+  - EN: Predict again
+  - 中文: 重新预测
+- [ ] `j.inv.go`
+  - EN: Lesson {n}: {name}
+  - 中文: 第 {n} 课：{name}
+- [ ] `j.inv.items.0.title`
+  - EN: Catch the water a plant gives off
+  - 中文: 收集植物放出的水
+- [ ] `j.inv.items.0.time`
+  - EN: 30 to 60 minutes, on a sunny day
+  - 中文: 晴天，30 到 60 分钟
+- [ ] `j.inv.items.0.need.0`
+  - EN: A healthy plant growing outdoors in the sun
+  - 中文: 一株种在户外、晒得到太阳的健康植物
+- [ ] `j.inv.items.0.need.1`
+  - EN: 2 clear plastic bags of the same size
+  - 中文: 两个一样大的透明塑料袋
+- [ ] `j.inv.items.0.need.2`
+  - EN: 2 rubber bands or twist ties
+  - 中文: 两条橡皮圈或扎线
+- [ ] `j.inv.items.0.need.3`
+  - EN: A pencil or dead stick about as thick as the plant's stem
+  - 中文: 一支铅笔或一根枯枝，粗细跟植物的茎差不多
+- [ ] `j.inv.items.0.steps.0`
+  - EN: Slip one bag over a bunch of leaves and tie it tightly around the stem.[jplbag]
+  - 中文: 把一个袋子套在一丛叶子上，在茎上扎紧。[jplbag]
+- [ ] `j.inv.items.0.steps.1`
+  - EN: Tie the other bag tightly over the pencil, held at the same height close by. This is your control.[jplbag]
+  - 中文: 把另一个袋子套在铅笔上扎紧，放在旁边同样的高度。这是对照组。[jplbag]
+- [ ] `j.inv.items.0.steps.2`
+  - EN: Wait 30 minutes in the sun, then compare the inside of the two bags.[jplbag]
+  - 中文: 在太阳下等 30 分钟，然后比较两个袋子里面。[jplbag]
+- [ ] `j.inv.items.0.q`
+  - EN: Which bag will mist up more?
+  - 中文: 哪个袋子会起更多雾气？
+- [ ] `j.inv.items.0.opts.0`
+  - EN: The bag over the leaves
+  - 中文: 套着叶子的袋子
+- [ ] `j.inv.items.0.opts.1`
+  - EN: The bag over the pencil
+  - 中文: 套着铅笔的袋子
+- [ ] `j.inv.items.0.opts.2`
+  - EN: Both the same
+  - 中文: 两个一样
+- [ ] `j.inv.items.0.result`
+  - EN: The bag over the leaves mists up and collects droplets; the control shows little or none.[jplbag][usgsbag] In humid air the control may mist a little too, from moisture already in the air it trapped.[jplbag]
+  - 中文: 套着叶子的袋子会起雾，还会积水珠；对照组很少或没有。[jplbag][usgsbag]空气潮湿时，对照组也可能有一点雾气，那是困在袋里的空气本来就带有的水分。[jplbag]
+- [ ] `j.inv.items.0.why`
+  - EN: The water came up from the roots and left the leaves through the stomata. This is transpiration.[openstax305]
+  - 中文: 这些水从根部上来，经过气孔离开叶片。这就是蒸腾作用。[openstax305]
+- [ ] `j.inv.items.1.title`
+  - EN: Watch water climb the xylem
+  - 中文: 看着水沿木质部往上爬
+- [ ] `j.inv.items.1.time`
+  - EN: Half an hour to overnight
+  - 中文: 半小时到隔夜
+- [ ] `j.inv.items.1.need.0`
+  - EN: A white flower, such as a carnation, or a leafy celery stalk
+  - 中文: 一朵白花（例如康乃馨）或一根带叶的西芹
+- [ ] `j.inv.items.1.need.1`
+  - EN: A clear glass of water
+  - 中文: 一杯透明的清水
+- [ ] `j.inv.items.1.need.2`
+  - EN: Water-based food colouring
+  - 中文: 水性食用色素
+- [ ] `j.inv.items.1.need.3`
+  - EN: A knife (ask an adult)
+  - 中文: 一把刀（请大人帮忙）
+- [ ] `j.inv.items.1.steps.0`
+  - EN: Stir a few drops of food colouring into the water.[jicxylem]
+  - 中文: 在水里滴几滴食用色素，搅匀。[jicxylem]
+- [ ] `j.inv.items.1.steps.1`
+  - EN: Cut the stem a few centimetres from the bottom and stand it in the coloured water straight away.[rhsdye]
+  - 中文: 把茎的底部剪掉几厘米，马上插进有颜色的水里。[rhsdye]
+- [ ] `j.inv.items.1.steps.2`
+  - EN: Check the petals or leaves after 30 minutes, and again the next day.[rhsdye][jicxylem]
+  - 中文: 30 分钟后看看花瓣或叶子，第二天再看一次。[rhsdye][jicxylem]
+- [ ] `j.inv.items.1.steps.3`
+  - EN: Cut across the stem and look closely at the cut end.[rhsdye]
+  - 中文: 把茎横着切开，仔细看切口。[rhsdye]
+- [ ] `j.inv.items.1.q`
+  - EN: Where will the colour show up?
+  - 中文: 颜色会出现在哪里？
+- [ ] `j.inv.items.1.opts.0`
+  - EN: It stays in the glass
+  - 中文: 留在杯子里
+- [ ] `j.inv.items.1.opts.1`
+  - EN: In the petals or leaf veins
+  - 中文: 花瓣或叶脉里
+- [ ] `j.inv.items.1.opts.2`
+  - EN: Nowhere: dye cannot enter a cut stem
+  - 中文: 哪里都没有：色素进不了剪断的茎
+- [ ] `j.inv.items.1.result`
+  - EN: The white petals slowly take on the colour, and the cut stem shows coloured xylem vessels.[rhsdye][jicxylem]
+  - 中文: 白色的花瓣慢慢染上颜色，茎的切口可以看到染了色的木质部导管。[rhsdye][jicxylem]
+- [ ] `j.inv.items.1.why`
+  - EN: Water evaporating from the leaves and petals pulls the coloured water up through the xylem.[openstax305]
+  - 中文: 水从叶子和花瓣蒸发出去，就把有颜色的水沿着木质部往上拉。[openstax305]
+- [ ] `j.inv.items.2.title`
+  - EN: Potato slices in salty water
+  - 中文: 泡在盐水里的马铃薯片
+- [ ] `j.inv.items.2.time`
+  - EN: About 30 minutes
+  - 中文: 约 30 分钟
+- [ ] `j.inv.items.2.need.0`
+  - EN: A potato
+  - 中文: 一个马铃薯
+- [ ] `j.inv.items.2.need.1`
+  - EN: 2 cups of water
+  - 中文: 两杯水
+- [ ] `j.inv.items.2.need.2`
+  - EN: A teaspoon of salt
+  - 中文: 一茶匙盐
+- [ ] `j.inv.items.2.need.3`
+  - EN: Paper and a pencil
+  - 中文: 纸和铅笔
+- [ ] `j.inv.items.2.need.4`
+  - EN: A knife (ask an adult)
+  - 中文: 一把刀（请大人帮忙）
+- [ ] `j.inv.items.2.steps.0`
+  - EN: Cut two thin slices of the same size and trace around each one on paper.[vsvspotato]
+  - 中文: 切两片一样大小的薄片，在纸上把每片的轮廓描下来。[vsvspotato]
+- [ ] `j.inv.items.2.steps.1`
+  - EN: Stir a teaspoon of salt into one cup. Leave the other cup plain.[vsvspotato]
+  - 中文: 在一杯水里搅进一茶匙盐，另一杯保持清水。[vsvspotato]
+- [ ] `j.inv.items.2.steps.2`
+  - EN: Put one slice in each cup for about 30 minutes.[vsvspotato][sciampotato]
+  - 中文: 每杯放一片，泡约 30 分钟。[vsvspotato][sciampotato]
+- [ ] `j.inv.items.2.steps.3`
+  - EN: Pat the slices dry, lay each on its tracing and bend it gently.[vsvspotato]
+  - 中文: 把薯片抹干，放回各自的轮廓上，再轻轻弯一弯。[vsvspotato]
+- [ ] `j.inv.items.2.q`
+  - EN: What will the slice from the salty water be like?
+  - 中文: 泡过盐水的薯片会怎样？
+- [ ] `j.inv.items.2.opts.0`
+  - EN: Bigger and stiffer
+  - 中文: 变大变硬
+- [ ] `j.inv.items.2.opts.1`
+  - EN: Smaller and floppy
+  - 中文: 变小变软
+- [ ] `j.inv.items.2.opts.2`
+  - EN: No different
+  - 中文: 没有变化
+- [ ] `j.inv.items.2.result`
+  - EN: The slice from plain water is a little bigger and stiffer. The slice from salty water is smaller and limp.[vsvspotato][sciampotato]
+  - 中文: 泡清水的薯片稍微变大、变硬；泡盐水的薯片变小、变软。[vsvspotato][sciampotato]
+- [ ] `j.inv.items.2.why`
+  - EN: Water moves towards lower water potential. Salty water draws water out of the potato cells, so they shrink and go soft. Salty soil water makes it harder for roots to take water in for the same reason.[openstax305][munns]
+  - 中文: 水总是流向水势较低的地方。盐水把马铃薯细胞里的水吸出来，细胞就缩小变软。土壤水太咸时，根难以吸水，也是这个道理。[openstax305][munns]
+- [ ] `j.inv.items.3.title`
+  - EN: Seedlings in the dark
+  - 中文: 在黑暗中长大的幼苗
+- [ ] `j.inv.items.3.time`
+  - EN: About 2 weeks
+  - 中文: 约 2 个星期
+- [ ] `j.inv.items.3.need.0`
+  - EN: Quick seeds such as mung bean or maize
+  - 中文: 容易发芽的种子，例如绿豆或玉米
+- [ ] `j.inv.items.3.need.1`
+  - EN: 4 small pots or cups of soil
+  - 中文: 四个装了泥土的小盆或杯子
+- [ ] `j.inv.items.3.need.2`
+  - EN: A bright windowsill and a dark cupboard
+  - 中文: 一个明亮的窗台和一个黑暗的柜子
+- [ ] `j.inv.items.3.steps.0`
+  - EN: Sow the same number of seeds in each pot and water them.[nybgseed]
+  - 中文: 每盆播同样数目的种子，然后浇水。[nybgseed]
+- [ ] `j.inv.items.3.steps.1`
+  - EN: Put half the pots in a bright place and half in a dark cupboard.[nybgseed]
+  - 中文: 一半的盆放在明亮的地方，一半放进黑暗的柜子里。[nybgseed]
+- [ ] `j.inv.items.3.steps.2`
+  - EN: Keep watering for about two weeks, without letting light reach the dark pots.[nybgseed]
+  - 中文: 继续浇水约两个星期，浇水时别让光照到黑暗中的盆。[nybgseed]
+- [ ] `j.inv.items.3.steps.3`
+  - EN: Compare height, stem colour and leaves.
+  - 中文: 比较高度、茎的颜色和叶子。
+- [ ] `j.inv.items.3.q`
+  - EN: How will the seedlings grown in the dark look?
+  - 中文: 在黑暗中长大的幼苗会是什么样子？
+- [ ] `j.inv.items.3.opts.0`
+  - EN: Short, green and bushy
+  - 中文: 矮小、翠绿、茂密
+- [ ] `j.inv.items.3.opts.1`
+  - EN: Tall, thin and pale yellow
+  - 中文: 又高又细、淡黄色
+- [ ] `j.inv.items.3.opts.2`
+  - EN: They will not sprout
+  - 中文: 根本不发芽
+- [ ] `j.inv.items.3.result`
+  - EN: Seedlings grown in the dark have long stems and small leaves, and are white or yellow because they have no chlorophyll.[libreetiol]
+  - 中文: 在黑暗中长大的幼苗茎很长、叶子很小，而且因为没有叶绿素，呈白色或黄色。[libreetiol]
+- [ ] `j.inv.items.3.why`
+  - EN: Without light a seedling cannot make chlorophyll, so it lives on its stored food and stretches upwards.[libreetiol][openstax322] Try one more: light a pot from one side only, and the shoots bend towards the light.[openstax]
+  - 中文: 没有光，幼苗就不能制造叶绿素，只好靠储存的养料往上伸长。[libreetiol][openstax322]再试一个：只从一边照光，芽就会弯向光的那一边。[openstax]
+- [ ] `j.inv.items.4.title`
+  - EN: One ripe fruit ripens another
+  - 中文: 一个熟果催熟另一个
+- [ ] `j.inv.items.4.time`
+  - EN: A few days
+  - 中文: 几天
+- [ ] `j.inv.items.4.need.0`
+  - EN: 2 similar unripe fruits, such as bananas, tomatoes or avocados
+  - 中文: 两个差不多的生果，例如香蕉、番茄或牛油果
+- [ ] `j.inv.items.4.need.1`
+  - EN: 1 ripe banana
+  - 中文: 一根熟香蕉
+- [ ] `j.inv.items.4.need.2`
+  - EN: A paper or plastic bag
+  - 中文: 一个纸袋或塑料袋
+- [ ] `j.inv.items.4.steps.0`
+  - EN: Put one unripe fruit in the bag with the ripe banana and close it loosely.[ucanrripe]
+  - 中文: 把一个生果和熟香蕉一起放进袋子，袋口轻轻合上。[ucanrripe]
+- [ ] `j.inv.items.4.steps.1`
+  - EN: Leave the other unripe fruit out in the same room.
+  - 中文: 另一个生果放在同一个房间，不装袋。
+- [ ] `j.inv.items.4.steps.2`
+  - EN: Check both every day and compare their colour and softness.
+  - 中文: 每天看看两个果子，比较颜色和软硬。
+- [ ] `j.inv.items.4.q`
+  - EN: Which unripe fruit will probably ripen first?
+  - 中文: 哪个生果可能先熟？
+- [ ] `j.inv.items.4.opts.0`
+  - EN: The one in the bag with the ripe banana
+  - 中文: 和熟香蕉一起装袋的
+- [ ] `j.inv.items.4.opts.1`
+  - EN: The one left out
+  - 中文: 放在外面的
+- [ ] `j.inv.items.4.opts.2`
+  - EN: Both at the same time
+  - 中文: 两个一起熟
+- [ ] `j.inv.items.4.result`
+  - EN: The bagged fruit usually ripens sooner: ripe fruit gives off ethylene, and the bag keeps it around the unripe fruit.[ucanrripe][umdethylene] The difference may be small. Warmth matters too, and a cold room slows both.[ucanrripe]
+  - 中文: 装袋的果子通常熟得快一些：熟果会放出乙烯，袋子把乙烯留在生果周围。[ucanrripe][umdethylene]差别可能不大。温度也很重要，房间冷，两个都会熟得慢。[ucanrripe]
+- [ ] `j.inv.items.4.why`
+  - EN: Ethylene is the ripening hormone of fruits such as banana, tomato and avocado.[umdethylene][openstax]
+  - 中文: 乙烯是香蕉、番茄、牛油果等果实的催熟激素。[umdethylene][openstax]
+- [ ] `j.inv.items.5.title`
+  - EN: How many of your seeds are alive?
+  - 中文: 您的种子有多少还活着？
+- [ ] `j.inv.items.5.time`
+  - EN: 3 to 7 days
+  - 中文: 3 到 7 天
+- [ ] `j.inv.items.5.need.0`
+  - EN: 10 to 100 seeds
+  - 中文: 10 到 100 粒种子
+- [ ] `j.inv.items.5.need.1`
+  - EN: Paper towels
+  - 中文: 纸巾
+- [ ] `j.inv.items.5.need.2`
+  - EN: A plastic bag
+  - 中文: 一个塑料袋
+- [ ] `j.inv.items.5.steps.0`
+  - EN: Count the seeds onto a damp paper towel and roll it up.[uaexgerm]
+  - 中文: 把数好的种子摆在湿纸巾上，卷起来。[uaexgerm]
+- [ ] `j.inv.items.5.steps.1`
+  - EN: Keep it moist, not soaking, in a plastic bag at room temperature.[uaexgerm][ucdrag]
+  - 中文: 放进塑料袋，保持湿润但不要泡水，放在室温下。[uaexgerm][ucdrag]
+- [ ] `j.inv.items.5.steps.2`
+  - EN: After 3 to 7 days, count the seeds that sprouted.[uaexgerm]
+  - 中文: 3 到 7 天后，数一数发芽的种子。[uaexgerm]
+- [ ] `j.inv.items.5.steps.3`
+  - EN: Use the calculator in Lesson 8 to work out how many seeds to sow.
+  - 中文: 用第 8 课的计算器算出要播多少种子。
+- [ ] `j.inv.items.5.q`
+  - EN: If 35 of 50 seeds sprout, what is the germination rate?
+  - 中文: 50 粒种子有 35 粒发芽，发芽率是多少？
+- [ ] `j.inv.items.5.opts.0`
+  - EN: 35%
+  - 中文: 35%
+- [ ] `j.inv.items.5.opts.1`
+  - EN: 70%
+  - 中文: 70%
+- [ ] `j.inv.items.5.opts.2`
+  - EN: 85%
+  - 中文: 85%
+- [ ] `j.inv.items.5.result`
+  - EN: 35 ÷ 50 × 100 = 70%. Below 85%, sow more seed to make up for it.[uaexgerm]
+  - 中文: 35 ÷ 50 × 100 = 70%。低于 85% 时，要多播一些种子来补足。[uaexgerm]
+- [ ] `j.inv.items.5.why`
+  - EN: Seed slowly loses life in storage, faster when it is warm and damp. Testing before sowing avoids gaps in the field.[faogene][umnseeds]
+  - 中文: 种子在储存中会慢慢失去活力，又热又潮时更快。播种前先测试，田里就不会缺苗。[faogene][umnseeds]
+
+### Glossary
+
+- [ ] `j.gloss.eyebrow`
+  - EN: Word list
+  - 中文: 三语词汇
+- [ ] `j.gloss.title`
+  - EN: Glossary
+  - 中文: 词汇表
+- [ ] `j.gloss.lede`
+  - EN: Key words from all the lessons, in English, Chinese and Malay. Tap a lesson link to see the word in action.
+  - 中文: 各课的重要词语，附英文、中文和马来文。点课程链接，看看这个词用在哪里。
+- [ ] `j.gloss.search`
+  - EN: Search in any language
+  - 中文: 用任何一种语言搜索
+- [ ] `j.gloss.none`
+  - EN: No word matches. Try fewer letters.
+  - 中文: 没有符合的词。试试少打几个字。
+- [ ] `j.gloss.count`
+  - EN: {n} words
+  - 中文: 共 {n} 个词
+- [ ] `j.gloss.go`
+  - EN: Lesson {n}: {name}
+  - 中文: 第 {n} 课：{name}
+- [ ] `j.gloss.items.monocot.0`
+  - EN: Monocot
+  - 中文: 单子叶植物
+- [ ] `j.gloss.items.monocot.1`
+  - EN: A flowering plant whose seedling has one seed leaf, such as rice, maize and oil palm. Its leaves usually have parallel veins and its roots are fibrous.[esau][openstax263][openstax304][openstax303]
+  - 中文: 幼苗只有一片子叶的开花植物，例如水稻、玉米和油棕。叶脉通常是平行的，根是须根。[esau][openstax263][openstax304][openstax303]
+- [ ] `j.gloss.items.dicot.0`
+  - EN: Dicot
+  - 中文: 双子叶植物
+- [ ] `j.gloss.items.dicot.1`
+  - EN: A flowering plant whose seedling has two seed leaves, such as beans, chilli and durian. Its leaves usually have a network of veins, and many have a taproot.[esau][openstax263][openstax304][openstax303]
+  - 中文: 幼苗有两片子叶的开花植物，例如豆类、辣椒和榴梿。叶脉通常呈网状，很多有主根。[esau][openstax263][openstax304][openstax303]
+- [ ] `j.gloss.items.cotyledon.0`
+  - EN: Seed leaf (cotyledon)
+  - 中文: 子叶
+- [ ] `j.gloss.items.cotyledon.1`
+  - EN: The first leaf or leaves of the embryo inside a seed. Monocots have one, dicots have two.[esau][openstax263]
+  - 中文: 种子里胚的第一片或第一对叶子。单子叶植物有一片，双子叶植物有两片。[esau][openstax263]
+- [ ] `j.gloss.items.xylem.0`
+  - EN: Xylem
+  - 中文: 木质部
+- [ ] `j.gloss.items.xylem.1`
+  - EN: Tubes that carry water and dissolved minerals one way, from the roots up to the leaves.[taiz][openstax305]
+  - 中文: 把水和溶解的矿物质从根部单向往上送到叶片的管道。[taiz][openstax305]
+- [ ] `j.gloss.items.phloem.0`
+  - EN: Phloem
+  - 中文: 韧皮部
+- [ ] `j.gloss.items.phloem.1`
+  - EN: Tissue that carries sugar from the leaves to wherever it is needed or stored.[taiz][openstax305]
+  - 中文: 把糖从叶片送到需要或储存它的地方的组织。[taiz][openstax305]
+- [ ] `j.gloss.items.stomata.0`
+  - EN: Stomata
+  - 中文: 气孔
+- [ ] `j.gloss.items.stomata.1`
+  - EN: Tiny pores, mostly on the underside of leaves. Carbon dioxide comes in and water vapour goes out through them. Two guard cells open and close each pore.[hetherington][taiz][openstax304]
+  - 中文: 微小的孔口，大多在叶片背面。二氧化碳从这里进来，水汽从这里出去。每个气孔由两个保卫细胞控制开关。[hetherington][taiz][openstax304]
+- [ ] `j.gloss.items.roothair.0`
+  - EN: Root hair
+  - 中文: 根毛
+- [ ] `j.gloss.items.roothair.1`
+  - EN: A fine outgrowth near the root tip that greatly increases the surface for taking up water and minerals.[openstax303]
+  - 中文: 根尖附近细小的突起，大大增加了吸收水分和矿物质的面积。[openstax303]
+- [ ] `j.gloss.items.cambium.0`
+  - EN: Cambium
+  - 中文: 形成层
+- [ ] `j.gloss.items.cambium.1`
+  - EN: A thin layer of dividing cells between the xylem and phloem of dicot stems. It makes stems thicken, and grafting depends on it. Palms have none.[umn_graft][broschat_palm]
+  - 中文: 双子叶植物茎里，木质部和韧皮部之间一层薄薄的、不断分裂的细胞。它让茎变粗，嫁接也靠它。棕榈没有形成层。[umn_graft][broschat_palm]
+- [ ] `j.gloss.items.pollination.0`
+  - EN: Pollination
+  - 中文: 授粉
+- [ ] `j.gloss.items.pollination.1`
+  - EN: The transfer of pollen from an anther to a stigma, by insects, wind, or within the same flower.[openstax322]
+  - 中文: 花粉从花药被带到柱头上，可以靠昆虫、风，或在同一朵花里完成。[openstax322]
+- [ ] `j.gloss.items.doublefert.0`
+  - EN: Double fertilisation
+  - 中文: 双受精
+- [ ] `j.gloss.items.doublefert.1`
+  - EN: In flowering plants, one sperm fertilises the egg, which becomes the embryo, and a second sperm fertilises the central cell, which becomes the endosperm.[openstax322]
+  - 中文: 开花植物里，一个精细胞使卵细胞受精，发育成胚；另一个精细胞使中央细胞受精，发育成胚乳。[openstax322]
+- [ ] `j.gloss.items.photosynthesis.0`
+  - EN: Photosynthesis
+  - 中文: 光合作用
+- [ ] `j.gloss.items.photosynthesis.1`
+  - EN: The process by which green leaves use light energy to make sugar from carbon dioxide and water, giving off oxygen.[taiz][openstax81]
+  - 中文: 绿色叶片利用光能，把二氧化碳和水变成糖，并放出氧气的过程。[taiz][openstax81]
+- [ ] `j.gloss.items.chlorophyll.0`
+  - EN: Chlorophyll
+  - 中文: 叶绿素
+- [ ] `j.gloss.items.chlorophyll.1`
+  - EN: The green pigment in leaves that captures light. The plant needs nitrogen and magnesium to build it.[marschner][openstax81]
+  - 中文: 叶片里捕捉光的绿色色素。植物需要氮和镁来构成它。[marschner][openstax81]
+- [ ] `j.gloss.items.c3.0`
+  - EN: C3 crop
+  - 中文: C3作物
+- [ ] `j.gloss.items.c3.1`
+  - EN: A crop that fixes carbon dioxide straight into sugar in one kind of leaf cell. Most crops work this way, including rice, wheat and soybean.[langdale]
+  - 中文: 在同一种叶细胞里直接把二氧化碳固定成糖的作物。大多数作物都是这样，包括水稻、小麦和大豆。[langdale]
+- [ ] `j.gloss.items.c4.0`
+  - EN: C4 crop
+  - 中文: C4作物
+- [ ] `j.gloss.items.c4.1`
+  - EN: A crop with an extra step that pumps carbon dioxide into the cells around its leaf veins, so it keeps working in heat and strong sun. Maize, sugarcane and sorghum are C4.[langdale][sage]
+  - 中文: 多一个步骤，把二氧化碳泵进叶脉周围细胞的作物，所以在高温和强光下仍能工作。玉米、甘蔗和高粱都是C4作物。[langdale][sage]
+- [ ] `j.gloss.items.cam.0`
+  - EN: CAM crop
+  - 中文: CAM作物
+- [ ] `j.gloss.items.cam.1`
+  - EN: A crop that opens its stomata at night, stores carbon dioxide as an acid and turns it into sugar by day, which saves water. Pineapple is an example.[openstax8][ming]
+  - 中文: 夜里打开气孔，把二氧化碳以酸的形式储存，白天再变成糖的作物，这样能省水。黄梨就是一个例子。[openstax8][ming]
+- [ ] `j.gloss.items.respiration.0`
+  - EN: Respiration
+  - 中文: 呼吸作用
+- [ ] `j.gloss.items.respiration.1`
+  - EN: The process by which every living cell uses oxygen to break down sugar for energy, day and night.[taiz]
+  - 中文: 每个活细胞日夜不停地用氧气分解糖来取得能量的过程。[taiz]
+- [ ] `j.gloss.items.breakeven.0`
+  - EN: Break-even point
+  - 中文: 光补偿点
+- [ ] `j.gloss.items.breakeven.1`
+  - EN: The light level at which a leaf makes exactly as much sugar as it uses up in respiration. Below it, the leaf costs the plant more than it earns.[taiz]
+  - 中文: 叶片制造的糖刚好等于它在呼吸作用中用掉的糖时的光照强度。低于这个光照，叶片花的比赚的多。[taiz]
+- [ ] `j.gloss.items.waterpot.0`
+  - EN: Water potential
+  - 中文: 水势
+- [ ] `j.gloss.items.waterpot.1`
+  - EN: A measure of how freely water can move. Water flows from higher to lower water potential. Dissolved sugars and salts lower it; pressure raises it.[openstax305]
+  - 中文: 衡量水能多自由移动的指标。水总是从水势高的地方流向水势低的地方。溶解的糖和盐会降低水势，压力会提高水势。[openstax305]
+- [ ] `j.gloss.items.osmosis.0`
+  - EN: Osmosis
+  - 中文: 渗透作用
+- [ ] `j.gloss.items.osmosis.1`
+  - EN: The movement of water through a cell membrane towards lower water potential, usually towards the side with more dissolved substances.[openstax305]
+  - 中文: 水穿过细胞膜，流向水势较低的一边，通常就是溶解物质较多的一边。[openstax305]
+- [ ] `j.gloss.items.turgor.0`
+  - EN: Turgor
+  - 中文: 膨压
+- [ ] `j.gloss.items.turgor.1`
+  - EN: The pressure of water inside a plant cell pushing against its wall. It keeps leaves and young stems firm; when it falls, the plant wilts.[openstax305][scoffoni]
+  - 中文: 植物细胞里的水压向细胞壁的压力。它让叶子和嫩茎保持挺直；压力下降，植物就萎蔫。[openstax305][scoffoni]
+- [ ] `j.gloss.items.transpiration.0`
+  - EN: Transpiration
+  - 中文: 蒸腾作用
+- [ ] `j.gloss.items.transpiration.1`
+  - EN: The loss of water vapour from leaves, mainly through the stomata. It pulls water up through the xylem.[openstax305]
+  - 中文: 叶片主要通过气孔散失水汽的过程。它把水从木质部往上拉。[openstax305]
+- [ ] `j.gloss.items.cohesion.0`
+  - EN: Cohesion
+  - 中文: 内聚力
+- [ ] `j.gloss.items.cohesion.1`
+  - EN: The pull between water molecules that keeps the water in the xylem moving as one unbroken column.[openstax305]
+  - 中文: 水分子之间互相拉住的力量，让木质部里的水连成一条不断的水柱往上移动。[openstax305]
+- [ ] `j.gloss.items.vpd.0`
+  - EN: Vapour pressure deficit (VPD)
+  - 中文: 蒸气压差（VPD）
+- [ ] `j.gloss.items.vpd.1`
+  - EN: The drying power of the air. Hot, dry air has a high VPD and pulls water from leaves faster; cool, humid air has a low VPD.[fao56]
+  - 中文: 空气的干燥力。又热又干的空气蒸气压差高，从叶片拉水更快；凉爽潮湿的空气蒸气压差低。[fao56]
+- [ ] `j.gloss.items.wilting.0`
+  - EN: Wilting
+  - 中文: 萎蔫
+- [ ] `j.gloss.items.wilting.1`
+  - EN: Drooping of leaves and young stems when their cells lose pressure because water is lost faster than the roots take it up.[scoffoni]
+  - 中文: 植物失水比根吸水快，细胞失去压力，叶子和嫩茎就垂下来。[scoffoni]
+- [ ] `j.gloss.items.source.0`
+  - EN: Source
+  - 中文: 源
+- [ ] `j.gloss.items.source.1`
+  - EN: A plant part that supplies sugar to the rest of the plant, mainly the mature leaves.[knoblauch]
+  - 中文: 把糖供应给植株其他部分的部位，主要是成熟的叶片。[knoblauch]
+- [ ] `j.gloss.items.sink.0`
+  - EN: Sink
+  - 中文: 库
+- [ ] `j.gloss.items.sink.1`
+  - EN: A plant part that uses or stores sugar, such as roots, shoot tips, flowers, fruit, seeds and tubers.[knoblauch]
+  - 中文: 使用或储存糖的部位，例如根、枝梢顶端、花、果实、种子和块茎。[knoblauch]
+- [ ] `j.gloss.items.girdling.0`
+  - EN: Ring-barking (girdling)
+  - 中文: 环剥
+- [ ] `j.gloss.items.girdling.1`
+  - EN: Removing a ring of bark. This cuts the phloem, so sugar cannot pass the cut. Marcotting uses it on purpose.[propg][lemoine]
+  - 中文: 剥掉一圈树皮。这会切断韧皮部，糖就过不了切口。高空压条就是故意这样做。[propg][lemoine]
+- [ ] `j.gloss.items.macro.0`
+  - EN: Macronutrient
+  - 中文: 大量元素
+- [ ] `j.gloss.items.macro.1`
+  - EN: A nutrient needed in large amounts. Carbon, hydrogen and oxygen come from air and water. The mineral macronutrients come from the soil: nitrogen, phosphorus and potassium, and in moderate amounts calcium, magnesium and sulfur.[msu2]
+  - 中文: 需要量大的养分。碳、氢、氧来自空气和水；来自土壤的大量矿质元素是氮、磷、钾，以及需要量中等的钙、镁、硫。[msu2]
+- [ ] `j.gloss.items.micro.0`
+  - EN: Micronutrient
+  - 中文: 微量元素
+- [ ] `j.gloss.items.micro.1`
+  - EN: A nutrient needed only in tiny amounts but just as essential, such as iron, zinc, boron and copper.[msu2]
+  - 中文: 只需要很少量、但同样不可缺少的养分，例如铁、锌、硼和铜。[msu2]
+- [ ] `j.gloss.items.mobile.0`
+  - EN: Mobile nutrient
+  - 中文: 可移动养分
+- [ ] `j.gloss.items.mobile.1`
+  - EN: A nutrient the plant can move from old leaves to new growth, so a shortage usually shows on old leaves first.[msu2]
+  - 中文: 植物能从老叶搬到新生部分的养分，所以缺乏时通常老叶先出现症状。[msu2]
+- [ ] `j.gloss.items.chlorosis.0`
+  - EN: Chlorosis
+  - 中文: 黄化
+- [ ] `j.gloss.items.chlorosis.1`
+  - EN: Yellowing of leaf tissue caused by a lack of chlorophyll. It is often a sign of a nutrient shortage.[msu9]
+  - 中文: 叶片因缺少叶绿素而发黄，常常是缺乏养分的迹象。[msu9]
+- [ ] `j.gloss.items.minimum.0`
+  - EN: Law of the minimum
+  - 中文: 最小养分律
+- [ ] `j.gloss.items.minimum.1`
+  - EN: The idea that yield is limited by the nutrient in shortest supply, pictured as a barrel that fills only to its shortest stave.[ploeg]
+  - 中文: 产量受最缺的那种养分限制的说法，常比作木桶只能装到最短那块木板的高度。[ploeg]
+- [ ] `j.gloss.items.apical.0`
+  - EN: Apical dominance
+  - 中文: 顶端优势
+- [ ] `j.gloss.items.apical.1`
+  - EN: The shoot tip holding back the buds below it, mainly through auxin. Pinching out the tip lets the side buds grow.[openstax]
+  - 中文: 枝梢顶端主要通过生长素抑制下面的芽生长。摘掉顶芽，侧芽就会长出来。[openstax]
+- [ ] `j.gloss.items.germination.0`
+  - EN: Germination
+  - 中文: 发芽
+- [ ] `j.gloss.items.germination.1`
+  - EN: The waking of a seed: the embryo starts growing again, the first root breaks out and the shoot grows up.[openstax322]
+  - 中文: 种子醒过来：胚重新开始生长，第一条根破种而出，芽往上长。[openstax322]
+- [ ] `j.gloss.items.dormancy.0`
+  - EN: Dormancy
+  - 中文: 休眠
+- [ ] `j.gloss.items.dormancy.1`
+  - EN: A resting state in which a living seed or bud does not grow, even in good conditions, until something such as cold, light or a softened seed coat breaks it.[openstax322]
+  - 中文: 活的种子或芽即使条件良好也不生长的休息状态，要等低温、光照或种皮变软等因素打破它。[openstax322]
+- [ ] `j.gloss.items.radicle.0`
+  - EN: Radicle
+  - 中文: 胚根
+- [ ] `j.gloss.items.radicle.1`
+  - EN: The embryo's first root. It is usually the first part to break out of a germinating seed.[openstax322] Rice without oxygen is an exception: its coleoptile grows first while the root waits.[magneschi]
+  - 中文: 胚的第一条根，通常是发芽时最先破种而出的部分。[openstax322]缺氧时的水稻是例外：胚芽鞘先长，根要等着。[magneschi]
+- [ ] `j.gloss.items.coleoptile.0`
+  - EN: Coleoptile
+  - 中文: 胚芽鞘
+- [ ] `j.gloss.items.coleoptile.1`
+  - EN: The protective sheath around the young shoot of maize, rice and other grasses as it pushes up through the soil.[openstax322]
+  - 中文: 玉米、水稻等禾本科植物幼芽外面的保护鞘，帮助幼芽穿过土壤往上长。[openstax322]
+- [ ] `j.gloss.items.endosperm.0`
+  - EN: Endosperm
+  - 中文: 胚乳
+- [ ] `j.gloss.items.endosperm.1`
+  - EN: The food store in seeds such as rice and maize. It feeds the embryo as the seed germinates.[openstax322]
+  - 中文: 水稻、玉米等种子里的养料库，在种子发芽时供养胚。[openstax322]
+- [ ] `j.gloss.items.dampingoff.0`
+  - EN: Damping-off
+  - 中文: 猝倒病
+- [ ] `j.gloss.items.dampingoff.1`
+  - EN: A disease that kills young seedlings at the soil surface. Cool, wet soil favours it.[umnseeds]
+  - 中文: 在土表处杀死幼苗的病害。又冷又湿的土壤容易引发。[umnseeds]
+- [ ] `j.gloss.items.germrate.0`
+  - EN: Germination rate
+  - 中文: 发芽率
+- [ ] `j.gloss.items.germrate.1`
+  - EN: The share of seeds that sprout in a test: seeds sprouted ÷ seeds tested × 100.[uaexgerm]
+  - 中文: 测试中发芽种子所占的比例：发芽的种子数 ÷ 测试的种子数 × 100。[uaexgerm]
+- [ ] `j.gloss.items.salinity.0`
+  - EN: Salinity
+  - 中文: 盐度
+- [ ] `j.gloss.items.salinity.1`
+  - EN: The amount of salt in soil or water, measured as electrical conductivity in dS/m. Salty soil makes it harder for roots to take up water.[fao29][munns]
+  - 中文: 土壤或水里的含盐量，以电导率（dS/m）表示。土壤太咸，根就较难吸水。[fao29][munns]
+- [ ] `j.gloss.items.waterlogging.0`
+  - EN: Waterlogging
+  - 中文: 渍水
+- [ ] `j.gloss.items.waterlogging.1`
+  - EN: Soil so full of water that air is pushed out of its pores, leaving roots short of oxygen.[bailey]
+  - 中文: 土壤里水太多，把孔隙中的空气赶走，根因此缺氧。[bailey]
+- [ ] `j.gloss.items.cortex.0`
+  - EN: Cortex
+  - 中文: 皮层
+- [ ] `j.gloss.items.cortex.1`
+  - EN: The layer of cells between the epidermis and the central pipes of a stem or root. Water and minerals cross the root cortex on their way to the xylem.[esau][openstax303][openstax302]
+  - 中文: 茎或根里，介于表皮和中央管道之间的细胞层。水和矿物质穿过根的皮层，才到达木质部。[esau][openstax303][openstax302]
+- [ ] `j.gloss.count1`
+  - EN: 1 word
+  - 中文: 共 1 个词
+- [ ] `j.gloss.also.aba`
+  - EN: ABA
+  - 中文: ABA
+- [ ] `j.gloss.also.breakeven`
+  - EN: break-even
+  - 中文: 
+- [ ] `j.gloss.also.germination`
+  - EN: germinate\|germinates
+  - 中文: 
+- [ ] `j.gloss.also.stomata`
+  - EN: stoma
+  - 中文: 
+- [ ] `j.gloss.also.vpd`
+  - EN: drying power
+  - 中文: 干燥力
+- [ ] `j.gloss.also.waterlogging`
+  - EN: 
+  - 中文: 积水
+- [ ] `j.gloss.also.wilting`
+  - EN: wilt\|wilts
+  - 中文: 
+- [ ] `j.gloss.open`
+  - EN: Open in glossary
+  - 中文: 在词汇表中打开
+- [ ] `j.gloss.close`
+  - EN: Close
+  - 中文: 关闭
+
+### Quiz questions
+
+- [ ] `j.quiz.correct`
+  - EN: Correct.
+  - 中文: 答对了。
+- [ ] `j.quiz.notQuite`
+  - EN: Not quite.
+  - 中文: 不太对。
+- [ ] `j.quiz.score`
+  - EN: correct of {d} answered ({n} questions)
+  - 中文: 题答对（已答 {d} 题，共 {n} 题）
+- [ ] `j.quiz.ranks.0`
+  - EN: Master grower. You know how a crop works.
+  - 中文: 种植大师。您懂得作物是怎样运作的。
+- [ ] `j.quiz.ranks.1`
+  - EN: Skilled grower. Revisit the lessons you missed.
+  - 中文: 熟练的种植者。把答错的那几课再看一看。
+- [ ] `j.quiz.ranks.2`
+  - EN: Seedling. Go through the lessons again and try once more.
+  - 中文: 小苗。把各课重新过一遍，再试一次。
+- [ ] `j.quiz.items.0.0`
+  - EN: Why can a durian tree be grafted but an oil palm cannot?
+  - 中文: 为什么榴梿树可以嫁接，油棕却不行？
+- [ ] `j.quiz.items.0.1.0`
+  - EN: Durian has cambium and the palm does not
+  - 中文: 榴梿有形成层，棕榈没有
+- [ ] `j.quiz.items.0.1.1`
+  - EN: Palms have no leaves
+  - 中文: 棕榈没有叶子
+- [ ] `j.quiz.items.0.1.2`
+  - EN: Durian has fibrous roots
+  - 中文: 榴梿长的是须根
+- [ ] `j.quiz.items.0.2`
+  - EN: A graft joins where the cambium of the two pieces meets. Monocots such as palms have no cambium.
+  - 中文: 嫁接是在两段枝条的形成层相接的地方愈合的。棕榈这类单子叶植物没有形成层。
+- [ ] `j.quiz.items.1.0`
+  - EN: A leaf in full midday sun is already 'full' of light. What is most likely to raise its food-making now?
+  - 中文: 正午全日照下的一片叶子，光已经“吃饱”了。这时最可能提高它制造养料的做法是什么？
+- [ ] `j.quiz.items.1.1.0`
+  - EN: Even more light
+  - 中文: 再加更多的光
+- [ ] `j.quiz.items.1.1.1`
+  - EN: Fixing a water, nutrient or carbon dioxide shortage
+  - 中文: 解决水、养分或二氧化碳的不足
+- [ ] `j.quiz.items.1.1.2`
+  - EN: Removing neighbouring plants
+  - 中文: 拔掉旁边的植株
+- [ ] `j.quiz.items.1.2`
+  - EN: Once light is no longer the limit, another factor sets the pace.
+  - 中文: 一旦光不再是限制，就由另一个因素决定快慢。
+- [ ] `j.quiz.items.2.0`
+  - EN: Which crop keeps working best in strong sun and heat?
+  - 中文: 哪种作物在烈日和高温下工作得最好？
+- [ ] `j.quiz.items.2.1.0`
+  - EN: Rice (C3)
+  - 中文: 稻 (C3)
+- [ ] `j.quiz.items.2.1.1`
+  - EN: Soybean (C3)
+  - 中文: 大豆 (C3)
+- [ ] `j.quiz.items.2.1.2`
+  - EN: Maize (C4)
+  - 中文: 玉米 (C4)
+- [ ] `j.quiz.items.2.2`
+  - EN: C4 crops concentrate carbon dioxide in the leaf, which suits heat and bright light.
+  - 中文: C4作物把二氧化碳浓缩在叶片里，适合高温和强光。
+- [ ] `j.quiz.items.3.0`
+  - EN: In the sugar-budget model in Lesson 3, the night gets warmer and everything else stays the same. What happens to the sugar kept for growth?
+  - 中文: 在第 3 课的糖分收支模型里，夜里变暖，其他条件都不变。留给生长的糖会怎样？
+- [ ] `j.quiz.items.3.1.0`
+  - EN: It goes down, because more is burned at night
+  - 中文: 减少，因为夜里烧掉的糖更多
+- [ ] `j.quiz.items.3.1.1`
+  - EN: It goes up
+  - 中文: 增加
+- [ ] `j.quiz.items.3.1.2`
+  - EN: It stays the same
+  - 中文: 不变
+- [ ] `j.quiz.items.3.2`
+  - EN: In the model, respiration speeds up with warmth, so more sugar is burned overnight. In real fields other effects also play a part.
+  - 中文: 在这个模型里，呼吸作用随着变暖而加快，所以夜里烧掉的糖更多。在真实的田里，还有其他因素也会起作用。
+- [ ] `j.quiz.items.4.0`
+  - EN: A farmer drops a handful of fertiliser right at the base of a seedling. Next day it has wilted. Why?
+  - 中文: 一位农民把一把肥料直接撒在幼苗根部。第二天幼苗萎蔫了。为什么？
+- [ ] `j.quiz.items.4.1.0`
+  - EN: The strong solution pulled water out of the roots
+  - 中文: 浓的肥料溶液把根里的水拉了出来
+- [ ] `j.quiz.items.4.1.1`
+  - EN: The fertiliser blocked the sunlight
+  - 中文: 肥料挡住了阳光
+- [ ] `j.quiz.items.4.1.2`
+  - EN: The seedling grew too fast
+  - 中文: 幼苗长得太快
+- [ ] `j.quiz.items.4.2`
+  - EN: Water moves towards the more concentrated side. A very strong fertiliser solution draws water out of root cells.
+  - 中文: 水流向浓度较高的一边。很浓的肥料溶液会把水从根细胞里吸出来。
+- [ ] `j.quiz.items.5.0`
+  - EN: The soil is moist, but at 2 pm on a hot, dry, windy day the crop wilts. Why?
+  - 中文: 土壤是湿润的，但在又热又干又有风的下午 2 点，作物萎蔫了。为什么？
+- [ ] `j.quiz.items.5.1.0`
+  - EN: The air is pulling water out faster than roots can supply it
+  - 中文: 空气把水拉走的速度比根供水的速度快
+- [ ] `j.quiz.items.5.1.1`
+  - EN: The roots have died
+  - 中文: 根已经死了
+- [ ] `j.quiz.items.5.1.2`
+  - EN: The crop needs nitrogen
+  - 中文: 作物需要氮
+- [ ] `j.quiz.items.5.2`
+  - EN: Hot, dry, moving air has high drying power. The plant closes its pores and may still wilt for a few hours.
+  - 中文: 又热又干、流动的空气干燥力很高。植物会关闭气孔，但仍可能萎蔫几个小时。
+- [ ] `j.quiz.items.6.0`
+  - EN: In marcotting, a ring of bark is removed from a branch. Why do roots form above the cut?
+  - 中文: 高空压条时，要从枝条上剥掉一圈树皮。为什么根会长在切口上方？
+- [ ] `j.quiz.items.6.1.0`
+  - EN: Water collects there
+  - 中文: 水积聚在那里
+- [ ] `j.quiz.items.6.1.1`
+  - EN: Sugar moving down the phloem collects there
+  - 中文: 沿韧皮部往下运的糖积聚在那里
+- [ ] `j.quiz.items.6.1.2`
+  - EN: The xylem is cut
+  - 中文: 木质部被切断了
+- [ ] `j.quiz.items.6.2`
+  - EN: The bark holds the phloem. Sugar and hormones coming down from the leaves pile up above the ring.
+  - 中文: 韧皮部在树皮里。从叶片往下运的糖和激素堆积在环剥处的上方。
+- [ ] `j.quiz.items.7.0`
+  - EN: A tree is carrying far more fruit than its leaves can feed. What is the result?
+  - 中文: 一棵树结的果远远超过叶片能养活的数量。结果会怎样？
+- [ ] `j.quiz.items.7.1.0`
+  - EN: Many small fruits
+  - 中文: 许多小果
+- [ ] `j.quiz.items.7.1.1`
+  - EN: A few giant fruits
+  - 中文: 几个特大的果
+- [ ] `j.quiz.items.7.1.2`
+  - EN: More leaves
+  - 中文: 长出更多叶子
+- [ ] `j.quiz.items.7.2`
+  - EN: Fruits are sinks that compete for the same sugar supply. Thinning gives fewer, larger fruits.
+  - 中文: 果实是库，争夺同一份糖的供应。疏果之后，果实少一些，但个头更大。
+- [ ] `j.quiz.items.8.0`
+  - EN: The oldest leaves are yellowing first while the top stays green. Which shortage fits best?
+  - 中文: 最老的叶片先发黄，顶部还是绿的。最符合哪一种养分不足？
+- [ ] `j.quiz.items.8.1.0`
+  - EN: Iron
+  - 中文: 铁
+- [ ] `j.quiz.items.8.1.1`
+  - EN: Nitrogen
+  - 中文: 氮
+- [ ] `j.quiz.items.8.1.2`
+  - EN: Calcium
+  - 中文: 钙
+- [ ] `j.quiz.items.8.2`
+  - EN: Nitrogen can move, so the plant takes it from old leaves to feed new ones.
+  - 中文: 氮能移动，所以植物从老叶抽走氮去供应新叶。
+- [ ] `j.quiz.items.9.0`
+  - EN: You apply plenty of nitrogen but potassium is very low. What happens to yield?
+  - 中文: 您施了很多氮，但钾非常低。产量会怎样？
+- [ ] `j.quiz.items.9.1.0`
+  - EN: It rises in step with nitrogen
+  - 中文: 跟着氮一起上升
+- [ ] `j.quiz.items.9.1.1`
+  - EN: It stays held back by potassium
+  - 中文: 仍然被钾拖住
+- [ ] `j.quiz.items.9.1.2`
+  - EN: It doubles
+  - 中文: 增加一倍
+- [ ] `j.quiz.items.9.2`
+  - EN: The law of the minimum: the shortest stave sets the level.
+  - 中文: 最小养分律：最短的木板决定水位。
+- [ ] `j.quiz.items.10.0`
+  - EN: Why does one ripe mango speed up the ripening of the others in the box?
+  - 中文: 为什么一个熟芒果会让箱子里其他芒果熟得更快？
+- [ ] `j.quiz.items.10.1.0`
+  - EN: It releases ethylene gas
+  - 中文: 它放出乙烯气体
+- [ ] `j.quiz.items.10.1.1`
+  - EN: It warms the box
+  - 中文: 它让箱子变暖
+- [ ] `j.quiz.items.10.1.2`
+  - EN: It uses up the oxygen
+  - 中文: 它把氧气用光了
+- [ ] `j.quiz.items.10.2`
+  - EN: Ethylene is a gas hormone that switches on ripening.
+  - 中文: 乙烯是一种气体激素，能启动成熟。
+- [ ] `j.quiz.items.11.0`
+  - EN: Seedlings raised in a dark corner are tall, thin and pale. What went wrong?
+  - 中文: 在阴暗角落里育出的幼苗又高又细又淡。哪里出了问题？
+- [ ] `j.quiz.items.11.1.0`
+  - EN: Too much water
+  - 中文: 水太多
+- [ ] `j.quiz.items.11.1.1`
+  - EN: Too little light
+  - 中文: 光太少
+- [ ] `j.quiz.items.11.1.2`
+  - EN: Too much fertiliser
+  - 中文: 肥料太多
+- [ ] `j.quiz.items.11.2`
+  - EN: Without enough light, seedlings stretch and make little chlorophyll. This is etiolation.
+  - 中文: 光不够时，幼苗会拼命伸长，叶绿素也造得很少。这就是黄化。
+- [ ] `j.quiz.items.12.0`
+  - EN: Pineapple keeps its leaf pores closed in the hot day. When does it take in carbon dioxide?
+  - 中文: 黄梨在炎热的白天关着叶片气孔。它什么时候吸收二氧化碳？
+- [ ] `j.quiz.items.12.1.0`
+  - EN: At night
+  - 中文: 夜里
+- [ ] `j.quiz.items.12.1.1`
+  - EN: At midday
+  - 中文: 中午
+- [ ] `j.quiz.items.12.1.2`
+  - EN: Only when it rains
+  - 中文: 只有下雨时
+- [ ] `j.quiz.items.12.2`
+  - EN: Pineapple is a CAM crop. It opens its pores at night and stores the carbon dioxide as an acid for use in daylight.
+  - 中文: 黄梨是 CAM 作物。它在夜里打开气孔，把二氧化碳以酸的形式储存起来，留到白天使用。
+- [ ] `j.quiz.items.13.0`
+  - EN: The soil salinity in a rice field is 7 dS/m. Using the salt calculator, about what yield should you expect?
+  - 中文: 一块稻田的土壤盐度是 7 dS/m。用盐分计算器估算，大约会有多少产量？
+- [ ] `j.quiz.items.13.1.0`
+  - EN: About half
+  - 中文: 大约一半
+- [ ] `j.quiz.items.13.1.1`
+  - EN: About 90%
+  - 中文: 大约 90%
+- [ ] `j.quiz.items.13.1.2`
+  - EN: No loss at all
+  - 中文: 完全不减产
+- [ ] `j.quiz.items.13.2`
+  - EN: Rice tolerates about 3 dS/m, then loses about 12% for each extra unit: 100 − 12 × (7 − 3) ≈ 52%.
+  - 中文: 水稻能耐受大约 3 dS/m，之后每多 1 个单位减产约 12%：100 − 12 × (7 − 3) ≈ 52%。
+- [ ] `j.quiz.items.14.0`
+  - EN: You pinch out the shoot tip of a chilli plant. Why does it become bushier?
+  - 中文: 您把辣椒的顶芽摘掉。为什么植株会长得更茂密？
+- [ ] `j.quiz.items.14.1.0`
+  - EN: The main source of auxin is gone, so side buds can grow
+  - 中文: 生长素的主要来源没了，侧芽就能长出来
+- [ ] `j.quiz.items.14.1.1`
+  - EN: The plant gets more sunlight
+  - 中文: 植株得到更多阳光
+- [ ] `j.quiz.items.14.1.2`
+  - EN: Ethylene builds up in the stem
+  - 中文: 乙烯在茎里积累
+- [ ] `j.quiz.items.14.2`
+  - EN: The shoot tip makes auxin that keeps side buds asleep. Removing it lets them grow.
+  - 中文: 顶芽制造的生长素让侧芽保持休眠。摘掉顶芽，侧芽就能生长。
+- [ ] `j.quiz.items.15.0`
+  - EN: You sow tiny sawi seeds 5 cm deep. Few come up. Why?
+  - 中文: 你把细小的菜心种子播到 5 厘米深，结果很少出苗。为什么？
+- [ ] `j.quiz.items.15.1.0`
+  - EN: Small seeds run out of stored food before the shoot reaches the surface
+  - 中文: 小粒种子的养料在芽钻出土表前就用完了
+- [ ] `j.quiz.items.15.1.1`
+  - EN: Sawi needs cold soil to sprout
+  - 中文: 菜心要冷的土壤才会发芽
+- [ ] `j.quiz.items.15.1.2`
+  - EN: The soil is too warm at that depth
+  - 中文: 那个深度的土太暖了
+- [ ] `j.quiz.items.15.2`
+  - EN: Small seeds carry little food, so sow them near the surface.
+  - 中文: 小粒种子带的养料少，所以要播在接近土表的地方。
+- [ ] `j.quiz.items.16.0`
+  - EN: Maize seed sits in a waterlogged field for a week and rots. Why?
+  - 中文: 玉米种子在积水的田里泡了一个星期，烂掉了。为什么？
+- [ ] `j.quiz.items.16.1.0`
+  - EN: The seeds were too big
+  - 中文: 种子太大了
+- [ ] `j.quiz.items.16.1.1`
+  - EN: Water filled the soil pores and pushed out the oxygen the seeds need
+  - 中文: 水填满了土壤孔隙，赶走了种子需要的氧气
+- [ ] `j.quiz.items.16.1.2`
+  - EN: The soil was too warm
+  - 中文: 土壤太暖了
+- [ ] `j.quiz.items.16.2`
+  - EN: Most seeds cannot germinate without oxygen. Rice is the main exception.
+  - 中文: 大多数种子没有氧气就不能发芽。水稻是主要的例外。
+- [ ] `j.quiz.items.17.0`
+  - EN: Only 35 of 50 seeds sprouted in your paper-towel test. What should you do?
+  - 中文: 纸巾发芽测试里，50 粒种子只有 35 粒发芽。你该怎么做？
+- [ ] `j.quiz.items.17.1.0`
+  - EN: Sow at the normal rate
+  - 中文: 照平常的量播种
+- [ ] `j.quiz.items.17.1.1`
+  - EN: Throw all the seed away
+  - 中文: 把种子全部丢掉
+- [ ] `j.quiz.items.17.1.2`
+  - EN: Sow more: divide the normal rate by 0.70
+  - 中文: 多播一些：把平常的播种量除以 0.70
+- [ ] `j.quiz.items.17.2`
+  - EN: 35 of 50 is 70%. Below 85%, divide the normal seeding rate by the germination rate.
+  - 中文: 50 粒发了 35 粒，就是 70%。低于 85% 时，把平常的播种量除以发芽率。
+
+### Go deeper panels (findings from the research)
+
+- [ ] `j.deeper.plant.0`
+  - EN: Not every broadleaf crop is a dicot in the modern sense. Black pepper, avocado, cinnamon, nutmeg and soursop sit on an older branch called magnoliids, separate from both the monocots and the main broadleaf group.[apg]
+  - 中文: 按现代的分类，并不是每种阔叶作物都算双子叶植物。胡椒、牛油果、肉桂、肉豆蔻和红毛榴莲属于更古老的一支，叫做木兰类，既不同于单子叶植物，也不同于主要的阔叶类群。[apg]
+- [ ] `j.deeper.plant.1`
+  - EN: Flowering plants are now sorted into 64 orders and 416 families using DNA evidence. Palms and grasses, including rice and maize, are separate orders of monocots.[apg]
+  - 中文: 现在根据 DNA 证据，开花植物分成 64 个目、416 个科。棕榈类和禾草类（包括稻和玉米）是单子叶植物里不同的目。[apg]
+- [ ] `j.deeper.light.0`
+  - EN: On paper, the most a crop could turn into plant material is about 4.6% of the sun's energy for a C3 crop and 6% for a C4 crop. The best crops measured in the field reach about a third of that.[zhu]
+  - 中文: 按理论计算，作物最多能把太阳能量的大约 4.6%（C3 作物）或 6%（C4 作物）变成植物体。田间实测最好的作物只达到这个数的大约三分之一。[zhu]
+- [ ] `j.deeper.light.1`
+  - EN: A leaf uses weak light well and strong light badly. In full sun, less than a tenth of the light it catches is actually used. This is why a canopy that shares light among many leaves does better than one where the top leaves take it all.[zhu]
+  - 中文: 叶片利用弱光的效率高，利用强光的效率低。在全日照下，它捕捉到的光真正用上的不到十分之一。所以，让许多叶片分享光照的冠层，比顶层叶片把光全占了的冠层表现更好。[zhu]
+- [ ] `j.deeper.light.2`
+  - EN: A rice line with short stems and upright leaves gave about 30% more grain than the normal type when planted densely, because light reached the lower leaves.[zhu]
+  - 中文: 一个矮秆、叶片直立的水稻品系在密植时，稻谷比普通类型多了大约 30%，因为光能照到下层的叶片。[zhu]
+- [ ] `j.deeper.light.3`
+  - EN: In open-field trials with about one and a half times normal carbon dioxide, crop yield rose only about 17% on average, and the gain disappeared when nitrogen fertiliser was low.[ainsworth]
+  - 中文: 在露天田间试验中，二氧化碳提高到正常水平的大约一倍半，作物产量平均只增加大约 17%，氮肥不足时增产就消失了。[ainsworth]
+- [ ] `j.deeper.light.4`
+  - EN: In heat, a C3 leaf wastes more of its effort because oxygen gets in the way of carbon dioxide capture. The loss was 14% at 14 °C but 47% at 38 °C. C4 leaves showed no such loss.[ehleringer]
+  - 中文: 天热时，C3 叶片白费的力气更多，因为氧气会妨碍它捕捉二氧化碳。损失在 14 °C 时是 14%，在 38 °C 时却达到 47%。C4 叶片没有这种损失。[ehleringer]
+- [ ] `j.deeper.respiration.0`
+  - EN: At the research farm where the rice trial was run, nights warmed about three times faster than days. Between 1979 and 2003 the average night minimum rose 1.13 °C and the average day maximum rose 0.35 °C.[peng]
+  - 中文: 在进行这项水稻试验的研究农场，夜间升温的速度大约是白天的三倍。1979 年到 2003 年间，夜间最低温度平均上升了 1.13 °C，白天最高温度平均上升了 0.35 °C。[peng]
+- [ ] `j.deeper.respiration.1`
+  - EN: Warmer nights shrank the whole rice plant, not only the grain. Total dry matter fell about 10% for each 1 °C, with fewer panicles and spikelets. Hotter days showed no such link.[peng]
+  - 中文: 夜里变暖让整株水稻都变小，不只是稻谷。每升高 1 °C，总干物质大约下降 10%，稻穗和小穗也变少。白天变热则没有发现这种关系。[peng]
+- [ ] `j.deeper.respiration.2`
+  - EN: The effect showed only in the dry season. In the wet season no link was found.[peng]
+  - 中文: 这种影响只在旱季出现。在雨季没有发现这种关系。[peng]
+- [ ] `j.deeper.respiration.3`
+  - EN: Cereals respire roughly 30 to 60% of a season's photosynthesis. Tropical moist forests respire 66 to 88%, because a large standing body of wood, roots and leaves costs a lot to keep alive.[amthor]
+  - 中文: 谷类作物在呼吸作用中用掉一季光合作用产物的大约 30 到 60%。热带湿润森林用掉 66 到 88%，因为要养活大量的木材、根和叶，开销很大。[amthor]
+- [ ] `j.deeper.water.0`
+  - EN: A crop's water need can be estimated as a crop factor times the water used by a well-watered grass surface. At full growth the factor is about 1.20 for rice and maize, 1.25 for sugarcane, 1.15 for tomato, 1.10 to 1.20 for banana, and 1.00 for palms, cucumber and lettuce.[fao56]
+  - 中文: 作物的需水量可以这样估算：作物系数乘以水分充足的草地的用水量。在生长最旺的时期，稻和玉米的系数大约是 1.20，甘蔗 1.25，番茄 1.15，香蕉 1.10 到 1.20，棕榈类、黄瓜和生菜 1.00。[fao56]
+- [ ] `j.deeper.water.1`
+  - EN: Crops differ in how much of the stored soil water they can use before they start to suffer: rice about 20%, lettuce 30%, banana 35%, tomato 40%, maize 55%, sugarcane and palms 65%. On hot, dry days stress starts sooner.[fao56]
+  - 中文: 土壤里储存的水，作物能用掉多少才开始受害，各有不同：稻大约 20%，生菜 30%，香蕉 35%，番茄 40%，玉米 55%，甘蔗和棕榈类 65%。在又热又干的日子，受害来得更早。[fao56]
+- [ ] `j.deeper.water.2`
+  - EN: Heat raises the drying power of the air sharply even when humidity stays the same. At a steady 20% humidity, warming from 25 °C to 35 °C lifts it from 2.5 to 4.5 kPa.[grossiord]
+  - 中文: 就算湿度不变，高温也会让空气的干燥力大幅上升。湿度保持在 20% 时，从 25 °C 升到 35 °C，干燥力就从 2.5 升到 4.5 kPa。[grossiord]
+- [ ] `j.deeper.water.3`
+  - EN: In dry air a crop often uses more water, not less. The pores narrow, but total water loss still tends to rise, so the soil dries faster.[grossiord]
+  - 中文: 在干燥的空气里，作物的用水量往往更多，而不是更少。气孔虽然收窄，总失水量通常还是增加，所以土壤干得更快。[grossiord]
+- [ ] `j.deeper.water.4`
+  - EN: From the soil, calcium can enter the plant's water pipes only near the root tips and where side roots start. Damaged or poorly growing root tips mean less calcium for the fruit, even in calcium-rich soil.[white]
+  - 中文: 从土壤来的钙，只能在根尖附近和侧根长出来的地方进入植物的输水管道。根尖受伤或长得不好，送到果实的钙就少，就算土壤含钙丰富也一样。[white]
+- [ ] `j.deeper.water.5`
+  - EN: Calcium sprayed on leaves stays where it lands, because calcium does not move in the phloem. In apples, repeated sprays that cover the fruit raise fruit calcium. On vegetables results are mixed, so treat sprays as a help, not a cure, alongside steady watering and good soil calcium.[udcalcium][autio]
+  - 中文: 喷在叶片上的钙会留在落下的地方，因为钙不能经由韧皮部移动。苹果在多次喷施、并且喷到果实上时，果实的含钙量会提高。蔬菜上的效果好坏不一，所以喷钙只能算辅助，不是根治，还要配合稳定的浇水和土壤里充足的钙。[udcalcium][autio]
+- [ ] `j.deeper.transport.0`
+  - EN: A healthy mature leaf keeps little of what it makes. Up to about 80% of the carbon it fixes is shipped out through the phloem.[lemoine]
+  - 中文: 健康的成熟叶片自己留下的很少。它固定的碳最多有大约 80% 经韧皮部运走。[lemoine]
+- [ ] `j.deeper.transport.1`
+  - EN: In wheat, maize and soybean, yield is usually limited by how many grains are set and how large they can grow, not by how much sugar the leaves can make. Stress at flowering is therefore especially costly.[smith]
+  - 中文: 小麦、玉米和大豆的产量，通常受限于结了多少粒、每粒能长多大，而不是叶片能制造多少糖。所以开花期受到逆境，代价特别大。[smith]
+- [ ] `j.deeper.transport.2`
+  - EN: Pests and diseases act as extra sinks. In wheat with leaf rust, the fungus took sugar ahead of the filling grain.[lemoine]
+  - 中文: 病虫害等于额外的库。在患叶锈病的小麦上，病菌抢在灌浆的谷粒前面拿走了糖。[lemoine]
+- [ ] `j.deeper.transport.3`
+  - EN: Cutting the phloem ring almost stops sugar reaching the roots. In one experiment, girdling the stem cut delivery to the roots by 95%.[lemoine]
+  - 中文: 把韧皮部割断一圈，糖就几乎到不了根部。在一项实验中，对茎进行环剥后，送到根部的糖减少了 95%。[lemoine]
+- [ ] `j.deeper.transport.4`
+  - EN: The pressure that drives the flow has been measured. In a 7.5 m vine it was about 1.08 MPa in the leaf phloem and 0.59 MPa at the root, several times the pressure in a car tyre.[knoblauch]
+  - 中文: 推动汁液流动的压力已经有人测量过。在一株 7.5 m 长的藤本植物里，叶片韧皮部的压力大约是 1.08 MPa，根部是 0.59 MPa，是汽车轮胎气压的好几倍。[knoblauch]
+- [ ] `j.deeper.nutrients.0`
+  - EN: A shortage of nitrogen or phosphorus makes the plant send more of its sugar to the roots. A shortage of magnesium or potassium does the opposite: sugar gets stuck in the leaves because loading into the phloem fails, so roots and fruit go hungry.[lemoine]
+  - 中文: 缺氮或缺磷时，植物会把更多的糖送到根部。缺镁或缺钾时正好相反：糖装不进韧皮部，卡在叶片里，根和果实就挨饿。[lemoine]
+- [ ] `j.deeper.stress.0`
+  - EN: Flowering is when heat does the most harm. Maize pollen starts to lose viability above about 35 °C. In rice, pollen viability falls once the day's maximum passes about 33 °C and reaches zero near 40 °C.[hatfield]
+  - 中文: 开花期是高温伤害最大的时候。玉米花粉在大约 35 °C 以上开始失去活力。水稻的花粉活力在白天最高温度超过大约 33 °C 后下降，到 40 °C 左右降到零。[hatfield]
+- [ ] `j.deeper.stress.1`
+  - EN: A heat-stressed tomato plant can look healthy and still give no fruit. The leaves keep working but the pollen is dead.[hatfield]
+  - 中文: 受高温逆境的番茄植株可能看起来很健康，却结不出果实。叶片照常工作，花粉却已经死了。[hatfield]
+- [ ] `j.deeper.stress.2`
+  - EN: Oxygen moves through water about 10,000 times more slowly than through air, which is why roots in waterlogged soil run out so quickly. Without oxygen a root cell gets only 2 to 4 units of energy from each sugar instead of 30 to 36.[bailey]
+  - 中文: 氧气在水里移动的速度大约比在空气里慢 10,000 倍，所以积水土壤里的根很快就缺氧。没有氧气时，根细胞从每份糖只得到 2 到 4 个单位的能量，而不是 30 到 36 个。[bailey]
+- [ ] `j.deeper.stress.3`
+  - EN: Rice has two ways of surviving floods. When a flood covers the plant completely, tolerant rice stops growing and saves its sugar until the water goes down. Deepwater rice does the opposite: where the water rises slowly, it stretches fast to keep its leaves above the surface. Stretching in a deep, sudden flood uses up the reserves and can kill the plant.[bailey]
+  - 中文: 水稻有两种度过水灾的办法。水把整株淹没时，耐淹的水稻会停止生长、省下糖分，等水退去。深水稻正好相反：水位慢慢上涨时，它会快速伸长，让叶片保持在水面上。如果洪水又深又来得突然，拼命伸长会耗尽储备，可能让植株死亡。[bailey]
+- [ ] `j.deeper.stress.4`
+  - EN: In a mild dry spell, the fall in food-making comes mostly from closed pores and recovers after watering. Severe or prolonged drought can also impair processes inside the leaf; when that starts, and how well the leaf recovers, depend on the crop, the temperature and how long the stress lasts.[chaves]
+  - 中文: 轻度干旱时，制糖量下降主要是因为气孔关闭，浇水后就能恢复。严重或长期的干旱还会损害叶片内部的运作；什么时候开始受损、能恢复多少，要看作物、温度和逆境持续多久。[chaves]
+- [ ] `j.deeper.stress.5`
+  - EN: After some seasons, soil ends up about 1.5 times as salty as the irrigation water if 15 to 20% extra water drains through. With only 5% drainage it becomes about 3.2 times as salty.[fao29]
+  - 中文: 过了几季以后，如果有 15 到 20% 的额外水分渗漏排走，土壤的盐度大约是灌溉水的 1.5 倍。如果排水只有 5%，就会变成大约 3.2 倍。[fao29]
+- [ ] `j.deeper.stress.6`
+  - EN: Seeds and seedlings are often more sensitive to salt than the established crop. Surface-soil salinity above about 4 dS/m can slow or stop germination.[fao29]
+  - 中文: 种子和幼苗往往比长成的作物更怕盐。表层土壤盐度超过大约 4 dS/m，就可能让发芽变慢甚至停止。[fao29]
+- [ ] `j.deeper.germination.0`
+  - EN: In maize and rice the first root comes out wrapped in a sheath (the coleorhiza), then the shoot comes up inside its coleoptile. In the light the coleoptile stops growing and the leaves unfold.[openstax322] Later, roots growing from the stem base become the main root system. In maize the first roots can keep working for the plant's whole life.[hochholdinger]
+  - 中文: 玉米和水稻的第一条根出来时包着一层鞘（胚根鞘），接着芽在胚芽鞘里往上长。见光后胚芽鞘停止生长，叶子展开。[openstax322]后来，从茎基部长出的根成为主要的根系。玉米最早长出的根可以在整个生长期里继续工作。[hochholdinger]
+- [ ] `j.deeper.germination.1`
+  - EN: In beans the shoot is pulled up as a hook, which shields the delicate tip as it pushes through the soil. In the light the hook straightens.[openstax322]
+  - 中文: 豆类的芽以钩状被拉上来，在穿过土壤时护住娇嫩的芽尖。见光后钩就伸直。[openstax322]
+- [ ] `j.deeper.germination.2`
+  - EN: A maize grain's food store is its endosperm. When it germinates, the outer aleurone cells release enzymes that break the store down, and the scutellum passes the food to the embryo.[openstax322]
+  - 中文: 玉米粒的养料库是胚乳。发芽时，外层的糊粉层细胞放出酶，把储存的养料分解，再由盾片把养料送给胚。[openstax322]
+- [ ] `j.deeper.germination.3`
+  - EN: Some seeds stay dormant even when moist. A hard seed coat may need nicking or a hot-water soak; other seeds need a cold spell, light or even fire before they grow.[openstax322]
+  - 中文: 有些种子即使湿润也保持休眠。种皮坚硬的可能要刻伤或用热水浸泡；另一些种子要经过一段低温、见光，甚至火烧后才会生长。[openstax322]
+- [ ] `j.deeper.germination.4`
+  - EN: For wet direct seeding, rice is usually soaked for about 24 hours and then kept moist for about 24 hours, until the root is 1 to 3 mm long. For drum seeders the second step is cut to about 12 hours to limit root growth.[kumarladha]
+  - 中文: 水稻湿直播时，通常先浸种约 24 小时，再保湿催芽约 24 小时，直到根长 1 至 3 毫米。用滚筒播种机时，催芽时间缩短到约 12 小时，以免根长得太长。[kumarladha]
+
+### Other
+
+- [ ] `j.aria.hero`
+  - EN: A plant taking in light, carbon dioxide and water, giving off oxygen and sending sugar down to its roots
+  - 中文: 植物吸收光、二氧化碳和水，放出氧气，并把糖往下送到根部
+- [ ] `j.aria.md`
+  - EN: A monocot seedling with one seed leaf, parallel veins and fibrous roots, beside a dicot seedling with two seed leaves, net veins and a taproot
+  - 中文: 单子叶幼苗：一片子叶、平行叶脉、须根；旁边是双子叶幼苗：两片子叶、网状叶脉、主根
+- [ ] `j.aria.psScene`
+  - EN: Sun shining on a leaf; carbon dioxide goes in, oxygen comes out and sugar forms
+  - 中文: 阳光照在叶片上；二氧化碳进入，氧气出来，糖在形成
+- [ ] `j.aria.psChart`
+  - EN: Chart of sugar-making rate against sunlight for C3 and C4 leaves
+  - 中文: C3 和 C4 叶片的制糖速率随阳光变化的图表
+- [ ] `j.aria.ty`
+  - EN: When the leaf pores are open over 24 hours
+  - 中文: 24 小时内叶片气孔什么时候打开
+- [ ] `j.aria.rs`
+  - EN: Day and night, with sugar cubes made, burned and kept
+  - 中文: 白天和夜里，糖块被制造、烧掉和留下
+- [ ] `j.aria.os`
+  - EN: A root cell swelling or shrinking as water moves in or out, and a plant standing or wilting
+  - 中文: 根细胞随着水进出而膨胀或收缩，植株挺立或萎蔫
+- [ ] `j.aria.vp`
+  - EN: A leaf pore opening or narrowing, with water vapour escaping
+  - 中文: 叶片气孔张开或收窄，水汽逸出
+- [ ] `j.aria.tr`
+  - EN: A tree whose leaves feed its fruits; fruit size changes with the balance
+  - 中文: 一棵树的叶片供养果实，果实大小随平衡而变化
+- [ ] `j.aria.barrel`
+  - EN: A barrel with staves of different heights, filled only to the shortest one
+  - 中文: 木板高低不一的木桶，只能装到最短的那块
+- [ ] `j.aria.sal`
+  - EN: Chart of yield against soil salinity
+  - 中文: 产量随土壤盐度变化的图表
+- [ ] `j.aria.plWhole`
+  - EN: A whole plant with the {part} highlighted
+  - 中文: 整株植物，突出显示{part}
+
+## Sending corrections
+
+Either write the corrected wording under each item and send this file back, or edit `src/i18n/zh.json` directly: find the item by the path shown (for example `h.h79` is the entry `"h79"` under `"h"`; `j.stress.items.2.2` is the third text of the third item in `"stress"` → `"items"`). Then run `python3 build.py`, which also checks that nothing was dropped.
+
+Reviewer: ______________________  Date: ____________
+

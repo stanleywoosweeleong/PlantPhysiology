@@ -68,6 +68,12 @@ const REFS=[
  ["nybgseed", "New York Botanical Garden. <i>Seedling science</i> (lesson, grades 2–8). NYBG.", "", "https://www.nybg.org/content/uploads/2017/03/Seedling_Science_Layout_1.pdf"],
  ["ucanrripe", "Blakey DW (2020). <i>Ripening fruit</i>. The Backyard Gardener, UC Agriculture and Natural Resources.", "", "https://ucanr.edu/blog/backyard-gardener/article/ripening-fruit"],
  ["umdethylene", "Capino A, Farcuh M (2024). <i>Ethylene and the regulation of fruit ripening</i>. University of Maryland Extension.", "", "https://extension.umd.edu/resource/ethylene-and-regulation-fruit-ripening"],
+ ["openstax263", "Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 26.3: Angiosperms. OpenStax, Houston, TX.", "", "https://openstax.org/books/biology-2e/pages/26-3-angiosperms"],
+ ["openstax301", "Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 30.1: The plant body. OpenStax, Houston, TX.", "", "https://openstax.org/books/biology-2e/pages/30-1-the-plant-body"],
+ ["openstax302", "Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 30.2: Stems. OpenStax, Houston, TX.", "", "https://openstax.org/books/biology-2e/pages/30-2-stems"],
+ ["openstax304", "Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 30.4: Leaves. OpenStax, Houston, TX.", "", "https://openstax.org/books/biology-2e/pages/30-4-leaves"],
+ ["openstax311", "Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 31.1: Nutritional requirements of plants. OpenStax, Houston, TX.", "", "https://openstax.org/books/biology-2e/pages/31-1-nutritional-requirements-of-plants"],
+ ["openstax81", "Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 8.1: Overview of photosynthesis. OpenStax, Houston, TX.", "", "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis"],
  ["tyree","Tyree MT (1997). The cohesion–tension theory of sap ascent: current controversies. <i>Journal of Experimental Botany</i> 48: 1753–1765.","10.1093/jxb/48.10.1753"],
  ["grossiord","Grossiord C, Buckley TN, Cernusak LA, Novick KA, Poulter B, Siegwolf RTW, Sperry JS, McDowell NG (2020). Plant responses to rising vapor pressure deficit. <i>New Phytologist</i> 226: 1550–1566.","10.1111/nph.16485"],
  ["white","White PJ, Broadley MR (2003). Calcium in plants. <i>Annals of Botany</i> 92: 487–511.","10.1093/aob/mcg164"],
@@ -134,7 +140,7 @@ const REFS=[
 ];
 /* how far the lesson claims citing each source were compared with it (from the citation check) */
 const CHECKED={full:"jplbag usgsbag rhsdye jicxylem sciampotato libreetiol nybgseed ucanrripe umdethylene faotree uaexgerm ucdrag apg ainsworth ehleringer zhu peng buckley grossiord white fao56 knoblauch lemoine smith fao29 chaves hatfield bailey okco2 umncorn umdwilt ugadisease msu2 umnseeds openstax propg broschat_palm umn_graft chau_durian rossouw lopez_girdle osugi promusa openstax305 openstax303 openstax322 mg040 moreno udcalcium autio neumann winterholtum fu2011",
- partial:"vsvspotato hochholdinger oecdmaize magneschi kumarladha ncsudeep wiebold faogene scoffoni amthor maas manik faopostharvest msu9 fatima kitinoja langdale ming marshall07 openstax8",abstract:"gealy hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid postma yang2015 borland winter sage_sultmanis brownhu miwa"};
+ partial:"openstax263 openstax301 openstax302 openstax304 openstax311 openstax81 vsvspotato hochholdinger oecdmaize magneschi kumarladha ncsudeep wiebold faogene scoffoni amthor maas manik faopostharvest msu9 fatima kitinoja langdale ming marshall07 openstax8",abstract:"gealy hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid postma yang2015 borland winter sage_sultmanis brownhu miwa"};
 const chkOf=k=>Object.keys(CHECKED).find(c=>CHECKED[c].split(" ").includes(k))||"none";
 const refNo={};let pendingRef=null,returnTo=null,pendingScroll=null;
 $("refs").innerHTML=REFS.map((r,i)=>{refNo[r[0]]=i+1;

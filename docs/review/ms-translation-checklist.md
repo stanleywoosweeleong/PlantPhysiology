@@ -32,7 +32,7 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 |---|---|---|---|---|
 | ☐ | `j.plx.petal` | petal | kelopak | Petal. Some texts use “kelopak” for the sepal (the green outer part) instead. Which does the KSSM textbook use? |
 | ☐ | `j.plx.sepal` | sepal | sepal | Sepal (green outer part of the flower). |
-| ☐ | `j.views.8.0` | Germination | Percambahan | Lesson 8 title, “Stress” (crop stress from drought, heat, flood, salt). Alternatives: “Tegasan”, “Stres”. |
+| ☐ | `j.views.9.0` | Stress | Tekanan | Lesson 9 title, “Stress” (crop stress from drought, heat, flood, salt). Alternatives: “Tegasan”, “Stres”. |
 | ☐ | `h.h144` | Healthy leaves (sources) | Daun sihat (sumber) | “Sources” and “sinks” in sugar transport (sumber / sinki). Note “Sumber” is also the name of the references page. |
 | ☐ | `j.vp.surface` | leaf surface, magnified | permukaan daun, dibesarkan | Picture label, must stay short. |
 | ☐ | `h.h77` | How hard the air pulls depends on its <b>drying power</b> (vapour pressure deficit, VPD): hot, dry air pulls hard; cool, humid air barely pulls. Wind and bright sun increase the pull further.[fao56] When the pull is strong the plant narrows its pores to save water. That also cuts the carbon dioxide coming in, so sugar-making and growth slow down, even when the soil is moist.[grossiord] | Kuat atau lemahnya tarikan udara bergantung pada <b>kuasa pengeringnya</b> (defisit tekanan wap, VPD): udara panas dan kering menarik dengan kuat; udara sejuk dan lembap hampir tidak menarik. Angin dan cahaya terik menguatkan lagi tarikan itu.[fao56] Apabila tarikan kuat, pokok mengecilkan liangnya untuk menjimatkan air. Ini juga mengurangkan karbon dioksida yang masuk, jadi pembuatan gula dan pertumbuhan menjadi perlahan, walaupun tanah lembap.[grossiord] | “Drying power of the air” (kuasa pengering udara), the app’s plain name for VPD. |
@@ -153,8 +153,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Next crop
   - BM: Tanaman seterusnya
 - [ ] `h.h11`
-  - EN: Flowering crops fall into two groups. <b>Monocots</b> sprout with one seed leaf. <b>Dicots</b> sprout with two. The difference runs through the whole plant.[esau]
-  - BM: Tanaman berbunga terbahagi kepada dua kumpulan. <b>Monokotiledon</b> bercambah dengan satu daun benih. <b>Dikotiledon</b> bercambah dengan dua daun benih. Perbezaan ini dapat dilihat pada seluruh pokok.[esau]
+  - EN: Flowering crops fall into two groups. <b>Monocots</b> sprout with one seed leaf. <b>Dicots</b> sprout with two. The difference runs through the whole plant.[esau][openstax263]
+  - BM: Tanaman berbunga terbahagi kepada dua kumpulan. <b>Monokotiledon</b> bercambah dengan satu daun benih. <b>Dikotiledon</b> bercambah dengan dua daun benih. Perbezaan ini dapat dilihat pada seluruh pokok.[esau][openstax263]
 - [ ] `h.mono` · *label*
   - EN: Monocot
   - BM: Monokot
@@ -249,8 +249,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Photosynthesis: how a leaf makes food
   - BM: Fotosintesis: cara daun membuat makanan
 - [ ] `h.h40`
-  - EN: In photosynthesis, leaves use sunlight to turn carbon dioxide from the air and water from the soil into sugar, and give off oxygen. Sugar is what builds grain, fruit, roots and tubers.
-  - BM: Dalam fotosintesis, daun menggunakan cahaya matahari untuk menukar karbon dioksida dari udara dan air dari tanah menjadi gula, lalu membebaskan oksigen. Gula inilah yang membina bijian, buah, akar dan ubi.
+  - EN: In photosynthesis, leaves use sunlight to turn carbon dioxide from the air and water from the soil into sugar, and give off oxygen. Sugar is what builds grain, fruit, roots and tubers.[openstax81]
+  - BM: Dalam fotosintesis, daun menggunakan cahaya matahari untuk menukar karbon dioksida dari udara dan air dari tanah menjadi gula, lalu membebaskan oksigen. Gula inilah yang membina bijian, buah, akar dan ubi.[openstax81]
 - [ ] `h.h41`
   - EN: Leaf food-making simulator <span class="tag">Illustrative model</span>
   - BM: Simulator daun membuat makanan <span class="tag">Model ilustrasi</span>
@@ -456,8 +456,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Assumes each leaf supplies one unit of sugar, roots and shoots take 30%, and a fruit needs two units to reach full size. Real figures differ for every crop. The principle follows Lemoine et al.[lemoine] and Smith et al.[smith]
   - BM: Andaian: setiap daun membekalkan satu unit gula, akar dan pucuk mengambil 30%, dan sebiji buah memerlukan dua unit untuk mencapai saiz penuh. Angka sebenar berbeza bagi setiap tanaman. Prinsipnya mengikut Lemoine et al.[lemoine] dan Smith et al.[smith]
 - [ ] `h.h89`
-  - EN: <b>Xylem</b> carries water and minerals one way, from roots to leaves, pulled by evaporation. <b>Phloem</b> carries sugar, mostly as sucrose, in whichever direction it is needed.[taiz]
-  - BM: <b>Xilem</b> membawa air dan mineral sehala, dari akar ke daun, ditarik oleh penyejatan. <b>Floem</b> membawa gula, kebanyakannya sebagai sukrosa, ke mana-mana arah yang memerlukannya.[taiz]
+  - EN: <b>Xylem</b> carries water and minerals one way, from roots to leaves, pulled by evaporation. <b>Phloem</b> carries sugar, mostly as sucrose, in whichever direction it is needed.[taiz][openstax305]
+  - BM: <b>Xilem</b> membawa air dan mineral sehala, dari akar ke daun, ditarik oleh penyejatan. <b>Floem</b> membawa gula, kebanyakannya sebagai sukrosa, ke mana-mana arah yang memerlukannya.[taiz][openstax305]
 - [ ] `h.h90`
   - EN: Mature leaves are the <b>sources</b>. Roots, shoot tips, flowers, fruit, seeds and tubers are the <b>sinks</b>. Leaves load sugar into the phloem, water follows by osmosis, and the pressure pushes the sugary sap towards the sinks, where it is unloaded.[knoblauch]
   - BM: Daun matang ialah <b>sumber</b>. Akar, hujung pucuk, bunga, buah, biji dan ubi ialah <b>sinki</b>. Daun memuatkan gula ke dalam floem, air mengikut masuk secara osmosis, dan tekanan itu menolak sap bergula ke arah sinki, lalu gula dipunggah di situ.[knoblauch]
@@ -501,8 +501,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Yield the crop can reach
   - BM: Hasil yang boleh dicapai tanaman
 - [ ] `h.h102`
-  - EN: An element is called essential when the plant cannot complete its life without it and no other element can take its place.[arnon] Nickel is the most recent addition: it was shown to be essential in 1987.[brown]
-  - BM: Sesuatu unsur dikatakan perlu apabila tumbuhan tidak dapat melengkapkan hidupnya tanpa unsur itu dan tiada unsur lain yang boleh menggantikannya.[arnon] Nikel ialah unsur terbaharu yang masuk ke dalam senarai ini: ia dibuktikan perlu pada tahun 1987.[brown]
+  - EN: An element is called essential when the plant cannot complete its life without it and no other element can take its place.[arnon][openstax311] Nickel is the most recent addition: it was shown to be essential in 1987.[brown]
+  - BM: Sesuatu unsur dikatakan perlu apabila tumbuhan tidak dapat melengkapkan hidupnya tanpa unsur itu dan tiada unsur lain yang boleh menggantikannya.[arnon][openstax311] Nikel ialah unsur terbaharu yang masuk ke dalam senarai ini: ia dibuktikan perlu pada tahun 1987.[brown]
 - [ ] `h.h103`
   - EN: The old <b>law of the minimum</b>, first stated by Carl Sprengel in 1828 and made famous by Liebig, says yield is set by the nutrient in shortest supply.[ploeg] It is often pictured as a barrel that can only fill to its shortest stave. It is a simplification, because nutrients also affect one another, but it is a good first rule.
   - BM: <b>Hukum minimum</b> yang lama, yang mula-mula dinyatakan oleh Carl Sprengel pada tahun 1828 dan dimasyhurkan oleh Liebig, menyatakan bahawa hasil ditentukan oleh nutrien yang paling kurang bekalannya.[ploeg] Ia sering digambarkan sebagai tong yang hanya boleh diisi setakat bilah tong yang paling pendek. Ini satu gambaran ringkas, kerana nutrien juga saling mempengaruhi, tetapi ia petua pertama yang baik.
@@ -555,7 +555,40 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Commercial growth regulators contain hormones or man-made chemicals that act like them, and work at very small doses. Follow the label rate and timing exactly.[openstax][propg]
   - BM: Pengawal atur tumbesaran komersial mengandungi hormon atau bahan kimia buatan yang bertindak seperti hormon, dan berkesan pada dos yang sangat kecil. Ikut kadar dan masa pada label dengan tepat.[openstax][propg]
 
-### Lesson 8 · Stress
+### Lesson 8 · Germination
+
+- [ ] `h.h156`
+  - EN: Lesson 8
+  - BM: Pelajaran 8
+- [ ] `h.h157`
+  - EN: Germination: waking a seed
+  - BM: Percambahan: membangunkan biji benih
+- [ ] `h.h158`
+  - EN: A seed is a resting baby plant packed with its own food. When it gets water and warmth it wakes, pushes a root down and a shoot up, and lives on that stored food until its first leaves can make their own.[openstax322]
+  - BM: Biji benih ialah anak pokok yang sedang berehat, lengkap dengan bekalan makanannya sendiri. Apabila mendapat air dan kehangatan, ia bangun, menghantar akar ke bawah dan pucuk ke atas, dan hidup daripada makanan simpanan itu sehingga daun pertamanya boleh membuat makanan sendiri.[openstax322]
+- [ ] `h.h159`
+  - EN: Choose a seed and the conditions, then press Sow and watch what happens.
+  - BM: Pilih biji benih dan keadaannya, kemudian tekan Semai dan lihat apa yang berlaku.
+- [ ] `h.h160`
+  - EN: Test your seed before you sow
+  - BM: Uji biji benih sebelum menyemai
+- [ ] `h.h115`
+  - EN: On the farm
+  - BM: Di kebun
+- [ ] `h.h161`
+  - EN: Sow at about twice the seed's width, or as the packet says. Small seeds go near the surface.[umnseeds][openstax322]
+  - BM: Semai pada kedalaman kira-kira dua kali lebar biji, atau ikut arahan pada paket. Biji kecil disemai dekat permukaan.[umnseeds][openstax322]
+- [ ] `h.h162`
+  - EN: Keep the seedbed moist but drained. Water that fills the soil pores pushes out the oxygen seeds and seedlings need.[wiebold]
+  - BM: Pastikan batas semaian lembap tetapi bersaliran baik. Air yang memenuhi liang tanah menolak keluar oksigen yang diperlukan oleh biji dan anak benih.[wiebold]
+- [ ] `h.h163`
+  - EN: Seeds come up sooner and healthier in warm soil. Cool, wet soil favours damping-off, a disease that kills young seedlings at the soil surface.[umnseeds]
+  - BM: Biji bercambah lebih cepat dan lebih sihat dalam tanah yang hangat. Tanah yang sejuk dan basah menggalakkan reput rebah, penyakit yang membunuh anak benih di permukaan tanah.[umnseeds]
+- [ ] `h.h164`
+  - EN: Seeds of crops such as maize and rice live longer the cooler and drier they are kept.[faogene] Store them airtight in a cool place, and buy only what you will use in two or three years.[umnseeds] Seeds of durian, rambutan, mangosteen, mango and jackfruit are different: drying or cold kills them, so plant them soon after collecting.[faotree]
+  - BM: Biji tanaman seperti jagung dan padi tahan lebih lama jika disimpan di tempat yang lebih sejuk dan kering.[faogene] Simpan dalam bekas kedap udara di tempat sejuk, dan beli hanya jumlah yang akan digunakan dalam dua atau tiga tahun.[umnseeds] Biji durian, rambutan, manggis, mangga dan nangka berbeza: pengeringan atau kesejukan membunuhnya, jadi tanamlah segera selepas dikutip.[faotree]
+
+### Lesson 9 · Stress
 
 - [ ] `h.h119`
   - EN: Lesson 9
@@ -620,33 +653,6 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `h.brand`
   - EN: Crop Physiology
   - BM: Fisiologi Tanaman
-- [ ] `h.h156`
-  - EN: Lesson 8
-  - BM: Pelajaran 8
-- [ ] `h.h157`
-  - EN: Germination: waking a seed
-  - BM: Percambahan: membangunkan biji benih
-- [ ] `h.h158`
-  - EN: A seed is a resting baby plant packed with its own food. When it gets water and warmth it wakes, pushes a root down and a shoot up, and lives on that stored food until its first leaves can make their own.[openstax322]
-  - BM: Biji benih ialah anak pokok yang sedang berehat, lengkap dengan bekalan makanannya sendiri. Apabila mendapat air dan kehangatan, ia bangun, menghantar akar ke bawah dan pucuk ke atas, dan hidup daripada makanan simpanan itu sehingga daun pertamanya boleh membuat makanan sendiri.[openstax322]
-- [ ] `h.h159`
-  - EN: Choose a seed and the conditions, then press Sow and watch what happens.
-  - BM: Pilih biji benih dan keadaannya, kemudian tekan Semai dan lihat apa yang berlaku.
-- [ ] `h.h160`
-  - EN: Test your seed before you sow
-  - BM: Uji biji benih sebelum menyemai
-- [ ] `h.h161`
-  - EN: Sow at about twice the seed's width, or as the packet says. Small seeds go near the surface.[umnseeds][openstax322]
-  - BM: Semai pada kedalaman kira-kira dua kali lebar biji, atau ikut arahan pada paket. Biji kecil disemai dekat permukaan.[umnseeds][openstax322]
-- [ ] `h.h162`
-  - EN: Keep the seedbed moist but drained. Water that fills the soil pores pushes out the oxygen seeds and seedlings need.[wiebold]
-  - BM: Pastikan batas semaian lembap tetapi bersaliran baik. Air yang memenuhi liang tanah menolak keluar oksigen yang diperlukan oleh biji dan anak benih.[wiebold]
-- [ ] `h.h163`
-  - EN: Seeds come up sooner and healthier in warm soil. Cool, wet soil favours damping-off, a disease that kills young seedlings at the soil surface.[umnseeds]
-  - BM: Biji bercambah lebih cepat dan lebih sihat dalam tanah yang hangat. Tanah yang sejuk dan basah menggalakkan reput rebah, penyakit yang membunuh anak benih di permukaan tanah.[umnseeds]
-- [ ] `h.h164`
-  - EN: Seeds of crops such as maize and rice live longer the cooler and drier they are kept.[faogene] Store them airtight in a cool place, and buy only what you will use in two or three years.[umnseeds] Seeds of durian, rambutan, mangosteen, mango and jackfruit are different: drying or cold kills them, so plant them soon after collecting.[faotree]
-  - BM: Biji tanaman seperti jagung dan padi tahan lebih lama jika disimpan di tempat yang lebih sejuk dan kering.[faogene] Simpan dalam bekas kedap udara di tempat sejuk, dan beli hanya jumlah yang akan digunakan dalam dua atau tiga tahun.[umnseeds] Biji durian, rambutan, manggis, mangga dan nangka berbeza: pengeringan atau kesejukan membunuhnya, jadi tanamlah segera selepas dikutip.[faotree]
 
 ## 4. Tool text, quiz and research findings
 
@@ -860,6 +866,36 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: sugar to roots
   - BM: gula ke akar
 
+### Start page · Share card
+
+- [ ] `j.share.title`
+  - EN: Share this app
+  - BM: Kongsi aplikasi ini
+- [ ] `j.share.text`
+  - EN: Scan the code with a phone camera, or send the link.
+  - BM: Imbas kod dengan kamera telefon, atau hantar pautan.
+- [ ] `j.share.whatsapp`
+  - EN: Share on WhatsApp
+  - BM: Kongsi di WhatsApp
+- [ ] `j.share.copy`
+  - EN: Copy link
+  - BM: Salin pautan
+- [ ] `j.share.copied`
+  - EN: Link copied
+  - BM: Pautan disalin
+- [ ] `j.share.copyFail`
+  - EN: Could not copy. Press and hold the link to copy it.
+  - BM: Tidak dapat menyalin. Tekan lama pada pautan untuk menyalinnya.
+- [ ] `j.share.more`
+  - EN: More…
+  - BM: Lagi…
+- [ ] `j.share.qr`
+  - EN: QR code that opens the Crop Physiology app
+  - BM: Kod QR yang membuka aplikasi Fisiologi Tanaman
+- [ ] `j.share.msg`
+  - EN: Crop Physiology: a free app that shows how crops grow, in English, Chinese and Malay. It works offline once opened.
+  - BM: Fisiologi Tanaman: aplikasi percuma tentang cara tanaman tumbuh, dalam bahasa Inggeris, Cina dan Melayu. Ia berfungsi di luar talian selepas dibuka sekali.
+
 ### Lesson 1 · Plant explorer, close-up labels and crop sorter
 
 - [ ] `j.parts.0.0`
@@ -977,8 +1013,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Cortex
   - BM: Korteks
 - [ ] `j.parts.9.2`
-  - EN: The layer of cells between the skin (epidermis) and the pipes in the centre of a stem or root. In roots, water and minerals cross it on their way to the xylem. In stems it gives support and can store food.[esau][openstax303]
-  - BM: Lapisan sel di antara kulit (epidermis) dengan salur di tengah batang atau akar. Dalam akar, air dan mineral merentasinya untuk sampai ke xilem. Dalam batang, ia memberi sokongan dan boleh menyimpan makanan.[esau][openstax303]
+  - EN: The layer of cells between the skin (epidermis) and the pipes in the centre of a stem or root. In roots, water and minerals cross it on their way to the xylem. In stems it gives support and can store food.[esau][openstax302][openstax303]
+  - BM: Lapisan sel di antara kulit (epidermis) dengan salur di tengah batang atau akar. Dalam akar, air dan mineral merentasinya untuk sampai ke xilem. Dalam batang, ia memberi sokongan dan boleh menyimpan makanan.[esau][openstax302][openstax303]
 - [ ] `j.parts.9.3`
   - EN: On the farm: water and dissolved nutrients cross the root cortex, then pass a waxy screen at the endodermis before they enter the xylem.[openstax303] Damaged roots take up less.
   - BM: Di kebun: air dan nutrien terlarut merentasi korteks akar, kemudian melalui penapis berlilin di endodermis sebelum memasuki xilem.[openstax303] Akar yang rosak menyerap kurang.
@@ -1172,6 +1208,111 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: A legume, like groundnut and soybean.
   - BM: Sejenis kekacang, seperti kacang tanah dan kacang soya.
 
+### Lesson 1 · From flower to fruit
+
+- [ ] `j.ff.title`
+  - EN: From flower to fruit
+  - BM: Dari bunga ke buah
+- [ ] `j.ff.tag`
+  - EN: Step by step
+  - BM: Langkah demi langkah
+- [ ] `j.ff.play`
+  - EN: ▶ Play
+  - BM: ▶ Main
+- [ ] `j.ff.stop`
+  - EN: ■ Stop
+  - BM: ■ Henti
+- [ ] `j.ff.seedless`
+  - EN: Seedless bananas
+  - BM: Pisang tanpa biji
+- [ ] `j.ff.steps.0.0`
+  - EN: The flower opens
+  - BM: Bunga kembang
+- [ ] `j.ff.steps.0.1`
+  - EN: The flower opens and the anthers release pollen.[openstax322]
+  - BM: Bunga kembang dan anter melepaskan debunga.[openstax322]
+- [ ] `j.ff.steps.1.0`
+  - EN: Pollination
+  - BM: Pendebungaan
+- [ ] `j.ff.steps.1.1`
+  - EN: Pollen is carried from an anther to a stigma. Bees are the main pollinators of most fruit trees, and many grasses are pollinated by wind.[openstax322] Rice is mostly self-pollinated: most pollen lands on the stigma of the same flower, and crossing between neighbouring plants in the field is usually below 1%.[gealy] Maize is the opposite: wind carries pollen from the tassels of other plants to the silks, so most of its seed comes from cross-pollination.[oecdmaize]
+  - BM: Debunga dibawa dari anter ke stigma. Lebah ialah pendebunga utama kebanyakan pokok buah, dan banyak rumput didebungakan oleh angin.[openstax322] Padi kebanyakannya mendebunga sendiri: kebanyakan debunga jatuh pada stigma bunga yang sama, dan kacukan antara pokok bersebelahan di sawah biasanya kurang daripada 1%.[gealy] Jagung pula sebaliknya: angin membawa debunga dari jambak bunga jantan pokok lain ke rambut jagung, jadi kebanyakan bijinya terhasil daripada pendebungaan kacuk.[oecdmaize]
+- [ ] `j.ff.steps.2.0`
+  - EN: The pollen tube grows
+  - BM: Tiub debunga tumbuh
+- [ ] `j.ff.steps.2.1`
+  - EN: A pollen grain on the stigma grows a tube down through the style to an ovule. The tube carries two sperm cells.[openstax322]
+  - BM: Butir debunga di atas stigma menumbuhkan tiub ke bawah melalui stil hingga ke ovul. Tiub itu membawa dua sel sperma.[openstax322]
+- [ ] `j.ff.steps.3.0`
+  - EN: Fertilisation
+  - BM: Persenyawaan
+- [ ] `j.ff.steps.3.1`
+  - EN: In the ovule, one sperm fertilises the egg. This forms the zygote, which grows into the seed's embryo. The other sperm fertilises the central cell, which holds two polar nuclei. This starts the endosperm, the seed's food store. Two fertilisations happen, so it is called double fertilisation.[openstax322]
+  - BM: Di dalam ovul, satu sperma mensenyawakan sel telur. Ini membentuk zigot, yang tumbuh menjadi embrio biji. Sperma yang satu lagi mensenyawakan sel tengah, yang mengandungi dua nukleus kutub. Ini memulakan endosperma, iaitu simpanan makanan biji. Dua persenyawaan berlaku, jadi ia dipanggil persenyawaan ganda dua.[openstax322]
+- [ ] `j.ff.steps.4.0`
+  - EN: The fruit sets
+  - BM: Buah terbentuk
+- [ ] `j.ff.steps.4.1`
+  - EN: Each fertilised ovule grows into a seed, and the ovary around them swells into the fruit.[openstax322]
+  - BM: Setiap ovul yang disenyawakan tumbuh menjadi biji, dan ovari yang mengelilinginya membengkak menjadi buah.[openstax322]
+- [ ] `j.ff.steps.5.0`
+  - EN: The fruit ripens
+  - BM: Buah masak
+- [ ] `j.ff.steps.5.1`
+  - EN: The fruit ripens around its seeds. In banana, mango and tomato, ripening is switched on by ethylene (Lesson 7).[openstax][kitinoja]
+  - BM: Buah masak di sekeliling bijinya. Pada pisang, mangga dan tomato, pemasakan dihidupkan oleh etilena (Pelajaran 7).[openstax][kitinoja]
+- [ ] `j.ff.seedlessText`
+  - EN: Some crops skip pollination. In cultivated bananas the ovary grows into fruit without it, so the fruit is usually seedless.[mg040]
+  - BM: Sesetengah tanaman melangkau pendebungaan. Pada pisang yang ditanam, ovari tumbuh menjadi buah tanpa pendebungaan, jadi buahnya biasanya tiada biji.[mg040]
+- [ ] `j.ff.farm`
+  - EN: On the farm: poor fruit set often means trouble at step 2 or 3. Too few pollinating insects means fewer flowers are pollinated,[openstax322] and heat at flowering can kill pollen (Lesson 8).[hatfield]
+  - BM: Di kebun: buah yang kurang menjadi selalunya bermaksud masalah pada langkah 2 atau 3. Terlalu sedikit serangga pendebunga bermaksud kurang bunga didebungakan,[openstax322] dan cuaca panas semasa berbunga boleh membunuh debunga (Pelajaran 8).[hatfield]
+- [ ] `j.ff.lab.anther`
+  - EN: anther
+  - BM: anter
+- [ ] `j.ff.lab.pollen`
+  - EN: pollen
+  - BM: debunga
+- [ ] `j.ff.lab.stigma`
+  - EN: stigma
+  - BM: stigma
+- [ ] `j.ff.lab.style`
+  - EN: style
+  - BM: stil
+- [ ] `j.ff.lab.ovule`
+  - EN: ovule
+  - BM: ovul
+- [ ] `j.ff.lab.ovary`
+  - EN: ovary
+  - BM: ovari
+- [ ] `j.ff.lab.bee`
+  - EN: bee
+  - BM: lebah
+- [ ] `j.ff.lab.tube`
+  - EN: pollen tube
+  - BM: tiub debunga
+- [ ] `j.ff.lab.egg`
+  - EN: egg
+  - BM: sel telur
+- [ ] `j.ff.lab.sperm`
+  - EN: sperm
+  - BM: sperma
+- [ ] `j.ff.lab.embryo`
+  - EN: embryo
+  - BM: embrio
+- [ ] `j.ff.lab.endo`
+  - EN: endosperm
+  - BM: endosperma
+- [ ] `j.ff.lab.seed`
+  - EN: seed
+  - BM: biji
+- [ ] `j.ff.lab.fruit`
+  - EN: fruit
+  - BM: buah
+- [ ] `j.ff.lab.noseed`
+  - EN: no seeds
+  - BM: tiada biji
+
 ### Lesson 2 · Leaf simulator and C3 / C4 / CAM comparison
 
 - [ ] `j.ps.fullSun`
@@ -1321,6 +1462,45 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.types.tell.5`
   - EN: Some plants switch on CAM during drought. Most of these are normally C3 plants, but purslane is a C4 plant that adds CAM when it is dry.[winter][moreno]
   - BM: Sesetengah tumbuhan menghidupkan CAM semasa kemarau. Kebanyakannya biasanya tumbuhan C3, tetapi gelang pasir ialah tumbuhan C4 yang menambah CAM apabila kering.[winter][moreno]
+- [ ] `j.cells.meso`
+  - EN: mesophyll cell
+  - BM: sel mesofil
+- [ ] `j.cells.bs`
+  - EN: bundle-sheath cell
+  - BM: sel salut berkas
+- [ ] `j.cells.vein`
+  - EN: vein
+  - BM: urat daun
+- [ ] `j.cells.acid4`
+  - EN: 4-carbon acid
+  - BM: asid 4-karbon
+- [ ] `j.cells.malic`
+  - EN: malic acid
+  - BM: asid malik
+- [ ] `j.cells.sugar`
+  - EN: sugar
+  - BM: gula
+- [ ] `j.cells.cycle`
+  - EN: sugar-making cycle
+  - BM: kitaran membuat gula
+- [ ] `j.cells.night`
+  - EN: night
+  - BM: malam
+- [ ] `j.cells.day`
+  - EN: day
+  - BM: siang
+- [ ] `j.cells.closed`
+  - EN: pores closed
+  - BM: liang tertutup
+- [ ] `j.cells.cap.0`
+  - EN: C3: one kind of cell takes in carbon dioxide and makes sugar.
+  - BM: C3: satu jenis sel mengambil karbon dioksida dan membuat gula.
+- [ ] `j.cells.cap.1`
+  - EN: C4: split in space. Outer cells catch carbon dioxide as an acid; inner cells around the vein release it and make sugar.[langdale]
+  - BM: C4: dipisahkan mengikut tempat. Sel luar menangkap karbon dioksida sebagai asid; sel dalam di sekeliling urat daun membebaskannya dan membuat gula.[langdale]
+- [ ] `j.cells.cap.2`
+  - EN: CAM: split in time. At night the cell stores carbon dioxide as malic acid; by day it makes sugar with the pores closed.[openstax8]
+  - BM: CAM: dipisahkan mengikut masa. Pada waktu malam sel menyimpan karbon dioksida sebagai asid malik; pada waktu siang ia membuat gula dengan liang tertutup.[openstax8]
 
 ### Lesson 3 · Sugar budget
 
@@ -1361,7 +1541,7 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: At this day temperature the leaf makes less and spends more.
   - BM: Pada suhu siang ini daun membuat kurang dan berbelanja lebih.
 
-### Lesson 4 · Root cell and drying-power meter
+### Lesson 4 · Root cell, drying-power meter and water's journey
 
 - [ ] `j.os.levels.0`
   - EN: Very little
@@ -1447,8 +1627,59 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.vp.surface` · *label*
   - EN: leaf surface, magnified
   - BM: permukaan daun, dibesarkan
+- [ ] `j.wj.title`
+  - EN: Water's journey: from soil to air
+  - BM: Perjalanan air: dari tanah ke udara
+- [ ] `j.wj.tag`
+  - EN: Follow a drop
+  - BM: Ikut setitik air
+- [ ] `j.wj.intro`
+  - EN: Water always moves from where it is held loosely to where it is held tightly (from higher to lower water potential): soil, then root, stem, leaf, and finally the air.[openstax305]
+  - BM: Air sentiasa bergerak dari tempat ia dipegang longgar ke tempat ia dipegang kuat (dari keupayaan air tinggi ke rendah): tanah, akar, batang, daun, dan akhirnya udara.[openstax305]
+- [ ] `j.wj.steps.0`
+  - EN: Soil water enters the root hairs by osmosis.[openstax305]
+  - BM: Air tanah masuk ke dalam akar rambut secara osmosis.[openstax305]
+- [ ] `j.wj.steps.1`
+  - EN: It crosses the root's cortex. At the endodermis a waxy band (the Casparian strip) makes it pass through living cells, which screen what gets in.[openstax303]
+  - BM: Air merentasi korteks akar. Di endodermis, satu jalur berlilin (jalur Caspary) memaksa air melalui sel hidup, yang menapis bahan yang masuk.[openstax303]
+- [ ] `j.wj.steps.2`
+  - EN: It enters the xylem and rises up the stem as an unbroken column, held together by cohesion.[openstax305]
+  - BM: Air masuk ke dalam xilem dan naik ke batang sebagai satu turus yang tidak putus, dipegang bersama oleh daya lekitan.[openstax305]
+- [ ] `j.wj.steps.3`
+  - EN: In the leaf it evaporates from the cell walls into the air spaces.[openstax305]
+  - BM: Di dalam daun, air menyejat dari dinding sel ke dalam ruang udara.[openstax305]
+- [ ] `j.wj.steps.4`
+  - EN: Vapour leaves through the open stomata. This loss creates the pull that draws more water up from the roots.[openstax305]
+  - BM: Wap keluar melalui stomata yang terbuka. Kehilangan ini mewujudkan tarikan yang menarik lebih banyak air naik dari akar.[openstax305]
+- [ ] `j.wj.lab.air`
+  - EN: air
+  - BM: udara
+- [ ] `j.wj.lab.leaf`
+  - EN: leaf
+  - BM: daun
+- [ ] `j.wj.lab.stoma`
+  - EN: stoma
+  - BM: stoma
+- [ ] `j.wj.lab.xylem`
+  - EN: xylem
+  - BM: xilem
+- [ ] `j.wj.lab.root`
+  - EN: cortex, endodermis
+  - BM: korteks, endodermis
+- [ ] `j.wj.lab.hair`
+  - EN: root hair
+  - BM: akar rambut
+- [ ] `j.wj.lab.driest`
+  - EN: air: driest
+  - BM: udara: paling kering
+- [ ] `j.wj.lab.wettest`
+  - EN: soil: wettest
+  - BM: tanah: paling lembap
+- [ ] `j.wj.lab.pull`
+  - EN: pull
+  - BM: tarikan
 
-### Lesson 5 · Leaves and fruit
+### Lesson 5 · Leaves and fruit, sugar flow
 
 - [ ] `j.tr.unit`
   - EN: % of full size
@@ -1468,8 +1699,50 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.tr.mBal`
   - EN: Leaves and fruit are in balance. Ripe red fruit all round.
   - BM: Daun dan buah seimbang. Semua buah masak merah.
+- [ ] `j.pf.title`
+  - EN: How sugar travels: the pressure flow
+  - BM: Bagaimana gula bergerak: aliran tekanan
+- [ ] `j.pf.tag`
+  - EN: Source to sink
+  - BM: Sumber ke sinki
+- [ ] `j.pf.steps.0`
+  - EN: Load: in this example the leaf pumps sugar into the phloem, using energy, as most herbs do. Many trees load passively instead, letting sugar diffuse in.[openstax305][fu2011]
+  - BM: Muat: dalam contoh ini daun mengepam gula ke dalam floem dengan menggunakan tenaga, seperti kebanyakan herba. Banyak pokok kayu pula memuat secara pasif, membiarkan gula meresap masuk.[openstax305][fu2011]
+- [ ] `j.pf.steps.1`
+  - EN: Water follows: the sugary sap draws water in from the nearby xylem by osmosis, which builds pressure.[openstax305][knoblauch]
+  - BM: Air menyusul: sap bergula menarik air dari xilem berdekatan secara osmosis, lalu tekanan meningkat.[openstax305][knoblauch]
+- [ ] `j.pf.steps.2`
+  - EN: Flow: the pressure pushes the sap to places that use sugar. Upper leaves feed the growing shoot tip; lower leaves feed the roots; fruit and seeds draw from both.[openstax305]
+  - BM: Aliran: tekanan menolak sap ke tempat yang menggunakan gula. Daun atas memberi makan pucuk yang sedang tumbuh; daun bawah memberi makan akar; buah dan biji mengambil daripada kedua-duanya.[openstax305]
+- [ ] `j.pf.steps.3`
+  - EN: Unload: at the sink, sugar is used for growth or stored as starch. Water leaves the phloem and goes back to the xylem.[openstax305]
+  - BM: Punggah: di sinki, gula digunakan untuk tumbesaran atau disimpan sebagai kanji. Air keluar dari floem dan kembali ke xilem.[openstax305]
+- [ ] `j.pf.lab.source`
+  - EN: source: mature leaf
+  - BM: sumber: daun matang
+- [ ] `j.pf.lab.shoot`
+  - EN: sink: shoot tip
+  - BM: sinki: pucuk
+- [ ] `j.pf.lab.fruit`
+  - EN: sink: fruit
+  - BM: sinki: buah
+- [ ] `j.pf.lab.root`
+  - EN: sink: roots
+  - BM: sinki: akar
+- [ ] `j.pf.lab.xylem`
+  - EN: xylem
+  - BM: xilem
+- [ ] `j.pf.lab.phloem`
+  - EN: phloem
+  - BM: floem
+- [ ] `j.pf.lab.water`
+  - EN: water
+  - BM: air
+- [ ] `j.pf.intro`
+  - EN: Sugar travels from sources to sinks. The picture follows one plant that loads its sugar actively.
+  - BM: Gula bergerak dari sumber ke sinki. Gambar ini mengikut satu pokok yang memuat gulanya secara aktif.
 
-### Lesson 6 · Barrel and symptom finder
+### Lesson 6 · Barrel, symptom finder, nutrient table and diagnosis
 
 - [ ] `j.barrel.staves.0` · *label*
   - EN: Nitrogen
@@ -1612,6 +1885,306 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.sym.whyB`
   - EN: In most crops boron moves little once it is in a leaf, so the newest parts suffer first. In some crops it can move, so where the damage shows varies.[brownhu]
   - BM: Dalam kebanyakan tanaman, boron kurang bergerak sebaik sahaja ia berada di dalam daun, jadi bahagian paling baharu terjejas dahulu. Dalam sesetengah tanaman ia boleh bergerak, jadi tempat kerosakan muncul berbeza-beza.[brownhu]
+- [ ] `j.nut.title`
+  - EN: All 17 essential elements
+  - BM: Kesemua 17 unsur perlu
+- [ ] `j.nut.tag`
+  - EN: Reference
+  - BM: Rujukan
+- [ ] `j.nut.intro`
+  - EN: Every crop needs all 17. Three come from air and water; the other fourteen come from the soil. Nitrogen, phosphorus and potassium are the main fertiliser nutrients; calcium, magnesium and sulfur are needed in moderate amounts; the micronutrients are needed only in tiny amounts but are just as essential.[msu2]
+  - BM: Setiap tanaman memerlukan kesemua 17 unsur. Tiga datang dari udara dan air; empat belas lagi datang dari tanah. Nitrogen, fosforus dan kalium ialah nutrien baja yang utama; kalsium, magnesium dan sulfur diperlukan dalam jumlah sederhana; mikronutrien hanya diperlukan dalam jumlah yang sangat kecil tetapi sama pentingnya.[msu2]
+- [ ] `j.nut.groups.0`
+  - EN: From air and water
+  - BM: Dari udara dan air
+- [ ] `j.nut.groups.1`
+  - EN: Main nutrients (primary)
+  - BM: Nutrien utama (primer)
+- [ ] `j.nut.groups.2`
+  - EN: Secondary nutrients
+  - BM: Nutrien sekunder
+- [ ] `j.nut.groups.3`
+  - EN: Micronutrients (needed in tiny amounts)
+  - BM: Mikronutrien (diperlukan dalam jumlah sangat kecil)
+- [ ] `j.nut.rows.C.0`
+  - EN: Carbon
+  - BM: Karbon
+- [ ] `j.nut.rows.C.1`
+  - EN: Building block of sugars; taken in for photosynthesis.
+  - BM: Bahan asas gula; diambil semasa fotosintesis.
+- [ ] `j.nut.rows.H.0`
+  - EN: Hydrogen
+  - BM: Hidrogen
+- [ ] `j.nut.rows.H.1`
+  - EN: Part of sugars; keeps the water balance in cells.
+  - BM: Sebahagian daripada gula; mengekalkan imbangan air dalam sel.
+- [ ] `j.nut.rows.O.0`
+  - EN: Oxygen
+  - BM: Oksigen
+- [ ] `j.nut.rows.O.1`
+  - EN: Part of sugars; needed for respiration.
+  - BM: Sebahagian daripada gula; diperlukan untuk respirasi.
+- [ ] `j.nut.rows.N.0`
+  - EN: Nitrogen
+  - BM: Nitrogen
+- [ ] `j.nut.rows.N.1`
+  - EN: Part of proteins, chlorophyll and DNA.
+  - BM: Sebahagian daripada protein, klorofil dan DNA.
+- [ ] `j.nut.rows.P.0`
+  - EN: Phosphorus
+  - BM: Fosforus
+- [ ] `j.nut.rows.P.1`
+  - EN: Part of DNA and many proteins; key to the plant's energy use.
+  - BM: Sebahagian daripada DNA dan banyak protein; penting untuk penggunaan tenaga pokok.
+- [ ] `j.nut.rows.K.0`
+  - EN: Potassium
+  - BM: Kalium
+- [ ] `j.nut.rows.K.1`
+  - EN: Helps photosynthesis, moves sugar, builds proteins.
+  - BM: Membantu fotosintesis, menggerakkan gula, membina protein.
+- [ ] `j.nut.rows.Ca.0`
+  - EN: Calcium
+  - BM: Kalsium
+- [ ] `j.nut.rows.Ca.1`
+  - EN: Part of cell walls; keeps cell membranes working.
+  - BM: Sebahagian daripada dinding sel; memastikan membran sel berfungsi.
+- [ ] `j.nut.rows.Mg.0`
+  - EN: Magnesium
+  - BM: Magnesium
+- [ ] `j.nut.rows.Mg.1`
+  - EN: Centre of the chlorophyll molecule; switches on enzymes.
+  - BM: Pusat molekul klorofil; menghidupkan enzim.
+- [ ] `j.nut.rows.S.0`
+  - EN: Sulfur
+  - BM: Sulfur
+- [ ] `j.nut.rows.S.1`
+  - EN: Part of proteins.
+  - BM: Sebahagian daripada protein.
+- [ ] `j.nut.rows.B.0`
+  - EN: Boron
+  - BM: Boron
+- [ ] `j.nut.rows.B.1`
+  - EN: Helps build and hold cell walls together, which normal growth needs.
+  - BM: Membantu membina dan memegang dinding sel, yang diperlukan untuk tumbesaran biasa.
+- [ ] `j.nut.rows.Cl.0`
+  - EN: Chlorine
+  - BM: Klorin
+- [ ] `j.nut.rows.Cl.1`
+  - EN: Helps release oxygen in photosynthesis.
+  - BM: Membantu membebaskan oksigen dalam fotosintesis.
+- [ ] `j.nut.rows.Cu.0`
+  - EN: Copper
+  - BM: Kuprum
+- [ ] `j.nut.rows.Cu.1`
+  - EN: Helps respiration; part of several enzymes.
+  - BM: Membantu respirasi; sebahagian daripada beberapa enzim.
+- [ ] `j.nut.rows.Fe.0`
+  - EN: Iron
+  - BM: Ferum
+- [ ] `j.nut.rows.Fe.1`
+  - EN: Needed to make chlorophyll; part of enzymes.
+  - BM: Diperlukan untuk membuat klorofil; sebahagian daripada enzim.
+- [ ] `j.nut.rows.Mn.0`
+  - EN: Manganese
+  - BM: Mangan
+- [ ] `j.nut.rows.Mn.1`
+  - EN: Takes part in photosynthesis and enzyme reactions.
+  - BM: Terlibat dalam fotosintesis dan tindak balas enzim.
+- [ ] `j.nut.rows.Mo.0`
+  - EN: Molybdenum
+  - BM: Molibdenum
+- [ ] `j.nut.rows.Mo.1`
+  - EN: Needed for nitrogen fixation and for using nitrate.
+  - BM: Diperlukan untuk pengikatan nitrogen dan penggunaan nitrat.
+- [ ] `j.nut.rows.Ni.0`
+  - EN: Nickel
+  - BM: Nikel
+- [ ] `j.nut.rows.Ni.1`
+  - EN: Needed by the urease enzyme and for seed germination.
+  - BM: Diperlukan oleh enzim urease dan untuk percambahan biji benih.
+- [ ] `j.nut.rows.Zn.0`
+  - EN: Zinc
+  - BM: Zink
+- [ ] `j.nut.rows.Zn.1`
+  - EN: Part of enzymes that control growth.
+  - BM: Sebahagian daripada enzim yang mengawal tumbesaran.
+- [ ] `j.nut.src.air`
+  - EN: from air
+  - BM: dari udara
+- [ ] `j.nut.src.water`
+  - EN: from water
+  - BM: dari air
+- [ ] `j.nut.src.airwater`
+  - EN: from air and water
+  - BM: dari udara dan air
+- [ ] `j.nut.src.airsoil`
+  - EN: from air and soil
+  - BM: dari udara dan tanah
+- [ ] `j.nut.src.soil`
+  - EN: from soil
+  - BM: dari tanah
+- [ ] `j.nut.mob.m`
+  - EN: moves to new leaves
+  - BM: bergerak ke daun baharu
+- [ ] `j.nut.mob.i`
+  - EN: stays put
+  - BM: kekal di tempatnya
+- [ ] `j.nut.mob.s`
+  - EN: moves partly
+  - BM: bergerak sebahagian
+- [ ] `j.nut.mob.n`
+  - EN: 
+  - BM: 
+- [ ] `j.nut.mob.d`
+  - EN: depends on the crop
+  - BM: bergantung pada tanaman
+- [ ] `j.nut.inFinder`
+  - EN: in the symptom finder
+  - BM: ada dalam pencari simptom
+- [ ] `j.nut.note`
+  - EN: Moves to new leaves means the plant can take it from old leaves, so a shortage often shows on old leaves first. Stays put means new growth often goes short first.[msu2] Nickel can also move in the phloem,[neumann] and boron moves well in some crops but hardly at all in others,[brownhu] so treat where a symptom shows as a clue, not a rule. Boron's best-known job is linking parts of the cell wall together.[miwa] The symptom finder above covers 12 shortages. Carbon, hydrogen and oxygen come from air and water. For chlorine and nickel, use a plant tissue test rather than leaf signs.[msu9]
+  - BM: Bergerak ke daun baharu bermaksud pokok boleh mengambilnya dari daun tua, jadi kekurangan selalunya muncul pada daun tua dahulu. Kekal di tempatnya bermaksud pertumbuhan baharu selalunya kekurangan dahulu.[msu2] Nikel juga boleh bergerak melalui floem,[neumann] dan boron bergerak dengan baik dalam sesetengah tanaman tetapi hampir tidak bergerak dalam tanaman lain,[brownhu] jadi anggap tempat simptom muncul sebagai petunjuk, bukan peraturan. Peranan boron yang paling diketahui ialah menyambung bahagian-bahagian dinding sel.[miwa] Pencari simptom di atas meliputi 12 kekurangan. Karbon, hidrogen dan oksigen datang dari udara dan air. Bagi klorin dan nikel, gunakan ujian tisu pokok dan bukan tanda pada daun.[msu9]
+- [ ] `j.dx.title`
+  - EN: Leaf trouble? Work it out step by step
+  - BM: Daun bermasalah? Cari puncanya langkah demi langkah
+- [ ] `j.dx.tag`
+  - EN: Diagnosis guide
+  - BM: Panduan diagnosis
+- [ ] `j.dx.intro`
+  - EN: Answer what you can. The guide lists what could be causing the problem and what to check next. Leaf colour alone cannot prove a cause: drought, waterlogging, disease, insects, herbicide and hard soil can all look like a nutrient shortage.[msu9]
+  - BM: Jawab yang anda tahu. Panduan ini menyenaraikan kemungkinan punca dan perkara yang perlu diperiksa seterusnya. Warna daun sahaja tidak dapat membuktikan punca: kemarau, tanah bertakung air, penyakit, serangga, racun rumpai dan tanah yang padat semuanya boleh kelihatan seperti kekurangan nutrien.[msu9]
+- [ ] `j.dx.q.0`
+  - EN: Where did it start?
+  - BM: Di mana ia bermula?
+- [ ] `j.dx.q.1`
+  - EN: What does it look like?
+  - BM: Bagaimana rupanya?
+- [ ] `j.dx.q.2`
+  - EN: How wet has the soil been?
+  - BM: Selembap mana tanah kebelakangan ini?
+- [ ] `j.dx.q.3`
+  - EN: What do the roots look like?
+  - BM: Bagaimana rupa akarnya?
+- [ ] `j.dx.q.4`
+  - EN: Anything else recently? (tap all that apply)
+  - BM: Ada apa-apa lagi kebelakangan ini? (tekan semua yang berkaitan)
+- [ ] `j.dx.where.old`
+  - EN: Older, lower leaves
+  - BM: Daun tua di bawah
+- [ ] `j.dx.where.young`
+  - EN: Young, upper leaves
+  - BM: Daun muda di atas
+- [ ] `j.dx.where.tips`
+  - EN: Growing tips or fruit
+  - BM: Hujung pucuk atau buah
+- [ ] `j.dx.where.whole`
+  - EN: Whole plant, or patches in the field
+  - BM: Seluruh pokok, atau tompok di ladang
+- [ ] `j.dx.look.yellow`
+  - EN: Yellow all over
+  - BM: Kuning seluruhnya
+- [ ] `j.dx.look.inter`
+  - EN: Yellow between green veins
+  - BM: Kuning di antara urat yang hijau
+- [ ] `j.dx.look.edges`
+  - EN: Brown, scorched edges
+  - BM: Tepi perang seperti hangus
+- [ ] `j.dx.look.purple`
+  - EN: Dark or purple
+  - BM: Gelap atau keunguan
+- [ ] `j.dx.look.small`
+  - EN: Small, narrow or bunched leaves
+  - BM: Daun kecil, sempit atau berkelompok
+- [ ] `j.dx.look.dead`
+  - EN: Dead tips, cracks or rotting fruit ends
+  - BM: Hujung mati, merekah atau hujung buah reput
+- [ ] `j.dx.soil.normal`
+  - EN: Normal
+  - BM: Biasa
+- [ ] `j.dx.soil.dry`
+  - EN: Very dry
+  - BM: Sangat kering
+- [ ] `j.dx.soil.wet`
+  - EN: Waterlogged or flooded
+  - BM: Bertakung air atau banjir
+- [ ] `j.dx.roots.ok`
+  - EN: White and healthy
+  - BM: Putih dan sihat
+- [ ] `j.dx.roots.bad`
+  - EN: Brown, few or rotten
+  - BM: Perang, sedikit atau reput
+- [ ] `j.dx.roots.unk`
+  - EN: Not checked yet
+  - BM: Belum diperiksa
+- [ ] `j.dx.hist.herb`
+  - EN: Herbicide sprayed nearby
+  - BM: Racun rumpai disembur berdekatan
+- [ ] `j.dx.hist.fert`
+  - EN: Fertiliser or spray just applied
+  - BM: Baja atau semburan baru diberi
+- [ ] `j.dx.hist.pests`
+  - EN: Insects seen
+  - BM: Ada serangga
+- [ ] `j.dx.hist.hard`
+  - EN: Hard, compacted soil
+  - BM: Tanah keras dan padat
+- [ ] `j.dx.rNut`
+  - EN: Nutrient shortages that fit
+  - BM: Kekurangan nutrien yang sepadan
+- [ ] `j.dx.rOther`
+  - EN: Other causes to rule out
+  - BM: Punca lain yang perlu disingkirkan
+- [ ] `j.dx.rCheck`
+  - EN: What to check next
+  - BM: Apa yang perlu diperiksa seterusnya
+- [ ] `j.dx.noNut`
+  - EN: This guide has no specific match for that combination. That does not rule out a nutrient shortage: check the symptom finder and confirm with a test.
+  - BM: Panduan ini tiada padanan khusus untuk gabungan itu. Ini tidak menolak kemungkinan kekurangan nutrien: semak pencari simptom dan sahkan dengan ujian.
+- [ ] `j.dx.pick`
+  - EN: Choose where the problem started and what it looks like to see possible nutrient causes.
+  - BM: Pilih di mana masalah bermula dan bagaimana rupanya untuk melihat kemungkinan punca nutrien.
+- [ ] `j.dx.other.dry`
+  - EN: Drought: a shortage of water alone can produce signs that look like a nutrient shortage.[msu9]
+  - BM: Kemarau: kekurangan air sahaja boleh menghasilkan tanda yang kelihatan seperti kekurangan nutrien.[msu9]
+- [ ] `j.dx.other.wet`
+  - EN: Waterlogging: roots run short of oxygen,[bailey] and too much water can produce signs that look like a nutrient shortage.[msu9]
+  - BM: Tanah bertakung air: akar kekurangan oksigen,[bailey] dan air yang terlalu banyak boleh menghasilkan tanda yang kelihatan seperti kekurangan nutrien.[msu9]
+- [ ] `j.dx.other.bad`
+  - EN: Root disease or root damage: disease can produce signs that look like a nutrient shortage, so check the roots.[msu9]
+  - BM: Penyakit atau kerosakan akar: penyakit boleh menghasilkan tanda yang kelihatan seperti kekurangan nutrien, jadi periksa akarnya.[msu9]
+- [ ] `j.dx.other.herb`
+  - EN: Herbicide injury: drift or residues can produce signs that look like a nutrient shortage.[msu9]
+  - BM: Kecederaan racun rumpai: hanyutan atau baki racun boleh menghasilkan tanda yang kelihatan seperti kekurangan nutrien.[msu9]
+- [ ] `j.dx.other.fert`
+  - EN: Fertiliser or spray burn: a strong dose close to the plant can scorch roots and leaves.[fao29][msu9]
+  - BM: Terbakar baja atau semburan: dos pekat dekat pokok boleh menghanguskan akar dan daun.[fao29][msu9]
+- [ ] `j.dx.other.pests`
+  - EN: Insects: their damage can look like hunger signs.[msu9]
+  - BM: Serangga: kerosakan yang dibuatnya boleh kelihatan seperti tanda kelaparan.[msu9]
+- [ ] `j.dx.other.hard`
+  - EN: Compacted soil: it can also produce signs that look like a nutrient shortage.[msu9]
+  - BM: Tanah padat: ia juga boleh menghasilkan tanda yang kelihatan seperti kekurangan nutrien.[msu9]
+- [ ] `j.dx.other.whole`
+  - EN: Patches: note where they are. Low spots, slopes and changes in soil can point to water or soil problems rather than one nutrient.[msu9]
+  - BM: Tompok: catat di mana ia berlaku. Kawasan rendah, cerun dan perubahan jenis tanah boleh menunjukkan masalah air atau tanah dan bukan satu nutrien.[msu9]
+- [ ] `j.dx.other.always`
+  - EN: Plant disease is always worth ruling out, and more than one shortage can happen at the same time.[msu9]
+  - BM: Penyakit tumbuhan sentiasa perlu disingkirkan, dan lebih daripada satu kekurangan boleh berlaku serentak.[msu9]
+- [ ] `j.dx.checks.0`
+  - EN: Compare affected plants with healthy ones of the same crop nearby. Write down the crop, its growth stage, where in the field the problem is, and when it started.[msu9]
+  - BM: Bandingkan pokok yang terjejas dengan pokok sihat daripada tanaman yang sama berdekatan. Catat tanaman, peringkat pertumbuhannya, lokasi masalah di ladang, dan bila ia bermula.[msu9]
+- [ ] `j.dx.checks.1`
+  - EN: Dig up one affected plant and one healthy plant and compare the roots.
+  - BM: Cabut satu pokok yang terjejas dan satu pokok yang sihat, kemudian bandingkan akarnya.
+- [ ] `j.dx.checks.2`
+  - EN: Confirm with a soil test and a plant tissue test. For a tissue test, the youngest mature leaf is usually sampled from 20 to 30 plants.[msu9]
+  - BM: Sahkan dengan ujian tanah dan ujian tisu pokok. Untuk ujian tisu, daun matang yang paling muda biasanya diambil daripada 20 hingga 30 pokok.[msu9]
+- [ ] `j.dx.checks.3`
+  - EN: Remember that a crop can be short of a nutrient before any sign shows, so regular testing catches problems earlier.[msu9]
+  - BM: Ingat bahawa tanaman boleh kekurangan nutrien sebelum ada tanda, jadi ujian berkala dapat mengesan masalah lebih awal.[msu9]
+- [ ] `j.dx.reset`
+  - EN: Start again
+  - BM: Mula semula
 
 ### Lesson 7 · Hormones
 
@@ -1709,7 +2282,175 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: After
   - BM: Selepas
 
-### Lesson 8 · Stress cards and salt calculator
+### Lesson 8 · Germination simulator and seed test
+
+- [ ] `j.germ.title`
+  - EN: Seed sowing simulator
+  - BM: Simulasi menyemai biji
+- [ ] `j.germ.tag`
+  - EN: Tap to try
+  - BM: Ketik untuk cuba
+- [ ] `j.germ.sow`
+  - EN: ▶ Sow
+  - BM: ▶ Semai
+- [ ] `j.germ.stop`
+  - EN: ■ Stop
+  - BM: ■ Henti
+- [ ] `j.germ.aria`
+  - EN: Cross-section of soil showing a seed and, as it germinates, its root and shoot
+  - BM: Keratan rentas tanah yang menunjukkan biji benih serta akar dan pucuknya semasa bercambah
+- [ ] `j.germ.labels.s`
+  - EN: Seed
+  - BM: Biji
+- [ ] `j.germ.labels.w`
+  - EN: Soil water
+  - BM: Air tanah
+- [ ] `j.germ.labels.t`
+  - EN: Soil warmth
+  - BM: Kehangatan tanah
+- [ ] `j.germ.labels.d`
+  - EN: Sowing depth
+  - BM: Kedalaman semaian
+- [ ] `j.germ.seeds.maize`
+  - EN: Maize
+  - BM: Jagung
+- [ ] `j.germ.seeds.bean`
+  - EN: Bean
+  - BM: Kacang
+- [ ] `j.germ.seeds.rice`
+  - EN: Rice
+  - BM: Padi
+- [ ] `j.germ.seeds.sawi`
+  - EN: Sawi
+  - BM: Sawi
+- [ ] `j.germ.water.0`
+  - EN: Dry
+  - BM: Kering
+- [ ] `j.germ.water.1`
+  - EN: Moist
+  - BM: Lembap
+- [ ] `j.germ.water.2`
+  - EN: Flooded
+  - BM: Banjir
+- [ ] `j.germ.temp.0`
+  - EN: Cold
+  - BM: Sejuk
+- [ ] `j.germ.temp.1`
+  - EN: Warm
+  - BM: Hangat
+- [ ] `j.germ.depth.0`
+  - EN: About 2× its width
+  - BM: Kira-kira 2× lebarnya
+- [ ] `j.germ.depth.1`
+  - EN: Far too deep
+  - BM: Terlalu dalam
+- [ ] `j.germ.stages.0`
+  - EN: Sown
+  - BM: Disemai
+- [ ] `j.germ.stages.1`
+  - EN: Takes up water
+  - BM: Menyerap air
+- [ ] `j.germ.stages.2`
+  - EN: Root comes out
+  - BM: Akar keluar
+- [ ] `j.germ.stages.3`
+  - EN: Shoot pushes up
+  - BM: Pucuk menolak ke atas
+- [ ] `j.germ.stages.4`
+  - EN: Seedling in the light
+  - BM: Anak benih mendapat cahaya
+- [ ] `j.germ.stageText.0`
+  - EN: Choose a seed and the conditions, then press Sow.
+  - BM: Pilih biji dan keadaannya, kemudian tekan Semai.
+- [ ] `j.germ.stageText.1`
+  - EN: The seed takes up water. The resting embryo inside starts to grow again.[openstax322]
+  - BM: Biji menyerap air. Embrio yang berehat di dalamnya mula tumbuh semula.[openstax322]
+- [ ] `j.germ.stageText.2`
+  - EN: The first root breaks out of the seed and grows down.[openstax322]
+  - BM: Akar pertama keluar dari biji dan tumbuh ke bawah.[openstax322]
+- [ ] `j.germ.stageText.3`
+  - EN: The shoot grows up through the soil, fed by the seed's stored food. In maize and rice a sheath (the coleoptile) protects it. In beans the stem bends into a hook that shields the shoot tip.[openstax322]
+  - BM: Pucuk tumbuh ke atas melalui tanah, menggunakan makanan simpanan biji. Pada jagung dan padi, satu sarung (koleoptil) melindunginya. Pada kacang, batang melengkung seperti cangkuk yang melindungi hujung pucuk.[openstax322]
+- [ ] `j.germ.stageText.4`
+  - EN: The shoot reaches the light. The leaves open and start making food.[openstax322]
+  - BM: Pucuk sampai ke cahaya. Daun terbuka dan mula membuat makanan.[openstax322]
+- [ ] `j.germ.end.ok.0`
+  - EN: Success: a healthy seedling
+  - BM: Berjaya: anak benih yang sihat
+- [ ] `j.germ.end.ok.1`
+  - EN: Water and warmth woke the seed. It lived on its stored food until its first leaves reached the light.[openstax322][umnseeds]
+  - BM: Air dan kehangatan membangunkan biji. Ia hidup daripada makanan simpanannya sehingga daun pertamanya mendapat cahaya.[openstax322][umnseeds]
+- [ ] `j.germ.end.deepBig.0`
+  - EN: Success: a big seed copes
+  - BM: Berjaya: biji besar mampu
+- [ ] `j.germ.end.deepBig.1`
+  - EN: Big seeds hold enough stored food to push a shoot up from deeper soil.[openstax322] Even so, sowing too deep can delay emergence and weaken seedlings, so sow at the recommended depth.[ncsudeep]
+  - BM: Biji besar menyimpan cukup makanan untuk menolak pucuk naik dari tanah yang lebih dalam.[openstax322] Namun, semaian terlalu dalam boleh melambatkan kemunculan dan melemahkan anak benih, jadi semai pada kedalaman yang disyorkan.[ncsudeep]
+- [ ] `j.germ.end.dry.0`
+  - EN: Nothing happens
+  - BM: Tiada apa-apa berlaku
+- [ ] `j.germ.end.dry.1`
+  - EN: Without water the seed stays resting. It is still alive and can wait for rain.[openstax322]
+  - BM: Tanpa air, biji terus berehat. Ia masih hidup dan boleh menunggu hujan.[openstax322]
+- [ ] `j.germ.end.flood.0`
+  - EN: The seed rots
+  - BM: Biji reput
+- [ ] `j.germ.end.flood.1`
+  - EN: Most seeds cannot germinate without oxygen.[magneschi] Water filling the soil pores pushes the air out,[wiebold] so the seed sits in airless soil and rots.[ucdrag]
+  - BM: Kebanyakan biji tidak boleh bercambah tanpa oksigen.[magneschi] Air yang memenuhi liang tanah menolak keluar udara,[wiebold] jadi biji terbiar dalam tanah tanpa udara dan reput.[ucdrag]
+- [ ] `j.germ.end.riceFlood.0`
+  - EN: Rice starts under water
+  - BM: Padi bermula di bawah air
+- [ ] `j.germ.end.riceFlood.1`
+  - EN: Rice is the exception. Without oxygen its seed still germinates: the hollow coleoptile grows long, like a snorkel reaching up towards air, while the root and first leaf wait.[magneschi]
+  - BM: Padi ialah pengecualian. Tanpa oksigen, bijinya tetap bercambah: koleoptil yang berongga memanjang seperti snorkel yang menjangkau ke arah udara, manakala akar dan daun pertama menunggu.[magneschi]
+- [ ] `j.germ.end.cold.0`
+  - EN: Slow, and at risk
+  - BM: Lambat dan berisiko
+- [ ] `j.germ.end.cold.1`
+  - EN: In cold soil the seed is slow to grow, and slow seedlings are more likely to be killed by damping-off.[umnseeds]
+  - BM: Dalam tanah sejuk, biji lambat tumbuh, dan anak benih yang lambat lebih mudah dibunuh oleh reput rebah.[umnseeds]
+- [ ] `j.germ.end.deepSmall.0`
+  - EN: The shoot runs out of food
+  - BM: Pucuk kehabisan makanan
+- [ ] `j.germ.end.deepSmall.1`
+  - EN: A small seed carries little stored food. Buried this deep, the shoot uses it all up before it reaches the surface. Sow small seeds shallow.[openstax322][ncsudeep]
+  - BM: Biji kecil membawa sedikit makanan simpanan. Jika ditanam sedalam ini, pucuk menghabiskannya sebelum sampai ke permukaan. Semai biji kecil secara cetek.[openstax322][ncsudeep]
+- [ ] `j.germ.test.intro`
+  - EN: Count 50 or 100 seeds onto a damp paper towel, roll it up and keep it moist (not soaking) in a plastic bag at room temperature. After 3 to 7 days, depending on the crop, count the seeds that sprouted.[uaexgerm][ucdrag]
+  - BM: Kira 50 atau 100 biji di atas tuala kertas yang lembap, gulung, dan simpan lembap (bukan basah kuyup) dalam beg plastik pada suhu bilik. Selepas 3 hingga 7 hari, bergantung pada tanaman, kira biji yang bercambah.[uaexgerm][ucdrag]
+- [ ] `j.germ.test.n`
+  - EN: Seeds tested
+  - BM: Biji yang diuji
+- [ ] `j.germ.test.k`
+  - EN: Seeds that sprouted
+  - BM: Biji yang bercambah
+- [ ] `j.germ.test.pct`
+  - EN: Germination
+  - BM: Percambahan
+- [ ] `j.germ.test.good`
+  - EN: {p}% is good seed. To raise 100 plants, sow about {s} seeds.[uaexgerm]
+  - BM: {p}% ialah biji yang baik. Untuk mendapat 100 pokok, semai kira-kira {s} biji.[uaexgerm]
+- [ ] `j.germ.test.low`
+  - EN: Only {p}%. Below 85%, divide your normal seeding rate by the germination rate: to raise 100 plants, sow about {s} seeds. Or buy fresher seed.[uaexgerm][umnseeds]
+  - BM: Hanya {p}%. Jika kurang daripada 85%, bahagikan kadar semaian biasa dengan kadar percambahan: untuk mendapat 100 pokok, semai kira-kira {s} biji. Atau beli biji yang lebih baharu.[uaexgerm][umnseeds]
+- [ ] `j.germ.test.none`
+  - EN: None sprouted. This seed is probably dead. Do not sow it.
+  - BM: Tiada yang bercambah. Biji ini mungkin sudah mati. Jangan semai.
+- [ ] `j.germ.rice.0.0`
+  - EN: Sheath grows, root waits
+  - BM: Sarung memanjang, akar menunggu
+- [ ] `j.germ.rice.0.1`
+  - EN: Without oxygen the root and first leaf of rice do not grow, but the coleoptile still lengthens.[magneschi]
+  - BM: Tanpa oksigen, akar dan daun pertama padi tidak tumbuh, tetapi koleoptil tetap memanjang.[magneschi]
+- [ ] `j.germ.rice.1.0`
+  - EN: Snorkel reaches up
+  - BM: Snorkel menjangkau ke atas
+- [ ] `j.germ.rice.1.1`
+  - EN: The hollow coleoptile keeps growing up towards the better-aired water, like a snorkel, so oxygen can reach the seed.[magneschi]
+  - BM: Koleoptil yang berongga terus tumbuh ke arah air yang lebih banyak udara, seperti snorkel, supaya oksigen sampai ke biji.[magneschi]
+
+### Lesson 9 · Stress cards and salt calculator
 
 - [ ] `j.stress.act`
   - EN: Act:
@@ -1846,6 +2587,642 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.sal.zero`
   - EN: Predicted yield reaches zero near {z} dS/m.
   - BM: Hasil yang diramalkan menjadi sifar hampir {z} dS/m.
+
+### Try it yourself · Investigations
+
+- [ ] `j.inv.eyebrow`
+  - EN: Hands-on
+  - BM: Amali
+- [ ] `j.inv.title`
+  - EN: Try it yourself
+  - BM: Cuba sendiri
+- [ ] `j.inv.lede`
+  - EN: Six simple investigations with things from home or the farm. Make a prediction first, then see whether you were right.
+  - BM: Enam penyiasatan mudah dengan barang dari rumah atau kebun. Buat ramalan dahulu, kemudian lihat sama ada anda betul.
+- [ ] `j.inv.safety`
+  - EN: Ask an adult to help with knives. Wash your hands after handling soil and plants.
+  - BM: Minta orang dewasa membantu apabila menggunakan pisau. Basuh tangan selepas memegang tanah dan tumbuhan.
+- [ ] `j.inv.how`
+  - EN: How to do it
+  - BM: Cara melakukannya
+- [ ] `j.inv.need`
+  - EN: You need
+  - BM: Anda perlukan
+- [ ] `j.inv.steps`
+  - EN: Steps
+  - BM: Langkah
+- [ ] `j.inv.predict`
+  - EN: Predict:
+  - BM: Ramal:
+- [ ] `j.inv.right`
+  - EN: Good prediction.
+  - BM: Ramalan yang baik.
+- [ ] `j.inv.notQuite`
+  - EN: Not quite.
+  - BM: Kurang tepat.
+- [ ] `j.inv.why`
+  - EN: Why it happens:
+  - BM: Mengapa ia berlaku:
+- [ ] `j.inv.tried`
+  - EN: I tried this
+  - BM: Saya sudah cuba
+- [ ] `j.inv.triedDone`
+  - EN: Tried ✓
+  - BM: Sudah cuba ✓
+- [ ] `j.inv.again`
+  - EN: Predict again
+  - BM: Ramal semula
+- [ ] `j.inv.go`
+  - EN: Lesson {n}: {name}
+  - BM: Pelajaran {n}: {name}
+- [ ] `j.inv.items.0.title`
+  - EN: Catch the water a plant gives off
+  - BM: Tangkap air yang dilepaskan tumbuhan
+- [ ] `j.inv.items.0.time`
+  - EN: 30 to 60 minutes, on a sunny day
+  - BM: 30 hingga 60 minit, pada hari cerah
+- [ ] `j.inv.items.0.need.0`
+  - EN: A healthy plant growing outdoors in the sun
+  - BM: Sepohon tumbuhan sihat yang tumbuh di luar di bawah cahaya matahari
+- [ ] `j.inv.items.0.need.1`
+  - EN: 2 clear plastic bags of the same size
+  - BM: 2 beg plastik lut sinar yang sama besar
+- [ ] `j.inv.items.0.need.2`
+  - EN: 2 rubber bands or twist ties
+  - BM: 2 gelang getah atau pengikat dawai
+- [ ] `j.inv.items.0.need.3`
+  - EN: A pencil or dead stick about as thick as the plant's stem
+  - BM: Sebatang pensel atau ranting mati yang lebih kurang sebesar batang tumbuhan
+- [ ] `j.inv.items.0.steps.0`
+  - EN: Slip one bag over a bunch of leaves and tie it tightly around the stem.[jplbag]
+  - BM: Sarungkan satu beg pada sekumpulan daun dan ikat dengan ketat pada batang.[jplbag]
+- [ ] `j.inv.items.0.steps.1`
+  - EN: Tie the other bag tightly over the pencil, held at the same height close by. This is your control.[jplbag]
+  - BM: Ikat beg kedua dengan ketat pada pensel, dipegang pada ketinggian yang sama berdekatan. Inilah kawalan anda.[jplbag]
+- [ ] `j.inv.items.0.steps.2`
+  - EN: Wait 30 minutes in the sun, then compare the inside of the two bags.[jplbag]
+  - BM: Tunggu 30 minit di bawah matahari, kemudian bandingkan bahagian dalam kedua-dua beg.[jplbag]
+- [ ] `j.inv.items.0.q`
+  - EN: Which bag will mist up more?
+  - BM: Beg yang mana akan lebih berkabus?
+- [ ] `j.inv.items.0.opts.0`
+  - EN: The bag over the leaves
+  - BM: Beg pada daun
+- [ ] `j.inv.items.0.opts.1`
+  - EN: The bag over the pencil
+  - BM: Beg pada pensel
+- [ ] `j.inv.items.0.opts.2`
+  - EN: Both the same
+  - BM: Kedua-duanya sama
+- [ ] `j.inv.items.0.result`
+  - EN: The bag over the leaves mists up and collects droplets; the control shows little or none.[jplbag][usgsbag] In humid air the control may mist a little too, from moisture already in the air it trapped.[jplbag]
+  - BM: Beg pada daun menjadi berkabus dan mengumpul titisan air; kawalan menunjukkan sedikit atau tiada.[jplbag][usgsbag] Dalam udara lembap, kawalan mungkin sedikit berkabus juga, daripada lembapan yang sedia ada dalam udara yang terperangkap.[jplbag]
+- [ ] `j.inv.items.0.why`
+  - EN: The water came up from the roots and left the leaves through the stomata. This is transpiration.[openstax305]
+  - BM: Air itu naik dari akar dan keluar dari daun melalui stoma. Inilah transpirasi.[openstax305]
+- [ ] `j.inv.items.1.title`
+  - EN: Watch water climb the xylem
+  - BM: Lihat air memanjat xilem
+- [ ] `j.inv.items.1.time`
+  - EN: Half an hour to overnight
+  - BM: Setengah jam hingga semalaman
+- [ ] `j.inv.items.1.need.0`
+  - EN: A white flower, such as a carnation, or a leafy celery stalk
+  - BM: Sekuntum bunga putih, seperti teluki, atau sebatang saderi berdaun
+- [ ] `j.inv.items.1.need.1`
+  - EN: A clear glass of water
+  - BM: Segelas air jernih
+- [ ] `j.inv.items.1.need.2`
+  - EN: Water-based food colouring
+  - BM: Pewarna makanan berasaskan air
+- [ ] `j.inv.items.1.need.3`
+  - EN: A knife (ask an adult)
+  - BM: Sebilah pisau (minta bantuan orang dewasa)
+- [ ] `j.inv.items.1.steps.0`
+  - EN: Stir a few drops of food colouring into the water.[jicxylem]
+  - BM: Kacau beberapa titis pewarna makanan ke dalam air.[jicxylem]
+- [ ] `j.inv.items.1.steps.1`
+  - EN: Cut the stem a few centimetres from the bottom and stand it in the coloured water straight away.[rhsdye]
+  - BM: Potong batang beberapa sentimeter dari bawah dan terus letakkan dalam air berwarna.[rhsdye]
+- [ ] `j.inv.items.1.steps.2`
+  - EN: Check the petals or leaves after 30 minutes, and again the next day.[rhsdye][jicxylem]
+  - BM: Periksa kelopak atau daun selepas 30 minit, dan sekali lagi keesokan harinya.[rhsdye][jicxylem]
+- [ ] `j.inv.items.1.steps.3`
+  - EN: Cut across the stem and look closely at the cut end.[rhsdye]
+  - BM: Potong batang secara melintang dan lihat hujung potongan dengan teliti.[rhsdye]
+- [ ] `j.inv.items.1.q`
+  - EN: Where will the colour show up?
+  - BM: Di manakah warna itu akan kelihatan?
+- [ ] `j.inv.items.1.opts.0`
+  - EN: It stays in the glass
+  - BM: Kekal dalam gelas
+- [ ] `j.inv.items.1.opts.1`
+  - EN: In the petals or leaf veins
+  - BM: Dalam kelopak atau urat daun
+- [ ] `j.inv.items.1.opts.2`
+  - EN: Nowhere: dye cannot enter a cut stem
+  - BM: Tiada di mana-mana: pewarna tidak boleh masuk ke batang yang dipotong
+- [ ] `j.inv.items.1.result`
+  - EN: The white petals slowly take on the colour, and the cut stem shows coloured xylem vessels.[rhsdye][jicxylem]
+  - BM: Kelopak putih perlahan-lahan menjadi berwarna, dan potongan batang menunjukkan salur xilem yang berwarna.[rhsdye][jicxylem]
+- [ ] `j.inv.items.1.why`
+  - EN: Water evaporating from the leaves and petals pulls the coloured water up through the xylem.[openstax305]
+  - BM: Air yang menyejat dari daun dan kelopak menarik air berwarna naik melalui xilem.[openstax305]
+- [ ] `j.inv.items.2.title`
+  - EN: Potato slices in salty water
+  - BM: Hirisan kentang dalam air masin
+- [ ] `j.inv.items.2.time`
+  - EN: About 30 minutes
+  - BM: Kira-kira 30 minit
+- [ ] `j.inv.items.2.need.0`
+  - EN: A potato
+  - BM: Sebiji kentang
+- [ ] `j.inv.items.2.need.1`
+  - EN: 2 cups of water
+  - BM: 2 cawan air
+- [ ] `j.inv.items.2.need.2`
+  - EN: A teaspoon of salt
+  - BM: Satu sudu teh garam
+- [ ] `j.inv.items.2.need.3`
+  - EN: Paper and a pencil
+  - BM: Kertas dan pensel
+- [ ] `j.inv.items.2.need.4`
+  - EN: A knife (ask an adult)
+  - BM: Sebilah pisau (minta bantuan orang dewasa)
+- [ ] `j.inv.items.2.steps.0`
+  - EN: Cut two thin slices of the same size and trace around each one on paper.[vsvspotato]
+  - BM: Potong dua hirisan nipis yang sama besar dan surih bentuk setiap hirisan di atas kertas.[vsvspotato]
+- [ ] `j.inv.items.2.steps.1`
+  - EN: Stir a teaspoon of salt into one cup. Leave the other cup plain.[vsvspotato]
+  - BM: Kacau satu sudu teh garam ke dalam satu cawan. Biarkan cawan yang satu lagi air biasa.[vsvspotato]
+- [ ] `j.inv.items.2.steps.2`
+  - EN: Put one slice in each cup for about 30 minutes.[vsvspotato][sciampotato]
+  - BM: Masukkan satu hirisan ke dalam setiap cawan selama kira-kira 30 minit.[vsvspotato][sciampotato]
+- [ ] `j.inv.items.2.steps.3`
+  - EN: Pat the slices dry, lay each on its tracing and bend it gently.[vsvspotato]
+  - BM: Keringkan hirisan, letakkan setiap satu di atas surihannya dan bengkokkan perlahan-lahan.[vsvspotato]
+- [ ] `j.inv.items.2.q`
+  - EN: What will the slice from the salty water be like?
+  - BM: Bagaimanakah keadaan hirisan dari air masin?
+- [ ] `j.inv.items.2.opts.0`
+  - EN: Bigger and stiffer
+  - BM: Lebih besar dan lebih keras
+- [ ] `j.inv.items.2.opts.1`
+  - EN: Smaller and floppy
+  - BM: Lebih kecil dan lembik
+- [ ] `j.inv.items.2.opts.2`
+  - EN: No different
+  - BM: Tiada perbezaan
+- [ ] `j.inv.items.2.result`
+  - EN: The slice from plain water is a little bigger and stiffer. The slice from salty water is smaller and limp.[vsvspotato][sciampotato]
+  - BM: Hirisan dari air biasa sedikit lebih besar dan keras. Hirisan dari air masin lebih kecil dan lembik.[vsvspotato][sciampotato]
+- [ ] `j.inv.items.2.why`
+  - EN: Water moves towards lower water potential. Salty water draws water out of the potato cells, so they shrink and go soft. Salty soil water makes it harder for roots to take water in for the same reason.[openstax305][munns]
+  - BM: Air bergerak ke arah keupayaan air yang lebih rendah. Air masin menarik air keluar dari sel kentang, jadi sel mengecut dan menjadi lembut. Atas sebab yang sama, air tanah yang masin menyukarkan akar menyerap air.[openstax305][munns]
+- [ ] `j.inv.items.3.title`
+  - EN: Seedlings in the dark
+  - BM: Anak benih dalam gelap
+- [ ] `j.inv.items.3.time`
+  - EN: About 2 weeks
+  - BM: Kira-kira 2 minggu
+- [ ] `j.inv.items.3.need.0`
+  - EN: Quick seeds such as mung bean or maize
+  - BM: Biji yang cepat bercambah seperti kacang hijau atau jagung
+- [ ] `j.inv.items.3.need.1`
+  - EN: 4 small pots or cups of soil
+  - BM: 4 pasu kecil atau cawan berisi tanah
+- [ ] `j.inv.items.3.need.2`
+  - EN: A bright windowsill and a dark cupboard
+  - BM: Ambang tingkap yang terang dan almari yang gelap
+- [ ] `j.inv.items.3.steps.0`
+  - EN: Sow the same number of seeds in each pot and water them.[nybgseed]
+  - BM: Semai bilangan biji yang sama dalam setiap pasu dan siram.[nybgseed]
+- [ ] `j.inv.items.3.steps.1`
+  - EN: Put half the pots in a bright place and half in a dark cupboard.[nybgseed]
+  - BM: Letakkan separuh pasu di tempat terang dan separuh lagi dalam almari gelap.[nybgseed]
+- [ ] `j.inv.items.3.steps.2`
+  - EN: Keep watering for about two weeks, without letting light reach the dark pots.[nybgseed]
+  - BM: Terus siram selama kira-kira dua minggu, tanpa membiarkan cahaya sampai ke pasu dalam gelap.[nybgseed]
+- [ ] `j.inv.items.3.steps.3`
+  - EN: Compare height, stem colour and leaves.
+  - BM: Bandingkan ketinggian, warna batang dan daun.
+- [ ] `j.inv.items.3.q`
+  - EN: How will the seedlings grown in the dark look?
+  - BM: Bagaimanakah rupa anak benih yang tumbuh dalam gelap?
+- [ ] `j.inv.items.3.opts.0`
+  - EN: Short, green and bushy
+  - BM: Rendah, hijau dan rimbun
+- [ ] `j.inv.items.3.opts.1`
+  - EN: Tall, thin and pale yellow
+  - BM: Tinggi, kurus dan kuning pucat
+- [ ] `j.inv.items.3.opts.2`
+  - EN: They will not sprout
+  - BM: Tidak bercambah langsung
+- [ ] `j.inv.items.3.result`
+  - EN: Seedlings grown in the dark have long stems and small leaves, and are white or yellow because they have no chlorophyll.[libreetiol]
+  - BM: Anak benih yang tumbuh dalam gelap mempunyai batang panjang dan daun kecil, dan berwarna putih atau kuning kerana tiada klorofil.[libreetiol]
+- [ ] `j.inv.items.3.why`
+  - EN: Without light a seedling cannot make chlorophyll, so it lives on its stored food and stretches upwards.[libreetiol][openstax322] Try one more: light a pot from one side only, and the shoots bend towards the light.[openstax]
+  - BM: Tanpa cahaya, anak benih tidak dapat membuat klorofil, jadi ia hidup daripada makanan simpanannya dan memanjang ke atas.[libreetiol][openstax322] Cuba satu lagi: sinari pasu dari satu sisi sahaja, dan pucuk akan membengkok ke arah cahaya.[openstax]
+- [ ] `j.inv.items.4.title`
+  - EN: One ripe fruit ripens another
+  - BM: Buah masak memasakkan buah lain
+- [ ] `j.inv.items.4.time`
+  - EN: A few days
+  - BM: Beberapa hari
+- [ ] `j.inv.items.4.need.0`
+  - EN: 2 similar unripe fruits, such as bananas, tomatoes or avocados
+  - BM: 2 biji buah mentah yang serupa, seperti pisang, tomato atau avokado
+- [ ] `j.inv.items.4.need.1`
+  - EN: 1 ripe banana
+  - BM: 1 biji pisang masak
+- [ ] `j.inv.items.4.need.2`
+  - EN: A paper or plastic bag
+  - BM: Sebuah beg kertas atau plastik
+- [ ] `j.inv.items.4.steps.0`
+  - EN: Put one unripe fruit in the bag with the ripe banana and close it loosely.[ucanrripe]
+  - BM: Masukkan satu buah mentah ke dalam beg bersama pisang masak dan tutup beg secara longgar.[ucanrripe]
+- [ ] `j.inv.items.4.steps.1`
+  - EN: Leave the other unripe fruit out in the same room.
+  - BM: Biarkan buah mentah yang satu lagi di luar dalam bilik yang sama.
+- [ ] `j.inv.items.4.steps.2`
+  - EN: Check both every day and compare their colour and softness.
+  - BM: Periksa kedua-duanya setiap hari dan bandingkan warna dan kelembutannya.
+- [ ] `j.inv.items.4.q`
+  - EN: Which unripe fruit will probably ripen first?
+  - BM: Buah mentah yang mana mungkin masak dahulu?
+- [ ] `j.inv.items.4.opts.0`
+  - EN: The one in the bag with the ripe banana
+  - BM: Yang dalam beg bersama pisang masak
+- [ ] `j.inv.items.4.opts.1`
+  - EN: The one left out
+  - BM: Yang dibiarkan di luar
+- [ ] `j.inv.items.4.opts.2`
+  - EN: Both at the same time
+  - BM: Kedua-duanya serentak
+- [ ] `j.inv.items.4.result`
+  - EN: The bagged fruit usually ripens sooner: ripe fruit gives off ethylene, and the bag keeps it around the unripe fruit.[ucanrripe][umdethylene] The difference may be small. Warmth matters too, and a cold room slows both.[ucanrripe]
+  - BM: Buah dalam beg biasanya masak lebih cepat: buah masak membebaskan etilena, dan beg mengekalkannya di sekeliling buah mentah.[ucanrripe][umdethylene] Perbezaannya mungkin kecil. Suhu juga penting, dan bilik yang sejuk melambatkan kedua-duanya.[ucanrripe]
+- [ ] `j.inv.items.4.why`
+  - EN: Ethylene is the ripening hormone of fruits such as banana, tomato and avocado.[umdethylene][openstax]
+  - BM: Etilena ialah hormon pemasakan bagi buah seperti pisang, tomato dan avokado.[umdethylene][openstax]
+- [ ] `j.inv.items.5.title`
+  - EN: How many of your seeds are alive?
+  - BM: Berapa banyak biji anda yang masih hidup?
+- [ ] `j.inv.items.5.time`
+  - EN: 3 to 7 days
+  - BM: 3 hingga 7 hari
+- [ ] `j.inv.items.5.need.0`
+  - EN: 10 to 100 seeds
+  - BM: 10 hingga 100 biji
+- [ ] `j.inv.items.5.need.1`
+  - EN: Paper towels
+  - BM: Tuala kertas
+- [ ] `j.inv.items.5.need.2`
+  - EN: A plastic bag
+  - BM: Sebuah beg plastik
+- [ ] `j.inv.items.5.steps.0`
+  - EN: Count the seeds onto a damp paper towel and roll it up.[uaexgerm]
+  - BM: Kira biji di atas tuala kertas yang lembap dan gulungkannya.[uaexgerm]
+- [ ] `j.inv.items.5.steps.1`
+  - EN: Keep it moist, not soaking, in a plastic bag at room temperature.[uaexgerm][ucdrag]
+  - BM: Simpan lembap, bukan basah kuyup, dalam beg plastik pada suhu bilik.[uaexgerm][ucdrag]
+- [ ] `j.inv.items.5.steps.2`
+  - EN: After 3 to 7 days, count the seeds that sprouted.[uaexgerm]
+  - BM: Selepas 3 hingga 7 hari, kira biji yang bercambah.[uaexgerm]
+- [ ] `j.inv.items.5.steps.3`
+  - EN: Use the calculator in Lesson 8 to work out how many seeds to sow.
+  - BM: Gunakan kalkulator dalam Pelajaran 8 untuk mengira berapa banyak biji yang perlu disemai.
+- [ ] `j.inv.items.5.q`
+  - EN: If 35 of 50 seeds sprout, what is the germination rate?
+  - BM: Jika 35 daripada 50 biji bercambah, berapakah kadar percambahannya?
+- [ ] `j.inv.items.5.opts.0`
+  - EN: 35%
+  - BM: 35%
+- [ ] `j.inv.items.5.opts.1`
+  - EN: 70%
+  - BM: 70%
+- [ ] `j.inv.items.5.opts.2`
+  - EN: 85%
+  - BM: 85%
+- [ ] `j.inv.items.5.result`
+  - EN: 35 ÷ 50 × 100 = 70%. Below 85%, sow more seed to make up for it.[uaexgerm]
+  - BM: 35 ÷ 50 × 100 = 70%. Jika kurang daripada 85%, semai lebih banyak biji untuk menampungnya.[uaexgerm]
+- [ ] `j.inv.items.5.why`
+  - EN: Seed slowly loses life in storage, faster when it is warm and damp. Testing before sowing avoids gaps in the field.[faogene][umnseeds]
+  - BM: Biji perlahan-lahan kehilangan daya hidup semasa disimpan, lebih cepat apabila panas dan lembap. Menguji sebelum menyemai mengelakkan tompok kosong di ladang.[faogene][umnseeds]
+
+### Glossary
+
+- [ ] `j.gloss.eyebrow`
+  - EN: Word list
+  - BM: Senarai istilah
+- [ ] `j.gloss.title`
+  - EN: Glossary
+  - BM: Glosari
+- [ ] `j.gloss.lede`
+  - EN: Key words from all the lessons, in English, Chinese and Malay. Tap a lesson link to see the word in action.
+  - BM: Istilah penting daripada semua pelajaran, dalam bahasa Inggeris, Cina dan Melayu. Ketik pautan pelajaran untuk melihat istilah itu digunakan.
+- [ ] `j.gloss.search`
+  - EN: Search in any language
+  - BM: Cari dalam mana-mana bahasa
+- [ ] `j.gloss.none`
+  - EN: No word matches. Try fewer letters.
+  - BM: Tiada istilah yang sepadan. Cuba taip lebih sedikit huruf.
+- [ ] `j.gloss.count`
+  - EN: {n} words
+  - BM: {n} istilah
+- [ ] `j.gloss.go`
+  - EN: Lesson {n}: {name}
+  - BM: Pelajaran {n}: {name}
+- [ ] `j.gloss.items.monocot.0`
+  - EN: Monocot
+  - BM: Monokotiledon
+- [ ] `j.gloss.items.monocot.1`
+  - EN: A flowering plant whose seedling has one seed leaf, such as rice, maize and oil palm. Its leaves usually have parallel veins and its roots are fibrous.[esau][openstax263][openstax304][openstax303]
+  - BM: Tumbuhan berbunga yang anak benihnya mempunyai satu daun benih, seperti padi, jagung dan kelapa sawit. Daunnya biasanya berurat selari dan akarnya serabut.[esau][openstax263][openstax304][openstax303]
+- [ ] `j.gloss.items.dicot.0`
+  - EN: Dicot
+  - BM: Dikotiledon
+- [ ] `j.gloss.items.dicot.1`
+  - EN: A flowering plant whose seedling has two seed leaves, such as beans, chilli and durian. Its leaves usually have a network of veins, and many have a taproot.[esau][openstax263][openstax304][openstax303]
+  - BM: Tumbuhan berbunga yang anak benihnya mempunyai dua daun benih, seperti kacang, cili dan durian. Daunnya biasanya berurat jala, dan banyak yang mempunyai akar tunjang.[esau][openstax263][openstax304][openstax303]
+- [ ] `j.gloss.items.cotyledon.0`
+  - EN: Seed leaf (cotyledon)
+  - BM: Daun benih (kotiledon)
+- [ ] `j.gloss.items.cotyledon.1`
+  - EN: The first leaf or leaves of the embryo inside a seed. Monocots have one, dicots have two.[esau][openstax263]
+  - BM: Daun pertama atau sepasang daun pertama embrio di dalam biji. Monokotiledon ada satu, dikotiledon ada dua.[esau][openstax263]
+- [ ] `j.gloss.items.xylem.0`
+  - EN: Xylem
+  - BM: Xilem
+- [ ] `j.gloss.items.xylem.1`
+  - EN: Tubes that carry water and dissolved minerals one way, from the roots up to the leaves.[taiz][openstax305]
+  - BM: Salur yang membawa air dan mineral terlarut sehala, dari akar naik ke daun.[taiz][openstax305]
+- [ ] `j.gloss.items.phloem.0`
+  - EN: Phloem
+  - BM: Floem
+- [ ] `j.gloss.items.phloem.1`
+  - EN: Tissue that carries sugar from the leaves to wherever it is needed or stored.[taiz][openstax305]
+  - BM: Tisu yang membawa gula dari daun ke tempat ia diperlukan atau disimpan.[taiz][openstax305]
+- [ ] `j.gloss.items.stomata.0`
+  - EN: Stomata
+  - BM: Stoma
+- [ ] `j.gloss.items.stomata.1`
+  - EN: Tiny pores, mostly on the underside of leaves. Carbon dioxide comes in and water vapour goes out through them. Two guard cells open and close each pore.[hetherington][taiz][openstax304]
+  - BM: Liang halus, kebanyakannya di bahagian bawah daun. Karbon dioksida masuk dan wap air keluar melaluinya. Dua sel pengawal membuka dan menutup setiap liang.[hetherington][taiz][openstax304]
+- [ ] `j.gloss.items.roothair.0`
+  - EN: Root hair
+  - BM: Akar rambut
+- [ ] `j.gloss.items.roothair.1`
+  - EN: A fine outgrowth near the root tip that greatly increases the surface for taking up water and minerals.[openstax303]
+  - BM: Unjuran halus berhampiran hujung akar yang sangat menambah luas permukaan untuk menyerap air dan mineral.[openstax303]
+- [ ] `j.gloss.items.cambium.0`
+  - EN: Cambium
+  - BM: Kambium
+- [ ] `j.gloss.items.cambium.1`
+  - EN: A thin layer of dividing cells between the xylem and phloem of dicot stems. It makes stems thicken, and grafting depends on it. Palms have none.[umn_graft][broschat_palm]
+  - BM: Lapisan nipis sel yang membahagi di antara xilem dan floem batang dikotiledon. Ia menebalkan batang, dan cantuman bergantung padanya. Palma tidak mempunyainya.[umn_graft][broschat_palm]
+- [ ] `j.gloss.items.pollination.0`
+  - EN: Pollination
+  - BM: Pendebungaan
+- [ ] `j.gloss.items.pollination.1`
+  - EN: The transfer of pollen from an anther to a stigma, by insects, wind, or within the same flower.[openstax322]
+  - BM: Pemindahan debunga dari anter ke stigma, oleh serangga, angin, atau dalam bunga yang sama.[openstax322]
+- [ ] `j.gloss.items.doublefert.0`
+  - EN: Double fertilisation
+  - BM: Persenyawaan ganda dua
+- [ ] `j.gloss.items.doublefert.1`
+  - EN: In flowering plants, one sperm fertilises the egg, which becomes the embryo, and a second sperm fertilises the central cell, which becomes the endosperm.[openstax322]
+  - BM: Pada tumbuhan berbunga, satu sperma mensenyawakan sel telur, yang menjadi embrio, dan sperma kedua mensenyawakan sel tengah, yang menjadi endosperma.[openstax322]
+- [ ] `j.gloss.items.photosynthesis.0`
+  - EN: Photosynthesis
+  - BM: Fotosintesis
+- [ ] `j.gloss.items.photosynthesis.1`
+  - EN: The process by which green leaves use light energy to make sugar from carbon dioxide and water, giving off oxygen.[taiz][openstax81]
+  - BM: Proses daun hijau menggunakan tenaga cahaya untuk membuat gula daripada karbon dioksida dan air, sambil membebaskan oksigen.[taiz][openstax81]
+- [ ] `j.gloss.items.chlorophyll.0`
+  - EN: Chlorophyll
+  - BM: Klorofil
+- [ ] `j.gloss.items.chlorophyll.1`
+  - EN: The green pigment in leaves that captures light. The plant needs nitrogen and magnesium to build it.[marschner][openstax81]
+  - BM: Pigmen hijau dalam daun yang menangkap cahaya. Tumbuhan memerlukan nitrogen dan magnesium untuk membinanya.[marschner][openstax81]
+- [ ] `j.gloss.items.c3.0`
+  - EN: C3 crop
+  - BM: Tanaman C3
+- [ ] `j.gloss.items.c3.1`
+  - EN: A crop that fixes carbon dioxide straight into sugar in one kind of leaf cell. Most crops work this way, including rice, wheat and soybean.[langdale]
+  - BM: Tanaman yang mengikat karbon dioksida terus menjadi gula dalam satu jenis sel daun. Kebanyakan tanaman begini, termasuk padi, gandum dan kacang soya.[langdale]
+- [ ] `j.gloss.items.c4.0`
+  - EN: C4 crop
+  - BM: Tanaman C4
+- [ ] `j.gloss.items.c4.1`
+  - EN: A crop with an extra step that pumps carbon dioxide into the cells around its leaf veins, so it keeps working in heat and strong sun. Maize, sugarcane and sorghum are C4.[langdale][sage]
+  - BM: Tanaman dengan satu langkah tambahan yang mengepam karbon dioksida ke dalam sel di sekeliling urat daun, jadi ia terus berfungsi dalam panas dan cahaya terik. Jagung, tebu dan sekoi ialah C4.[langdale][sage]
+- [ ] `j.gloss.items.cam.0`
+  - EN: CAM crop
+  - BM: Tanaman CAM
+- [ ] `j.gloss.items.cam.1`
+  - EN: A crop that opens its stomata at night, stores carbon dioxide as an acid and turns it into sugar by day, which saves water. Pineapple is an example.[openstax8][ming]
+  - BM: Tanaman yang membuka stoma pada waktu malam, menyimpan karbon dioksida sebagai asid dan menukarnya kepada gula pada waktu siang, sekali gus menjimatkan air. Nanas ialah contohnya.[openstax8][ming]
+- [ ] `j.gloss.items.respiration.0`
+  - EN: Respiration
+  - BM: Respirasi
+- [ ] `j.gloss.items.respiration.1`
+  - EN: The process by which every living cell uses oxygen to break down sugar for energy, day and night.[taiz]
+  - BM: Proses setiap sel hidup menggunakan oksigen untuk memecahkan gula bagi mendapatkan tenaga, siang dan malam.[taiz]
+- [ ] `j.gloss.items.breakeven.0`
+  - EN: Break-even point
+  - BM: Titik keseimbangan
+- [ ] `j.gloss.items.breakeven.1`
+  - EN: The light level at which a leaf makes exactly as much sugar as it uses up in respiration. Below it, the leaf costs the plant more than it earns.[taiz]
+  - BM: Aras cahaya ketika daun membuat gula tepat sebanyak yang digunakannya dalam respirasi. Di bawahnya, daun lebih banyak membelanjakan daripada memperoleh.[taiz]
+- [ ] `j.gloss.items.waterpot.0`
+  - EN: Water potential
+  - BM: Keupayaan air
+- [ ] `j.gloss.items.waterpot.1`
+  - EN: A measure of how freely water can move. Water flows from higher to lower water potential. Dissolved sugars and salts lower it; pressure raises it.[openstax305]
+  - BM: Ukuran sejauh mana air bebas bergerak. Air mengalir dari keupayaan air tinggi ke rendah. Gula dan garam terlarut menurunkannya; tekanan menaikkannya.[openstax305]
+- [ ] `j.gloss.items.osmosis.0`
+  - EN: Osmosis
+  - BM: Osmosis
+- [ ] `j.gloss.items.osmosis.1`
+  - EN: The movement of water through a cell membrane towards lower water potential, usually towards the side with more dissolved substances.[openstax305]
+  - BM: Pergerakan air melalui membran sel ke arah keupayaan air yang lebih rendah, biasanya ke sebelah yang lebih banyak bahan terlarut.[openstax305]
+- [ ] `j.gloss.items.turgor.0`
+  - EN: Turgor
+  - BM: Turgor
+- [ ] `j.gloss.items.turgor.1`
+  - EN: The pressure of water inside a plant cell pushing against its wall. It keeps leaves and young stems firm; when it falls, the plant wilts.[openstax305][scoffoni]
+  - BM: Tekanan air di dalam sel tumbuhan yang menolak dinding sel. Ia memastikan daun dan batang muda tegang; apabila ia turun, tumbuhan layu.[openstax305][scoffoni]
+- [ ] `j.gloss.items.transpiration.0`
+  - EN: Transpiration
+  - BM: Transpirasi
+- [ ] `j.gloss.items.transpiration.1`
+  - EN: The loss of water vapour from leaves, mainly through the stomata. It pulls water up through the xylem.[openstax305]
+  - BM: Kehilangan wap air dari daun, terutamanya melalui stoma. Ia menarik air naik melalui xilem.[openstax305]
+- [ ] `j.gloss.items.cohesion.0`
+  - EN: Cohesion
+  - BM: Kohesi
+- [ ] `j.gloss.items.cohesion.1`
+  - EN: The pull between water molecules that keeps the water in the xylem moving as one unbroken column.[openstax305]
+  - BM: Tarikan antara molekul air yang memastikan air dalam xilem bergerak sebagai satu turus yang tidak terputus.[openstax305]
+- [ ] `j.gloss.items.vpd.0`
+  - EN: Vapour pressure deficit (VPD)
+  - BM: Defisit tekanan wap (VPD)
+- [ ] `j.gloss.items.vpd.1`
+  - EN: The drying power of the air. Hot, dry air has a high VPD and pulls water from leaves faster; cool, humid air has a low VPD.[fao56]
+  - BM: Kuasa pengering udara. Udara panas dan kering mempunyai VPD tinggi dan menarik air dari daun lebih cepat; udara sejuk dan lembap mempunyai VPD rendah.[fao56]
+- [ ] `j.gloss.items.wilting.0`
+  - EN: Wilting
+  - BM: Layu
+- [ ] `j.gloss.items.wilting.1`
+  - EN: Drooping of leaves and young stems when their cells lose pressure because water is lost faster than the roots take it up.[scoffoni]
+  - BM: Daun dan batang muda terkulai apabila selnya kehilangan tekanan kerana air hilang lebih cepat daripada yang diserap oleh akar.[scoffoni]
+- [ ] `j.gloss.items.source.0`
+  - EN: Source
+  - BM: Sumber
+- [ ] `j.gloss.items.source.1`
+  - EN: A plant part that supplies sugar to the rest of the plant, mainly the mature leaves.[knoblauch]
+  - BM: Bahagian tumbuhan yang membekalkan gula kepada bahagian lain, terutamanya daun matang.[knoblauch]
+- [ ] `j.gloss.items.sink.0`
+  - EN: Sink
+  - BM: Sinki
+- [ ] `j.gloss.items.sink.1`
+  - EN: A plant part that uses or stores sugar, such as roots, shoot tips, flowers, fruit, seeds and tubers.[knoblauch]
+  - BM: Bahagian tumbuhan yang menggunakan atau menyimpan gula, seperti akar, hujung pucuk, bunga, buah, biji dan ubi.[knoblauch]
+- [ ] `j.gloss.items.girdling.0`
+  - EN: Ring-barking (girdling)
+  - BM: Gelang kulit
+- [ ] `j.gloss.items.girdling.1`
+  - EN: Removing a ring of bark. This cuts the phloem, so sugar cannot pass the cut. Marcotting uses it on purpose.[propg][lemoine]
+  - BM: Membuang segelang kulit kayu. Ini memotong floem, jadi gula tidak dapat melepasi potongan itu. Tut menggunakannya dengan sengaja.[propg][lemoine]
+- [ ] `j.gloss.items.macro.0`
+  - EN: Macronutrient
+  - BM: Makronutrien
+- [ ] `j.gloss.items.macro.1`
+  - EN: A nutrient needed in large amounts. Carbon, hydrogen and oxygen come from air and water. The mineral macronutrients come from the soil: nitrogen, phosphorus and potassium, and in moderate amounts calcium, magnesium and sulfur.[msu2]
+  - BM: Nutrien yang diperlukan dalam jumlah besar. Karbon, hidrogen dan oksigen datang dari udara dan air. Makronutrien mineral datang dari tanah: nitrogen, fosforus dan kalium, dan dalam jumlah sederhana kalsium, magnesium dan sulfur.[msu2]
+- [ ] `j.gloss.items.micro.0`
+  - EN: Micronutrient
+  - BM: Mikronutrien
+- [ ] `j.gloss.items.micro.1`
+  - EN: A nutrient needed only in tiny amounts but just as essential, such as iron, zinc, boron and copper.[msu2]
+  - BM: Nutrien yang diperlukan dalam jumlah yang sangat sedikit tetapi sama penting, seperti ferum, zink, boron dan kuprum.[msu2]
+- [ ] `j.gloss.items.mobile.0`
+  - EN: Mobile nutrient
+  - BM: Nutrien mudah alih
+- [ ] `j.gloss.items.mobile.1`
+  - EN: A nutrient the plant can move from old leaves to new growth, so a shortage usually shows on old leaves first.[msu2]
+  - BM: Nutrien yang boleh dipindahkan oleh tumbuhan dari daun tua ke pertumbuhan baharu, jadi kekurangannya biasanya kelihatan pada daun tua dahulu.[msu2]
+- [ ] `j.gloss.items.chlorosis.0`
+  - EN: Chlorosis
+  - BM: Klorosis
+- [ ] `j.gloss.items.chlorosis.1`
+  - EN: Yellowing of leaf tissue caused by a lack of chlorophyll. It is often a sign of a nutrient shortage.[msu9]
+  - BM: Daun menjadi kuning kerana kekurangan klorofil. Ia sering menjadi tanda kekurangan nutrien.[msu9]
+- [ ] `j.gloss.items.minimum.0`
+  - EN: Law of the minimum
+  - BM: Hukum minimum
+- [ ] `j.gloss.items.minimum.1`
+  - EN: The idea that yield is limited by the nutrient in shortest supply, pictured as a barrel that fills only to its shortest stave.[ploeg]
+  - BM: Idea bahawa hasil dihadkan oleh nutrien yang paling kurang, digambarkan sebagai tong yang hanya dapat diisi setinggi papan yang paling pendek.[ploeg]
+- [ ] `j.gloss.items.apical.0`
+  - EN: Apical dominance
+  - BM: Dominasi apeks
+- [ ] `j.gloss.items.apical.1`
+  - EN: The shoot tip holding back the buds below it, mainly through auxin. Pinching out the tip lets the side buds grow.[openstax]
+  - BM: Hujung pucuk menghalang tunas di bawahnya daripada tumbuh, terutamanya melalui auksin. Memangkas hujung pucuk membolehkan tunas sisi tumbuh.[openstax]
+- [ ] `j.gloss.items.germination.0`
+  - EN: Germination
+  - BM: Percambahan
+- [ ] `j.gloss.items.germination.1`
+  - EN: The waking of a seed: the embryo starts growing again, the first root breaks out and the shoot grows up.[openstax322]
+  - BM: Biji bangun: embrio mula tumbuh semula, akar pertama keluar dan pucuk tumbuh ke atas.[openstax322]
+- [ ] `j.gloss.items.dormancy.0`
+  - EN: Dormancy
+  - BM: Dorman
+- [ ] `j.gloss.items.dormancy.1`
+  - EN: A resting state in which a living seed or bud does not grow, even in good conditions, until something such as cold, light or a softened seed coat breaks it.[openstax322]
+  - BM: Keadaan rehat ketika biji atau tunas yang hidup tidak tumbuh, walaupun keadaan baik, sehingga sesuatu seperti kesejukan, cahaya atau kulit biji yang lembut memecahkannya.[openstax322]
+- [ ] `j.gloss.items.radicle.0`
+  - EN: Radicle
+  - BM: Radikel
+- [ ] `j.gloss.items.radicle.1`
+  - EN: The embryo's first root. It is usually the first part to break out of a germinating seed.[openstax322] Rice without oxygen is an exception: its coleoptile grows first while the root waits.[magneschi]
+  - BM: Akar pertama embrio. Ia biasanya bahagian pertama yang keluar daripada biji yang bercambah.[openstax322] Padi tanpa oksigen ialah pengecualian: koleoptilnya tumbuh dahulu manakala akar menunggu.[magneschi]
+- [ ] `j.gloss.items.coleoptile.0`
+  - EN: Coleoptile
+  - BM: Koleoptil
+- [ ] `j.gloss.items.coleoptile.1`
+  - EN: The protective sheath around the young shoot of maize, rice and other grasses as it pushes up through the soil.[openstax322]
+  - BM: Sarung pelindung di sekeliling pucuk muda jagung, padi dan rumput lain semasa ia menembusi tanah.[openstax322]
+- [ ] `j.gloss.items.endosperm.0`
+  - EN: Endosperm
+  - BM: Endosperma
+- [ ] `j.gloss.items.endosperm.1`
+  - EN: The food store in seeds such as rice and maize. It feeds the embryo as the seed germinates.[openstax322]
+  - BM: Simpanan makanan dalam biji seperti padi dan jagung. Ia memberi makan kepada embrio semasa biji bercambah.[openstax322]
+- [ ] `j.gloss.items.dampingoff.0`
+  - EN: Damping-off
+  - BM: Reput rebah
+- [ ] `j.gloss.items.dampingoff.1`
+  - EN: A disease that kills young seedlings at the soil surface. Cool, wet soil favours it.[umnseeds]
+  - BM: Penyakit yang membunuh anak benih di permukaan tanah. Tanah yang sejuk dan basah menggalakkannya.[umnseeds]
+- [ ] `j.gloss.items.germrate.0`
+  - EN: Germination rate
+  - BM: Kadar percambahan
+- [ ] `j.gloss.items.germrate.1`
+  - EN: The share of seeds that sprout in a test: seeds sprouted ÷ seeds tested × 100.[uaexgerm]
+  - BM: Bahagian biji yang bercambah dalam ujian: biji yang bercambah ÷ biji yang diuji × 100.[uaexgerm]
+- [ ] `j.gloss.items.salinity.0`
+  - EN: Salinity
+  - BM: Kemasinan
+- [ ] `j.gloss.items.salinity.1`
+  - EN: The amount of salt in soil or water, measured as electrical conductivity in dS/m. Salty soil makes it harder for roots to take up water.[fao29][munns]
+  - BM: Jumlah garam dalam tanah atau air, diukur sebagai kekonduksian elektrik dalam dS/m. Tanah masin menyukarkan akar menyerap air.[fao29][munns]
+- [ ] `j.gloss.items.waterlogging.0`
+  - EN: Waterlogging
+  - BM: Tanah bertakung air
+- [ ] `j.gloss.items.waterlogging.1`
+  - EN: Soil so full of water that air is pushed out of its pores, leaving roots short of oxygen.[bailey]
+  - BM: Tanah yang terlalu penuh dengan air sehingga udara ditolak keluar dari liangnya, menyebabkan akar kekurangan oksigen.[bailey]
+- [ ] `j.gloss.items.cortex.0`
+  - EN: Cortex
+  - BM: Korteks
+- [ ] `j.gloss.items.cortex.1`
+  - EN: The layer of cells between the epidermis and the central pipes of a stem or root. Water and minerals cross the root cortex on their way to the xylem.[esau][openstax303][openstax302]
+  - BM: Lapisan sel di antara epidermis dengan salur di tengah batang atau akar. Air dan mineral merentasi korteks akar untuk sampai ke xilem.[esau][openstax303][openstax302]
+- [ ] `j.gloss.count1`
+  - EN: 1 word
+  - BM: 1 istilah
+- [ ] `j.gloss.also.aba`
+  - EN: ABA
+  - BM: ABA
+- [ ] `j.gloss.also.breakeven`
+  - EN: break-even
+  - BM: 
+- [ ] `j.gloss.also.germination`
+  - EN: germinate\|germinates
+  - BM: bercambah
+- [ ] `j.gloss.also.stomata`
+  - EN: stoma
+  - BM: stoma
+- [ ] `j.gloss.also.vpd`
+  - EN: drying power
+  - BM: kuasa pengering
+- [ ] `j.gloss.also.waterlogging`
+  - EN: 
+  - BM: 
+- [ ] `j.gloss.also.wilting`
+  - EN: wilt\|wilts
+  - BM: layu
+- [ ] `j.gloss.open`
+  - EN: Open in glossary
+  - BM: Buka dalam glosari
+- [ ] `j.gloss.close`
+  - EN: Close
+  - BM: Tutup
 
 ### Quiz questions
 
@@ -2284,1362 +3661,6 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.aria.plWhole`
   - EN: A whole plant with the {part} highlighted
   - BM: Pokok penuh dengan {part} ditonjolkan
-- [ ] `j.wj.title`
-  - EN: Water's journey: from soil to air
-  - BM: Perjalanan air: dari tanah ke udara
-- [ ] `j.wj.tag`
-  - EN: Follow a drop
-  - BM: Ikut setitik air
-- [ ] `j.wj.intro`
-  - EN: Water always moves from where it is held loosely to where it is held tightly (from higher to lower water potential): soil, then root, stem, leaf, and finally the air.[openstax305]
-  - BM: Air sentiasa bergerak dari tempat ia dipegang longgar ke tempat ia dipegang kuat (dari keupayaan air tinggi ke rendah): tanah, akar, batang, daun, dan akhirnya udara.[openstax305]
-- [ ] `j.wj.steps.0`
-  - EN: Soil water enters the root hairs by osmosis.[openstax305]
-  - BM: Air tanah masuk ke dalam akar rambut secara osmosis.[openstax305]
-- [ ] `j.wj.steps.1`
-  - EN: It crosses the root's cortex. At the endodermis a waxy band (the Casparian strip) makes it pass through living cells, which screen what gets in.[openstax303]
-  - BM: Air merentasi korteks akar. Di endodermis, satu jalur berlilin (jalur Caspary) memaksa air melalui sel hidup, yang menapis bahan yang masuk.[openstax303]
-- [ ] `j.wj.steps.2`
-  - EN: It enters the xylem and rises up the stem as an unbroken column, held together by cohesion.[openstax305]
-  - BM: Air masuk ke dalam xilem dan naik ke batang sebagai satu turus yang tidak putus, dipegang bersama oleh daya lekitan.[openstax305]
-- [ ] `j.wj.steps.3`
-  - EN: In the leaf it evaporates from the cell walls into the air spaces.[openstax305]
-  - BM: Di dalam daun, air menyejat dari dinding sel ke dalam ruang udara.[openstax305]
-- [ ] `j.wj.steps.4`
-  - EN: Vapour leaves through the open stomata. This loss creates the pull that draws more water up from the roots.[openstax305]
-  - BM: Wap keluar melalui stomata yang terbuka. Kehilangan ini mewujudkan tarikan yang menarik lebih banyak air naik dari akar.[openstax305]
-- [ ] `j.wj.lab.air`
-  - EN: air
-  - BM: udara
-- [ ] `j.wj.lab.leaf`
-  - EN: leaf
-  - BM: daun
-- [ ] `j.wj.lab.stoma`
-  - EN: stoma
-  - BM: stoma
-- [ ] `j.wj.lab.xylem`
-  - EN: xylem
-  - BM: xilem
-- [ ] `j.wj.lab.root`
-  - EN: cortex, endodermis
-  - BM: korteks, endodermis
-- [ ] `j.wj.lab.hair`
-  - EN: root hair
-  - BM: akar rambut
-- [ ] `j.wj.lab.driest`
-  - EN: air: driest
-  - BM: udara: paling kering
-- [ ] `j.wj.lab.wettest`
-  - EN: soil: wettest
-  - BM: tanah: paling lembap
-- [ ] `j.wj.lab.pull`
-  - EN: pull
-  - BM: tarikan
-- [ ] `j.pf.title`
-  - EN: How sugar travels: the pressure flow
-  - BM: Bagaimana gula bergerak: aliran tekanan
-- [ ] `j.pf.tag`
-  - EN: Source to sink
-  - BM: Sumber ke sinki
-- [ ] `j.pf.steps.0`
-  - EN: Load: in this example the leaf pumps sugar into the phloem, using energy, as most herbs do. Many trees load passively instead, letting sugar diffuse in.[openstax305][fu2011]
-  - BM: Muat: dalam contoh ini daun mengepam gula ke dalam floem dengan menggunakan tenaga, seperti kebanyakan herba. Banyak pokok kayu pula memuat secara pasif, membiarkan gula meresap masuk.[openstax305][fu2011]
-- [ ] `j.pf.steps.1`
-  - EN: Water follows: the sugary sap draws water in from the nearby xylem by osmosis, which builds pressure.[openstax305][knoblauch]
-  - BM: Air menyusul: sap bergula menarik air dari xilem berdekatan secara osmosis, lalu tekanan meningkat.[openstax305][knoblauch]
-- [ ] `j.pf.steps.2`
-  - EN: Flow: the pressure pushes the sap to places that use sugar. Upper leaves feed the growing shoot tip; lower leaves feed the roots; fruit and seeds draw from both.[openstax305]
-  - BM: Aliran: tekanan menolak sap ke tempat yang menggunakan gula. Daun atas memberi makan pucuk yang sedang tumbuh; daun bawah memberi makan akar; buah dan biji mengambil daripada kedua-duanya.[openstax305]
-- [ ] `j.pf.steps.3`
-  - EN: Unload: at the sink, sugar is used for growth or stored as starch. Water leaves the phloem and goes back to the xylem.[openstax305]
-  - BM: Punggah: di sinki, gula digunakan untuk tumbesaran atau disimpan sebagai kanji. Air keluar dari floem dan kembali ke xilem.[openstax305]
-- [ ] `j.pf.lab.source`
-  - EN: source: mature leaf
-  - BM: sumber: daun matang
-- [ ] `j.pf.lab.shoot`
-  - EN: sink: shoot tip
-  - BM: sinki: pucuk
-- [ ] `j.pf.lab.fruit`
-  - EN: sink: fruit
-  - BM: sinki: buah
-- [ ] `j.pf.lab.root`
-  - EN: sink: roots
-  - BM: sinki: akar
-- [ ] `j.pf.lab.xylem`
-  - EN: xylem
-  - BM: xilem
-- [ ] `j.pf.lab.phloem`
-  - EN: phloem
-  - BM: floem
-- [ ] `j.pf.lab.water`
-  - EN: water
-  - BM: air
-- [ ] `j.pf.intro`
-  - EN: Sugar travels from sources to sinks. The picture follows one plant that loads its sugar actively.
-  - BM: Gula bergerak dari sumber ke sinki. Gambar ini mengikut satu pokok yang memuat gulanya secara aktif.
-- [ ] `j.cells.meso`
-  - EN: mesophyll cell
-  - BM: sel mesofil
-- [ ] `j.cells.bs`
-  - EN: bundle-sheath cell
-  - BM: sel salut berkas
-- [ ] `j.cells.vein`
-  - EN: vein
-  - BM: urat daun
-- [ ] `j.cells.acid4`
-  - EN: 4-carbon acid
-  - BM: asid 4-karbon
-- [ ] `j.cells.malic`
-  - EN: malic acid
-  - BM: asid malik
-- [ ] `j.cells.sugar`
-  - EN: sugar
-  - BM: gula
-- [ ] `j.cells.cycle`
-  - EN: sugar-making cycle
-  - BM: kitaran membuat gula
-- [ ] `j.cells.night`
-  - EN: night
-  - BM: malam
-- [ ] `j.cells.day`
-  - EN: day
-  - BM: siang
-- [ ] `j.cells.closed`
-  - EN: pores closed
-  - BM: liang tertutup
-- [ ] `j.cells.cap.0`
-  - EN: C3: one kind of cell takes in carbon dioxide and makes sugar.
-  - BM: C3: satu jenis sel mengambil karbon dioksida dan membuat gula.
-- [ ] `j.cells.cap.1`
-  - EN: C4: split in space. Outer cells catch carbon dioxide as an acid; inner cells around the vein release it and make sugar.[langdale]
-  - BM: C4: dipisahkan mengikut tempat. Sel luar menangkap karbon dioksida sebagai asid; sel dalam di sekeliling urat daun membebaskannya dan membuat gula.[langdale]
-- [ ] `j.cells.cap.2`
-  - EN: CAM: split in time. At night the cell stores carbon dioxide as malic acid; by day it makes sugar with the pores closed.[openstax8]
-  - BM: CAM: dipisahkan mengikut masa. Pada waktu malam sel menyimpan karbon dioksida sebagai asid malik; pada waktu siang ia membuat gula dengan liang tertutup.[openstax8]
-- [ ] `j.nut.title`
-  - EN: All 17 essential elements
-  - BM: Kesemua 17 unsur perlu
-- [ ] `j.nut.tag`
-  - EN: Reference
-  - BM: Rujukan
-- [ ] `j.nut.intro`
-  - EN: Every crop needs all 17. Three come from air and water; the other fourteen come from the soil. Nitrogen, phosphorus and potassium are the main fertiliser nutrients; calcium, magnesium and sulfur are needed in moderate amounts; the micronutrients are needed only in tiny amounts but are just as essential.[msu2]
-  - BM: Setiap tanaman memerlukan kesemua 17 unsur. Tiga datang dari udara dan air; empat belas lagi datang dari tanah. Nitrogen, fosforus dan kalium ialah nutrien baja yang utama; kalsium, magnesium dan sulfur diperlukan dalam jumlah sederhana; mikronutrien hanya diperlukan dalam jumlah yang sangat kecil tetapi sama pentingnya.[msu2]
-- [ ] `j.nut.groups.0`
-  - EN: From air and water
-  - BM: Dari udara dan air
-- [ ] `j.nut.groups.1`
-  - EN: Main nutrients (primary)
-  - BM: Nutrien utama (primer)
-- [ ] `j.nut.groups.2`
-  - EN: Secondary nutrients
-  - BM: Nutrien sekunder
-- [ ] `j.nut.groups.3`
-  - EN: Micronutrients (needed in tiny amounts)
-  - BM: Mikronutrien (diperlukan dalam jumlah sangat kecil)
-- [ ] `j.nut.rows.C.0`
-  - EN: Carbon
-  - BM: Karbon
-- [ ] `j.nut.rows.C.1`
-  - EN: Building block of sugars; taken in for photosynthesis.
-  - BM: Bahan asas gula; diambil semasa fotosintesis.
-- [ ] `j.nut.rows.H.0`
-  - EN: Hydrogen
-  - BM: Hidrogen
-- [ ] `j.nut.rows.H.1`
-  - EN: Part of sugars; keeps the water balance in cells.
-  - BM: Sebahagian daripada gula; mengekalkan imbangan air dalam sel.
-- [ ] `j.nut.rows.O.0`
-  - EN: Oxygen
-  - BM: Oksigen
-- [ ] `j.nut.rows.O.1`
-  - EN: Part of sugars; needed for respiration.
-  - BM: Sebahagian daripada gula; diperlukan untuk respirasi.
-- [ ] `j.nut.rows.N.0`
-  - EN: Nitrogen
-  - BM: Nitrogen
-- [ ] `j.nut.rows.N.1`
-  - EN: Part of proteins, chlorophyll and DNA.
-  - BM: Sebahagian daripada protein, klorofil dan DNA.
-- [ ] `j.nut.rows.P.0`
-  - EN: Phosphorus
-  - BM: Fosforus
-- [ ] `j.nut.rows.P.1`
-  - EN: Part of DNA and many proteins; key to the plant's energy use.
-  - BM: Sebahagian daripada DNA dan banyak protein; penting untuk penggunaan tenaga pokok.
-- [ ] `j.nut.rows.K.0`
-  - EN: Potassium
-  - BM: Kalium
-- [ ] `j.nut.rows.K.1`
-  - EN: Helps photosynthesis, moves sugar, builds proteins.
-  - BM: Membantu fotosintesis, menggerakkan gula, membina protein.
-- [ ] `j.nut.rows.Ca.0`
-  - EN: Calcium
-  - BM: Kalsium
-- [ ] `j.nut.rows.Ca.1`
-  - EN: Part of cell walls; keeps cell membranes working.
-  - BM: Sebahagian daripada dinding sel; memastikan membran sel berfungsi.
-- [ ] `j.nut.rows.Mg.0`
-  - EN: Magnesium
-  - BM: Magnesium
-- [ ] `j.nut.rows.Mg.1`
-  - EN: Centre of the chlorophyll molecule; switches on enzymes.
-  - BM: Pusat molekul klorofil; menghidupkan enzim.
-- [ ] `j.nut.rows.S.0`
-  - EN: Sulfur
-  - BM: Sulfur
-- [ ] `j.nut.rows.S.1`
-  - EN: Part of proteins.
-  - BM: Sebahagian daripada protein.
-- [ ] `j.nut.rows.B.0`
-  - EN: Boron
-  - BM: Boron
-- [ ] `j.nut.rows.B.1`
-  - EN: Helps build and hold cell walls together, which normal growth needs.
-  - BM: Membantu membina dan memegang dinding sel, yang diperlukan untuk tumbesaran biasa.
-- [ ] `j.nut.rows.Cl.0`
-  - EN: Chlorine
-  - BM: Klorin
-- [ ] `j.nut.rows.Cl.1`
-  - EN: Helps release oxygen in photosynthesis.
-  - BM: Membantu membebaskan oksigen dalam fotosintesis.
-- [ ] `j.nut.rows.Cu.0`
-  - EN: Copper
-  - BM: Kuprum
-- [ ] `j.nut.rows.Cu.1`
-  - EN: Helps respiration; part of several enzymes.
-  - BM: Membantu respirasi; sebahagian daripada beberapa enzim.
-- [ ] `j.nut.rows.Fe.0`
-  - EN: Iron
-  - BM: Ferum
-- [ ] `j.nut.rows.Fe.1`
-  - EN: Needed to make chlorophyll; part of enzymes.
-  - BM: Diperlukan untuk membuat klorofil; sebahagian daripada enzim.
-- [ ] `j.nut.rows.Mn.0`
-  - EN: Manganese
-  - BM: Mangan
-- [ ] `j.nut.rows.Mn.1`
-  - EN: Takes part in photosynthesis and enzyme reactions.
-  - BM: Terlibat dalam fotosintesis dan tindak balas enzim.
-- [ ] `j.nut.rows.Mo.0`
-  - EN: Molybdenum
-  - BM: Molibdenum
-- [ ] `j.nut.rows.Mo.1`
-  - EN: Needed for nitrogen fixation and for using nitrate.
-  - BM: Diperlukan untuk pengikatan nitrogen dan penggunaan nitrat.
-- [ ] `j.nut.rows.Ni.0`
-  - EN: Nickel
-  - BM: Nikel
-- [ ] `j.nut.rows.Ni.1`
-  - EN: Needed by the urease enzyme and for seed germination.
-  - BM: Diperlukan oleh enzim urease dan untuk percambahan biji benih.
-- [ ] `j.nut.rows.Zn.0`
-  - EN: Zinc
-  - BM: Zink
-- [ ] `j.nut.rows.Zn.1`
-  - EN: Part of enzymes that control growth.
-  - BM: Sebahagian daripada enzim yang mengawal tumbesaran.
-- [ ] `j.nut.src.air`
-  - EN: from air
-  - BM: dari udara
-- [ ] `j.nut.src.water`
-  - EN: from water
-  - BM: dari air
-- [ ] `j.nut.src.airwater`
-  - EN: from air and water
-  - BM: dari udara dan air
-- [ ] `j.nut.src.airsoil`
-  - EN: from air and soil
-  - BM: dari udara dan tanah
-- [ ] `j.nut.src.soil`
-  - EN: from soil
-  - BM: dari tanah
-- [ ] `j.nut.mob.m`
-  - EN: moves to new leaves
-  - BM: bergerak ke daun baharu
-- [ ] `j.nut.mob.i`
-  - EN: stays put
-  - BM: kekal di tempatnya
-- [ ] `j.nut.mob.s`
-  - EN: moves partly
-  - BM: bergerak sebahagian
-- [ ] `j.nut.mob.n`
-  - EN: 
-  - BM: 
-- [ ] `j.nut.mob.d`
-  - EN: depends on the crop
-  - BM: bergantung pada tanaman
-- [ ] `j.nut.inFinder`
-  - EN: in the symptom finder
-  - BM: ada dalam pencari simptom
-- [ ] `j.nut.note`
-  - EN: Moves to new leaves means the plant can take it from old leaves, so a shortage often shows on old leaves first. Stays put means new growth often goes short first.[msu2] Nickel can also move in the phloem,[neumann] and boron moves well in some crops but hardly at all in others,[brownhu] so treat where a symptom shows as a clue, not a rule. Boron's best-known job is linking parts of the cell wall together.[miwa] The symptom finder above covers 12 shortages. Carbon, hydrogen and oxygen come from air and water. For chlorine and nickel, use a plant tissue test rather than leaf signs.[msu9]
-  - BM: Bergerak ke daun baharu bermaksud pokok boleh mengambilnya dari daun tua, jadi kekurangan selalunya muncul pada daun tua dahulu. Kekal di tempatnya bermaksud pertumbuhan baharu selalunya kekurangan dahulu.[msu2] Nikel juga boleh bergerak melalui floem,[neumann] dan boron bergerak dengan baik dalam sesetengah tanaman tetapi hampir tidak bergerak dalam tanaman lain,[brownhu] jadi anggap tempat simptom muncul sebagai petunjuk, bukan peraturan. Peranan boron yang paling diketahui ialah menyambung bahagian-bahagian dinding sel.[miwa] Pencari simptom di atas meliputi 12 kekurangan. Karbon, hidrogen dan oksigen datang dari udara dan air. Bagi klorin dan nikel, gunakan ujian tisu pokok dan bukan tanda pada daun.[msu9]
-- [ ] `j.dx.title`
-  - EN: Leaf trouble? Work it out step by step
-  - BM: Daun bermasalah? Cari puncanya langkah demi langkah
-- [ ] `j.dx.tag`
-  - EN: Diagnosis guide
-  - BM: Panduan diagnosis
-- [ ] `j.dx.intro`
-  - EN: Answer what you can. The guide lists what could be causing the problem and what to check next. Leaf colour alone cannot prove a cause: drought, waterlogging, disease, insects, herbicide and hard soil can all look like a nutrient shortage.[msu9]
-  - BM: Jawab yang anda tahu. Panduan ini menyenaraikan kemungkinan punca dan perkara yang perlu diperiksa seterusnya. Warna daun sahaja tidak dapat membuktikan punca: kemarau, tanah bertakung air, penyakit, serangga, racun rumpai dan tanah yang padat semuanya boleh kelihatan seperti kekurangan nutrien.[msu9]
-- [ ] `j.dx.q.0`
-  - EN: Where did it start?
-  - BM: Di mana ia bermula?
-- [ ] `j.dx.q.1`
-  - EN: What does it look like?
-  - BM: Bagaimana rupanya?
-- [ ] `j.dx.q.2`
-  - EN: How wet has the soil been?
-  - BM: Selembap mana tanah kebelakangan ini?
-- [ ] `j.dx.q.3`
-  - EN: What do the roots look like?
-  - BM: Bagaimana rupa akarnya?
-- [ ] `j.dx.q.4`
-  - EN: Anything else recently? (tap all that apply)
-  - BM: Ada apa-apa lagi kebelakangan ini? (tekan semua yang berkaitan)
-- [ ] `j.dx.where.old`
-  - EN: Older, lower leaves
-  - BM: Daun tua di bawah
-- [ ] `j.dx.where.young`
-  - EN: Young, upper leaves
-  - BM: Daun muda di atas
-- [ ] `j.dx.where.tips`
-  - EN: Growing tips or fruit
-  - BM: Hujung pucuk atau buah
-- [ ] `j.dx.where.whole`
-  - EN: Whole plant, or patches in the field
-  - BM: Seluruh pokok, atau tompok di ladang
-- [ ] `j.dx.look.yellow`
-  - EN: Yellow all over
-  - BM: Kuning seluruhnya
-- [ ] `j.dx.look.inter`
-  - EN: Yellow between green veins
-  - BM: Kuning di antara urat yang hijau
-- [ ] `j.dx.look.edges`
-  - EN: Brown, scorched edges
-  - BM: Tepi perang seperti hangus
-- [ ] `j.dx.look.purple`
-  - EN: Dark or purple
-  - BM: Gelap atau keunguan
-- [ ] `j.dx.look.small`
-  - EN: Small, narrow or bunched leaves
-  - BM: Daun kecil, sempit atau berkelompok
-- [ ] `j.dx.look.dead`
-  - EN: Dead tips, cracks or rotting fruit ends
-  - BM: Hujung mati, merekah atau hujung buah reput
-- [ ] `j.dx.soil.normal`
-  - EN: Normal
-  - BM: Biasa
-- [ ] `j.dx.soil.dry`
-  - EN: Very dry
-  - BM: Sangat kering
-- [ ] `j.dx.soil.wet`
-  - EN: Waterlogged or flooded
-  - BM: Bertakung air atau banjir
-- [ ] `j.dx.roots.ok`
-  - EN: White and healthy
-  - BM: Putih dan sihat
-- [ ] `j.dx.roots.bad`
-  - EN: Brown, few or rotten
-  - BM: Perang, sedikit atau reput
-- [ ] `j.dx.roots.unk`
-  - EN: Not checked yet
-  - BM: Belum diperiksa
-- [ ] `j.dx.hist.herb`
-  - EN: Herbicide sprayed nearby
-  - BM: Racun rumpai disembur berdekatan
-- [ ] `j.dx.hist.fert`
-  - EN: Fertiliser or spray just applied
-  - BM: Baja atau semburan baru diberi
-- [ ] `j.dx.hist.pests`
-  - EN: Insects seen
-  - BM: Ada serangga
-- [ ] `j.dx.hist.hard`
-  - EN: Hard, compacted soil
-  - BM: Tanah keras dan padat
-- [ ] `j.dx.rNut`
-  - EN: Nutrient shortages that fit
-  - BM: Kekurangan nutrien yang sepadan
-- [ ] `j.dx.rOther`
-  - EN: Other causes to rule out
-  - BM: Punca lain yang perlu disingkirkan
-- [ ] `j.dx.rCheck`
-  - EN: What to check next
-  - BM: Apa yang perlu diperiksa seterusnya
-- [ ] `j.dx.noNut`
-  - EN: This guide has no specific match for that combination. That does not rule out a nutrient shortage: check the symptom finder and confirm with a test.
-  - BM: Panduan ini tiada padanan khusus untuk gabungan itu. Ini tidak menolak kemungkinan kekurangan nutrien: semak pencari simptom dan sahkan dengan ujian.
-- [ ] `j.dx.pick`
-  - EN: Choose where the problem started and what it looks like to see possible nutrient causes.
-  - BM: Pilih di mana masalah bermula dan bagaimana rupanya untuk melihat kemungkinan punca nutrien.
-- [ ] `j.dx.other.dry`
-  - EN: Drought: a shortage of water alone can produce signs that look like a nutrient shortage.[msu9]
-  - BM: Kemarau: kekurangan air sahaja boleh menghasilkan tanda yang kelihatan seperti kekurangan nutrien.[msu9]
-- [ ] `j.dx.other.wet`
-  - EN: Waterlogging: roots run short of oxygen,[bailey] and too much water can produce signs that look like a nutrient shortage.[msu9]
-  - BM: Tanah bertakung air: akar kekurangan oksigen,[bailey] dan air yang terlalu banyak boleh menghasilkan tanda yang kelihatan seperti kekurangan nutrien.[msu9]
-- [ ] `j.dx.other.bad`
-  - EN: Root disease or root damage: disease can produce signs that look like a nutrient shortage, so check the roots.[msu9]
-  - BM: Penyakit atau kerosakan akar: penyakit boleh menghasilkan tanda yang kelihatan seperti kekurangan nutrien, jadi periksa akarnya.[msu9]
-- [ ] `j.dx.other.herb`
-  - EN: Herbicide injury: drift or residues can produce signs that look like a nutrient shortage.[msu9]
-  - BM: Kecederaan racun rumpai: hanyutan atau baki racun boleh menghasilkan tanda yang kelihatan seperti kekurangan nutrien.[msu9]
-- [ ] `j.dx.other.fert`
-  - EN: Fertiliser or spray burn: a strong dose close to the plant can scorch roots and leaves.[fao29][msu9]
-  - BM: Terbakar baja atau semburan: dos pekat dekat pokok boleh menghanguskan akar dan daun.[fao29][msu9]
-- [ ] `j.dx.other.pests`
-  - EN: Insects: their damage can look like hunger signs.[msu9]
-  - BM: Serangga: kerosakan yang dibuatnya boleh kelihatan seperti tanda kelaparan.[msu9]
-- [ ] `j.dx.other.hard`
-  - EN: Compacted soil: it can also produce signs that look like a nutrient shortage.[msu9]
-  - BM: Tanah padat: ia juga boleh menghasilkan tanda yang kelihatan seperti kekurangan nutrien.[msu9]
-- [ ] `j.dx.other.whole`
-  - EN: Patches: note where they are. Low spots, slopes and changes in soil can point to water or soil problems rather than one nutrient.[msu9]
-  - BM: Tompok: catat di mana ia berlaku. Kawasan rendah, cerun dan perubahan jenis tanah boleh menunjukkan masalah air atau tanah dan bukan satu nutrien.[msu9]
-- [ ] `j.dx.other.always`
-  - EN: Plant disease is always worth ruling out, and more than one shortage can happen at the same time.[msu9]
-  - BM: Penyakit tumbuhan sentiasa perlu disingkirkan, dan lebih daripada satu kekurangan boleh berlaku serentak.[msu9]
-- [ ] `j.dx.checks.0`
-  - EN: Compare affected plants with healthy ones of the same crop nearby. Write down the crop, its growth stage, where in the field the problem is, and when it started.[msu9]
-  - BM: Bandingkan pokok yang terjejas dengan pokok sihat daripada tanaman yang sama berdekatan. Catat tanaman, peringkat pertumbuhannya, lokasi masalah di ladang, dan bila ia bermula.[msu9]
-- [ ] `j.dx.checks.1`
-  - EN: Dig up one affected plant and one healthy plant and compare the roots.
-  - BM: Cabut satu pokok yang terjejas dan satu pokok yang sihat, kemudian bandingkan akarnya.
-- [ ] `j.dx.checks.2`
-  - EN: Confirm with a soil test and a plant tissue test. For a tissue test, the youngest mature leaf is usually sampled from 20 to 30 plants.[msu9]
-  - BM: Sahkan dengan ujian tanah dan ujian tisu pokok. Untuk ujian tisu, daun matang yang paling muda biasanya diambil daripada 20 hingga 30 pokok.[msu9]
-- [ ] `j.dx.checks.3`
-  - EN: Remember that a crop can be short of a nutrient before any sign shows, so regular testing catches problems earlier.[msu9]
-  - BM: Ingat bahawa tanaman boleh kekurangan nutrien sebelum ada tanda, jadi ujian berkala dapat mengesan masalah lebih awal.[msu9]
-- [ ] `j.dx.reset`
-  - EN: Start again
-  - BM: Mula semula
-- [ ] `j.ff.title`
-  - EN: From flower to fruit
-  - BM: Dari bunga ke buah
-- [ ] `j.ff.tag`
-  - EN: Step by step
-  - BM: Langkah demi langkah
-- [ ] `j.ff.play`
-  - EN: ▶ Play
-  - BM: ▶ Main
-- [ ] `j.ff.stop`
-  - EN: ■ Stop
-  - BM: ■ Henti
-- [ ] `j.ff.seedless`
-  - EN: Seedless bananas
-  - BM: Pisang tanpa biji
-- [ ] `j.ff.steps.0.0`
-  - EN: The flower opens
-  - BM: Bunga kembang
-- [ ] `j.ff.steps.0.1`
-  - EN: The flower opens and the anthers release pollen.[openstax322]
-  - BM: Bunga kembang dan anter melepaskan debunga.[openstax322]
-- [ ] `j.ff.steps.1.0`
-  - EN: Pollination
-  - BM: Pendebungaan
-- [ ] `j.ff.steps.1.1`
-  - EN: Pollen is carried from an anther to a stigma. Bees are the main pollinators of most fruit trees, and many grasses are pollinated by wind.[openstax322] Rice is mostly self-pollinated: most pollen lands on the stigma of the same flower, and crossing between neighbouring plants in the field is usually below 1%.[gealy] Maize is the opposite: wind carries pollen from the tassels of other plants to the silks, so most of its seed comes from cross-pollination.[oecdmaize]
-  - BM: Debunga dibawa dari anter ke stigma. Lebah ialah pendebunga utama kebanyakan pokok buah, dan banyak rumput didebungakan oleh angin.[openstax322] Padi kebanyakannya mendebunga sendiri: kebanyakan debunga jatuh pada stigma bunga yang sama, dan kacukan antara pokok bersebelahan di sawah biasanya kurang daripada 1%.[gealy] Jagung pula sebaliknya: angin membawa debunga dari jambak bunga jantan pokok lain ke rambut jagung, jadi kebanyakan bijinya terhasil daripada pendebungaan kacuk.[oecdmaize]
-- [ ] `j.ff.steps.2.0`
-  - EN: The pollen tube grows
-  - BM: Tiub debunga tumbuh
-- [ ] `j.ff.steps.2.1`
-  - EN: A pollen grain on the stigma grows a tube down through the style to an ovule. The tube carries two sperm cells.[openstax322]
-  - BM: Butir debunga di atas stigma menumbuhkan tiub ke bawah melalui stil hingga ke ovul. Tiub itu membawa dua sel sperma.[openstax322]
-- [ ] `j.ff.steps.3.0`
-  - EN: Fertilisation
-  - BM: Persenyawaan
-- [ ] `j.ff.steps.3.1`
-  - EN: In the ovule, one sperm fertilises the egg. This forms the zygote, which grows into the seed's embryo. The other sperm fertilises the central cell, which holds two polar nuclei. This starts the endosperm, the seed's food store. Two fertilisations happen, so it is called double fertilisation.[openstax322]
-  - BM: Di dalam ovul, satu sperma mensenyawakan sel telur. Ini membentuk zigot, yang tumbuh menjadi embrio biji. Sperma yang satu lagi mensenyawakan sel tengah, yang mengandungi dua nukleus kutub. Ini memulakan endosperma, iaitu simpanan makanan biji. Dua persenyawaan berlaku, jadi ia dipanggil persenyawaan ganda dua.[openstax322]
-- [ ] `j.ff.steps.4.0`
-  - EN: The fruit sets
-  - BM: Buah terbentuk
-- [ ] `j.ff.steps.4.1`
-  - EN: Each fertilised ovule grows into a seed, and the ovary around them swells into the fruit.[openstax322]
-  - BM: Setiap ovul yang disenyawakan tumbuh menjadi biji, dan ovari yang mengelilinginya membengkak menjadi buah.[openstax322]
-- [ ] `j.ff.steps.5.0`
-  - EN: The fruit ripens
-  - BM: Buah masak
-- [ ] `j.ff.steps.5.1`
-  - EN: The fruit ripens around its seeds. In banana, mango and tomato, ripening is switched on by ethylene (Lesson 7).[openstax][kitinoja]
-  - BM: Buah masak di sekeliling bijinya. Pada pisang, mangga dan tomato, pemasakan dihidupkan oleh etilena (Pelajaran 7).[openstax][kitinoja]
-- [ ] `j.ff.seedlessText`
-  - EN: Some crops skip pollination. In cultivated bananas the ovary grows into fruit without it, so the fruit is usually seedless.[mg040]
-  - BM: Sesetengah tanaman melangkau pendebungaan. Pada pisang yang ditanam, ovari tumbuh menjadi buah tanpa pendebungaan, jadi buahnya biasanya tiada biji.[mg040]
-- [ ] `j.ff.farm`
-  - EN: On the farm: poor fruit set often means trouble at step 2 or 3. Too few pollinating insects means fewer flowers are pollinated,[openstax322] and heat at flowering can kill pollen (Lesson 8).[hatfield]
-  - BM: Di kebun: buah yang kurang menjadi selalunya bermaksud masalah pada langkah 2 atau 3. Terlalu sedikit serangga pendebunga bermaksud kurang bunga didebungakan,[openstax322] dan cuaca panas semasa berbunga boleh membunuh debunga (Pelajaran 8).[hatfield]
-- [ ] `j.ff.lab.anther`
-  - EN: anther
-  - BM: anter
-- [ ] `j.ff.lab.pollen`
-  - EN: pollen
-  - BM: debunga
-- [ ] `j.ff.lab.stigma`
-  - EN: stigma
-  - BM: stigma
-- [ ] `j.ff.lab.style`
-  - EN: style
-  - BM: stil
-- [ ] `j.ff.lab.ovule`
-  - EN: ovule
-  - BM: ovul
-- [ ] `j.ff.lab.ovary`
-  - EN: ovary
-  - BM: ovari
-- [ ] `j.ff.lab.bee`
-  - EN: bee
-  - BM: lebah
-- [ ] `j.ff.lab.tube`
-  - EN: pollen tube
-  - BM: tiub debunga
-- [ ] `j.ff.lab.egg`
-  - EN: egg
-  - BM: sel telur
-- [ ] `j.ff.lab.sperm`
-  - EN: sperm
-  - BM: sperma
-- [ ] `j.ff.lab.embryo`
-  - EN: embryo
-  - BM: embrio
-- [ ] `j.ff.lab.endo`
-  - EN: endosperm
-  - BM: endosperma
-- [ ] `j.ff.lab.seed`
-  - EN: seed
-  - BM: biji
-- [ ] `j.ff.lab.fruit`
-  - EN: fruit
-  - BM: buah
-- [ ] `j.ff.lab.noseed`
-  - EN: no seeds
-  - BM: tiada biji
-- [ ] `j.germ.title`
-  - EN: Seed sowing simulator
-  - BM: Simulasi menyemai biji
-- [ ] `j.germ.tag`
-  - EN: Tap to try
-  - BM: Ketik untuk cuba
-- [ ] `j.germ.sow`
-  - EN: ▶ Sow
-  - BM: ▶ Semai
-- [ ] `j.germ.stop`
-  - EN: ■ Stop
-  - BM: ■ Henti
-- [ ] `j.germ.aria`
-  - EN: Cross-section of soil showing a seed and, as it germinates, its root and shoot
-  - BM: Keratan rentas tanah yang menunjukkan biji benih serta akar dan pucuknya semasa bercambah
-- [ ] `j.germ.labels.s`
-  - EN: Seed
-  - BM: Biji
-- [ ] `j.germ.labels.w`
-  - EN: Soil water
-  - BM: Air tanah
-- [ ] `j.germ.labels.t`
-  - EN: Soil warmth
-  - BM: Kehangatan tanah
-- [ ] `j.germ.labels.d`
-  - EN: Sowing depth
-  - BM: Kedalaman semaian
-- [ ] `j.germ.seeds.maize`
-  - EN: Maize
-  - BM: Jagung
-- [ ] `j.germ.seeds.bean`
-  - EN: Bean
-  - BM: Kacang
-- [ ] `j.germ.seeds.rice`
-  - EN: Rice
-  - BM: Padi
-- [ ] `j.germ.seeds.sawi`
-  - EN: Sawi
-  - BM: Sawi
-- [ ] `j.germ.water.0`
-  - EN: Dry
-  - BM: Kering
-- [ ] `j.germ.water.1`
-  - EN: Moist
-  - BM: Lembap
-- [ ] `j.germ.water.2`
-  - EN: Flooded
-  - BM: Banjir
-- [ ] `j.germ.temp.0`
-  - EN: Cold
-  - BM: Sejuk
-- [ ] `j.germ.temp.1`
-  - EN: Warm
-  - BM: Hangat
-- [ ] `j.germ.depth.0`
-  - EN: About 2× its width
-  - BM: Kira-kira 2× lebarnya
-- [ ] `j.germ.depth.1`
-  - EN: Far too deep
-  - BM: Terlalu dalam
-- [ ] `j.germ.stages.0`
-  - EN: Sown
-  - BM: Disemai
-- [ ] `j.germ.stages.1`
-  - EN: Takes up water
-  - BM: Menyerap air
-- [ ] `j.germ.stages.2`
-  - EN: Root comes out
-  - BM: Akar keluar
-- [ ] `j.germ.stages.3`
-  - EN: Shoot pushes up
-  - BM: Pucuk menolak ke atas
-- [ ] `j.germ.stages.4`
-  - EN: Seedling in the light
-  - BM: Anak benih mendapat cahaya
-- [ ] `j.germ.stageText.0`
-  - EN: Choose a seed and the conditions, then press Sow.
-  - BM: Pilih biji dan keadaannya, kemudian tekan Semai.
-- [ ] `j.germ.stageText.1`
-  - EN: The seed takes up water. The resting embryo inside starts to grow again.[openstax322]
-  - BM: Biji menyerap air. Embrio yang berehat di dalamnya mula tumbuh semula.[openstax322]
-- [ ] `j.germ.stageText.2`
-  - EN: The first root breaks out of the seed and grows down.[openstax322]
-  - BM: Akar pertama keluar dari biji dan tumbuh ke bawah.[openstax322]
-- [ ] `j.germ.stageText.3`
-  - EN: The shoot grows up through the soil, fed by the seed's stored food. In maize and rice a sheath (the coleoptile) protects it. In beans the stem bends into a hook that shields the shoot tip.[openstax322]
-  - BM: Pucuk tumbuh ke atas melalui tanah, menggunakan makanan simpanan biji. Pada jagung dan padi, satu sarung (koleoptil) melindunginya. Pada kacang, batang melengkung seperti cangkuk yang melindungi hujung pucuk.[openstax322]
-- [ ] `j.germ.stageText.4`
-  - EN: The shoot reaches the light. The leaves open and start making food.[openstax322]
-  - BM: Pucuk sampai ke cahaya. Daun terbuka dan mula membuat makanan.[openstax322]
-- [ ] `j.germ.end.ok.0`
-  - EN: Success: a healthy seedling
-  - BM: Berjaya: anak benih yang sihat
-- [ ] `j.germ.end.ok.1`
-  - EN: Water and warmth woke the seed. It lived on its stored food until its first leaves reached the light.[openstax322][umnseeds]
-  - BM: Air dan kehangatan membangunkan biji. Ia hidup daripada makanan simpanannya sehingga daun pertamanya mendapat cahaya.[openstax322][umnseeds]
-- [ ] `j.germ.end.deepBig.0`
-  - EN: Success: a big seed copes
-  - BM: Berjaya: biji besar mampu
-- [ ] `j.germ.end.deepBig.1`
-  - EN: Big seeds hold enough stored food to push a shoot up from deeper soil.[openstax322] Even so, sowing too deep can delay emergence and weaken seedlings, so sow at the recommended depth.[ncsudeep]
-  - BM: Biji besar menyimpan cukup makanan untuk menolak pucuk naik dari tanah yang lebih dalam.[openstax322] Namun, semaian terlalu dalam boleh melambatkan kemunculan dan melemahkan anak benih, jadi semai pada kedalaman yang disyorkan.[ncsudeep]
-- [ ] `j.germ.end.dry.0`
-  - EN: Nothing happens
-  - BM: Tiada apa-apa berlaku
-- [ ] `j.germ.end.dry.1`
-  - EN: Without water the seed stays resting. It is still alive and can wait for rain.[openstax322]
-  - BM: Tanpa air, biji terus berehat. Ia masih hidup dan boleh menunggu hujan.[openstax322]
-- [ ] `j.germ.end.flood.0`
-  - EN: The seed rots
-  - BM: Biji reput
-- [ ] `j.germ.end.flood.1`
-  - EN: Most seeds cannot germinate without oxygen.[magneschi] Water filling the soil pores pushes the air out,[wiebold] so the seed sits in airless soil and rots.[ucdrag]
-  - BM: Kebanyakan biji tidak boleh bercambah tanpa oksigen.[magneschi] Air yang memenuhi liang tanah menolak keluar udara,[wiebold] jadi biji terbiar dalam tanah tanpa udara dan reput.[ucdrag]
-- [ ] `j.germ.end.riceFlood.0`
-  - EN: Rice starts under water
-  - BM: Padi bermula di bawah air
-- [ ] `j.germ.end.riceFlood.1`
-  - EN: Rice is the exception. Without oxygen its seed still germinates: the hollow coleoptile grows long, like a snorkel reaching up towards air, while the root and first leaf wait.[magneschi]
-  - BM: Padi ialah pengecualian. Tanpa oksigen, bijinya tetap bercambah: koleoptil yang berongga memanjang seperti snorkel yang menjangkau ke arah udara, manakala akar dan daun pertama menunggu.[magneschi]
-- [ ] `j.germ.end.cold.0`
-  - EN: Slow, and at risk
-  - BM: Lambat dan berisiko
-- [ ] `j.germ.end.cold.1`
-  - EN: In cold soil the seed is slow to grow, and slow seedlings are more likely to be killed by damping-off.[umnseeds]
-  - BM: Dalam tanah sejuk, biji lambat tumbuh, dan anak benih yang lambat lebih mudah dibunuh oleh reput rebah.[umnseeds]
-- [ ] `j.germ.end.deepSmall.0`
-  - EN: The shoot runs out of food
-  - BM: Pucuk kehabisan makanan
-- [ ] `j.germ.end.deepSmall.1`
-  - EN: A small seed carries little stored food. Buried this deep, the shoot uses it all up before it reaches the surface. Sow small seeds shallow.[openstax322][ncsudeep]
-  - BM: Biji kecil membawa sedikit makanan simpanan. Jika ditanam sedalam ini, pucuk menghabiskannya sebelum sampai ke permukaan. Semai biji kecil secara cetek.[openstax322][ncsudeep]
-- [ ] `j.germ.test.intro`
-  - EN: Count 50 or 100 seeds onto a damp paper towel, roll it up and keep it moist (not soaking) in a plastic bag at room temperature. After 3 to 7 days, depending on the crop, count the seeds that sprouted.[uaexgerm][ucdrag]
-  - BM: Kira 50 atau 100 biji di atas tuala kertas yang lembap, gulung, dan simpan lembap (bukan basah kuyup) dalam beg plastik pada suhu bilik. Selepas 3 hingga 7 hari, bergantung pada tanaman, kira biji yang bercambah.[uaexgerm][ucdrag]
-- [ ] `j.germ.test.n`
-  - EN: Seeds tested
-  - BM: Biji yang diuji
-- [ ] `j.germ.test.k`
-  - EN: Seeds that sprouted
-  - BM: Biji yang bercambah
-- [ ] `j.germ.test.pct`
-  - EN: Germination
-  - BM: Percambahan
-- [ ] `j.germ.test.good`
-  - EN: {p}% is good seed. To raise 100 plants, sow about {s} seeds.[uaexgerm]
-  - BM: {p}% ialah biji yang baik. Untuk mendapat 100 pokok, semai kira-kira {s} biji.[uaexgerm]
-- [ ] `j.germ.test.low`
-  - EN: Only {p}%. Below 85%, divide your normal seeding rate by the germination rate: to raise 100 plants, sow about {s} seeds. Or buy fresher seed.[uaexgerm][umnseeds]
-  - BM: Hanya {p}%. Jika kurang daripada 85%, bahagikan kadar semaian biasa dengan kadar percambahan: untuk mendapat 100 pokok, semai kira-kira {s} biji. Atau beli biji yang lebih baharu.[uaexgerm][umnseeds]
-- [ ] `j.germ.test.none`
-  - EN: None sprouted. This seed is probably dead. Do not sow it.
-  - BM: Tiada yang bercambah. Biji ini mungkin sudah mati. Jangan semai.
-- [ ] `j.germ.rice.0.0`
-  - EN: Sheath grows, root waits
-  - BM: Sarung memanjang, akar menunggu
-- [ ] `j.germ.rice.0.1`
-  - EN: Without oxygen the root and first leaf of rice do not grow, but the coleoptile still lengthens.[magneschi]
-  - BM: Tanpa oksigen, akar dan daun pertama padi tidak tumbuh, tetapi koleoptil tetap memanjang.[magneschi]
-- [ ] `j.germ.rice.1.0`
-  - EN: Snorkel reaches up
-  - BM: Snorkel menjangkau ke atas
-- [ ] `j.germ.rice.1.1`
-  - EN: The hollow coleoptile keeps growing up towards the better-aired water, like a snorkel, so oxygen can reach the seed.[magneschi]
-  - BM: Koleoptil yang berongga terus tumbuh ke arah air yang lebih banyak udara, seperti snorkel, supaya oksigen sampai ke biji.[magneschi]
-- [ ] `j.gloss.eyebrow`
-  - EN: Word list
-  - BM: Senarai istilah
-- [ ] `j.gloss.title`
-  - EN: Glossary
-  - BM: Glosari
-- [ ] `j.gloss.lede`
-  - EN: Key words from all the lessons, in English, Chinese and Malay. Tap a lesson link to see the word in action.
-  - BM: Istilah penting daripada semua pelajaran, dalam bahasa Inggeris, Cina dan Melayu. Ketik pautan pelajaran untuk melihat istilah itu digunakan.
-- [ ] `j.gloss.search`
-  - EN: Search in any language
-  - BM: Cari dalam mana-mana bahasa
-- [ ] `j.gloss.none`
-  - EN: No word matches. Try fewer letters.
-  - BM: Tiada istilah yang sepadan. Cuba taip lebih sedikit huruf.
-- [ ] `j.gloss.count`
-  - EN: {n} words
-  - BM: {n} istilah
-- [ ] `j.gloss.go`
-  - EN: Lesson {n}: {name}
-  - BM: Pelajaran {n}: {name}
-- [ ] `j.gloss.items.monocot.0`
-  - EN: Monocot
-  - BM: Monokotiledon
-- [ ] `j.gloss.items.monocot.1`
-  - EN: A flowering plant whose seedling has one seed leaf, such as rice, maize and oil palm. Its leaves usually have parallel veins and its roots are fibrous.[esau]
-  - BM: Tumbuhan berbunga yang anak benihnya mempunyai satu daun benih, seperti padi, jagung dan kelapa sawit. Daunnya biasanya berurat selari dan akarnya serabut.[esau]
-- [ ] `j.gloss.items.dicot.0`
-  - EN: Dicot
-  - BM: Dikotiledon
-- [ ] `j.gloss.items.dicot.1`
-  - EN: A flowering plant whose seedling has two seed leaves, such as beans, chilli and durian. Its leaves usually have a network of veins, and many have a taproot.[esau]
-  - BM: Tumbuhan berbunga yang anak benihnya mempunyai dua daun benih, seperti kacang, cili dan durian. Daunnya biasanya berurat jala, dan banyak yang mempunyai akar tunjang.[esau]
-- [ ] `j.gloss.items.cotyledon.0`
-  - EN: Seed leaf (cotyledon)
-  - BM: Daun benih (kotiledon)
-- [ ] `j.gloss.items.cotyledon.1`
-  - EN: The first leaf or leaves of the embryo inside a seed. Monocots have one, dicots have two.[esau]
-  - BM: Daun pertama atau sepasang daun pertama embrio di dalam biji. Monokotiledon ada satu, dikotiledon ada dua.[esau]
-- [ ] `j.gloss.items.xylem.0`
-  - EN: Xylem
-  - BM: Xilem
-- [ ] `j.gloss.items.xylem.1`
-  - EN: Tubes that carry water and dissolved minerals one way, from the roots up to the leaves.[taiz]
-  - BM: Salur yang membawa air dan mineral terlarut sehala, dari akar naik ke daun.[taiz]
-- [ ] `j.gloss.items.phloem.0`
-  - EN: Phloem
-  - BM: Floem
-- [ ] `j.gloss.items.phloem.1`
-  - EN: Tissue that carries sugar from the leaves to wherever it is needed or stored.[taiz]
-  - BM: Tisu yang membawa gula dari daun ke tempat ia diperlukan atau disimpan.[taiz]
-- [ ] `j.gloss.items.stomata.0`
-  - EN: Stomata
-  - BM: Stoma
-- [ ] `j.gloss.items.stomata.1`
-  - EN: Tiny pores, mostly on the underside of leaves. Carbon dioxide comes in and water vapour goes out through them. Two guard cells open and close each pore.[hetherington][taiz]
-  - BM: Liang halus, kebanyakannya di bahagian bawah daun. Karbon dioksida masuk dan wap air keluar melaluinya. Dua sel pengawal membuka dan menutup setiap liang.[hetherington][taiz]
-- [ ] `j.gloss.items.roothair.0`
-  - EN: Root hair
-  - BM: Akar rambut
-- [ ] `j.gloss.items.roothair.1`
-  - EN: A fine outgrowth near the root tip that greatly increases the surface for taking up water and minerals.[openstax303]
-  - BM: Unjuran halus berhampiran hujung akar yang sangat menambah luas permukaan untuk menyerap air dan mineral.[openstax303]
-- [ ] `j.gloss.items.cambium.0`
-  - EN: Cambium
-  - BM: Kambium
-- [ ] `j.gloss.items.cambium.1`
-  - EN: A thin layer of dividing cells between the xylem and phloem of dicot stems. It makes stems thicken, and grafting depends on it. Palms have none.[umn_graft][broschat_palm]
-  - BM: Lapisan nipis sel yang membahagi di antara xilem dan floem batang dikotiledon. Ia menebalkan batang, dan cantuman bergantung padanya. Palma tidak mempunyainya.[umn_graft][broschat_palm]
-- [ ] `j.gloss.items.pollination.0`
-  - EN: Pollination
-  - BM: Pendebungaan
-- [ ] `j.gloss.items.pollination.1`
-  - EN: The transfer of pollen from an anther to a stigma, by insects, wind, or within the same flower.[openstax322]
-  - BM: Pemindahan debunga dari anter ke stigma, oleh serangga, angin, atau dalam bunga yang sama.[openstax322]
-- [ ] `j.gloss.items.doublefert.0`
-  - EN: Double fertilisation
-  - BM: Persenyawaan ganda dua
-- [ ] `j.gloss.items.doublefert.1`
-  - EN: In flowering plants, one sperm fertilises the egg, which becomes the embryo, and a second sperm fertilises the central cell, which becomes the endosperm.[openstax322]
-  - BM: Pada tumbuhan berbunga, satu sperma mensenyawakan sel telur, yang menjadi embrio, dan sperma kedua mensenyawakan sel tengah, yang menjadi endosperma.[openstax322]
-- [ ] `j.gloss.items.photosynthesis.0`
-  - EN: Photosynthesis
-  - BM: Fotosintesis
-- [ ] `j.gloss.items.photosynthesis.1`
-  - EN: The process by which green leaves use light energy to make sugar from carbon dioxide and water, giving off oxygen.[taiz]
-  - BM: Proses daun hijau menggunakan tenaga cahaya untuk membuat gula daripada karbon dioksida dan air, sambil membebaskan oksigen.[taiz]
-- [ ] `j.gloss.items.chlorophyll.0`
-  - EN: Chlorophyll
-  - BM: Klorofil
-- [ ] `j.gloss.items.chlorophyll.1`
-  - EN: The green pigment in leaves that captures light. The plant needs nitrogen and magnesium to build it.[marschner]
-  - BM: Pigmen hijau dalam daun yang menangkap cahaya. Tumbuhan memerlukan nitrogen dan magnesium untuk membinanya.[marschner]
-- [ ] `j.gloss.items.c3.0`
-  - EN: C3 crop
-  - BM: Tanaman C3
-- [ ] `j.gloss.items.c3.1`
-  - EN: A crop that fixes carbon dioxide straight into sugar in one kind of leaf cell. Most crops work this way, including rice, wheat and soybean.[langdale]
-  - BM: Tanaman yang mengikat karbon dioksida terus menjadi gula dalam satu jenis sel daun. Kebanyakan tanaman begini, termasuk padi, gandum dan kacang soya.[langdale]
-- [ ] `j.gloss.items.c4.0`
-  - EN: C4 crop
-  - BM: Tanaman C4
-- [ ] `j.gloss.items.c4.1`
-  - EN: A crop with an extra step that pumps carbon dioxide into the cells around its leaf veins, so it keeps working in heat and strong sun. Maize, sugarcane and sorghum are C4.[langdale][sage]
-  - BM: Tanaman dengan satu langkah tambahan yang mengepam karbon dioksida ke dalam sel di sekeliling urat daun, jadi ia terus berfungsi dalam panas dan cahaya terik. Jagung, tebu dan sekoi ialah C4.[langdale][sage]
-- [ ] `j.gloss.items.cam.0`
-  - EN: CAM crop
-  - BM: Tanaman CAM
-- [ ] `j.gloss.items.cam.1`
-  - EN: A crop that opens its stomata at night, stores carbon dioxide as an acid and turns it into sugar by day, which saves water. Pineapple is an example.[openstax8][ming]
-  - BM: Tanaman yang membuka stoma pada waktu malam, menyimpan karbon dioksida sebagai asid dan menukarnya kepada gula pada waktu siang, sekali gus menjimatkan air. Nanas ialah contohnya.[openstax8][ming]
-- [ ] `j.gloss.items.respiration.0`
-  - EN: Respiration
-  - BM: Respirasi
-- [ ] `j.gloss.items.respiration.1`
-  - EN: The process by which every living cell uses oxygen to break down sugar for energy, day and night.[taiz]
-  - BM: Proses setiap sel hidup menggunakan oksigen untuk memecahkan gula bagi mendapatkan tenaga, siang dan malam.[taiz]
-- [ ] `j.gloss.items.breakeven.0`
-  - EN: Break-even point
-  - BM: Titik keseimbangan
-- [ ] `j.gloss.items.breakeven.1`
-  - EN: The light level at which a leaf makes exactly as much sugar as it uses up in respiration. Below it, the leaf costs the plant more than it earns.[taiz]
-  - BM: Aras cahaya ketika daun membuat gula tepat sebanyak yang digunakannya dalam respirasi. Di bawahnya, daun lebih banyak membelanjakan daripada memperoleh.[taiz]
-- [ ] `j.gloss.items.waterpot.0`
-  - EN: Water potential
-  - BM: Keupayaan air
-- [ ] `j.gloss.items.waterpot.1`
-  - EN: A measure of how freely water can move. Water flows from higher to lower water potential. Dissolved sugars and salts lower it; pressure raises it.[openstax305]
-  - BM: Ukuran sejauh mana air bebas bergerak. Air mengalir dari keupayaan air tinggi ke rendah. Gula dan garam terlarut menurunkannya; tekanan menaikkannya.[openstax305]
-- [ ] `j.gloss.items.osmosis.0`
-  - EN: Osmosis
-  - BM: Osmosis
-- [ ] `j.gloss.items.osmosis.1`
-  - EN: The movement of water through a cell membrane towards lower water potential, usually towards the side with more dissolved substances.[openstax305]
-  - BM: Pergerakan air melalui membran sel ke arah keupayaan air yang lebih rendah, biasanya ke sebelah yang lebih banyak bahan terlarut.[openstax305]
-- [ ] `j.gloss.items.turgor.0`
-  - EN: Turgor
-  - BM: Turgor
-- [ ] `j.gloss.items.turgor.1`
-  - EN: The pressure of water inside a plant cell pushing against its wall. It keeps leaves and young stems firm; when it falls, the plant wilts.[openstax305][scoffoni]
-  - BM: Tekanan air di dalam sel tumbuhan yang menolak dinding sel. Ia memastikan daun dan batang muda tegang; apabila ia turun, tumbuhan layu.[openstax305][scoffoni]
-- [ ] `j.gloss.items.transpiration.0`
-  - EN: Transpiration
-  - BM: Transpirasi
-- [ ] `j.gloss.items.transpiration.1`
-  - EN: The loss of water vapour from leaves, mainly through the stomata. It pulls water up through the xylem.[openstax305]
-  - BM: Kehilangan wap air dari daun, terutamanya melalui stoma. Ia menarik air naik melalui xilem.[openstax305]
-- [ ] `j.gloss.items.cohesion.0`
-  - EN: Cohesion
-  - BM: Kohesi
-- [ ] `j.gloss.items.cohesion.1`
-  - EN: The pull between water molecules that keeps the water in the xylem moving as one unbroken column.[openstax305]
-  - BM: Tarikan antara molekul air yang memastikan air dalam xilem bergerak sebagai satu turus yang tidak terputus.[openstax305]
-- [ ] `j.gloss.items.vpd.0`
-  - EN: Vapour pressure deficit (VPD)
-  - BM: Defisit tekanan wap (VPD)
-- [ ] `j.gloss.items.vpd.1`
-  - EN: The drying power of the air. Hot, dry air has a high VPD and pulls water from leaves faster; cool, humid air has a low VPD.[fao56]
-  - BM: Kuasa pengering udara. Udara panas dan kering mempunyai VPD tinggi dan menarik air dari daun lebih cepat; udara sejuk dan lembap mempunyai VPD rendah.[fao56]
-- [ ] `j.gloss.items.wilting.0`
-  - EN: Wilting
-  - BM: Layu
-- [ ] `j.gloss.items.wilting.1`
-  - EN: Drooping of leaves and young stems when their cells lose pressure because water is lost faster than the roots take it up.[scoffoni]
-  - BM: Daun dan batang muda terkulai apabila selnya kehilangan tekanan kerana air hilang lebih cepat daripada yang diserap oleh akar.[scoffoni]
-- [ ] `j.gloss.items.source.0`
-  - EN: Source
-  - BM: Sumber
-- [ ] `j.gloss.items.source.1`
-  - EN: A plant part that supplies sugar to the rest of the plant, mainly the mature leaves.[knoblauch]
-  - BM: Bahagian tumbuhan yang membekalkan gula kepada bahagian lain, terutamanya daun matang.[knoblauch]
-- [ ] `j.gloss.items.sink.0`
-  - EN: Sink
-  - BM: Sinki
-- [ ] `j.gloss.items.sink.1`
-  - EN: A plant part that uses or stores sugar, such as roots, shoot tips, flowers, fruit, seeds and tubers.[knoblauch]
-  - BM: Bahagian tumbuhan yang menggunakan atau menyimpan gula, seperti akar, hujung pucuk, bunga, buah, biji dan ubi.[knoblauch]
-- [ ] `j.gloss.items.girdling.0`
-  - EN: Ring-barking (girdling)
-  - BM: Gelang kulit
-- [ ] `j.gloss.items.girdling.1`
-  - EN: Removing a ring of bark. This cuts the phloem, so sugar cannot pass the cut. Marcotting uses it on purpose.[propg][lemoine]
-  - BM: Membuang segelang kulit kayu. Ini memotong floem, jadi gula tidak dapat melepasi potongan itu. Tut menggunakannya dengan sengaja.[propg][lemoine]
-- [ ] `j.gloss.items.macro.0`
-  - EN: Macronutrient
-  - BM: Makronutrien
-- [ ] `j.gloss.items.macro.1`
-  - EN: A nutrient needed in large amounts. Carbon, hydrogen and oxygen come from air and water. The mineral macronutrients come from the soil: nitrogen, phosphorus and potassium, and in moderate amounts calcium, magnesium and sulfur.[msu2]
-  - BM: Nutrien yang diperlukan dalam jumlah besar. Karbon, hidrogen dan oksigen datang dari udara dan air. Makronutrien mineral datang dari tanah: nitrogen, fosforus dan kalium, dan dalam jumlah sederhana kalsium, magnesium dan sulfur.[msu2]
-- [ ] `j.gloss.items.micro.0`
-  - EN: Micronutrient
-  - BM: Mikronutrien
-- [ ] `j.gloss.items.micro.1`
-  - EN: A nutrient needed only in tiny amounts but just as essential, such as iron, zinc, boron and copper.[msu2]
-  - BM: Nutrien yang diperlukan dalam jumlah yang sangat sedikit tetapi sama penting, seperti ferum, zink, boron dan kuprum.[msu2]
-- [ ] `j.gloss.items.mobile.0`
-  - EN: Mobile nutrient
-  - BM: Nutrien mudah alih
-- [ ] `j.gloss.items.mobile.1`
-  - EN: A nutrient the plant can move from old leaves to new growth, so a shortage usually shows on old leaves first.[msu2]
-  - BM: Nutrien yang boleh dipindahkan oleh tumbuhan dari daun tua ke pertumbuhan baharu, jadi kekurangannya biasanya kelihatan pada daun tua dahulu.[msu2]
-- [ ] `j.gloss.items.chlorosis.0`
-  - EN: Chlorosis
-  - BM: Klorosis
-- [ ] `j.gloss.items.chlorosis.1`
-  - EN: Yellowing of leaf tissue caused by a lack of chlorophyll. It is often a sign of a nutrient shortage.[msu9]
-  - BM: Daun menjadi kuning kerana kekurangan klorofil. Ia sering menjadi tanda kekurangan nutrien.[msu9]
-- [ ] `j.gloss.items.minimum.0`
-  - EN: Law of the minimum
-  - BM: Hukum minimum
-- [ ] `j.gloss.items.minimum.1`
-  - EN: The idea that yield is limited by the nutrient in shortest supply, pictured as a barrel that fills only to its shortest stave.[ploeg]
-  - BM: Idea bahawa hasil dihadkan oleh nutrien yang paling kurang, digambarkan sebagai tong yang hanya dapat diisi setinggi papan yang paling pendek.[ploeg]
-- [ ] `j.gloss.items.apical.0`
-  - EN: Apical dominance
-  - BM: Dominasi apeks
-- [ ] `j.gloss.items.apical.1`
-  - EN: The shoot tip holding back the buds below it, mainly through auxin. Pinching out the tip lets the side buds grow.[openstax]
-  - BM: Hujung pucuk menghalang tunas di bawahnya daripada tumbuh, terutamanya melalui auksin. Memangkas hujung pucuk membolehkan tunas sisi tumbuh.[openstax]
-- [ ] `j.gloss.items.germination.0`
-  - EN: Germination
-  - BM: Percambahan
-- [ ] `j.gloss.items.germination.1`
-  - EN: The waking of a seed: the embryo starts growing again, the first root breaks out and the shoot grows up.[openstax322]
-  - BM: Biji bangun: embrio mula tumbuh semula, akar pertama keluar dan pucuk tumbuh ke atas.[openstax322]
-- [ ] `j.gloss.items.dormancy.0`
-  - EN: Dormancy
-  - BM: Dorman
-- [ ] `j.gloss.items.dormancy.1`
-  - EN: A resting state in which a living seed or bud does not grow, even in good conditions, until something such as cold, light or a softened seed coat breaks it.[openstax322]
-  - BM: Keadaan rehat ketika biji atau tunas yang hidup tidak tumbuh, walaupun keadaan baik, sehingga sesuatu seperti kesejukan, cahaya atau kulit biji yang lembut memecahkannya.[openstax322]
-- [ ] `j.gloss.items.radicle.0`
-  - EN: Radicle
-  - BM: Radikel
-- [ ] `j.gloss.items.radicle.1`
-  - EN: The embryo's first root. It is usually the first part to break out of a germinating seed.[openstax322] Rice without oxygen is an exception: its coleoptile grows first while the root waits.[magneschi]
-  - BM: Akar pertama embrio. Ia biasanya bahagian pertama yang keluar daripada biji yang bercambah.[openstax322] Padi tanpa oksigen ialah pengecualian: koleoptilnya tumbuh dahulu manakala akar menunggu.[magneschi]
-- [ ] `j.gloss.items.coleoptile.0`
-  - EN: Coleoptile
-  - BM: Koleoptil
-- [ ] `j.gloss.items.coleoptile.1`
-  - EN: The protective sheath around the young shoot of maize, rice and other grasses as it pushes up through the soil.[openstax322]
-  - BM: Sarung pelindung di sekeliling pucuk muda jagung, padi dan rumput lain semasa ia menembusi tanah.[openstax322]
-- [ ] `j.gloss.items.endosperm.0`
-  - EN: Endosperm
-  - BM: Endosperma
-- [ ] `j.gloss.items.endosperm.1`
-  - EN: The food store in seeds such as rice and maize. It feeds the embryo as the seed germinates.[openstax322]
-  - BM: Simpanan makanan dalam biji seperti padi dan jagung. Ia memberi makan kepada embrio semasa biji bercambah.[openstax322]
-- [ ] `j.gloss.items.dampingoff.0`
-  - EN: Damping-off
-  - BM: Reput rebah
-- [ ] `j.gloss.items.dampingoff.1`
-  - EN: A disease that kills young seedlings at the soil surface. Cool, wet soil favours it.[umnseeds]
-  - BM: Penyakit yang membunuh anak benih di permukaan tanah. Tanah yang sejuk dan basah menggalakkannya.[umnseeds]
-- [ ] `j.gloss.items.germrate.0`
-  - EN: Germination rate
-  - BM: Kadar percambahan
-- [ ] `j.gloss.items.germrate.1`
-  - EN: The share of seeds that sprout in a test: seeds sprouted ÷ seeds tested × 100.[uaexgerm]
-  - BM: Bahagian biji yang bercambah dalam ujian: biji yang bercambah ÷ biji yang diuji × 100.[uaexgerm]
-- [ ] `j.gloss.items.salinity.0`
-  - EN: Salinity
-  - BM: Kemasinan
-- [ ] `j.gloss.items.salinity.1`
-  - EN: The amount of salt in soil or water, measured as electrical conductivity in dS/m. Salty soil makes it harder for roots to take up water.[fao29][munns]
-  - BM: Jumlah garam dalam tanah atau air, diukur sebagai kekonduksian elektrik dalam dS/m. Tanah masin menyukarkan akar menyerap air.[fao29][munns]
-- [ ] `j.gloss.items.waterlogging.0`
-  - EN: Waterlogging
-  - BM: Tanah bertakung air
-- [ ] `j.gloss.items.waterlogging.1`
-  - EN: Soil so full of water that air is pushed out of its pores, leaving roots short of oxygen.[bailey]
-  - BM: Tanah yang terlalu penuh dengan air sehingga udara ditolak keluar dari liangnya, menyebabkan akar kekurangan oksigen.[bailey]
-- [ ] `j.gloss.items.cortex.0`
-  - EN: Cortex
-  - BM: Korteks
-- [ ] `j.gloss.items.cortex.1`
-  - EN: The layer of cells between the epidermis and the central pipes of a stem or root. Water and minerals cross the root cortex on their way to the xylem.[esau][openstax303]
-  - BM: Lapisan sel di antara epidermis dengan salur di tengah batang atau akar. Air dan mineral merentasi korteks akar untuk sampai ke xilem.[esau][openstax303]
-- [ ] `j.gloss.count1`
-  - EN: 1 word
-  - BM: 1 istilah
-- [ ] `j.gloss.also.aba`
-  - EN: ABA
-  - BM: ABA
-- [ ] `j.gloss.also.breakeven`
-  - EN: break-even
-  - BM: 
-- [ ] `j.gloss.also.germination`
-  - EN: germinate\|germinates
-  - BM: bercambah
-- [ ] `j.gloss.also.stomata`
-  - EN: stoma
-  - BM: stoma
-- [ ] `j.gloss.also.vpd`
-  - EN: drying power
-  - BM: kuasa pengering
-- [ ] `j.gloss.also.waterlogging`
-  - EN: 
-  - BM: 
-- [ ] `j.gloss.also.wilting`
-  - EN: wilt\|wilts
-  - BM: layu
-- [ ] `j.gloss.open`
-  - EN: Open in glossary
-  - BM: Buka dalam glosari
-- [ ] `j.gloss.close`
-  - EN: Close
-  - BM: Tutup
-- [ ] `j.inv.eyebrow`
-  - EN: Hands-on
-  - BM: Amali
-- [ ] `j.inv.title`
-  - EN: Try it yourself
-  - BM: Cuba sendiri
-- [ ] `j.inv.lede`
-  - EN: Six simple investigations with things from home or the farm. Make a prediction first, then see whether you were right.
-  - BM: Enam penyiasatan mudah dengan barang dari rumah atau kebun. Buat ramalan dahulu, kemudian lihat sama ada anda betul.
-- [ ] `j.inv.safety`
-  - EN: Ask an adult to help with knives. Wash your hands after handling soil and plants.
-  - BM: Minta orang dewasa membantu apabila menggunakan pisau. Basuh tangan selepas memegang tanah dan tumbuhan.
-- [ ] `j.inv.how`
-  - EN: How to do it
-  - BM: Cara melakukannya
-- [ ] `j.inv.need`
-  - EN: You need
-  - BM: Anda perlukan
-- [ ] `j.inv.steps`
-  - EN: Steps
-  - BM: Langkah
-- [ ] `j.inv.predict`
-  - EN: Predict:
-  - BM: Ramal:
-- [ ] `j.inv.right`
-  - EN: Good prediction.
-  - BM: Ramalan yang baik.
-- [ ] `j.inv.notQuite`
-  - EN: Not quite.
-  - BM: Kurang tepat.
-- [ ] `j.inv.why`
-  - EN: Why it happens:
-  - BM: Mengapa ia berlaku:
-- [ ] `j.inv.tried`
-  - EN: I tried this
-  - BM: Saya sudah cuba
-- [ ] `j.inv.triedDone`
-  - EN: Tried ✓
-  - BM: Sudah cuba ✓
-- [ ] `j.inv.again`
-  - EN: Predict again
-  - BM: Ramal semula
-- [ ] `j.inv.go`
-  - EN: Lesson {n}: {name}
-  - BM: Pelajaran {n}: {name}
-- [ ] `j.inv.items.0.title`
-  - EN: Catch the water a plant gives off
-  - BM: Tangkap air yang dilepaskan tumbuhan
-- [ ] `j.inv.items.0.time`
-  - EN: 30 to 60 minutes, on a sunny day
-  - BM: 30 hingga 60 minit, pada hari cerah
-- [ ] `j.inv.items.0.need.0`
-  - EN: A healthy plant growing outdoors in the sun
-  - BM: Sepohon tumbuhan sihat yang tumbuh di luar di bawah cahaya matahari
-- [ ] `j.inv.items.0.need.1`
-  - EN: 2 clear plastic bags of the same size
-  - BM: 2 beg plastik lut sinar yang sama besar
-- [ ] `j.inv.items.0.need.2`
-  - EN: 2 rubber bands or twist ties
-  - BM: 2 gelang getah atau pengikat dawai
-- [ ] `j.inv.items.0.need.3`
-  - EN: A pencil or dead stick about as thick as the plant's stem
-  - BM: Sebatang pensel atau ranting mati yang lebih kurang sebesar batang tumbuhan
-- [ ] `j.inv.items.0.steps.0`
-  - EN: Slip one bag over a bunch of leaves and tie it tightly around the stem.[jplbag]
-  - BM: Sarungkan satu beg pada sekumpulan daun dan ikat dengan ketat pada batang.[jplbag]
-- [ ] `j.inv.items.0.steps.1`
-  - EN: Tie the other bag tightly over the pencil, held at the same height close by. This is your control.[jplbag]
-  - BM: Ikat beg kedua dengan ketat pada pensel, dipegang pada ketinggian yang sama berdekatan. Inilah kawalan anda.[jplbag]
-- [ ] `j.inv.items.0.steps.2`
-  - EN: Wait 30 minutes in the sun, then compare the inside of the two bags.[jplbag]
-  - BM: Tunggu 30 minit di bawah matahari, kemudian bandingkan bahagian dalam kedua-dua beg.[jplbag]
-- [ ] `j.inv.items.0.q`
-  - EN: Which bag will mist up more?
-  - BM: Beg yang mana akan lebih berkabus?
-- [ ] `j.inv.items.0.opts.0`
-  - EN: The bag over the leaves
-  - BM: Beg pada daun
-- [ ] `j.inv.items.0.opts.1`
-  - EN: The bag over the pencil
-  - BM: Beg pada pensel
-- [ ] `j.inv.items.0.opts.2`
-  - EN: Both the same
-  - BM: Kedua-duanya sama
-- [ ] `j.inv.items.0.result`
-  - EN: The bag over the leaves mists up and collects droplets; the control shows little or none.[jplbag][usgsbag] In humid air the control may mist a little too, from moisture already in the air it trapped.[jplbag]
-  - BM: Beg pada daun menjadi berkabus dan mengumpul titisan air; kawalan menunjukkan sedikit atau tiada.[jplbag][usgsbag] Dalam udara lembap, kawalan mungkin sedikit berkabus juga, daripada lembapan yang sedia ada dalam udara yang terperangkap.[jplbag]
-- [ ] `j.inv.items.0.why`
-  - EN: The water came up from the roots and left the leaves through the stomata. This is transpiration.[openstax305]
-  - BM: Air itu naik dari akar dan keluar dari daun melalui stoma. Inilah transpirasi.[openstax305]
-- [ ] `j.inv.items.1.title`
-  - EN: Watch water climb the xylem
-  - BM: Lihat air memanjat xilem
-- [ ] `j.inv.items.1.time`
-  - EN: Half an hour to overnight
-  - BM: Setengah jam hingga semalaman
-- [ ] `j.inv.items.1.need.0`
-  - EN: A white flower, such as a carnation, or a leafy celery stalk
-  - BM: Sekuntum bunga putih, seperti teluki, atau sebatang saderi berdaun
-- [ ] `j.inv.items.1.need.1`
-  - EN: A clear glass of water
-  - BM: Segelas air jernih
-- [ ] `j.inv.items.1.need.2`
-  - EN: Water-based food colouring
-  - BM: Pewarna makanan berasaskan air
-- [ ] `j.inv.items.1.need.3`
-  - EN: A knife (ask an adult)
-  - BM: Sebilah pisau (minta bantuan orang dewasa)
-- [ ] `j.inv.items.1.steps.0`
-  - EN: Stir a few drops of food colouring into the water.[jicxylem]
-  - BM: Kacau beberapa titis pewarna makanan ke dalam air.[jicxylem]
-- [ ] `j.inv.items.1.steps.1`
-  - EN: Cut the stem a few centimetres from the bottom and stand it in the coloured water straight away.[rhsdye]
-  - BM: Potong batang beberapa sentimeter dari bawah dan terus letakkan dalam air berwarna.[rhsdye]
-- [ ] `j.inv.items.1.steps.2`
-  - EN: Check the petals or leaves after 30 minutes, and again the next day.[rhsdye][jicxylem]
-  - BM: Periksa kelopak atau daun selepas 30 minit, dan sekali lagi keesokan harinya.[rhsdye][jicxylem]
-- [ ] `j.inv.items.1.steps.3`
-  - EN: Cut across the stem and look closely at the cut end.[rhsdye]
-  - BM: Potong batang secara melintang dan lihat hujung potongan dengan teliti.[rhsdye]
-- [ ] `j.inv.items.1.q`
-  - EN: Where will the colour show up?
-  - BM: Di manakah warna itu akan kelihatan?
-- [ ] `j.inv.items.1.opts.0`
-  - EN: It stays in the glass
-  - BM: Kekal dalam gelas
-- [ ] `j.inv.items.1.opts.1`
-  - EN: In the petals or leaf veins
-  - BM: Dalam kelopak atau urat daun
-- [ ] `j.inv.items.1.opts.2`
-  - EN: Nowhere: dye cannot enter a cut stem
-  - BM: Tiada di mana-mana: pewarna tidak boleh masuk ke batang yang dipotong
-- [ ] `j.inv.items.1.result`
-  - EN: The white petals slowly take on the colour, and the cut stem shows coloured xylem vessels.[rhsdye][jicxylem]
-  - BM: Kelopak putih perlahan-lahan menjadi berwarna, dan potongan batang menunjukkan salur xilem yang berwarna.[rhsdye][jicxylem]
-- [ ] `j.inv.items.1.why`
-  - EN: Water evaporating from the leaves and petals pulls the coloured water up through the xylem.[openstax305]
-  - BM: Air yang menyejat dari daun dan kelopak menarik air berwarna naik melalui xilem.[openstax305]
-- [ ] `j.inv.items.2.title`
-  - EN: Potato slices in salty water
-  - BM: Hirisan kentang dalam air masin
-- [ ] `j.inv.items.2.time`
-  - EN: About 30 minutes
-  - BM: Kira-kira 30 minit
-- [ ] `j.inv.items.2.need.0`
-  - EN: A potato
-  - BM: Sebiji kentang
-- [ ] `j.inv.items.2.need.1`
-  - EN: 2 cups of water
-  - BM: 2 cawan air
-- [ ] `j.inv.items.2.need.2`
-  - EN: A teaspoon of salt
-  - BM: Satu sudu teh garam
-- [ ] `j.inv.items.2.need.3`
-  - EN: Paper and a pencil
-  - BM: Kertas dan pensel
-- [ ] `j.inv.items.2.need.4`
-  - EN: A knife (ask an adult)
-  - BM: Sebilah pisau (minta bantuan orang dewasa)
-- [ ] `j.inv.items.2.steps.0`
-  - EN: Cut two thin slices of the same size and trace around each one on paper.[vsvspotato]
-  - BM: Potong dua hirisan nipis yang sama besar dan surih bentuk setiap hirisan di atas kertas.[vsvspotato]
-- [ ] `j.inv.items.2.steps.1`
-  - EN: Stir a teaspoon of salt into one cup. Leave the other cup plain.[vsvspotato]
-  - BM: Kacau satu sudu teh garam ke dalam satu cawan. Biarkan cawan yang satu lagi air biasa.[vsvspotato]
-- [ ] `j.inv.items.2.steps.2`
-  - EN: Put one slice in each cup for about 30 minutes.[vsvspotato][sciampotato]
-  - BM: Masukkan satu hirisan ke dalam setiap cawan selama kira-kira 30 minit.[vsvspotato][sciampotato]
-- [ ] `j.inv.items.2.steps.3`
-  - EN: Pat the slices dry, lay each on its tracing and bend it gently.[vsvspotato]
-  - BM: Keringkan hirisan, letakkan setiap satu di atas surihannya dan bengkokkan perlahan-lahan.[vsvspotato]
-- [ ] `j.inv.items.2.q`
-  - EN: What will the slice from the salty water be like?
-  - BM: Bagaimanakah keadaan hirisan dari air masin?
-- [ ] `j.inv.items.2.opts.0`
-  - EN: Bigger and stiffer
-  - BM: Lebih besar dan lebih keras
-- [ ] `j.inv.items.2.opts.1`
-  - EN: Smaller and floppy
-  - BM: Lebih kecil dan lembik
-- [ ] `j.inv.items.2.opts.2`
-  - EN: No different
-  - BM: Tiada perbezaan
-- [ ] `j.inv.items.2.result`
-  - EN: The slice from plain water is a little bigger and stiffer. The slice from salty water is smaller and limp.[vsvspotato][sciampotato]
-  - BM: Hirisan dari air biasa sedikit lebih besar dan keras. Hirisan dari air masin lebih kecil dan lembik.[vsvspotato][sciampotato]
-- [ ] `j.inv.items.2.why`
-  - EN: Water moves towards lower water potential. Salty water draws water out of the potato cells, so they shrink and go soft. Salty soil water makes it harder for roots to take water in for the same reason.[openstax305][munns]
-  - BM: Air bergerak ke arah keupayaan air yang lebih rendah. Air masin menarik air keluar dari sel kentang, jadi sel mengecut dan menjadi lembut. Atas sebab yang sama, air tanah yang masin menyukarkan akar menyerap air.[openstax305][munns]
-- [ ] `j.inv.items.3.title`
-  - EN: Seedlings in the dark
-  - BM: Anak benih dalam gelap
-- [ ] `j.inv.items.3.time`
-  - EN: About 2 weeks
-  - BM: Kira-kira 2 minggu
-- [ ] `j.inv.items.3.need.0`
-  - EN: Quick seeds such as mung bean or maize
-  - BM: Biji yang cepat bercambah seperti kacang hijau atau jagung
-- [ ] `j.inv.items.3.need.1`
-  - EN: 4 small pots or cups of soil
-  - BM: 4 pasu kecil atau cawan berisi tanah
-- [ ] `j.inv.items.3.need.2`
-  - EN: A bright windowsill and a dark cupboard
-  - BM: Ambang tingkap yang terang dan almari yang gelap
-- [ ] `j.inv.items.3.steps.0`
-  - EN: Sow the same number of seeds in each pot and water them.[nybgseed]
-  - BM: Semai bilangan biji yang sama dalam setiap pasu dan siram.[nybgseed]
-- [ ] `j.inv.items.3.steps.1`
-  - EN: Put half the pots in a bright place and half in a dark cupboard.[nybgseed]
-  - BM: Letakkan separuh pasu di tempat terang dan separuh lagi dalam almari gelap.[nybgseed]
-- [ ] `j.inv.items.3.steps.2`
-  - EN: Keep watering for about two weeks, without letting light reach the dark pots.[nybgseed]
-  - BM: Terus siram selama kira-kira dua minggu, tanpa membiarkan cahaya sampai ke pasu dalam gelap.[nybgseed]
-- [ ] `j.inv.items.3.steps.3`
-  - EN: Compare height, stem colour and leaves.
-  - BM: Bandingkan ketinggian, warna batang dan daun.
-- [ ] `j.inv.items.3.q`
-  - EN: How will the seedlings grown in the dark look?
-  - BM: Bagaimanakah rupa anak benih yang tumbuh dalam gelap?
-- [ ] `j.inv.items.3.opts.0`
-  - EN: Short, green and bushy
-  - BM: Rendah, hijau dan rimbun
-- [ ] `j.inv.items.3.opts.1`
-  - EN: Tall, thin and pale yellow
-  - BM: Tinggi, kurus dan kuning pucat
-- [ ] `j.inv.items.3.opts.2`
-  - EN: They will not sprout
-  - BM: Tidak bercambah langsung
-- [ ] `j.inv.items.3.result`
-  - EN: Seedlings grown in the dark have long stems and small leaves, and are white or yellow because they have no chlorophyll.[libreetiol]
-  - BM: Anak benih yang tumbuh dalam gelap mempunyai batang panjang dan daun kecil, dan berwarna putih atau kuning kerana tiada klorofil.[libreetiol]
-- [ ] `j.inv.items.3.why`
-  - EN: Without light a seedling cannot make chlorophyll, so it lives on its stored food and stretches upwards.[libreetiol][openstax322] Try one more: light a pot from one side only, and the shoots bend towards the light.[openstax]
-  - BM: Tanpa cahaya, anak benih tidak dapat membuat klorofil, jadi ia hidup daripada makanan simpanannya dan memanjang ke atas.[libreetiol][openstax322] Cuba satu lagi: sinari pasu dari satu sisi sahaja, dan pucuk akan membengkok ke arah cahaya.[openstax]
-- [ ] `j.inv.items.4.title`
-  - EN: One ripe fruit ripens another
-  - BM: Buah masak memasakkan buah lain
-- [ ] `j.inv.items.4.time`
-  - EN: A few days
-  - BM: Beberapa hari
-- [ ] `j.inv.items.4.need.0`
-  - EN: 2 similar unripe fruits, such as bananas, tomatoes or avocados
-  - BM: 2 biji buah mentah yang serupa, seperti pisang, tomato atau avokado
-- [ ] `j.inv.items.4.need.1`
-  - EN: 1 ripe banana
-  - BM: 1 biji pisang masak
-- [ ] `j.inv.items.4.need.2`
-  - EN: A paper or plastic bag
-  - BM: Sebuah beg kertas atau plastik
-- [ ] `j.inv.items.4.steps.0`
-  - EN: Put one unripe fruit in the bag with the ripe banana and close it loosely.[ucanrripe]
-  - BM: Masukkan satu buah mentah ke dalam beg bersama pisang masak dan tutup beg secara longgar.[ucanrripe]
-- [ ] `j.inv.items.4.steps.1`
-  - EN: Leave the other unripe fruit out in the same room.
-  - BM: Biarkan buah mentah yang satu lagi di luar dalam bilik yang sama.
-- [ ] `j.inv.items.4.steps.2`
-  - EN: Check both every day and compare their colour and softness.
-  - BM: Periksa kedua-duanya setiap hari dan bandingkan warna dan kelembutannya.
-- [ ] `j.inv.items.4.q`
-  - EN: Which unripe fruit will probably ripen first?
-  - BM: Buah mentah yang mana mungkin masak dahulu?
-- [ ] `j.inv.items.4.opts.0`
-  - EN: The one in the bag with the ripe banana
-  - BM: Yang dalam beg bersama pisang masak
-- [ ] `j.inv.items.4.opts.1`
-  - EN: The one left out
-  - BM: Yang dibiarkan di luar
-- [ ] `j.inv.items.4.opts.2`
-  - EN: Both at the same time
-  - BM: Kedua-duanya serentak
-- [ ] `j.inv.items.4.result`
-  - EN: The bagged fruit usually ripens sooner: ripe fruit gives off ethylene, and the bag keeps it around the unripe fruit.[ucanrripe][umdethylene] The difference may be small. Warmth matters too, and a cold room slows both.[ucanrripe]
-  - BM: Buah dalam beg biasanya masak lebih cepat: buah masak membebaskan etilena, dan beg mengekalkannya di sekeliling buah mentah.[ucanrripe][umdethylene] Perbezaannya mungkin kecil. Suhu juga penting, dan bilik yang sejuk melambatkan kedua-duanya.[ucanrripe]
-- [ ] `j.inv.items.4.why`
-  - EN: Ethylene is the ripening hormone of fruits such as banana, tomato and avocado.[umdethylene][openstax]
-  - BM: Etilena ialah hormon pemasakan bagi buah seperti pisang, tomato dan avokado.[umdethylene][openstax]
-- [ ] `j.inv.items.5.title`
-  - EN: How many of your seeds are alive?
-  - BM: Berapa banyak biji anda yang masih hidup?
-- [ ] `j.inv.items.5.time`
-  - EN: 3 to 7 days
-  - BM: 3 hingga 7 hari
-- [ ] `j.inv.items.5.need.0`
-  - EN: 10 to 100 seeds
-  - BM: 10 hingga 100 biji
-- [ ] `j.inv.items.5.need.1`
-  - EN: Paper towels
-  - BM: Tuala kertas
-- [ ] `j.inv.items.5.need.2`
-  - EN: A plastic bag
-  - BM: Sebuah beg plastik
-- [ ] `j.inv.items.5.steps.0`
-  - EN: Count the seeds onto a damp paper towel and roll it up.[uaexgerm]
-  - BM: Kira biji di atas tuala kertas yang lembap dan gulungkannya.[uaexgerm]
-- [ ] `j.inv.items.5.steps.1`
-  - EN: Keep it moist, not soaking, in a plastic bag at room temperature.[uaexgerm][ucdrag]
-  - BM: Simpan lembap, bukan basah kuyup, dalam beg plastik pada suhu bilik.[uaexgerm][ucdrag]
-- [ ] `j.inv.items.5.steps.2`
-  - EN: After 3 to 7 days, count the seeds that sprouted.[uaexgerm]
-  - BM: Selepas 3 hingga 7 hari, kira biji yang bercambah.[uaexgerm]
-- [ ] `j.inv.items.5.steps.3`
-  - EN: Use the calculator in Lesson 8 to work out how many seeds to sow.
-  - BM: Gunakan kalkulator dalam Pelajaran 8 untuk mengira berapa banyak biji yang perlu disemai.
-- [ ] `j.inv.items.5.q`
-  - EN: If 35 of 50 seeds sprout, what is the germination rate?
-  - BM: Jika 35 daripada 50 biji bercambah, berapakah kadar percambahannya?
-- [ ] `j.inv.items.5.opts.0`
-  - EN: 35%
-  - BM: 35%
-- [ ] `j.inv.items.5.opts.1`
-  - EN: 70%
-  - BM: 70%
-- [ ] `j.inv.items.5.opts.2`
-  - EN: 85%
-  - BM: 85%
-- [ ] `j.inv.items.5.result`
-  - EN: 35 ÷ 50 × 100 = 70%. Below 85%, sow more seed to make up for it.[uaexgerm]
-  - BM: 35 ÷ 50 × 100 = 70%. Jika kurang daripada 85%, semai lebih banyak biji untuk menampungnya.[uaexgerm]
-- [ ] `j.inv.items.5.why`
-  - EN: Seed slowly loses life in storage, faster when it is warm and damp. Testing before sowing avoids gaps in the field.[faogene][umnseeds]
-  - BM: Biji perlahan-lahan kehilangan daya hidup semasa disimpan, lebih cepat apabila panas dan lembap. Menguji sebelum menyemai mengelakkan tompok kosong di ladang.[faogene][umnseeds]
-- [ ] `j.share.title`
-  - EN: Share this app
-  - BM: Kongsi aplikasi ini
-- [ ] `j.share.text`
-  - EN: Scan the code with a phone camera, or send the link.
-  - BM: Imbas kod dengan kamera telefon, atau hantar pautan.
-- [ ] `j.share.whatsapp`
-  - EN: Share on WhatsApp
-  - BM: Kongsi di WhatsApp
-- [ ] `j.share.copy`
-  - EN: Copy link
-  - BM: Salin pautan
-- [ ] `j.share.copied`
-  - EN: Link copied
-  - BM: Pautan disalin
-- [ ] `j.share.copyFail`
-  - EN: Could not copy. Press and hold the link to copy it.
-  - BM: Tidak dapat menyalin. Tekan lama pada pautan untuk menyalinnya.
-- [ ] `j.share.more`
-  - EN: More…
-  - BM: Lagi…
-- [ ] `j.share.qr`
-  - EN: QR code that opens the Crop Physiology app
-  - BM: Kod QR yang membuka aplikasi Fisiologi Tanaman
-- [ ] `j.share.msg`
-  - EN: Crop Physiology: a free app that shows how crops grow, in English, Chinese and Malay. It works offline once opened.
-  - BM: Fisiologi Tanaman: aplikasi percuma tentang cara tanaman tumbuh, dalam bahasa Inggeris, Cina dan Melayu. Ia berfungsi di luar talian selepas dibuka sekali.
 
 ## Sending corrections
 

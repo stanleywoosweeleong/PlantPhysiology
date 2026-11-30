@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Write a translation review checklist for one language pack.
 
-Usage:  python3 tools/review_checklist.py [ms]
+Usage:  python3 tools/review_checklist.py [ms|zh]
 Output: docs/review/<lang>-translation-checklist.md
 
 The checklist lists every string in the pack next to the English, grouped by
@@ -37,8 +37,9 @@ def show(s):
 # ---- which page each page-text key (h.*) sits on, in page order ----
 SCREENS = [("start", "Start page"), ("plant", "Lesson 1 · The plant"), ("light", "Lesson 2 · Photosynthesis"),
            ("respiration", "Lesson 3 · Respiration"), ("water", "Lesson 4 · Water"), ("transport", "Lesson 5 · Transport"),
-           ("nutrients", "Lesson 6 · Nutrients"), ("hormones", "Lesson 7 · Hormones"), ("stress", "Lesson 8 · Stress"),
-           ("quiz", "Quiz"), ("sources", "Sources")]
+           ("nutrients", "Lesson 6 · Nutrients"), ("hormones", "Lesson 7 · Hormones"), ("germination", "Lesson 8 · Germination"),
+           ("stress", "Lesson 9 · Stress"), ("investigate", "Try it yourself"), ("quiz", "Quiz"), ("glossary", "Glossary"), ("sources", "Sources")]
+CODE = {"ms": "BM", "zh": "中文"}.get(lang, lang.upper())
 h_by_screen, seen = {}, set()
 for vid, _ in SCREENS:
     m = re.search(rf'id="view-{vid}".*?</section>', template, re.S)
@@ -51,14 +52,19 @@ other_h = [k for k in en["h"] if k not in seen]
 J_GROUPS = [
     ("Header, menus, buttons and messages", ["ui", "views", "missions"]),
     ("Start page picture", ["hero"]),
+    ("Start page · Share card", ["share"]),
     ("Lesson 1 · Plant explorer, close-up labels and crop sorter", ["parts", "plx", "sort"]),
-    ("Lesson 2 · Leaf simulator and C3 / C4 / CAM comparison", ["ps", "types"]),
+    ("Lesson 1 · From flower to fruit", ["ff"]),
+    ("Lesson 2 · Leaf simulator and C3 / C4 / CAM comparison", ["ps", "types", "cells"]),
     ("Lesson 3 · Sugar budget", ["rs"]),
-    ("Lesson 4 · Root cell and drying-power meter", ["os", "vp"]),
-    ("Lesson 5 · Leaves and fruit", ["tr"]),
-    ("Lesson 6 · Barrel and symptom finder", ["barrel", "sym"]),
+    ("Lesson 4 · Root cell, drying-power meter and water's journey", ["os", "vp", "wj"]),
+    ("Lesson 5 · Leaves and fruit, sugar flow", ["tr", "pf"]),
+    ("Lesson 6 · Barrel, symptom finder, nutrient table and diagnosis", ["barrel", "sym", "nut", "dx"]),
     ("Lesson 7 · Hormones", ["hor"]),
-    ("Lesson 8 · Stress cards and salt calculator", ["stress", "sal"]),
+    ("Lesson 8 · Germination simulator and seed test", ["germ"]),
+    ("Lesson 9 · Stress cards and salt calculator", ["stress", "sal"]),
+    ("Try it yourself · Investigations", ["inv"]),
+    ("Glossary", ["gloss"]),
     ("Quiz questions", ["quiz"]),
     ("Go deeper panels (findings from the research)", ["deeper"]),
 ]
@@ -79,7 +85,7 @@ def leaves(node, path):
 TERMS_MS = [
     ("j.plx.petal", "Petal. Some texts use “kelopak” for the sepal (the green outer part) instead. Which does the KSSM textbook use?"),
     ("j.plx.sepal", "Sepal (green outer part of the flower)."),
-    ("j.views.8.0", "Lesson 8 title, “Stress” (crop stress from drought, heat, flood, salt). Alternatives: “Tegasan”, “Stres”."),
+    ("j.views.9.0", "Lesson 9 title, “Stress” (crop stress from drought, heat, flood, salt). Alternatives: “Tegasan”, “Stres”."),
     ("h.h144", "“Sources” and “sinks” in sugar transport (sumber / sinki). Note “Sumber” is also the name of the references page."),
     ("j.vp.surface", "Picture label, must stay short."),
     ("h.h77", "“Drying power of the air” (kuasa pengering udara), the app’s plain name for VPD."),
@@ -109,6 +115,28 @@ TERMS_MS = [
     ("h.h33", "Heading used in every lesson. Does “Di kebun” suit field crops and estates as well as gardens, or is “Di ladang” better?"),
 ]
 
+# ---- terms that most need a decision (Chinese) ----
+TERMS_ZH = [
+    ("h.brand", "App name (作物生理). Is this natural, or is 作物生理学 better?"),
+    ("h.h33", "Heading used in every lesson (在农场上). Does it suit estates and smallholdings?"),
+    ("j.views.9.0", "Lesson 9 title, “Stress” (逆境). Alternatives: 胁迫, 压力。"),
+    ("h.h59", "Break-even / light compensation point (光补偿点)."),
+    ("h.h77", "“Drying power of the air” (干燥力), the app’s plain name for VPD (蒸气压差)."),
+    ("h.h90", "Sources and sinks in sugar transport (源 / 库)."),
+    ("h.h95", "Marcotting / air layering (高空压条) and ring-barking (环剥)."),
+    ("j.gloss.items.chlorosis.0", "Chlorosis (黄化). Some texts use 失绿; which do Malaysian Chinese-medium textbooks use?"),
+    ("j.gloss.items.dampingoff.0", "Damping-off (猝倒病)."),
+    ("j.gloss.items.coleoptile.0", "Coleoptile (胚芽鞘)."),
+    ("j.gloss.items.turgor.0", "Turgor (膨压)."),
+    ("j.gloss.items.waterlogging.0", "Waterlogging (渍水); the lessons also say 积水."),
+    ("j.gloss.items.minimum.0", "Law of the minimum (最小养分律)."),
+    ("j.germ.seeds.sawi", "Sawi (菜心). Is this the name Malaysian growers use?"),
+    ("j.sort.crops.10.0", "Pineapple (黄梨), the Malaysian usage rather than 菠萝."),
+    ("j.sort.crops.15.0", "Long bean (长豆)."),
+    ("j.ui.co2", "Carbon dioxide written in full (二氧化碳) in pictures, as requested."),
+    ("j.quiz.ranks.0", "Quiz ranks, should sound natural and encouraging."),
+]
+
 # ---- strings where a wrong word could cause harm on the farm ----
 SAFETY = [
     ("h.h79", "Fertiliser placement and fertiliser burn"),
@@ -133,6 +161,9 @@ w(f"# {name} translation review checklist\n")
 w(f"For the reviewer of the {name} text in **Crop Physiology**. It covers all {total} pieces of text in the app. "
   "Each item shows the English and the current translation side by side. Tick an item once you are happy with it. "
   "If not, write the corrected wording under it.\n")
+if lang == "zh":
+    w("*摘要：这份清单供中文审稿人使用。每一项都并列英文原文和目前的中文译文。确认无误就打勾；需要修改的，请把正确的写法写在下面。"
+      "请先处理“关键术语”和“与安全有关的建议”。*\n")
 if lang == "ms":
     w("*Ringkasan: senarai semak ini untuk penyemak bahasa. Setiap item menunjukkan teks Inggeris dan terjemahan Bahasa Melayu "
       "yang digunakan sekarang. Tandakan item yang betul; jika perlu dibetulkan, tulis ayat yang betul di bawahnya. "
@@ -141,7 +172,7 @@ w("This file is generated from the language packs by `python3 tools/review_check
   f"{lang}`. Regenerating it does not keep your ticks, so send corrections before the text changes again.\n")
 
 w("## How to review\n")
-w("Open the app next to this list and switch it to Bahasa Melayu with the language button in the header, "
+w(f"Open the app next to this list and switch it to {name} with the language button in the header, "
   "so you can see each sentence where it is used. Work through the four parts in order:\n")
 w("1. **Key terms** below. These choices repeat across the app, so settle them first.")
 w("2. **Safety-relevant advice**. Read these slowly: a wrong word here could lead a farmer to harm a crop.")
@@ -151,8 +182,10 @@ w("4. **Tool text, quiz and research findings**.\n")
 w("## What to check for each item\n")
 for line in [
     "**Meaning:** says the same as the English. Nothing added or left out, especially numbers, crop names, “only”, “about”, “not”.",
-    "**Malaysian standard Malay:** Bahasa Melayu baku as used in Malaysia, not Indonesian (for example *kerana* not *karena*, *boleh* not *bisa*).",
-    "**Syllabus terms:** scientific words match the KSSM Pertanian and Biologi textbooks (fotosintesis, respirasi, translokasi, transpirasi, xilem, floem, stomata, klorofil…).",
+    *({"zh": ["**Simplified Chinese as used in Malaysia:** Malaysian names where they differ (黄梨 not 菠萝, 榴梿, 红毛丹, 菜心), full-width punctuation （，。：；）, and no Malay or English words in brackets.",
+            "**Syllabus terms:** scientific words match Malaysian Chinese-medium biology and agriculture textbooks (光合作用, 呼吸作用, 蒸腾作用, 木质部, 韧皮部, 气孔, 叶绿素…)."]}.get(lang) or
+      ["**Malaysian standard Malay:** Bahasa Melayu baku as used in Malaysia, not Indonesian (for example *kerana* not *karena*, *boleh* not *bisa*).",
+       "**Syllabus terms:** scientific words match the KSSM Pertanian and Biologi textbooks (fotosintesis, respirasi, translokasi, transpirasi, xilem, floem, stomata, klorofil…)."]),
     "**Plain for farmers:** short sentences, everyday words where possible, a friendly but not childish tone, used the same way throughout.",
     "**Leave these exactly as they are:** numbers and units (°C, %, kPa, dS/m, µmol), C3 / C4 / CAM, CO₂, author names, book and journal titles, and the reference numbers shown here as `[name]` (in the app they appear as [12]). Keep the number in the same sentence it follows now.",
     "**Words in curly brackets** such as `{crop}`, `{n}`, `{p}` are filled in by the app with a crop name or a number. Keep them, you may move them within the sentence.",
@@ -163,9 +196,9 @@ for line in [
 w("")
 
 w("## 1. Key terms to decide first\n")
-w("| ✓ | Where | English | Current Bahasa Melayu | Question |")
+w(f"| ✓ | Where | English | Current {name} | Question |")
 w("|---|---|---|---|---|")
-for path, q in TERMS_MS:
+for path, q in (TERMS_ZH if lang == "zh" else TERMS_MS):
     try:
         w(f"| ☐ | `{path}` | {show(get(en, path))} | {show(get(tr, path))} | {q} |")
     except (KeyError, IndexError):
@@ -177,7 +210,7 @@ for path, why in SAFETY:
     try:
         w(f"- [ ] **{why or 'continued'}** · `{path}`")
         w(f"  - EN: {show(get(en, path))}")
-        w(f"  - BM: {show(get(tr, path))}")
+        w(f"  - {CODE}: {show(get(tr, path))}")
     except (KeyError, IndexError):
         pass
 w("")
@@ -190,7 +223,7 @@ def item(path, e, t):
     tag = " · *label*" if SHORT.match(path) or path in ("h.mono", "h.di") else ""
     w(f"- [ ] `{path}`{tag}")
     w(f"  - EN: {show(e)}")
-    w(f"  - BM: {show(t)}")
+    w(f"  - {CODE}: {show(t)}")
 
 
 w("## 3. Page text\n")

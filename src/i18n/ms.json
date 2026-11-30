@@ -10,7 +10,7 @@
   "h8": "Peneroka pokok <span class=\"tag\">Ketik satu bahagian</span>",
   "h9": "Struktur dan fungsi diringkaskan daripada Esau's Plant Anatomy[[esau]], Taiz et al.[[taiz]] dan Hetherington &amp; Woodward tentang stomata.[[hetherington]]",
   "h10": "Monokotiledon atau dikotiledon? <span class=\"tag\">Pengasing pantas</span>",
-  "h11": "Tanaman berbunga terbahagi kepada dua kumpulan. <b>Monokotiledon</b> bercambah dengan satu daun benih. <b>Dikotiledon</b> bercambah dengan dua daun benih. Perbezaan ini dapat dilihat pada seluruh pokok.[[esau]]",
+  "h11": "Tanaman berbunga terbahagi kepada dua kumpulan. <b>Monokotiledon</b> bercambah dengan satu daun benih. <b>Dikotiledon</b> bercambah dengan dua daun benih. Perbezaan ini dapat dilihat pada seluruh pokok.[[esau]][[openstax263]]",
   "h12": "Monokotiledon",
   "h13": "Dikotiledon",
   "h14": "<b>Daun benih</b>",
@@ -39,7 +39,7 @@
   "h37": "<b>Kedalaman akar bergantung pada jenis tanaman dan tanah,</b> lebih daripada kumpulan monokotiledon atau dikotiledon. Tanaman berakar cetek seperti padi sawah mengambil makanan terutamanya dari tanah atas, jadi ia cepat terjejas apabila tanah atas kering, manakala jagung dan tebu boleh berakar jauh lebih dalam.[[fao56]]",
   "h38": "Pelajaran 2",
   "h39": "Fotosintesis: cara daun membuat makanan",
-  "h40": "Dalam fotosintesis, daun menggunakan cahaya matahari untuk menukar karbon dioksida dari udara dan air dari tanah menjadi gula, lalu membebaskan oksigen. Gula inilah yang membina bijian, buah, akar dan ubi.",
+  "h40": "Dalam fotosintesis, daun menggunakan cahaya matahari untuk menukar karbon dioksida dari udara dan air dari tanah menjadi gula, lalu membebaskan oksigen. Gula inilah yang membina bijian, buah, akar dan ubi.[[openstax81]]",
   "h41": "Simulator daun membuat makanan <span class=\"tag\">Model ilustrasi</span>",
   "h42": "Bentuk lengkung mengikut Marshall &amp; Biscoe[[marshall]]; kecekapan penggunaan cahaya dan kesan suhu mengikut Ehleringer &amp; Björkman[[ehleringer]] dan Sage &amp; Kubien.[[sage]] Tindak balas terhadap karbon dioksida mengikut Ainsworth &amp; Long.[[ainsworth]] Kadar puncak, suhu terbaik, lenturan lengkung dan pemalar karbon dioksida dalam model ini ialah nilai bulat pilihan kami sendiri untuk tujuan mengajar, dipilih supaya lengkung menunjukkan pola yang telah diterbitkan ini. Ia bukan ukuran mana-mana tanaman. Cahaya matahari penuh waktu tengah hari ialah kira-kira 2000 unit (µmol cahaya bagi setiap m² sesaat).",
   "h43": "Lebih banyak cahaya memberi lebih banyak gula, tetapi hanya sampai satu tahap. Sehelai daun mula penuh pada kira-kira satu perempat daripada cahaya matahari penuh.[[zhu]] Selepas itu, ada perkara lain yang menahannya: suhu, air, atau nutrien seperti nitrogen, yang diperlukan daun untuk membina jentera pembuat gulanya.[[farquhar]][[evans]]",
@@ -88,7 +88,7 @@
   "h86": "Pokok mempunyai dua set saluran. Satu membawa air ke atas. Satu lagi membawa gula dari daun ke setiap bahagian yang tidak dapat membuat makanan sendiri. Pergerakan gula ini dipanggil translokasi.",
   "h87": "Daun dan buah: siapa yang dapat gula? <span class=\"tag\">Model ilustrasi</span>",
   "h88": "Andaian: setiap daun membekalkan satu unit gula, akar dan pucuk mengambil 30%, dan sebiji buah memerlukan dua unit untuk mencapai saiz penuh. Angka sebenar berbeza bagi setiap tanaman. Prinsipnya mengikut Lemoine et al.[[lemoine]] dan Smith et al.[[smith]]",
-  "h89": "<b>Xilem</b> membawa air dan mineral sehala, dari akar ke daun, ditarik oleh penyejatan. <b>Floem</b> membawa gula, kebanyakannya sebagai sukrosa, ke mana-mana arah yang memerlukannya.[[taiz]]",
+  "h89": "<b>Xilem</b> membawa air dan mineral sehala, dari akar ke daun, ditarik oleh penyejatan. <b>Floem</b> membawa gula, kebanyakannya sebagai sukrosa, ke mana-mana arah yang memerlukannya.[[taiz]][[openstax305]]",
   "h90": "Daun matang ialah <b>sumber</b>. Akar, hujung pucuk, bunga, buah, biji dan ubi ialah <b>sinki</b>. Daun memuatkan gula ke dalam floem, air mengikut masuk secara osmosis, dan tekanan itu menolak sap bergula ke arah sinki, lalu gula dipunggah di situ.[[knoblauch]]",
   "h91": "Sinki saling bersaing. Hasil bergantung pada banyaknya gula yang dibuat oleh daun dan juga cara gula itu dibahagikan antara bahagian yang anda tuai.[[lemoine]][[smith]]",
   "h92": "Di kebun",
@@ -101,7 +101,7 @@
   "h99": "Nutrien: makanan pokok",
   "h100": "Tumbuhan memerlukan 17 unsur. Tiga datang dari udara dan air. Empat belas lagi datang dari tanah, dan kekurangan mana-mana satu unsur akan mengehadkan seluruh tanaman.[[msu2]]",
   "h101": "Tong: apa yang menahan hasil anda? <span class=\"tag\">Hukum minimum</span>",
-  "h102": "Sesuatu unsur dikatakan perlu apabila tumbuhan tidak dapat melengkapkan hidupnya tanpa unsur itu dan tiada unsur lain yang boleh menggantikannya.[[arnon]] Nikel ialah unsur terbaharu yang masuk ke dalam senarai ini: ia dibuktikan perlu pada tahun 1987.[[brown]]",
+  "h102": "Sesuatu unsur dikatakan perlu apabila tumbuhan tidak dapat melengkapkan hidupnya tanpa unsur itu dan tiada unsur lain yang boleh menggantikannya.[[arnon]][[openstax311]] Nikel ialah unsur terbaharu yang masuk ke dalam senarai ini: ia dibuktikan perlu pada tahun 1987.[[brown]]",
   "h103": "<b>Hukum minimum</b> yang lama, yang mula-mula dinyatakan oleh Carl Sprengel pada tahun 1828 dan dimasyhurkan oleh Liebig, menyatakan bahawa hasil ditentukan oleh nutrien yang paling kurang bekalannya.[[ploeg]] Ia sering digambarkan sebagai tong yang hanya boleh diisi setakat bilah tong yang paling pendek. Ini satu gambaran ringkas, kerana nutrien juga saling mempengaruhi, tetapi ia petua pertama yang baik.",
   "h104": "pH tanah mempengaruhi banyaknya setiap nutrien yang dapat dicapai oleh akar, tetapi bukan dengan cara yang mudah. Satu ulasan kajian baru-baru ini berhujah bahawa carta popular tentang ketersediaan nutrien mengikut pH mempunyai terlalu banyak pengecualian untuk dijadikan pegangan, jadi ujian tanah lebih bernilai daripada carta itu.[[hartemink]]",
   "h105": "Di kebun",
@@ -336,7 +336,7 @@
    [
     "Korteks",
     "Korteks",
-    "Lapisan sel di antara kulit (epidermis) dengan salur di tengah batang atau akar. Dalam akar, air dan mineral merentasinya untuk sampai ke xilem. Dalam batang, ia memberi sokongan dan boleh menyimpan makanan.[[esau]][[openstax303]]",
+    "Lapisan sel di antara kulit (epidermis) dengan salur di tengah batang atau akar. Dalam akar, air dan mineral merentasinya untuk sampai ke xilem. Dalam batang, ia memberi sokongan dan boleh menyimpan makanan.[[esau]][[openstax302]][[openstax303]]",
     "Di kebun: air dan nutrien terlarut merentasi korteks akar, kemudian melalui penapis berlilin di endodermis sebelum memasuki xilem.[[openstax303]] Akar yang rosak menyerap kurang."
    ]
   ],
@@ -1393,27 +1393,27 @@
    "items": {
     "monocot": [
      "Monokotiledon",
-     "Tumbuhan berbunga yang anak benihnya mempunyai satu daun benih, seperti padi, jagung dan kelapa sawit. Daunnya biasanya berurat selari dan akarnya serabut.[[esau]]"
+     "Tumbuhan berbunga yang anak benihnya mempunyai satu daun benih, seperti padi, jagung dan kelapa sawit. Daunnya biasanya berurat selari dan akarnya serabut.[[esau]][[openstax263]][[openstax304]][[openstax303]]"
     ],
     "dicot": [
      "Dikotiledon",
-     "Tumbuhan berbunga yang anak benihnya mempunyai dua daun benih, seperti kacang, cili dan durian. Daunnya biasanya berurat jala, dan banyak yang mempunyai akar tunjang.[[esau]]"
+     "Tumbuhan berbunga yang anak benihnya mempunyai dua daun benih, seperti kacang, cili dan durian. Daunnya biasanya berurat jala, dan banyak yang mempunyai akar tunjang.[[esau]][[openstax263]][[openstax304]][[openstax303]]"
     ],
     "cotyledon": [
      "Daun benih (kotiledon)",
-     "Daun pertama atau sepasang daun pertama embrio di dalam biji. Monokotiledon ada satu, dikotiledon ada dua.[[esau]]"
+     "Daun pertama atau sepasang daun pertama embrio di dalam biji. Monokotiledon ada satu, dikotiledon ada dua.[[esau]][[openstax263]]"
     ],
     "xylem": [
      "Xilem",
-     "Salur yang membawa air dan mineral terlarut sehala, dari akar naik ke daun.[[taiz]]"
+     "Salur yang membawa air dan mineral terlarut sehala, dari akar naik ke daun.[[taiz]][[openstax305]]"
     ],
     "phloem": [
      "Floem",
-     "Tisu yang membawa gula dari daun ke tempat ia diperlukan atau disimpan.[[taiz]]"
+     "Tisu yang membawa gula dari daun ke tempat ia diperlukan atau disimpan.[[taiz]][[openstax305]]"
     ],
     "stomata": [
      "Stoma",
-     "Liang halus, kebanyakannya di bahagian bawah daun. Karbon dioksida masuk dan wap air keluar melaluinya. Dua sel pengawal membuka dan menutup setiap liang.[[hetherington]][[taiz]]"
+     "Liang halus, kebanyakannya di bahagian bawah daun. Karbon dioksida masuk dan wap air keluar melaluinya. Dua sel pengawal membuka dan menutup setiap liang.[[hetherington]][[taiz]][[openstax304]]"
     ],
     "roothair": [
      "Akar rambut",
@@ -1433,11 +1433,11 @@
     ],
     "photosynthesis": [
      "Fotosintesis",
-     "Proses daun hijau menggunakan tenaga cahaya untuk membuat gula daripada karbon dioksida dan air, sambil membebaskan oksigen.[[taiz]]"
+     "Proses daun hijau menggunakan tenaga cahaya untuk membuat gula daripada karbon dioksida dan air, sambil membebaskan oksigen.[[taiz]][[openstax81]]"
     ],
     "chlorophyll": [
      "Klorofil",
-     "Pigmen hijau dalam daun yang menangkap cahaya. Tumbuhan memerlukan nitrogen dan magnesium untuk membinanya.[[marschner]]"
+     "Pigmen hijau dalam daun yang menangkap cahaya. Tumbuhan memerlukan nitrogen dan magnesium untuk membinanya.[[marschner]][[openstax81]]"
     ],
     "c3": [
      "Tanaman C3",
@@ -1561,7 +1561,7 @@
     ],
     "cortex": [
      "Korteks",
-     "Lapisan sel di antara epidermis dengan salur di tengah batang atau akar. Air dan mineral merentasi korteks akar untuk sampai ke xilem.[[esau]][[openstax303]]"
+     "Lapisan sel di antara epidermis dengan salur di tengah batang atau akar. Air dan mineral merentasi korteks akar untuk sampai ke xilem.[[esau]][[openstax303]][[openstax302]]"
     ]
    },
    "count1": "1 istilah",
