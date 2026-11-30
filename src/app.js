@@ -46,6 +46,7 @@ const REFS=[
  ["maurel","Maurel C, Verdoucq L, Luu D-T, Santoni V (2008). Plant aquaporins: membrane channels with multiple integrated functions. <i>Annual Review of Plant Biology</i> 59: 595–624.","10.1146/annurev.arplant.59.032607.092734"],
  ["munns","Munns R, Tester M (2008). Mechanisms of salinity tolerance. <i>Annual Review of Plant Biology</i> 59: 651–681.","10.1146/annurev.arplant.59.032607.092911"],
  ["buckley","Buckley TN (2005). The control of stomata by water balance. <i>New Phytologist</i> 168: 275–292.","10.1111/j.1469-8137.2005.01543.x"],
+ ["scoffoni","Scoffoni C, Albuquerque C, Brodersen CR, Townes SV, John GP, Bartlett MK, Buckley TN, McElrone AJ, Sack L (2017). Outside-xylem vulnerability, not xylem embolism, controls leaf hydraulic decline during dehydration. <i>Plant Physiology</i> 173: 1197–1210.","10.1104/pp.16.01643"],
  ["tyree","Tyree MT (1997). The cohesion–tension theory of sap ascent: current controversies. <i>Journal of Experimental Botany</i> 48: 1753–1765.","10.1093/jxb/48.10.1753"],
  ["grossiord","Grossiord C, Buckley TN, Cernusak LA, Novick KA, Poulter B, Siegwolf RTW, Sperry JS, McDowell NG (2020). Plant responses to rising vapor pressure deficit. <i>New Phytologist</i> 226: 1550–1566.","10.1111/nph.16485"],
  ["white","White PJ, Broadley MR (2003). Calcium in plants. <i>Annals of Botany</i> 92: 487–511.","10.1093/aob/mcg164"],
@@ -112,11 +113,11 @@ const REFS=[
 ];
 /* how far the lesson claims citing each source were compared with it (from the citation check) */
 const CHECKED={full:"apg ainsworth ehleringer zhu peng buckley grossiord white fao56 knoblauch lemoine smith fao29 chaves hatfield bailey okco2 umncorn umdwilt ugadisease msu2 umnseeds openstax propg broschat_palm umn_graft chau_durian rossouw lopez_girdle osugi promusa openstax305 openstax303 openstax322 mg040 moreno udcalcium autio neumann winterholtum fu2011",
- partial:"amthor maas manik faopostharvest msu9 fatima kitinoja langdale ming marshall07 openstax8",abstract:"hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid postma yang2015 borland winter sage_sultmanis brownhu miwa"};
+ partial:"scoffoni amthor maas manik faopostharvest msu9 fatima kitinoja langdale ming marshall07 openstax8",abstract:"hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid postma yang2015 borland winter sage_sultmanis brownhu miwa"};
 const chkOf=k=>Object.keys(CHECKED).find(c=>CHECKED[c].split(" ").includes(k))||"none";
 const refNo={};let pendingRef=null,returnTo=null,pendingScroll=null;
 $("refs").innerHTML=REFS.map((r,i)=>{refNo[r[0]]=i+1;
-  const link=r[2]?` <a href="https://doi.org/${r[2]}" target="_blank" rel="noopener">doi:${r[2]}</a>`:(r[3]?` <a href="${r[3]}" target="_blank" rel="noopener">fao.org</a>`:"");
+  const link=r[2]?` <a href="https://doi.org/${r[2]}" target="_blank" rel="noopener">doi:${r[2]}</a>`:(r[3]?` <a href="${r[3]}" target="_blank" rel="noopener">${new URL(r[3]).hostname.replace(/^www\./,"")}</a>`:"");
   return `<li id="ref-${r[0]}"><span lang="en">${r[1]}${link}</span> <span class="chk chk-${chkOf(r[0])}"></span></li>`;}).join("");
 const cites=s=>s.replace(/\[\[(\w+)\]\]/g,(m,k)=>`<a class="cite" data-ref="${k}"></a>`);
 function wireCites(){document.querySelectorAll("a.cite:not([href])").forEach(a=>{
@@ -1019,7 +1020,13 @@ $("sal-crop").onchange=$("sal-ec").oninput=drawSal;
 
 /* ---------- quiz: index of the right option for each question ---------- */
 const QKEY=[0,1,2,0,0,0,1,0,1,1,0,1,0,0,0];
-let answers=store.get("cpfs-quiz2",[])||[];
+/* answers are saved by question id; give a question a new id whenever its options are reordered */
+const QID=["q1","q2","q3","q4b","q5","q6","q7","q8","q9","q10","q11","q12","q13","q14","q15"];
+let answers=(()=>{let o=store.get("cpfs-quiz3",null);
+  if(!o){o={};const old=store.get("cpfs-quiz2",null);   // older saves: question 4's options were reordered, so drop that answer
+    if(Array.isArray(old))old.forEach((a,i)=>{if(a!=null&&i!==3&&QID[i])o[QID[i]]=a;});
+    try{localStorage.removeItem("cpfs-quiz2")}catch(e){}}
+  return QID.map(id=>Number.isInteger(o[id])?o[id]:null);})();
 function drawQuiz(){
   const Q=S.quiz;
   $("quiz").innerHTML=Q.items.map((q,i)=>{const a=answers[i];
@@ -1030,7 +1037,7 @@ function drawQuiz(){
   const done=answers.filter(a=>a!=null).length,ok=answers.filter((a,i)=>a===QKEY[i]).length,n=QKEY.length;
   $("quiz-score").innerHTML=ok+` <span class="unit">${fill(Q.score,{d:done,n})}</span>`;
   $("quiz-rank").textContent=done<n?"":Q.ranks[ok>=n-1?0:ok>=Math.round(n*.65)?1:2];
-  store.set("cpfs-quiz2",answers);return {done,ok,n};
+  const o={};QID.forEach((id,i)=>{if(answers[i]!=null)o[id]=answers[i];});store.set("cpfs-quiz3",o);return {done,ok,n};
 }
 $("quiz").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;const qi=+b.getAttribute("data-q"),a=+b.getAttribute("data-a");answers[qi]=a;
   const r=drawQuiz();if(a===QKEY[qi]&&r.done===r.n&&r.ok>=r.n-1)confetti();});
