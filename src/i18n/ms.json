@@ -1724,6 +1724,17 @@
      "why": "Biji perlahan-lahan kehilangan daya hidup semasa disimpan, lebih cepat apabila panas dan lembap. Menguji sebelum menyemai mengelakkan tompok kosong di ladang.[[faogene]][[umnseeds]]"
     }
    ]
+  },
+  "share": {
+   "title": "Kongsi aplikasi ini",
+   "text": "Imbas kod dengan kamera telefon, atau hantar pautan.",
+   "whatsapp": "Kongsi di WhatsApp",
+   "copy": "Salin pautan",
+   "copied": "Pautan disalin",
+   "copyFail": "Tidak dapat menyalin. Tekan lama pada pautan untuk menyalinnya.",
+   "more": "Lagi…",
+   "qr": "Kod QR yang membuka aplikasi Fisiologi Tanaman",
+   "msg": "Fisiologi Tanaman: aplikasi percuma tentang cara tanaman tumbuh, dalam bahasa Inggeris, Cina dan Melayu. Ia berfungsi di luar talian selepas dibuka sekali."
   }
  }
 }

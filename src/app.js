@@ -661,6 +661,19 @@ $("inv-list").addEventListener("click",e=>{const b=e.target.closest("button");if
   else return;
   drawInv();});
 
+/* ---------- share the app: QR code (drawn into the page), WhatsApp, copy link, native share ---------- */
+const APP_URL="https://stanleywoosweeleong.github.io/PlantPhysiology/";
+function drawShare(){const T=S.share;$("sh-title").textContent=T.title;$("sh-text").textContent=T.text;$("sh-qr").setAttribute("aria-label",T.qr);
+  $("sh-wa").textContent=T.whatsapp;$("sh-wa").href="https://wa.me/?text="+encodeURIComponent(T.msg+"\n"+APP_URL);
+  $("sh-copy").textContent=T.copy;$("sh-more").textContent=T.more;$("sh-more").hidden=!navigator.share;}
+async function copyLink(){
+  try{await navigator.clipboard.writeText(APP_URL);toast(S.share.copied);return;}catch(e){}
+  try{const t=document.createElement("textarea");t.value=APP_URL;t.setAttribute("readonly","");t.style.position="fixed";t.style.opacity="0";document.body.appendChild(t);t.select();
+    const ok=document.execCommand("copy");t.remove();toast(ok?S.share.copied:S.share.copyFail);}catch(e){toast(S.share.copyFail);}
+}
+$("sh-copy").onclick=copyLink;
+$("sh-more").onclick=()=>{navigator.share({title:document.title,text:S.share.msg,url:APP_URL}).catch(()=>{});};
+
 const SORT_TYPE="mdmdmdmdmdmdmdmd";
 let soI=0,soOK=0,soN=0,soDone=false,soStreak=0,soLast=null;
 function drawSort(){
@@ -1229,7 +1242,7 @@ function applyLang(){
   document.querySelectorAll(".farm h3").forEach(h=>h.insertAdjacentHTML("afterbegin",icon("tractor","24 24")));
   paintNav();paintCrops();drawStress();drawDeeper();
   const A=S.aria;[["hero","hero"],["md-svg","md"],["ps-scene","psScene"],["ps-chart","psChart"],["ty-svg","ty"],["rs-scene","rs"],["os-svg","os"],["vp-scene","vp"],["tr-svg","tr"],["barrel","barrel"],["sal-chart","sal"]].forEach(([id,k])=>{const e=$(id);if(e)e.setAttribute("aria-label",A[k]);});
-  drawWJ();drawPF();drawNut();drawDx();drawFF();drawGerm();drawGloss();drawInv();$("gt-intro").innerHTML=cites(S.germ.test.intro);["n","k"].forEach(x=>$("gt-l"+x).textContent=S.germ.test[x]);$("gt-lp").textContent=S.germ.test.pct;$("gm-svg").setAttribute("aria-label",S.germ.aria);drawGt();wireCites();
+  drawWJ();drawPF();drawNut();drawDx();drawFF();drawGerm();drawGloss();drawInv();drawShare();$("gt-intro").innerHTML=cites(S.germ.test.intro);["n","k"].forEach(x=>$("gt-l"+x).textContent=S.germ.test[x]);$("gt-lp").textContent=S.germ.test.pct;$("gm-svg").setAttribute("aria-label",S.germ.aria);drawGt();wireCites();
   $("chkIntro").textContent=S.ui.chkIntro;document.querySelectorAll("#refs .chk").forEach(e=>{e.textContent=S.ui.chk[e.className.split("chk-")[1]];});
   drawHero();drawPlant();drawSort();drawPhoto();drawTypes();drawResp();drawOsm();drawVpd();drawTrans();drawBarrel();drawSym();drawHor();drawSal();drawQuiz();
   $("uptoastmsg").textContent=S.ui.update;$("uptoastgo").textContent=S.ui.refresh;

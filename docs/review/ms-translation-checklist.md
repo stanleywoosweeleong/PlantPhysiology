@@ -1,6 +1,6 @@
 # Bahasa Melayu translation review checklist
 
-For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 1136 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 1145 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *Ringkasan: senarai semak ini untuk penyemak bahasa. Setiap item menunjukkan teks Inggeris dan terjemahan Bahasa Melayu yang digunakan sekarang. Tandakan item yang betul; jika perlu dibetulkan, tulis ayat yang betul di bawahnya. Mulakan dengan istilah utama dan nasihat keselamatan.*
 
@@ -3586,6 +3586,33 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.inv.items.5.why`
   - EN: Seed slowly loses life in storage, faster when it is warm and damp. Testing before sowing avoids gaps in the field.[faogene][umnseeds]
   - BM: Biji perlahan-lahan kehilangan daya hidup semasa disimpan, lebih cepat apabila panas dan lembap. Menguji sebelum menyemai mengelakkan tompok kosong di ladang.[faogene][umnseeds]
+- [ ] `j.share.title`
+  - EN: Share this app
+  - BM: Kongsi aplikasi ini
+- [ ] `j.share.text`
+  - EN: Scan the code with a phone camera, or send the link.
+  - BM: Imbas kod dengan kamera telefon, atau hantar pautan.
+- [ ] `j.share.whatsapp`
+  - EN: Share on WhatsApp
+  - BM: Kongsi di WhatsApp
+- [ ] `j.share.copy`
+  - EN: Copy link
+  - BM: Salin pautan
+- [ ] `j.share.copied`
+  - EN: Link copied
+  - BM: Pautan disalin
+- [ ] `j.share.copyFail`
+  - EN: Could not copy. Press and hold the link to copy it.
+  - BM: Tidak dapat menyalin. Tekan lama pada pautan untuk menyalinnya.
+- [ ] `j.share.more`
+  - EN: More…
+  - BM: Lagi…
+- [ ] `j.share.qr`
+  - EN: QR code that opens the Crop Physiology app
+  - BM: Kod QR yang membuka aplikasi Fisiologi Tanaman
+- [ ] `j.share.msg`
+  - EN: Crop Physiology: a free app that shows how crops grow, in English, Chinese and Malay. It works offline once opened.
+  - BM: Fisiologi Tanaman: aplikasi percuma tentang cara tanaman tumbuh, dalam bahasa Inggeris, Cina dan Melayu. Ia berfungsi di luar talian selepas dibuka sekali.
 
 ## Sending corrections
 
