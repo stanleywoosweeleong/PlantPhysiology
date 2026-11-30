@@ -176,7 +176,7 @@ function drawHero(){const svg=$("hero"),h=S.hero;svg.textContent="";backdrop(svg
   arrow("M340 128H268","var(--muted)");lbl(svg,350,150,h.co2,"end");
   arrow("M112 76L62 46","var(--water)");lbl(svg,12,36,h.o2);
   arrow("M96 238L160 208","#bfe3f7");lbl(svg,10,200,h.water1,"start","#fff");lbl(svg,10,218,h.water2,"start","#fff");
-  arrow("M198 176V226","var(--sunny)");lbl(svg,210,206,h.sugar,"start","#fff");
+  arrow("M198 176V226","var(--sunny)");lbl(svg,216,206,h.sugar,"start","#fff");
 }
 
 /* ---------- plant explorer ---------- */
