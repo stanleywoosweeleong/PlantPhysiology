@@ -2717,8 +2717,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Pollination
   - BM: Pendebungaan
 - [ ] `j.ff.steps.1.1`
-  - EN: Pollen is carried from an anther to a stigma. Bees are the main pollinators of most fruit trees, and many grasses are pollinated by wind.[openstax322] Rice is mostly self-pollinated: most pollen lands on the stigma of the same flower, and crossing between neighbouring plants in the field is usually below 1%.[gealy]
-  - BM: Debunga dibawa dari anter ke stigma. Lebah ialah pendebunga utama kebanyakan pokok buah, dan banyak rumput didebungakan oleh angin.[openstax322] Padi kebanyakannya mendebunga sendiri: kebanyakan debunga jatuh pada stigma bunga yang sama, dan kacukan antara pokok bersebelahan di sawah biasanya kurang daripada 1%.[gealy]
+  - EN: Pollen is carried from an anther to a stigma. Bees are the main pollinators of most fruit trees, and many grasses are pollinated by wind.[openstax322] Rice is mostly self-pollinated: most pollen lands on the stigma of the same flower, and crossing between neighbouring plants in the field is usually below 1%.[gealy] Maize is the opposite: wind carries pollen from the tassels of other plants to the silks, so most of its seed comes from cross-pollination.[oecdmaize]
+  - BM: Debunga dibawa dari anter ke stigma. Lebah ialah pendebunga utama kebanyakan pokok buah, dan banyak rumput didebungakan oleh angin.[openstax322] Padi kebanyakannya mendebunga sendiri: kebanyakan debunga jatuh pada stigma bunga yang sama, dan kacukan antara pokok bersebelahan di sawah biasanya kurang daripada 1%.[gealy] Jagung pula sebaliknya: angin membawa debunga dari jambak bunga jantan pokok lain ke rambut jagung, jadi kebanyakan bijinya terhasil daripada pendebungaan kacuk.[oecdmaize]
 - [ ] `j.ff.steps.2.0`
   - EN: The pollen tube grows
   - BM: Tiub debunga tumbuh

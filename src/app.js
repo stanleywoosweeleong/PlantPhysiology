@@ -55,6 +55,7 @@ const REFS=[
  ["ncsudeep","Vann R, Stokes D (2020). <i>Soybean deep planting</i>. NC State Extension.","","https://content.ces.ncsu.edu/soybean-deep-planting"],
  ["wiebold","Wiebold WJ (2013). <i>Heavy rains exclude oxygen needed for seedling health from soils</i>. Integrated Pest &amp; Crop Management News, University of Missouri.","","https://ipm.missouri.edu/cropPest/2013/5/Heavy-Rains-Exclude-Oxygen-Needed-for-Seedling-Health-from-Soils"],
  ["faogene","FAO (2014). <i>Genebank Standards for Plant Genetic Resources for Food and Agriculture</i>, revised edition. FAO, Rome.","","https://www.fao.org/3/i3704e/i3704e.pdf"],
+ ["oecdmaize","OECD (2003). <i>Consensus document on the biology of Zea mays subsp. mays (maize)</i>. Series on Harmonisation of Regulatory Oversight in Biotechnology No. 27, ENV/JM/MONO(2003)11. OECD, Paris.","","https://one.oecd.org/document/ENV/JM/MONO(2003)11/en/pdf"],
  ["tyree","Tyree MT (1997). The cohesion–tension theory of sap ascent: current controversies. <i>Journal of Experimental Botany</i> 48: 1753–1765.","10.1093/jxb/48.10.1753"],
  ["grossiord","Grossiord C, Buckley TN, Cernusak LA, Novick KA, Poulter B, Siegwolf RTW, Sperry JS, McDowell NG (2020). Plant responses to rising vapor pressure deficit. <i>New Phytologist</i> 226: 1550–1566.","10.1111/nph.16485"],
  ["white","White PJ, Broadley MR (2003). Calcium in plants. <i>Annals of Botany</i> 92: 487–511.","10.1093/aob/mcg164"],
@@ -121,7 +122,7 @@ const REFS=[
 ];
 /* how far the lesson claims citing each source were compared with it (from the citation check) */
 const CHECKED={full:"uaexgerm ucdrag apg ainsworth ehleringer zhu peng buckley grossiord white fao56 knoblauch lemoine smith fao29 chaves hatfield bailey okco2 umncorn umdwilt ugadisease msu2 umnseeds openstax propg broschat_palm umn_graft chau_durian rossouw lopez_girdle osugi promusa openstax305 openstax303 openstax322 mg040 moreno udcalcium autio neumann winterholtum fu2011",
- partial:"magneschi kumarladha ncsudeep wiebold faogene scoffoni amthor maas manik faopostharvest msu9 fatima kitinoja langdale ming marshall07 openstax8",abstract:"gealy hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid postma yang2015 borland winter sage_sultmanis brownhu miwa"};
+ partial:"oecdmaize magneschi kumarladha ncsudeep wiebold faogene scoffoni amthor maas manik faopostharvest msu9 fatima kitinoja langdale ming marshall07 openstax8",abstract:"gealy hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid postma yang2015 borland winter sage_sultmanis brownhu miwa"};
 const chkOf=k=>Object.keys(CHECKED).find(c=>CHECKED[c].split(" ").includes(k))||"none";
 const refNo={};let pendingRef=null,returnTo=null,pendingScroll=null;
 $("refs").innerHTML=REFS.map((r,i)=>{refNo[r[0]]=i+1;
