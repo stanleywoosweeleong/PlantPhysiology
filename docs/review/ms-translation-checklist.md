@@ -1,6 +1,6 @@
 # Bahasa Melayu translation review checklist
 
-For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 1145 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 1154 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *Ringkasan: senarai semak ini untuk penyemak bahasa. Setiap item menunjukkan teks Inggeris dan terjemahan Bahasa Melayu yang digunakan sekarang. Tandakan item yang betul; jika perlu dibetulkan, tulis ayat yang betul di bawahnya. Mulakan dengan istilah utama dan nasihat keselamatan.*
 
@@ -3265,6 +3265,33 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.gloss.count1`
   - EN: 1 word
   - BM: 1 istilah
+- [ ] `j.gloss.also.aba`
+  - EN: ABA
+  - BM: ABA
+- [ ] `j.gloss.also.breakeven`
+  - EN: break-even
+  - BM: 
+- [ ] `j.gloss.also.germination`
+  - EN: germinate\|germinates
+  - BM: bercambah
+- [ ] `j.gloss.also.stomata`
+  - EN: stoma
+  - BM: stoma
+- [ ] `j.gloss.also.vpd`
+  - EN: drying power
+  - BM: kuasa pengering
+- [ ] `j.gloss.also.waterlogging`
+  - EN: 
+  - BM: 
+- [ ] `j.gloss.also.wilting`
+  - EN: wilt\|wilts
+  - BM: layu
+- [ ] `j.gloss.open`
+  - EN: Open in glossary
+  - BM: Buka dalam glosari
+- [ ] `j.gloss.close`
+  - EN: Close
+  - BM: Tutup
 - [ ] `j.inv.eyebrow`
   - EN: Hands-on
   - BM: Amali

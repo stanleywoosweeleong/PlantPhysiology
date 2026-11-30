@@ -210,14 +210,16 @@ function route(){
   if(!$("sheet").hidden){const c=$("sheetList").querySelector('[aria-current="page"]');if(c)c.scrollIntoView({block:"nearest"});}
   const a=$("nav").children[cur];if(a&&a.scrollIntoView)a.scrollIntoView({block:"nearest",inline:"center"});
   document.querySelectorAll("li.hit").forEach(l=>l.classList.remove("hit"));
-  if(VIEWS[cur]==="sources"&&pendingRef){const li=$("ref-"+pendingRef);li.classList.add("hit");li.scrollIntoView({block:"center"});pendingRef=null;}
+  $("gpop").hidden=true;document.querySelectorAll(".gl.hit").forEach(l=>l.classList.remove("hit"));
+  if(VIEWS[cur]==="glossary"&&pendingGloss){const g=$("gl-"+pendingGloss);if(g){g.classList.add("hit");g.scrollIntoView({block:"center"});}pendingGloss=null;}
+  else if(VIEWS[cur]==="sources"&&pendingRef){const li=$("ref-"+pendingRef);li.classList.add("hit");li.scrollIntoView({block:"center"});pendingRef=null;}
   else if(pendingScroll!=null){window.scrollTo(0,pendingScroll);pendingScroll=null;}
   else window.scrollTo(0,0);
-  if(VIEWS[cur]!=="sources")returnTo=null;
+  if(VIEWS[cur]!=="sources"&&VIEWS[cur]!=="glossary")returnTo=null;
   paintBack();
 }
 window.addEventListener("hashchange",route);
-function paintBack(){const b=$("backBtn"),on=!!returnTo&&VIEWS[cur]==="sources";b.hidden=!on;
+function paintBack(){const b=$("backBtn"),on=!!returnTo&&(VIEWS[cur]==="sources"||VIEWS[cur]==="glossary")&&returnTo.view!==VIEWS[cur];b.hidden=!on;
   if(on){const i=VIEWS.indexOf(returnTo.view);b.textContent=fill(S.ui.backTo,{name:(i>=1&&i<=NL?i+". ":"")+S.views[i][0]});}}
 $("backBtn").onclick=()=>{if(!returnTo)return;pendingScroll=returnTo.y;const v=returnTo.view;returnTo=null;location.hash=v;};
 /* lesson menu, like a music player: the bottom bar shows the current lesson (tap it for the full list), a play button on the start page, and previous / next buttons that keep working while the list is open */
@@ -624,12 +626,14 @@ $("gt-n").oninput=$("gt-k").oninput=drawGt;
 /* ---------- glossary: each word in all three languages, linked to its lesson ---------- */
 const GLOSS={"cortex": "plant", "monocot": "plant", "dicot": "plant", "cotyledon": "plant", "xylem": "plant", "phloem": "plant", "stomata": "plant", "roothair": "plant", "cambium": "plant", "pollination": "plant", "doublefert": "plant", "photosynthesis": "light", "chlorophyll": "light", "c3": "light", "c4": "light", "cam": "light", "respiration": "respiration", "breakeven": "respiration", "waterpot": "water", "osmosis": "water", "turgor": "water", "transpiration": "water", "cohesion": "water", "vpd": "water", "wilting": "water", "source": "transport", "sink": "transport", "girdling": "transport", "macro": "nutrients", "micro": "nutrients", "mobile": "nutrients", "chlorosis": "nutrients", "minimum": "nutrients", "auxin": "hormones", "cytokinin": "hormones", "gibberellin": "hormones", "aba": "hormones", "ethylene": "hormones", "apical": "hormones", "germination": "germination", "dormancy": "germination", "radicle": "germination", "coleoptile": "germination", "endosperm": "germination", "dampingoff": "germination", "germrate": "germination", "salinity": "stress", "waterlogging": "stress"};
 const GL_HOR={"auxin": 0, "cytokinin": 1, "gibberellin": 2, "aba": 3, "ethylene": 4};   // hormone entries reuse the hormone cards' names and descriptions
+/* the word in the other languages, skipping repeats (e.g. "Osmosis" in both English and Malay) */
+const glAlt=(k,cur)=>{const seen=new Set([cur.toLowerCase()]);return Object.keys(PACKS).filter(x=>x!==lang).map(o=>[o,glItem(o,k)[0]]).filter(([o,t])=>!seen.has(t.toLowerCase())&&seen.add(t.toLowerCase()));};
 const glItem=(l,k)=>GL_HOR[k]!=null?PACKS[l].j.hor.hormones[GL_HOR[k]]:PACKS[l].j.gloss.items[k];
 function drawGloss(){
   const G=S.gloss;$("gl-eyebrow").textContent=G.eyebrow;$("gl-title").textContent=G.title;$("gl-lede").textContent=G.lede;
   $("gl-q").placeholder=G.search;$("gl-q").setAttribute("aria-label",G.search);
   const others=Object.keys(PACKS).filter(x=>x!==lang),coll=new Intl.Collator(lang==="zh"?"zh-Hans-u-co-pinyin":lang);
-  const rows=Object.keys(GLOSS).map(k=>{const [t,d]=glItem(lang,k);return {k,t,d,alt:others.map(o=>[o,glItem(o,k)[0]])};}).sort((a,b)=>coll.compare(a.t,b.t));
+  const rows=Object.keys(GLOSS).map(k=>{const [t,d]=glItem(lang,k);return {k,t,d,alt:glAlt(k,t)};}).sort((a,b)=>coll.compare(a.t,b.t));
   const q=$("gl-q").value.trim().toLowerCase(),plain=d=>d.replace(/\[\[\w+\]\]/g,"").replace(/<[^>]+>/g,"");
   const shown=rows.filter(r=>!q||[r.t,...r.alt.map(a=>a[1]),plain(r.d)].some(x=>x.toLowerCase().includes(q)));
   $("gl-list").innerHTML=shown.map(r=>{const v=GLOSS[r.k],i=VIEWS.indexOf(v);
@@ -673,6 +677,52 @@ async function copyLink(){
 }
 $("sh-copy").onclick=copyLink;
 $("sh-more").onclick=()=>{navigator.share({title:document.title,text:S.share.msg,url:APP_URL}).catch(()=>{});};
+
+/* ---------- glossary words in the lessons: the first mention of each word in a lesson gets a dotted link;
+   tapping it shows the meaning in a small card, with a way into the glossary and back ---------- */
+let glMatch=null,glMatchLang=null,pendingGloss=null,gpopKey=null;
+const reEsc=t=>t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+function glMatchers(){
+  if(glMatchLang===lang)return glMatch;
+  const out=[];
+  Object.keys(GLOSS).forEach(k=>{if(k==="source")return;   // "source" would clash with the Sources page
+    const t=glItem(lang,k)[0],v=t.split(/\s*[（(]\s*|\s*[)）]\s*/).filter(Boolean).concat((S.gloss.also[k]||"").split("|").filter(Boolean));
+    v.forEach(w=>{w=w.trim();const latin=/[A-Za-z]/.test(w);if(!latin&&[...w].length<2)return;
+      const body=reEsc(w)+(lang==="en"&&latin&&!/s$/i.test(w)?"(?:es|s)?":"");
+      out.push({k,len:w.length,re:latin?new RegExp("(^|[^\\p{L}\\p{N}])("+body+")(?![\\p{L}\\p{N}])","iu"):new RegExp("()("+body+")","u")});});});
+  out.sort((a,b)=>b.len-a.len);glMatch=out;glMatchLang=lang;return out;
+}
+function linkGloss(){
+  const M=glMatchers();
+  VIEWS.slice(1,NL+1).forEach(v=>{const used=new Set();
+    const roots=[...$("view-"+v).querySelectorAll(".lede[data-t], p[data-t], li[data-t], .deeper li")];
+    roots.forEach(root=>{
+      const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest("a,button,h1,h2,h3,h4,svg,summary,.eyebrow")?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+      const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+      nodes.forEach(node=>{let n=node;
+        while(n){let best=null;
+          for(const m of M){if(used.has(m.k))continue;const r=m.re.exec(n.data);if(r){const at=r.index+r[1].length;if(!best||at<best.at)best={m,at,len:r[2].length};}}
+          if(!best)break;used.add(best.m.k);
+          const word=n.splitText(best.at),rest=word.splitText(best.len),a=document.createElement("a");
+          a.className="gw";a.href="#glossary";a.dataset.g=best.m.k;a.setAttribute("aria-haspopup","dialog");a.textContent=word.data;word.replaceWith(a);n=rest;}
+      });
+    });
+  });
+}
+function openGpop(k,from){
+  const [t,d]=glItem(lang,k),others=Object.keys(PACKS).filter(x=>x!==lang);gpopKey=k;
+  $("gpop-t").textContent=t;$("gpop-alt").innerHTML=glAlt(k,t).map(([o,x])=>`<span lang="${o==="zh"?"zh-Hans":o}">${x}</span>`).join(" · ");
+  $("gpop-d").innerHTML=cites(d);$("gpop-go").textContent="→ "+S.gloss.open;$("gpop-x").setAttribute("aria-label",S.gloss.close);
+  $("gpop").hidden=false;wireCites();$("gpop-x").focus({preventScroll:true});$("gpop").dataset.from=from||"";
+}
+function closeGpop(){if($("gpop").hidden)return;$("gpop").hidden=true;const a=document.querySelector(`a.gw[data-g="${gpopKey}"]`);if(a)a.focus({preventScroll:true});}
+document.addEventListener("click",e=>{const a=e.target.closest("a.gw");
+  if(a){e.preventDefault();openGpop(a.dataset.g);return;}
+  if(!$("gpop").hidden&&!e.target.closest("#gpop"))closeGpop();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeGpop();});
+$("gpop-x").onclick=closeGpop;
+$("gpop-go").addEventListener("click",e=>{e.preventDefault();$("gpop").hidden=true;pendingGloss=gpopKey;
+  returnTo={view:VIEWS[cur],y:window.scrollY};if($("gl-q").value){$("gl-q").value="";drawGloss();}location.hash="glossary";});
 
 const SORT_TYPE="mdmdmdmdmdmdmdmd";
 let soI=0,soOK=0,soN=0,soDone=false,soStreak=0,soLast=null;
@@ -1242,7 +1292,7 @@ function applyLang(){
   document.querySelectorAll(".farm h3").forEach(h=>h.insertAdjacentHTML("afterbegin",icon("tractor","24 24")));
   paintNav();paintCrops();drawStress();drawDeeper();
   const A=S.aria;[["hero","hero"],["md-svg","md"],["ps-scene","psScene"],["ps-chart","psChart"],["ty-svg","ty"],["rs-scene","rs"],["os-svg","os"],["vp-scene","vp"],["tr-svg","tr"],["barrel","barrel"],["sal-chart","sal"]].forEach(([id,k])=>{const e=$(id);if(e)e.setAttribute("aria-label",A[k]);});
-  drawWJ();drawPF();drawNut();drawDx();drawFF();drawGerm();drawGloss();drawInv();drawShare();$("gt-intro").innerHTML=cites(S.germ.test.intro);["n","k"].forEach(x=>$("gt-l"+x).textContent=S.germ.test[x]);$("gt-lp").textContent=S.germ.test.pct;$("gm-svg").setAttribute("aria-label",S.germ.aria);drawGt();wireCites();
+  drawWJ();drawPF();drawNut();drawDx();drawFF();drawGerm();drawGloss();drawInv();drawShare();linkGloss();$("gt-intro").innerHTML=cites(S.germ.test.intro);["n","k"].forEach(x=>$("gt-l"+x).textContent=S.germ.test[x]);$("gt-lp").textContent=S.germ.test.pct;$("gm-svg").setAttribute("aria-label",S.germ.aria);drawGt();wireCites();
   $("chkIntro").textContent=S.ui.chkIntro;document.querySelectorAll("#refs .chk").forEach(e=>{e.textContent=S.ui.chk[e.className.split("chk-")[1]];});
   drawHero();drawPlant();drawSort();drawPhoto();drawTypes();drawResp();drawOsm();drawVpd();drawTrans();drawBarrel();drawSym();drawHor();drawSal();drawQuiz();
   $("uptoastmsg").textContent=S.ui.update;$("uptoastgo").textContent=S.ui.refresh;

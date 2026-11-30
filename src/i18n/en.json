@@ -1564,7 +1564,18 @@
      "The layer of cells between the epidermis and the central pipes of a stem or root. Water and minerals cross the root cortex on their way to the xylem.[[esau]][[openstax303]]"
     ]
    },
-   "count1": "1 word"
+   "count1": "1 word",
+   "also": {
+    "aba": "ABA",
+    "breakeven": "break-even",
+    "germination": "germinate|germinates",
+    "stomata": "stoma",
+    "vpd": "drying power",
+    "waterlogging": "",
+    "wilting": "wilt|wilts"
+   },
+   "open": "Open in glossary",
+   "close": "Close"
   },
   "inv": {
    "eyebrow": "Hands-on",
