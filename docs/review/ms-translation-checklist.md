@@ -1619,8 +1619,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Treating hard-to-sprout seed with gibberellin
   - BM: Merawat biji benih yang sukar bercambah dengan giberelin
 - [ ] `j.hor.prac.5.1`
-  - EN: A gibberellin treatment can wake some dormant seeds and start them growing; ABA keeps seeds dormant.[openstax] Plain soaking in water is different: it only lets the seed take up water.
-  - BM: Rawatan giberelin boleh membangunkan sesetengah biji benih yang dorman dan memulakan pertumbuhannya; ABA mengekalkan biji benih dorman.[openstax] Merendam dalam air biasa berbeza: ia hanya membolehkan biji benih menyerap air.
+  - EN: A gibberellin treatment can wake some dormant seeds and start them growing; ABA keeps seeds dormant.[openstax] Plain soaking in water is different: it only lets the seed take up water. Seeds of different crops wake from dormancy in response to different things, such as moisture, light, cold or a chemical treatment, so no single treatment suits every seed.[openstax322]
+  - BM: Rawatan giberelin boleh membangunkan sesetengah biji benih yang dorman dan memulakan pertumbuhannya; ABA mengekalkan biji benih dorman.[openstax] Merendam dalam air biasa berbeza: ia hanya membolehkan biji benih menyerap air. Biji benih tanaman yang berbeza bangun daripada dormansi kerana rangsangan yang berbeza, seperti kelembapan, cahaya, kesejukan atau rawatan kimia, jadi tiada satu rawatan yang sesuai untuk semua biji benih.[openstax322]
 - [ ] `j.hor.prac.6.0`
   - EN: Healthy roots keep leaves green longer
   - BM: Akar sihat mengekalkan daun hijau lebih lama
