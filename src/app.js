@@ -84,11 +84,20 @@ const REFS=[
  ["lopez_girdle","López R, Brossa R, Gil L, Pita P (2015). Stem girdling evidences a trade-off between cambial activity and sprouting and dramatically reduces plant transpiration due to feedback inhibition of photosynthesis and hormone signaling. <i>Frontiers in Plant Science</i> 6: 285.","10.3389/fpls.2015.00285"],
  ["osugi","Osugi A, Sakakibara H (2015). Q&amp;A: How do plants respond to cytokinins and what is their importance? <i>BMC Biology</i> 13: 102.","10.1186/s12915-015-0214-5"],
  ["kitinoja","Kitinoja L, Kader AA (2003). <i>Small-Scale Postharvest Handling Practices: A Manual for Horticultural Crops</i>, 4th edition. Postharvest Horticulture Series No. 8E. University of California, Davis.","","https://www.fao.org/4/ae075e/ae075e21.htm"],
- ["promusa","ProMusa. <i>Banana sucker</i>. Musapedia, ProMusa (Alliance of Bioversity International and CIAT).","","https://www.promusa.org/Banana+sucker"]
+ ["promusa","ProMusa. <i>Banana sucker</i>. Musapedia, ProMusa (Alliance of Bioversity International and CIAT).","","https://www.promusa.org/Banana+sucker"],
+ /* photosynthesis types */
+ ["langdale","Langdale JA (2011). C4 cycles: past, present, and future research on C4 photosynthesis. <i>The Plant Cell</i> 23: 3879–3892.","10.1105/tpc.111.092098"],
+ ["sage_sultmanis","Sage RF, Sultmanis S (2016). Why are there no C4 forests? <i>Journal of Plant Physiology</i> 203: 55–68.","10.1016/j.jplph.2016.06.009"],
+ ["ming","Ming R, et al. (2015). The pineapple genome and the evolution of CAM photosynthesis. <i>Nature Genetics</i> 47: 1435–1442.","10.1038/ng.3435"],
+ ["yang2015","Yang X, Cushman JC, Borland AM, et al. (2015). A roadmap for research on crassulacean acid metabolism (CAM) to enhance sustainable food and bioenergy production in a hotter, drier world. <i>New Phytologist</i> 207: 491–504.","10.1111/nph.13393"],
+ ["borland","Borland AM, Griffiths H, Hartwell J, Smith JAC (2009). Exploiting the potential of plants with crassulacean acid metabolism for bioenergy production on marginal lands. <i>Journal of Experimental Botany</i> 60: 2879–2896.","10.1093/jxb/erp118"],
+ ["winter","Winter K, Holtum JAM (2014). Facultative crassulacean acid metabolism (CAM) plants: powerful tools for unravelling the functional elements of CAM photosynthesis. <i>Journal of Experimental Botany</i> 65: 3425–3441.","10.1093/jxb/eru063"],
+ ["marshall07","Marshall JD, Brooks JR, Lajtha K (2007). Sources of variation in the stable isotopic composition of plants. In: Michener R, Lajtha K (eds) <i>Stable Isotopes in Ecology and Environmental Science</i>, 2nd edition, chapter 2. Blackwell.","","https://andrewsforest.oregonstate.edu/pubs/pdf/pub4334.pdf"],
+ ["openstax8","Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 8.3: Using light energy to make organic molecules. OpenStax, Houston, TX.","","https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules"]
 ];
 /* how far the lesson claims citing each source were compared with it (from the citation check) */
 const CHECKED={full:"apg ainsworth ehleringer zhu peng buckley grossiord white fao56 knoblauch lemoine smith fao29 chaves hatfield bailey okco2 umncorn umdwilt ugadisease msu2 umnseeds openstax propg broschat_palm umn_graft chau_durian rossouw lopez_girdle osugi promusa",
- partial:"amthor maas manik faopostharvest msu9 fatima kitinoja",abstract:"hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid postma"};
+ partial:"amthor maas manik faopostharvest msu9 fatima kitinoja langdale ming marshall07 openstax8",abstract:"hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid postma yang2015 borland winter sage_sultmanis"};
 const chkOf=k=>Object.keys(CHECKED).find(c=>CHECKED[c].split(" ").includes(k))||"none";
 const refNo={};let pendingRef=null;
 $("refs").innerHTML=REFS.map((r,i)=>{refNo[r[0]]=i+1;
@@ -479,6 +488,40 @@ function setPs(t){psType=t;$("ps-c3").setAttribute("aria-pressed",t==="c3");$("p
 $("ps-c3").onclick=()=>setPs("c3");$("ps-c4").onclick=()=>setPs("c4");
 $("ps-light").oninput=$("ps-temp").oninput=$("ps-co2").oninput=drawPhoto;
 
+/* ---------- C3, C4 and CAM compared: when the pores open over a day ---------- */
+let tySel=0;
+function drawTypes(){
+  const Y=S.types,svg=$("ty-svg");
+  $("ty-title").textContent=Y.title;$("ty-tag").textContent=Y.tag;
+  $("ty-seg").innerHTML=Y.btn.map((b,i)=>`<button data-i="${i}" aria-pressed="${i===tySel}">${b}</button>`).join("");
+  svg.textContent="";const x=h=>24+h*18;
+  add(svg,"rect",{x:x(0),y:18,width:x(24)-x(0),height:132,fill:"var(--night)"});
+  add(svg,"rect",{x:x(6),y:18,width:x(18)-x(6),height:132,fill:"var(--sky)"});
+  sunAt(svg,x(12),40,9);
+  add(svg,"circle",{cx:x(2.5),cy:40,r:10,fill:"#f4ecc2"});add(svg,"circle",{cx:x(2.5)+5,cy:36,r:9,fill:"var(--night)"});
+  [[x(21),30],[x(22.5),48],[x(4.5),28]].forEach(p=>add(svg,"circle",{cx:p[0],cy:p[1],r:1.8,fill:"#f4ecc2"}));
+  const open=tySel===2?[[0,6.5],[18,24]]:[[6.5,18]];
+  open.forEach(([a,b])=>{add(svg,"rect",{x:x(a),y:68,width:x(b)-x(a),height:20,rx:6,fill:"var(--leaf)"});
+    for(let h=a+.6;h<b-.3;h+=1.5)add(svg,"circle",{cx:x(h),cy:78,r:3,fill:"var(--on-leaf)",opacity:.8});});
+  const pill=(px,py,t)=>{const w=[...t].reduce((n,c)=>n+(c.charCodeAt(0)>0x2e80?12.5:7),0)+16;add(svg,"rect",{x:px,y:py-14,width:w,height:19,rx:9,fill:"var(--surface)"});
+    add(svg,"text",{x:px+8,y:py,style:"font-weight:700;font-size:12px;fill:var(--ink)"},t);};
+  pill(tySel===2?x(18)+2:x(6.5)+2,62,Y.open);
+  if(tySel===2){
+    const top=110,bot=142,y=h=>h>=18?bot-(h-18)/12*(bot-top):h<=6?bot-(h+6)/12*(bot-top):h<=12?top+(h-6)/6*(bot-top):bot;
+    let d=`M${x(18)} ${bot}`;for(let h=18;h<=24;h+=.5)d+=`L${x(h).toFixed(1)} ${y(h).toFixed(1)}`;d+=`L${x(24)} ${bot}Z`;
+    let d2=`M${x(0)} ${bot}`;for(let h=0;h<=12;h+=.5)d2+=`L${x(h).toFixed(1)} ${y(h===0?0:h).toFixed(1)}`;d2+=`L${x(12)} ${bot}Z`;
+    add(svg,"path",{d,fill:"var(--sunny)",opacity:.85});add(svg,"path",{d:d2,fill:"var(--sunny)",opacity:.85});
+    pill(x(8),112,Y.acid);
+  }
+  [0,6,12,18,24].forEach(h=>add(svg,"text",{x:x(h),y:168,"text-anchor":"middle"},String(h).padStart(2,"0")+":00"));
+  $("ty-name").textContent=Y.name[tySel];
+  $("ty-dl").innerHTML=[[Y.lblHow,Y.how],[Y.lblCrops,Y.crops],[Y.lblGood,Y.good]].map(r=>`<div><dt>${r[0]}</dt><dd>${cites(r[1][tySel])}</dd></div>`).join("");
+  $("ty-tellTitle").textContent=Y.tellTitle;
+  $("ty-tell").innerHTML=Y.tell.map(t=>`<li>${cites(t)}</li>`).join("");
+  wireCites();
+}
+$("ty-seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){tySel=+b.getAttribute("data-i");drawTypes();}});
+
 /* ---------- respiration budget ---------- */
 function drawResp(){
   const I=+$("rs-light").value,Td=+$("rs-day").value,Tn=+$("rs-night").value,R=S.rs;
@@ -707,7 +750,7 @@ function applyLang(){
   document.querySelectorAll(".farm h3").forEach(h=>h.insertAdjacentHTML("afterbegin",icon("tractor","24 24")));
   paintNav();paintCrops();drawStress();drawDeeper();wireCites();
   $("chkIntro").textContent=S.ui.chkIntro;document.querySelectorAll("#refs .chk").forEach(e=>{e.textContent=S.ui.chk[e.className.split("chk-")[1]];});
-  drawHero();drawPlant();drawSort();drawPhoto();drawResp();drawOsm();drawVpd();drawTrans();drawBarrel();drawSym();drawHor();drawSal();drawQuiz();
+  drawHero();drawPlant();drawSort();drawPhoto();drawTypes();drawResp();drawOsm();drawVpd();drawTrans();drawBarrel();drawSym();drawHor();drawSal();drawQuiz();
   paintMissions();paintDock();
 }
 $("langSel").onchange=e=>{lang=e.target.value;store.set("cpfs-lang",lang);applyLang();};

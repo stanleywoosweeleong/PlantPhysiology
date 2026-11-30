@@ -842,6 +842,49 @@
    "ovule": "ovules",
    "ovary": "ovary",
    "sepal": "sepal"
+  },
+  "types": {
+   "title": "C3, C4 or CAM? Three ways to make sugar",
+   "tag": "Compare",
+   "btn": [
+    "C3",
+    "C4",
+    "CAM"
+   ],
+   "name": [
+    "C3: the ordinary way",
+    "C4: the carbon dioxide pump",
+    "CAM: the night shift"
+   ],
+   "lblHow": "How it works",
+   "lblCrops": "Crops",
+   "lblGood": "Where it does well",
+   "how": [
+    "Pores open by day. The leaf fixes carbon dioxide straight into sugar. Most plants work this way.[[langdale]]",
+    "Pores open by day. An extra step pumps carbon dioxide into a ring of cells around each vein, where the sugar is made.[[langdale]]",
+    "Pores open at night, when it is cooler, and stay closed in the hot day. The leaf stores carbon dioxide overnight as malic acid and turns it into sugar in daylight.[[openstax8]][[ming]]"
+   ],
+   "crops": [
+    "Rice, wheat and soybean,[[zhu]] and almost all trees, including fruit trees such as mango, durian and rambutan.[[sage_sultmanis]]",
+    "Maize, sugarcane and sorghum. Most C4 plants are grasses and sedges from hot places.[[langdale]][[sage_sultmanis]]",
+    "Pineapple, the most valuable CAM crop, and also agave and prickly pear cactus.[[ming]][[yang2015]]"
+   ],
+   "good": [
+    "Does best in mild to warm weather, and loses efficiency in strong heat.[[ehleringer]]",
+    "Keeps working in strong sun and heat. Only about 3% of plant species are C4, but they do about a quarter of all photosynthesis on land.[[langdale]]",
+    "Saves a lot of water. On poor, dry land some CAM crops give yields like the most water-efficient C3 or C4 crops with only about 20% of the water.[[borland]]"
+   ],
+   "open": "pores open",
+   "acid": "acid in leaf",
+   "tellTitle": "How do I know which type my crop is?",
+   "tell": [
+    "The surest way is to look the crop up. Most crops are C3, and the main C4 crops are maize, sugarcane and sorghum.[[langdale]]",
+    "A clue for C4: most C4 plants are grasses and sedges that thrive in hot places.[[sage_sultmanis]]",
+    "Under a microscope, a C4 leaf cut across shows a wreath of cells around each vein, called Kranz anatomy.[[langdale]]",
+    "In CAM plants, acid builds up in the leaf cells during the night and is used up again during the day.[[marshall07]]",
+    "A laboratory test of carbon in dried leaves settles it: about −27 per mil for C3 and about −14 for C4. CAM plants give about −11, close to C4, so this test cannot separate those two.[[marshall07]]",
+    "Some plants switch. Purslane, for example, uses C3 when water is plentiful and CAM during drought.[[winter]]"
+   ]
   }
  }
 }

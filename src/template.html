@@ -122,6 +122,12 @@ table.cmp th{font-family:var(--display);font-weight:600}
 .deeper details[open] summary::before{content:"\2212"}
 .deeper ul{margin:0 0 10px;padding-left:1.15em;display:flex;flex-direction:column;gap:9px}
 .deeper .small{padding-bottom:12px}
+.types-body{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+@media (min-width:900px){.types-body{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.ty-dl{margin:6px 0 0;display:flex;flex-direction:column;gap:10px}
+.ty-dl dt{font-weight:700;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.ty-dl dd{margin:2px 0 0}
+#ty-tell{margin:0;padding-left:1.15em;display:flex;flex-direction:column;gap:8px}
 .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.92rem;font-weight:600}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px}
 .legend b{font-variant-numeric:tabular-nums}
@@ -299,6 +305,15 @@ table.cmp th{font-family:var(--display);font-weight:600}
         <li data-t="h52">In a closed greenhouse, still air can run short of carbon dioxide by midday. Ventilate.</li>
       </ul></div>
       <div class="deeper" id="dp-light"></div>
+    </div>
+  </div>
+  <div class="tool" id="types-tool">
+    <h3><span id="ty-title"></span> <span class="tag" id="ty-tag"></span></h3>
+    <div class="seg" id="ty-seg" role="group"></div>
+    <svg id="ty-svg" class="scene" viewBox="0 0 480 178" role="img" aria-label="When the leaf pores are open over 24 hours"></svg>
+    <div class="types-body">
+      <div class="readout"><h3 id="ty-name"></h3><dl class="ty-dl" id="ty-dl"></dl></div>
+      <div class="notes"><h3 id="ty-tellTitle"></h3><ul id="ty-tell"></ul></div>
     </div>
   </div>
 </section>

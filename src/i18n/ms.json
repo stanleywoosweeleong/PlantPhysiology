@@ -842,6 +842,49 @@
    "ovule": "ovul",
    "ovary": "ovari",
    "sepal": "sepal"
+  },
+  "types": {
+   "title": "C3, C4 atau CAM? Tiga cara membuat gula",
+   "tag": "Bandingkan",
+   "btn": [
+    "C3",
+    "C4",
+    "CAM"
+   ],
+   "name": [
+    "C3: cara biasa",
+    "C4: pam karbon dioksida",
+    "CAM: syif malam"
+   ],
+   "lblHow": "Cara ia berfungsi",
+   "lblCrops": "Tanaman",
+   "lblGood": "Keadaan yang sesuai",
+   "how": [
+    "Liang terbuka pada waktu siang. Daun terus menukar karbon dioksida menjadi gula. Kebanyakan tumbuhan menggunakan cara ini.[[langdale]]",
+    "Liang terbuka pada waktu siang. Satu langkah tambahan mengepam karbon dioksida ke dalam gelang sel di sekeliling setiap urat daun, dan gula dibuat di situ.[[langdale]]",
+    "Liang dibuka pada waktu malam ketika lebih sejuk, dan ditutup pada siang yang panas. Daun menyimpan karbon dioksida semalaman sebagai asid malik dan menukarnya menjadi gula pada waktu siang.[[openstax8]][[ming]]"
+   ],
+   "crops": [
+    "Padi, gandum dan kacang soya,[[zhu]] serta hampir semua pokok, termasuk pokok buah seperti mangga, durian dan rambutan.[[sage_sultmanis]]",
+    "Jagung, tebu dan sorgum. Kebanyakan tumbuhan C4 ialah rumput dan rumput sendayan dari kawasan panas.[[langdale]][[sage_sultmanis]]",
+    "Nanas, tanaman CAM yang paling bernilai, serta agave dan kaktus pir berduri.[[ming]][[yang2015]]"
+   ],
+   "good": [
+    "Paling baik dalam cuaca sederhana hingga panas, dan kecekapannya menurun dalam panas terik.[[ehleringer]]",
+    "Terus bekerja dalam cahaya terik dan panas. Hanya kira-kira 3% spesies tumbuhan ialah C4, tetapi ia melakukan kira-kira satu perempat daripada semua fotosintesis di darat.[[langdale]]",
+    "Sangat menjimatkan air. Di tanah yang miskin dan kering, sesetengah tanaman CAM memberi hasil setanding tanaman C3 atau C4 yang paling cekap menggunakan air, dengan hanya kira-kira 20% air.[[borland]]"
+   ],
+   "open": "liang terbuka",
+   "acid": "asid dalam daun",
+   "tellTitle": "Bagaimana saya tahu jenis tanaman saya?",
+   "tell": [
+    "Cara paling pasti ialah menyemaknya dalam senarai. Kebanyakan tanaman ialah C3, dan tanaman C4 yang utama ialah jagung, tebu dan sorgum.[[langdale]]",
+    "Petunjuk C4: kebanyakan tumbuhan C4 ialah rumput dan rumput sendayan yang tumbuh subur di kawasan panas.[[sage_sultmanis]]",
+    "Di bawah mikroskop, keratan rentas daun C4 menunjukkan gelang sel seperti kalungan di sekeliling setiap urat daun, dipanggil anatomi Kranz.[[langdale]]",
+    "Dalam tumbuhan CAM, asid terkumpul dalam sel daun pada waktu malam dan digunakan semula pada waktu siang.[[marshall07]]",
+    "Ujian makmal karbon dalam daun kering memberikan jawapan pasti: kira-kira −27 per mil bagi C3 dan kira-kira −14 bagi C4. Tumbuhan CAM memberi kira-kira −11, hampir sama dengan C4, jadi ujian ini tidak dapat membezakan kedua-duanya.[[marshall07]]",
+    "Sesetengah tumbuhan boleh bertukar. Contohnya gelang pasir menggunakan C3 apabila air cukup dan CAM semasa kemarau.[[winter]]"
+   ]
   }
  }
 }
