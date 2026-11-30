@@ -540,7 +540,13 @@
      "Molybdenum",
      "Looks like nitrogen shortage, especially in legumes. Narrow, strap-like leaves (whiptail) in cauliflower."
     ]
-   ]
+   ],
+   "healthy": [
+    "Healthy leaf",
+    "Even green colour and firm. Compare with it before deciding a leaf is sick."
+   ],
+   "where": "Where it shows",
+   "close": "Close-up"
   },
   "hor": {
    "hormones": [
@@ -599,7 +605,9 @@
    "wrong": "Not this one. Try another card.",
    "right": "Right!",
    "streak": "Right in a row: {n}",
-   "choose": "This one"
+   "choose": "This one",
+   "before": "Before",
+   "after": "After"
   },
   "stress": {
    "act": "Act:",

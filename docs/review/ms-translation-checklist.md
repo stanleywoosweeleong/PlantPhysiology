@@ -1,6 +1,6 @@
 # Bahasa Melayu translation review checklist
 
-For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 797 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 803 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *Ringkasan: senarai semak ini untuk penyemak bahasa. Setiap item menunjukkan teks Inggeris dan terjemahan Bahasa Melayu yang digunakan sekarang. Tandakan item yang betul; jika perlu dibetulkan, tulis ayat yang betul di bawahnya. Mulakan dengan istilah utama dan nasihat keselamatan.*
 
@@ -1537,6 +1537,18 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.sym.items.11.1`
   - EN: Looks like nitrogen shortage, especially in legumes. Narrow, strap-like leaves (whiptail) in cauliflower.
   - BM: Kelihatan seperti kekurangan nitrogen, terutamanya pada kekacang. Daun sempit seperti tali (ekor cemeti) pada kubis bunga.
+- [ ] `j.sym.healthy.0`
+  - EN: Healthy leaf
+  - BM: Daun sihat
+- [ ] `j.sym.healthy.1`
+  - EN: Even green colour and firm. Compare with it before deciding a leaf is sick.
+  - BM: Warna hijau sekata dan segar. Bandingkan dengannya sebelum memutuskan daun itu sakit.
+- [ ] `j.sym.where`
+  - EN: Where it shows
+  - BM: Tempat ia muncul
+- [ ] `j.sym.close`
+  - EN: Close-up
+  - BM: Dekat
 
 ### Lesson 7 · Hormones
 
@@ -1627,6 +1639,12 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.hor.choose`
   - EN: This one
   - BM: Yang ini
+- [ ] `j.hor.before`
+  - EN: Before
+  - BM: Sebelum
+- [ ] `j.hor.after`
+  - EN: After
+  - BM: Selepas
 
 ### Lesson 8 · Stress cards and salt calculator
 

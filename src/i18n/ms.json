@@ -540,7 +540,13 @@
      "Molibdenum",
      "Kelihatan seperti kekurangan nitrogen, terutamanya pada kekacang. Daun sempit seperti tali (ekor cemeti) pada kubis bunga."
     ]
-   ]
+   ],
+   "healthy": [
+    "Daun sihat",
+    "Warna hijau sekata dan segar. Bandingkan dengannya sebelum memutuskan daun itu sakit."
+   ],
+   "where": "Tempat ia muncul",
+   "close": "Dekat"
   },
   "hor": {
    "hormones": [
@@ -599,7 +605,9 @@
    "wrong": "Bukan yang ini. Cuba kad lain.",
    "right": "Betul!",
    "streak": "Betul berturut-turut: {n}",
-   "choose": "Yang ini"
+   "choose": "Yang ini",
+   "before": "Sebelum",
+   "after": "Selepas"
   },
   "stress": {
    "act": "Tindakan:",

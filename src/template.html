@@ -91,6 +91,15 @@ select{font:inherit;padding:10px;min-height:44px;border-radius:12px;border:1px s
 .card .sym{font-family:var(--display);font-weight:600;color:var(--leaf);font-size:1.3rem}
 .card .pic{width:64px;height:64px;flex:none}
 .card .leafpic{width:120px;max-width:100%}
+.card .sympic{width:100%;max-width:240px;height:auto}
+.card.healthy{border-style:dashed}
+.ba{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:6px;margin-top:8px}
+.ba figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:4px}
+.ba figure svg{width:100%;max-width:170px;height:auto;border-radius:12px;background:var(--surface)}
+.ba figcaption{font-size:.82rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.ba .baarrow{display:flex;flex-direction:column;align-items:center;font-weight:700;color:var(--leaf);font-size:.85rem;text-align:center;max-width:84px}
+.ba .baarrow b{font-size:1.6rem;line-height:1}
+@media (prefers-reduced-motion:no-preference){.ba .pop svg{animation:popin .6s ease-out}@keyframes popin{from{transform:scale(.85);opacity:.2}to{transform:none;opacity:1}}}
 .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .gauge{height:22px;border-radius:8px;overflow:hidden;display:flex}
 .gauge i{display:block;height:100%}

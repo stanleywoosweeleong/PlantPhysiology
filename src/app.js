@@ -782,9 +782,35 @@ function leafPic(kind,i){
 /* symbol, where it shows first, leaf picture */
 const SYM=[["N","old","pale"],["P","old","purple"],["K","old","margin"],["Mg","old","inter"],["S","young","pale"],["Fe","young","white"],["Mn","young","spots"],["Zn","young","small"],["Cu","young","tip"],["Ca","tip","tip"],["B","tip","crack"],["Mo","old","pale"]];
 const SYMF=["all","old","young","tip"];let symF="all";
+/* small plant showing where a symptom appears: old = lower leaves, young = top leaves, tip = growing tip and fruit */
+function wherePlant(where,col){
+  const G="#4c9a3a",lf=(x,y,r,c)=>`<ellipse cx="${x}" cy="${y}" rx="13" ry="5" transform="rotate(${r} ${x} ${y})" fill="${c}" stroke="#2f5a22" stroke-width=".8"/>`;
+  const o=where==="old"?col:G,yg=where==="young"?col:G,t=where==="tip";
+  return `<rect x="2" y="2" width="56" height="86" rx="10" fill="#eaf4f9"/><rect x="2" y="78" width="56" height="10" fill="#8b5b37"/>`+
+    `<path d="M30 80V14" stroke="${G}" stroke-width="3"/>`+lf(19,66,-25,o)+lf(41,66,25,o)+lf(19,46,-25,G)+lf(41,46,25,G)+lf(20,26,-30,yg)+lf(40,26,30,yg)+
+    `<circle cx="30" cy="12" r="${t?5:3.5}" fill="${t?col:G}"/>`+(t?`<path d="M41 52q6 3 5 9" stroke="${G}" stroke-width="1.5" fill="none"/><circle cx="46" cy="64" r="5" fill="#c2412b" stroke="${col}" stroke-width="2"/>`:"");
+}
+/* close-ups for shortages that do not show on an ordinary leaf */
+function organPic(kind){
+  if(kind==="whip")return `<path d="M24 74C38 58 34 42 50 30C62 21 58 12 70 6C72 14 66 22 70 30C60 42 66 56 48 66C40 71 34 72 24 74Z" fill="#cfdc6c" stroke="#7e9a3a" stroke-width="1.5"/><path d="M28 72C44 56 48 38 66 10" stroke="#a9bd4e" stroke-width="1.5" fill="none"/><path d="M82 74C88 50 92 34 98 10" stroke="#7e9a3a" stroke-width="3" fill="none"/><path d="M88 60c-6-2-8-6-6-10M93 40c6 0 9-4 8-9" stroke="#cfdc6c" stroke-width="5" fill="none" stroke-linecap="round"/>`;
+  if(kind==="fruit")return `<circle cx="60" cy="40" r="32" fill="#d6452f"/><path d="M48 9q12 8 24 0q-4 8 4 12q-12-2-16 4q-4-6-16-4q8-4 4-12z" fill="#3f8a2e"/><ellipse cx="60" cy="62" rx="17" ry="9" fill="#4a2a1a"/><ellipse cx="60" cy="61" rx="11" ry="5" fill="#2e1a10"/><path d="M36 28q6-8 14-10" stroke="#f3a08e" stroke-width="4" fill="none" stroke-linecap="round"/>`;
+  if(kind==="btip")return `<rect x="52" y="22" width="16" height="56" rx="6" fill="#5e9a3e"/><path d="M60 30l-3 8 4 7-4 8 3 9" stroke="#3a2a1a" stroke-width="2.5" fill="none"/><ellipse cx="60" cy="16" rx="9" ry="10" fill="#2b241c"/><path d="M52 12q-10-8-14 2M68 12q10-8 14 2" stroke="#5a4630" stroke-width="3" fill="none" stroke-linecap="round"/><ellipse cx="30" cy="54" rx="18" ry="8" transform="rotate(-20 30 54)" fill="#4c9a3a"/><ellipse cx="90" cy="54" rx="18" ry="8" transform="rotate(20 90 54)" fill="#4c9a3a"/>`;
+  if(kind==="curl")return `<path d="M10 40Q50 0 92 30Q104 40 100 54Q96 64 86 60Q90 50 82 46Q60 70 10 40Z" fill="#7fb35a" stroke="#33501f" stroke-opacity=".5"/><path d="M10 40Q50 30 84 46" stroke="#4c7f33" stroke-width="2" fill="none"/><path d="M92 52Q98 60 88 62" stroke="#8a5a2b" stroke-width="6" fill="none" stroke-linecap="round"/>`;
+  return "";
+}
+/* [close-up kind, colour used on the small plant] for each shortage in the finder (same order as SYM) */
+const SYMART=[["pale","#d8e07a"],["purple","#8a3f95"],["margin","#b07a2b"],["inter","#e6d552"],["pale","#d8e07a"],["white","#f4f1cc"],["spots","#e6d552"],["small","#9cc257"],["curl","#b07a2b"],["fruit","#2e1a10"],["btip","#2b241c"],["whip","#d8e07a"]];
+function symPic(i){
+  const where=i<0?"none":SYM[i][1],[kind,col]=i<0?["healthy","#4c9a3a"]:SYMART[i];
+  let close;
+  if(kind==="healthy")close=`<g transform="translate(70 5)"><path d="M8 40Q55-4 112 40Q55 84 8 40Z" fill="#4c9a3a"/><path d="M8 40H112M35 40l14-16M35 40l14 16M58 40l14-18M58 40l14 18M80 40l12-13M80 40l12 13" stroke="#2f6e2a" stroke-width="2" fill="none" stroke-linecap="round"/></g>`;
+  else if(["whip","fruit","btip","curl"].includes(kind))close=`<g transform="translate(70 5)">${organPic(kind)}</g>`;
+  else close=`<g transform="translate(70 5)">${leafPic(kind,i).replace(/^<svg[^>]*>/,"").replace(/<\/svg>$/,"")}</g>`;
+  return `<svg class="sympic" viewBox="0 0 196 90" aria-hidden="true">${i<0?`<rect x="2" y="2" width="56" height="86" rx="10" fill="#eaf4f9"/><rect x="2" y="78" width="56" height="10" fill="#8b5b37"/><path d="M30 80V14" stroke="#4c9a3a" stroke-width="3"/>`+[[19,66,-25],[41,66,25],[19,46,-25],[41,46,25],[20,26,-30],[40,26,30]].map(([x,y,r])=>`<ellipse cx="${x}" cy="${y}" rx="13" ry="5" transform="rotate(${r} ${x} ${y})" fill="#4c9a3a"/>`).join("")+`<circle cx="30" cy="12" r="3.500" fill="#4c9a3a"/>`:wherePlant(where,col)}${close}</svg>`;
+}
 function drawSym(){
   $("sym-seg").innerHTML=SYMF.map((f,i)=>`<button data-f="${f}" aria-pressed="${f===symF}">${S.sym.filters[i]}</button>`).join("");
-  $("sym-grid").innerHTML=SYM.map((s,i)=>symF==="all"||s[1]===symF?`<div class="card">${leafPic(s[2],i)}<div class="row"><span class="sym">${s[0]}</span><h3>${S.sym.items[i][0]}</h3></div><p>${cites(S.sym.items[i][1])}</p><p class="small">${cites(S.sym.why[s[1]])}</p></div>`:"").join("");wireCites();
+  $("sym-grid").innerHTML=`<div class="card healthy">${symPic(-1)}<h3>${S.sym.healthy[0]}</h3><p>${S.sym.healthy[1]}</p></div>`+SYM.map((s,i)=>symF==="all"||s[1]===symF?`<div class="card">${symPic(i)}<div class="row"><span class="sym">${s[0]}</span><h3>${S.sym.items[i][0]}</h3></div><p>${cites(S.sym.items[i][1])}</p><p class="small">${cites(S.sym.why[s[1]])}</p></div>`:"").join("");wireCites();
 }
 $("sym-seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){symF=b.getAttribute("data-f");drawSym();}});
 
@@ -836,13 +862,42 @@ const HPIC=[
  '<circle cx="24" cy="40" r="18" fill="var(--sunny)"/><path d="M24 22q2-10 10-12" stroke="var(--soil)" stroke-width="3" fill="none" stroke-linecap="round"/><g stroke="var(--muted)" stroke-width="3" fill="none" stroke-linecap="round"><path d="M46 30q5-5 0-10q-5-5 0-10M56 36q5-5 0-10q-5-5 0-10"/></g>'];
 /* which hormone (index into S.hor.hormones) each practice works through */
 const PRAC_H=[0,0,4,3,2,2,1];
+/* before and after pictures for each farm practice (same order as S.hor.prac), drawn in a 140 x 110 box */
+function horScene(i,after){
+  const G="#4c9a3a",B="#8b5b37",lf=(x,y,r,s)=>`<ellipse cx="${x}" cy="${y}" rx="${11*(s||1)}" ry="${4.5*(s||1)}" transform="rotate(${r} ${x} ${y})" fill="${G}"/>`,soil=`<rect x="0" y="92" width="140" height="18" fill="${B}"/>`;
+  if(i===0){let g=soil+`<path d="M70 92V${after?40:14}" stroke="${G}" stroke-width="4"/>`+lf(58,76,-25)+lf(82,76,25)+lf(58,58,-25)+lf(82,58,25);
+    g+=after?`<path d="M64 44l12 0" stroke="#c2412b" stroke-width="3"/><path d="M70 60Q50 44 40 26M70 60Q90 44 100 26M70 76Q48 66 30 54M70 76Q92 66 110 54" stroke="${G}" stroke-width="3" fill="none"/>`+lf(36,24,-40)+lf(46,30,20)+lf(104,24,40)+lf(94,30,-20)+lf(26,52,-20)+lf(114,52,20):lf(60,36,-25)+lf(80,36,25)+`<circle cx="70" cy="12" r="5" fill="#7fbf5a"/>`;return g;}
+  if(i===1){let g=`<path d="M70 20V84" stroke="#6f9a3a" stroke-width="5"/>`+lf(58,28,-30,1.2)+lf(82,28,30,1.2);
+    g+=after?`<path d="M70 84l-14 18M70 84l-4 22M70 84l8 20M70 84l18 14M70 88l-22 4" stroke="#e8d7b0" stroke-width="2.500" fill="none" stroke-linecap="round"/>`:`<rect x="48" y="80" width="44" height="22" rx="6" fill="#f2efe6" stroke="#9a937f"/><rect x="66" y="76" width="8" height="10" fill="#fff"/>`;return g;}
+  if(i===2){const ban=(x,y,r,c)=>`<path d="M${x} ${y}q20 16 40 0q-20 8-40 0z" transform="rotate(${r} ${x} ${y})" fill="${c}" stroke="#6b5a1c" stroke-width="1"/>`;
+    const c=after?"#f2c94c":"#7fb35a";let g=ban(18,40,10,c)+ban(20,56,6,c)+ban(22,72,2,c);
+    g+=`<path d="M98 50q20 16 34 0q-17 8-34 0z" fill="#f2c94c" stroke="#6b5a1c"/><circle cx="110" cy="60" r="1.500" fill="#6b5a1c"/><circle cx="120" cy="58" r="1.500" fill="#6b5a1c"/>`;
+    if(!after)g+=`<path d="M92 40q-6-6 0-12q6-6 0-12M80 46q-6-6 0-12q6-6 0-12" stroke="#9a937f" stroke-width="2.500" fill="none" stroke-linecap="round"/>`;return g;}
+  if(i===3){let g=`<rect x="0" y="0" width="140" height="66" fill="#4c9a3a"/>`;const gap=after?2:16;
+    g+=`<ellipse cx="70" cy="34" rx="${gap/2+1}" ry="18" fill="#17221a"/>`+[-1,1].map(s=>`<ellipse cx="${70+s*(gap/2+10)}" cy="34" rx="11" ry="25" fill="#cfe9c0" stroke="#1d2f17" stroke-width="2"/>`).join("");
+    if(!after)g+=`<circle cx="66" cy="6" r="3" fill="#2f7bb0"/><circle cx="74" cy="-2" r="3" fill="#2f7bb0"/>`;
+    g+=`<rect x="0" y="66" width="140" height="44" fill="${after?"#c9a36d":"#6d4529"}"/>`+(after?`<path d="M20 74l10 10-6 12M70 70l-6 14 8 10M112 72l8 12-6 14" stroke="#7d5a35" stroke-width="2" fill="none"/>`:"");return g;}
+  if(i===4){const n=after?14:9,sp=after?11:9,r=after?6:4.5;let g=`<path d="M70 6V20" stroke="#6b5a1c" stroke-width="3"/>`;
+    for(let k=0;k<n;k++){const row=Math.floor(k/3),col=k%3-1,w=Math.max(0,3-Math.floor(row/2));g+=`<circle cx="${70+col*sp*(w?1:0.5)}" cy="${24+row*sp}" r="${r}" fill="#7d4a8f" stroke="#4a2a5a" stroke-width="1"/>`;}
+    return g;}
+  if(i===5){let g=soil+`<rect x="0" y="0" width="140" height="92" fill="#eaf4f9"/>`+soil;
+    g+=after?`<path d="M70 92Q64 70 72 50" stroke="#6f9a3a" stroke-width="3" fill="none"/>`+lf(64,48,-30,.8)+lf(80,48,30,.8)+`<path d="M70 98l-6 10M70 98l4 11" stroke="#e8d7b0" stroke-width="2" fill="none"/><ellipse cx="70" cy="96" rx="9" ry="6" fill="#b98a4c"/>`:`<ellipse cx="70" cy="98" rx="10" ry="7" fill="#b98a4c" stroke="#7d5a35"/>`;return g;}
+  /* 6: roots send cytokinin up; healthy roots keep leaves green */
+  let g=soil+`<path d="M70 92V20" stroke="${G}" stroke-width="4"/>`;
+  const lc=after?G:"#d8cf5a";g+=[[58,76,-25],[82,76,25]].map(([x,y,r])=>`<ellipse cx="${x}" cy="${y}" rx="11" ry="4.500" transform="rotate(${r} ${x} ${y})" fill="${lc}"/>`).join("")+lf(58,54,-25)+lf(82,54,25)+lf(60,32,-25)+lf(80,32,25);
+  g+=after?`<path d="M70 92l-20 14M70 92l-6 18M70 92l8 18M70 92l22 14" stroke="#efe4c8" stroke-width="2.500" fill="none"/><path d="M86 88V40" stroke="#2f7bb0" stroke-width="2" stroke-dasharray="4 4"/><path d="M82 46l4-8 4 8z" fill="#2f7bb0"/>`:`<path d="M70 92l-8 6M70 92l6 5" stroke="#6b4a2a" stroke-width="2.500" fill="none"/>`;return g;
+}
 let horSel=0,horDone=false,horMsg=null,horStreak=0,horWrong=-1,horSet={};
 /* the learner picks the hormone for each practice; three different practices right in a row completes the mission */
 function drawHor(){
   const H2=S.hor,hi=PRAC_H[horSel];
   const msg=horDone?`<b>${H2.right} ${H2.hormones[hi][0]}.</b> ${cites(H2.prac[horSel][1])}`:(horMsg||H2.ask);
   $("hor-seg").innerHTML=H2.prac.map((p,i)=>`<button data-i="${i}" aria-pressed="${i===horSel}">${p[0]}</button>`+
-    (i===horSel?`<div class="readout hor-inline" id="hor-msg" role="status"><span>${msg}</span><span class="small">${fill(H2.streak,{n:horStreak})}</span></div>`:"")).join("");
+    (i===horSel?`<div class="readout hor-inline" id="hor-msg" role="status"><span>${msg}</span>`+
+      `<div class="ba"><figure><svg viewBox="0 0 140 110" aria-hidden="true">${horScene(horSel,false)}</svg><figcaption>${H2.before}</figcaption></figure>`+
+      `<span class="baarrow"><b>→</b>${horDone?H2.hormones[hi][0]:"?"}</span>`+
+      `<figure class="${horDone?"pop":""}"><svg viewBox="0 0 140 110" aria-hidden="true">${horScene(horSel,true)}</svg><figcaption>${H2.after}</figcaption></figure></div>`+
+      `<span class="small">${fill(H2.streak,{n:horStreak})}</span></div>`:"")).join("");
   $("hor-grid").innerHTML=H2.hormones.map((h,i)=>`<div class="card${horDone&&i===hi?" on":""}${!horDone&&i===horWrong?" no":""}"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true">${HPIC[i]}</svg><h3>${h[0]}</h3><p>${cites(h[1])}</p>`+
     (horDone?"":`<button type="button" class="pickbtn" data-h="${i}" aria-label="${H2.choose}: ${h[0]}">${H2.choose}</button>`)+`</div>`).join("");wireCites();
   mission("hormones",horStreak>=3);
