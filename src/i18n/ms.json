@@ -1172,6 +1172,58 @@
     "Ingat bahawa tanaman boleh kekurangan nutrien sebelum ada tanda, jadi ujian berkala dapat mengesan masalah lebih awal.[[msu9]]"
    ],
    "reset": "Mula semula"
+  },
+  "ff": {
+   "title": "Dari bunga ke buah",
+   "tag": "Langkah demi langkah",
+   "play": "▶ Main",
+   "stop": "■ Henti",
+   "seedless": "Pisang tanpa biji",
+   "steps": [
+    [
+     "Bunga kembang",
+     "Bunga kembang dan anter melepaskan debunga.[[openstax322]]"
+    ],
+    [
+     "Pendebungaan",
+     "Debunga dibawa dari anter ke stigma. Lebah ialah pendebunga utama kebanyakan pokok buah; rumput seperti padi dan jagung didebungakan oleh angin.[[openstax322]]"
+    ],
+    [
+     "Tiub debunga tumbuh",
+     "Butir debunga di atas stigma menumbuhkan tiub ke bawah melalui stil hingga ke ovul. Tiub itu membawa dua sel sperma.[[openstax322]]"
+    ],
+    [
+     "Persenyawaan",
+     "Di dalam ovul, satu sperma bercantum dengan sel telur untuk memulakan embrio biji. Sperma yang satu lagi bercantum dengan dua sel lain untuk membentuk endosperma, iaitu simpanan makanan biji. Ini dipanggil persenyawaan ganda dua.[[openstax322]]"
+    ],
+    [
+     "Buah terbentuk",
+     "Setiap ovul yang disenyawakan tumbuh menjadi biji, dan ovari yang mengelilinginya membengkak menjadi buah.[[openstax322]]"
+    ],
+    [
+     "Buah masak",
+     "Buah masak di sekeliling bijinya. Pada pisang, mangga dan tomato, pemasakan dihidupkan oleh etilena (Pelajaran 7).[[openstax]][[kitinoja]]"
+    ]
+   ],
+   "seedlessText": "Sesetengah tanaman melangkau pendebungaan. Pada pisang yang ditanam, ovari tumbuh menjadi buah tanpa pendebungaan, jadi buahnya biasanya tiada biji.[[mg040]]",
+   "farm": "Di kebun: buah yang kurang menjadi selalunya bermaksud masalah pada langkah 2 atau 3. Terlalu sedikit serangga pendebunga bermaksud kurang bunga didebungakan,[[openstax322]] dan cuaca panas semasa berbunga boleh membunuh debunga (Pelajaran 8).[[hatfield]]",
+   "lab": {
+    "anther": "anter",
+    "pollen": "debunga",
+    "stigma": "stigma",
+    "style": "stil",
+    "ovule": "ovul",
+    "ovary": "ovari",
+    "bee": "lebah",
+    "tube": "tiub debunga",
+    "egg": "sel telur",
+    "sperm": "sperma",
+    "embryo": "embrio",
+    "endo": "endosperma",
+    "seed": "biji",
+    "fruit": "buah",
+    "noseed": "tiada biji"
+   }
   }
  }
 }

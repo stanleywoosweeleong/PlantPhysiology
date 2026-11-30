@@ -224,6 +224,14 @@ body.picking{overflow:hidden}
   @keyframes fin{0%{transform:translate(110px,-34px);opacity:0}25%{opacity:1}100%{transform:translate(0,0);opacity:0}}
   @keyframes fout{0%{transform:translate(0,0);opacity:0}25%{opacity:1}100%{transform:translate(-70px,-55px);opacity:0}}
   @keyframes rise{0%{transform:translateY(0);opacity:0}25%{opacity:1}100%{transform:translateY(-46px);opacity:0}}
+  .ffgrow{stroke-dasharray:200;stroke-dashoffset:200;animation:ffgrow 2.4s ease-out forwards}
+  @keyframes ffgrow{to{stroke-dashoffset:0}}
+  .fffly{animation:fffly 2.6s ease-in-out forwards}
+  @keyframes fffly{from{transform:translate(-120px,-40px)}to{transform:none}}
+  .ffjoin{animation:ffjoin 2.2s ease-in forwards}
+  @keyframes ffjoin{from{transform:translate(-26px,-26px)}to{transform:none}}
+  .ffswell{animation:ffswell 1.6s ease-out;transform-box:fill-box;transform-origin:center}
+  @keyframes ffswell{from{transform:scale(.6)}to{transform:none}}
   @keyframes sway{0%,100%{transform:rotate(-1.5deg)}50%{transform:rotate(1.5deg)}}
   @keyframes fall{to{transform:translateY(105vh) rotate(540deg);opacity:.2}}
 }
@@ -310,6 +318,14 @@ body.picking{overflow:hidden}
       </ul></div>
       <div class="deeper" id="dp-plant"></div>
     </div>
+  </div>
+  <div class="tool" id="ff-tool">
+    <h3><span id="ff-title"></span> <span class="tag" id="ff-tag"></span></h3>
+    <div class="seg" id="ff-seg" role="group"></div>
+    <svg id="ff-svg" class="scene" viewBox="0 0 480 260" role="img"></svg>
+    <div class="readout" role="status" aria-live="polite"><h3 id="ff-name"></h3><p id="ff-text"></p></div>
+    <div class="row"><button type="button" class="btn primary" id="ff-play"></button></div>
+    <p class="small" id="ff-farm"></p>
   </div>
 </section>
 

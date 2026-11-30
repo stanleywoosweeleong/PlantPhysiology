@@ -1,6 +1,6 @@
 # Bahasa Melayu translation review checklist
 
-For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 806 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 840 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *Ringkasan: senarai semak ini untuk penyemak bahasa. Setiap item menunjukkan teks Inggeris dan terjemahan Bahasa Melayu yang digunakan sekarang. Tandakan item yang betul; jika perlu dibetulkan, tulis ayat yang betul di bawahnya. Mulakan dengan istilah utama dan nasihat keselamatan.*
 
@@ -2596,6 +2596,108 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.dx.reset`
   - EN: Start again
   - BM: Mula semula
+- [ ] `j.ff.title`
+  - EN: From flower to fruit
+  - BM: Dari bunga ke buah
+- [ ] `j.ff.tag`
+  - EN: Step by step
+  - BM: Langkah demi langkah
+- [ ] `j.ff.play`
+  - EN: ▶ Play
+  - BM: ▶ Main
+- [ ] `j.ff.stop`
+  - EN: ■ Stop
+  - BM: ■ Henti
+- [ ] `j.ff.seedless`
+  - EN: Seedless bananas
+  - BM: Pisang tanpa biji
+- [ ] `j.ff.steps.0.0`
+  - EN: The flower opens
+  - BM: Bunga kembang
+- [ ] `j.ff.steps.0.1`
+  - EN: The flower opens and the anthers release pollen.[openstax322]
+  - BM: Bunga kembang dan anter melepaskan debunga.[openstax322]
+- [ ] `j.ff.steps.1.0`
+  - EN: Pollination
+  - BM: Pendebungaan
+- [ ] `j.ff.steps.1.1`
+  - EN: Pollen is carried from an anther to a stigma. Bees are the main pollinators of most fruit trees; grasses such as rice and maize are pollinated by wind.[openstax322]
+  - BM: Debunga dibawa dari anter ke stigma. Lebah ialah pendebunga utama kebanyakan pokok buah; rumput seperti padi dan jagung didebungakan oleh angin.[openstax322]
+- [ ] `j.ff.steps.2.0`
+  - EN: The pollen tube grows
+  - BM: Tiub debunga tumbuh
+- [ ] `j.ff.steps.2.1`
+  - EN: A pollen grain on the stigma grows a tube down through the style to an ovule. The tube carries two sperm cells.[openstax322]
+  - BM: Butir debunga di atas stigma menumbuhkan tiub ke bawah melalui stil hingga ke ovul. Tiub itu membawa dua sel sperma.[openstax322]
+- [ ] `j.ff.steps.3.0`
+  - EN: Fertilisation
+  - BM: Persenyawaan
+- [ ] `j.ff.steps.3.1`
+  - EN: In the ovule, one sperm joins the egg to start the seed's embryo. The other joins two more cells to form the endosperm, the seed's food store. This is called double fertilisation.[openstax322]
+  - BM: Di dalam ovul, satu sperma bercantum dengan sel telur untuk memulakan embrio biji. Sperma yang satu lagi bercantum dengan dua sel lain untuk membentuk endosperma, iaitu simpanan makanan biji. Ini dipanggil persenyawaan ganda dua.[openstax322]
+- [ ] `j.ff.steps.4.0`
+  - EN: The fruit sets
+  - BM: Buah terbentuk
+- [ ] `j.ff.steps.4.1`
+  - EN: Each fertilised ovule grows into a seed, and the ovary around them swells into the fruit.[openstax322]
+  - BM: Setiap ovul yang disenyawakan tumbuh menjadi biji, dan ovari yang mengelilinginya membengkak menjadi buah.[openstax322]
+- [ ] `j.ff.steps.5.0`
+  - EN: The fruit ripens
+  - BM: Buah masak
+- [ ] `j.ff.steps.5.1`
+  - EN: The fruit ripens around its seeds. In banana, mango and tomato, ripening is switched on by ethylene (Lesson 7).[openstax][kitinoja]
+  - BM: Buah masak di sekeliling bijinya. Pada pisang, mangga dan tomato, pemasakan dihidupkan oleh etilena (Pelajaran 7).[openstax][kitinoja]
+- [ ] `j.ff.seedlessText`
+  - EN: Some crops skip pollination. In cultivated bananas the ovary grows into fruit without it, so the fruit is usually seedless.[mg040]
+  - BM: Sesetengah tanaman melangkau pendebungaan. Pada pisang yang ditanam, ovari tumbuh menjadi buah tanpa pendebungaan, jadi buahnya biasanya tiada biji.[mg040]
+- [ ] `j.ff.farm`
+  - EN: On the farm: poor fruit set often means trouble at step 2 or 3. Too few pollinating insects means fewer flowers are pollinated,[openstax322] and heat at flowering can kill pollen (Lesson 8).[hatfield]
+  - BM: Di kebun: buah yang kurang menjadi selalunya bermaksud masalah pada langkah 2 atau 3. Terlalu sedikit serangga pendebunga bermaksud kurang bunga didebungakan,[openstax322] dan cuaca panas semasa berbunga boleh membunuh debunga (Pelajaran 8).[hatfield]
+- [ ] `j.ff.lab.anther`
+  - EN: anther
+  - BM: anter
+- [ ] `j.ff.lab.pollen`
+  - EN: pollen
+  - BM: debunga
+- [ ] `j.ff.lab.stigma`
+  - EN: stigma
+  - BM: stigma
+- [ ] `j.ff.lab.style`
+  - EN: style
+  - BM: stil
+- [ ] `j.ff.lab.ovule`
+  - EN: ovule
+  - BM: ovul
+- [ ] `j.ff.lab.ovary`
+  - EN: ovary
+  - BM: ovari
+- [ ] `j.ff.lab.bee`
+  - EN: bee
+  - BM: lebah
+- [ ] `j.ff.lab.tube`
+  - EN: pollen tube
+  - BM: tiub debunga
+- [ ] `j.ff.lab.egg`
+  - EN: egg
+  - BM: sel telur
+- [ ] `j.ff.lab.sperm`
+  - EN: sperm
+  - BM: sperma
+- [ ] `j.ff.lab.embryo`
+  - EN: embryo
+  - BM: embrio
+- [ ] `j.ff.lab.endo`
+  - EN: endosperm
+  - BM: endosperma
+- [ ] `j.ff.lab.seed`
+  - EN: seed
+  - BM: biji
+- [ ] `j.ff.lab.fruit`
+  - EN: fruit
+  - BM: buah
+- [ ] `j.ff.lab.noseed`
+  - EN: no seeds
+  - BM: tiada biji
 
 ## Sending corrections
 

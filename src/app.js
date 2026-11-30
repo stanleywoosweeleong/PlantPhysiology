@@ -444,6 +444,77 @@ function drawPlant(){
 }
 $("pl-seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){plSel=+b.getAttribute("data-i");drawPlant();}});
 
+/* ---------- from flower to fruit: six steps, plus the seedless exception (step 6) ---------- */
+let ffStep=0,ffTimer=null;
+function ffFlower(svg,c,opt){
+  const PK="#f6c9dd",ink="var(--ink)",o=opt||{};
+  add(svg,"rect",{x:c-4,y:214,width:8,height:46,fill:"var(--leaf)"});
+  if(!o.noPetals){
+    add(svg,"path",{d:`M${c-8} 200C${c-40} 120 ${c-80} 96 ${c-74} 78C${c-50} 82 ${c-22} 130 ${c-4} 196z`,fill:PK,stroke:"#c98aa6","stroke-width":1.5});
+    add(svg,"path",{d:`M${c+8} 200C${c+40} 120 ${c+80} 96 ${c+74} 78C${c+50} 82 ${c+22} 130 ${c+4} 196z`,fill:PK,stroke:"#c98aa6","stroke-width":1.5});}
+  add(svg,"path",{d:`M${c-10} 206C${c-30} 210 ${c-50} 204 ${c-58} 190C${c-40} 192 ${c-24} 196 ${c-8} 198z`,fill:"var(--leaf)"});
+  add(svg,"path",{d:`M${c+10} 206C${c+30} 210 ${c+50} 204 ${c+58} 190C${c+40} 192 ${c+24} 196 ${c+8} 198z`,fill:"var(--leaf)"});
+  add(svg,"ellipse",{cx:c,cy:208,rx:22,ry:9,fill:"var(--leaf)"});
+  if(!o.noPetals)[[-10,-34,110],[10,34,110],[-14,-50,132],[14,50,132]].forEach(([b,t,y])=>{
+    add(svg,"path",{d:`M${c+b} 198Q${c+t*.6} 160 ${c+t} ${y}`,fill:"none",stroke:"#c9b26a","stroke-width":2.5});
+    add(svg,"ellipse",{cx:c+t,cy:y-6,rx:5,ry:9,fill:"var(--sun)",stroke:ink,"stroke-width":1});});
+  const k=o.swell||1;
+  add(svg,"ellipse",{cx:c,cy:186-(k-1)*20,rx:17*k,ry:22*k,fill:o.ripe?"#e0662f":"var(--leaf-soft)",stroke:o.ripe?"#a23a16":"var(--leaf)","stroke-width":2,"class":o.swellAnim?"ffswell":""});
+  if(!o.seedless)[[-6,178],[6,178],[-6,192],[6,192]].forEach(([dx,y])=>add(svg,"circle",{cx:c+dx*k,cy:y-(k-1)*20+(y-185)*(k-1),r:4*(o.seeds?1.25:1),fill:o.seeds?"#d9b98a":"var(--surface)",stroke:o.seeds?"#7d5a35":"var(--leaf)","stroke-width":1.2}));
+  if(!o.noStyle){add(svg,"rect",{x:c-3,y:98,width:6,height:68,fill:"var(--leaf)"});add(svg,"ellipse",{cx:c,cy:96,rx:12,ry:6,fill:"var(--warn)"});}
+}
+function drawFF(){
+  const F=S.ff,L=F.lab,svg=$("ff-svg"),c=170,st=ffStep;svg.textContent="";
+  $("ff-title").textContent=F.title;$("ff-tag").textContent=F.tag;$("ff-farm").innerHTML=cites(F.farm);
+  $("ff-seg").innerHTML=F.steps.map((x,i)=>`<button type="button" data-ff="${i}" aria-pressed="${i===st}">${i+1}. ${x[0]}</button>`).join("")+`<button type="button" data-ff="6" aria-pressed="${st===6}">${F.seedless}</button>`;
+  $("ff-play").textContent=ffTimer?F.stop:F.play;
+  add(svg,"rect",{width:480,height:260,fill:"var(--sunk)"});
+  const num=(x,y,t,anchor)=>lbl(svg,x,y,t,anchor||"start");
+  const pollen=(pts)=>pts.forEach(([x,y])=>add(svg,"circle",{cx:x,cy:y,r:2.6,fill:"var(--sunny)",stroke:"var(--ink)","stroke-width":.6}));
+  if(st===0){ffFlower(svg,c);pollen([[c-44,94],[c-40,84],[c+44,94],[c+48,102],[c-56,116],[c+58,118]]);
+    callout(svg,c+34,104,300,96,L.anther);callout(svg,c+48,100,300,128,L.pollen);callout(svg,c+8,96,300,64,L.stigma);callout(svg,c+2,140,300,160,L.style);callout(svg,c+6,192,300,200,L.ovule);}
+  if(st===1){ffFlower(svg,c);pollen([[c-4,92],[c+3,90],[c+6,94]]);
+    const bee=add(svg,"g",{"class":calm?"":"fffly"});
+    add(bee,"ellipse",{cx:c+40,cy:62,rx:13,ry:9,fill:"#f2c94c",stroke:"#3a2a1a","stroke-width":1.5});
+    add(bee,"path",{d:`M${c+34} 54v16M${c+42} 53v18`,stroke:"#3a2a1a","stroke-width":3});
+    add(bee,"ellipse",{cx:c+36,cy:50,rx:8,ry:5,fill:"#dff1fb",opacity:.9});add(bee,"ellipse",{cx:c+46,cy:50,rx:8,ry:5,fill:"#dff1fb",opacity:.9});
+    [[c+30,70],[c+36,72],[c+44,72]].forEach(([x,y])=>add(bee,"circle",{cx:x,cy:y,r:2.4,fill:"var(--sunny)",stroke:"var(--ink)","stroke-width":.6}));
+    add(svg,"path",{d:`M${c+28} 72Q${c+14} 82 ${c+4} 90`,fill:"none",stroke:"var(--muted)","stroke-width":2,"stroke-dasharray":"4 4"});
+    callout(svg,c+52,62,300,64,L.bee);callout(svg,c+6,92,300,100,L.stigma);}
+  if(st===2){ffFlower(svg,c);pollen([[c+3,90]]);
+    add(svg,"path",{d:`M${c+3} 92C${c+1} 120 ${c+1} 150 ${c} 166C${c-1} 172 ${c-4} 175 ${c-6} 177`,fill:"none",stroke:"#e09b2d","stroke-width":2.5,"class":calm?"":"ffgrow"});
+    callout(svg,c+1,130,300,124,L.tube);callout(svg,c-6,178,300,190,L.ovule);}
+  if(st===3){ffFlower(svg,c);add(svg,"circle",{cx:c-6,cy:178,r:9,fill:"none",stroke:"var(--ink)","stroke-width":2});
+    add(svg,"line",{x1:c+3,y1:176,x2:290,y2:130,stroke:"var(--ink)","stroke-width":1.5,"stroke-dasharray":"4 4"});
+    const X0=380,Y0=130;add(svg,"ellipse",{cx:X0,cy:Y0,rx:88,ry:100,fill:"var(--surface)",stroke:"var(--leaf)","stroke-width":2.5});
+    add(svg,"circle",{cx:X0,cy:Y0+40,r:20,fill:"#f6d8a8",stroke:"#b98a4c","stroke-width":2});
+    add(svg,"g",{});const sp1=add(svg,"g",{"class":calm?"":"ffjoin"});add(sp1,"circle",{cx:X0,cy:Y0+40,r:6,fill:"#2f7bb0"});
+    [[X0-12,Y0-20],[X0+12,Y0-20]].forEach(([x,y])=>add(svg,"circle",{cx:x,cy:y,r:8,fill:"#f0e3c0",stroke:"#b98a4c","stroke-width":1.5}));
+    const sp2=add(svg,"g",{"class":calm?"":"ffjoin"});add(sp2,"circle",{cx:X0,cy:Y0-20,r:5,fill:"#2f7bb0"});
+    const t2=(y,a,b)=>{add(svg,"text",{x:X0,y,"text-anchor":"middle",style:"font-weight:700;font-size:12px;fill:var(--ink)"},a);add(svg,"text",{x:X0,y:y+15,"text-anchor":"middle",style:"font-weight:700;font-size:12px;fill:var(--leaf)"},b);};
+    t2(Y0+70,`${L.egg} + ${L.sperm}`,`→ ${L.embryo}`);t2(Y0-58,`+ ${L.sperm}`,`→ ${L.endo}`);
+    lbl(svg,X0,Y0-74,L.ovule,"middle");}
+  if(st===4){ffFlower(svg,c,{noPetals:true,swell:1.6,seeds:true,swellAnim:!calm,noStyle:true});
+    [[70,236,-20],[285,234,15]].forEach(([x,y,r])=>add(svg,"ellipse",{cx:x,cy:y,rx:22,ry:6,transform:`rotate(${r} ${x} ${y})`,fill:"#f6c9dd",opacity:.7}));
+    add(svg,"rect",{x:c-2,y:116,width:4,height:16,fill:"#8b6b3a"});
+    callout(svg,c+26,152,300,120,L.ovary);callout(svg,c+10,170,300,176,L.seed);}
+  if(st===5){ffFlower(svg,c,{noPetals:true,swell:2,seeds:true,ripe:true,noStyle:true});
+    callout(svg,c+32,140,300,110,L.fruit);callout(svg,c+12,170,300,176,L.seed);}
+  if(st===6){
+    [[0,0],[1,1],[2,2]].forEach(([k])=>{const y=70+k*42;add(svg,"path",{d:`M110 ${y}q60 34 120 0q-60 18-120 0z`,fill:"#f2c94c",stroke:"#6b5a1c","stroke-width":1.5});});
+    add(svg,"path",{d:"M100 60L100 200",stroke:"#6b8a3a","stroke-width":6});
+    add(svg,"ellipse",{cx:360,cy:130,rx:70,ry:46,fill:"#fff7dc",stroke:"#f2c94c","stroke-width":8});
+    [[340,124],[360,138],[380,124]].forEach(([x,y])=>add(svg,"circle",{cx:x,cy:y,r:2,fill:"#8a7a50"}));
+    lbl(svg,360,196,L.noseed,"middle");lbl(svg,360,64,L.fruit,"middle");}
+  const step=st===6?[F.seedless,F.seedlessText]:F.steps[st];
+  $("ff-name").textContent=step[0];$("ff-text").innerHTML=cites(step[1]);
+  svg.setAttribute("aria-label",step[0]);wireCites();
+}
+function ffStop(){if(ffTimer){clearInterval(ffTimer);ffTimer=null;}}
+$("ff-seg").addEventListener("click",e=>{const b=e.target.closest("button[data-ff]");if(!b)return;ffStop();ffStep=+b.getAttribute("data-ff");drawFF();});
+$("ff-play").onclick=()=>{if(ffTimer){ffStop();drawFF();return;}
+  if(ffStep>=5)ffStep=0;ffTimer=setInterval(()=>{if(ffStep>=5){ffStop();drawFF();return;}ffStep++;drawFF();},3500);drawFF();};
+
 const SORT_TYPE="mdmdmdmdmdmdmdmd";
 let soI=0,soOK=0,soN=0,soDone=false,soStreak=0,soLast=null;
 function drawSort(){
@@ -1003,7 +1074,7 @@ function applyLang(){
   document.querySelectorAll(".farm h3").forEach(h=>h.insertAdjacentHTML("afterbegin",icon("tractor","24 24")));
   paintNav();paintCrops();drawStress();drawDeeper();
   const A=S.aria;[["hero","hero"],["md-svg","md"],["ps-scene","psScene"],["ps-chart","psChart"],["ty-svg","ty"],["rs-scene","rs"],["os-svg","os"],["vp-scene","vp"],["tr-svg","tr"],["barrel","barrel"],["sal-chart","sal"]].forEach(([id,k])=>{const e=$(id);if(e)e.setAttribute("aria-label",A[k]);});
-  drawWJ();drawPF();drawNut();drawDx();wireCites();
+  drawWJ();drawPF();drawNut();drawDx();drawFF();wireCites();
   $("chkIntro").textContent=S.ui.chkIntro;document.querySelectorAll("#refs .chk").forEach(e=>{e.textContent=S.ui.chk[e.className.split("chk-")[1]];});
   drawHero();drawPlant();drawSort();drawPhoto();drawTypes();drawResp();drawOsm();drawVpd();drawTrans();drawBarrel();drawSym();drawHor();drawSal();drawQuiz();
   $("uptoastmsg").textContent=S.ui.update;$("uptoastgo").textContent=S.ui.refresh;

@@ -1172,6 +1172,58 @@
     "Remember that a crop can be short of a nutrient before any sign shows, so regular testing catches problems earlier.[[msu9]]"
    ],
    "reset": "Start again"
+  },
+  "ff": {
+   "title": "From flower to fruit",
+   "tag": "Step by step",
+   "play": "▶ Play",
+   "stop": "■ Stop",
+   "seedless": "Seedless bananas",
+   "steps": [
+    [
+     "The flower opens",
+     "The flower opens and the anthers release pollen.[[openstax322]]"
+    ],
+    [
+     "Pollination",
+     "Pollen is carried from an anther to a stigma. Bees are the main pollinators of most fruit trees; grasses such as rice and maize are pollinated by wind.[[openstax322]]"
+    ],
+    [
+     "The pollen tube grows",
+     "A pollen grain on the stigma grows a tube down through the style to an ovule. The tube carries two sperm cells.[[openstax322]]"
+    ],
+    [
+     "Fertilisation",
+     "In the ovule, one sperm joins the egg to start the seed's embryo. The other joins two more cells to form the endosperm, the seed's food store. This is called double fertilisation.[[openstax322]]"
+    ],
+    [
+     "The fruit sets",
+     "Each fertilised ovule grows into a seed, and the ovary around them swells into the fruit.[[openstax322]]"
+    ],
+    [
+     "The fruit ripens",
+     "The fruit ripens around its seeds. In banana, mango and tomato, ripening is switched on by ethylene (Lesson 7).[[openstax]][[kitinoja]]"
+    ]
+   ],
+   "seedlessText": "Some crops skip pollination. In cultivated bananas the ovary grows into fruit without it, so the fruit is usually seedless.[[mg040]]",
+   "farm": "On the farm: poor fruit set often means trouble at step 2 or 3. Too few pollinating insects means fewer flowers are pollinated,[[openstax322]] and heat at flowering can kill pollen (Lesson 8).[[hatfield]]",
+   "lab": {
+    "anther": "anther",
+    "pollen": "pollen",
+    "stigma": "stigma",
+    "style": "style",
+    "ovule": "ovule",
+    "ovary": "ovary",
+    "bee": "bee",
+    "tube": "pollen tube",
+    "egg": "egg",
+    "sperm": "sperm",
+    "embryo": "embryo",
+    "endo": "endosperm",
+    "seed": "seed",
+    "fruit": "fruit",
+    "noseed": "no seeds"
+   }
   }
  }
 }
