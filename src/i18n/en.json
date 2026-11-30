@@ -202,7 +202,9 @@
    "resetAll": "Reset all progress",
    "resetConfirm": "Tap again to reset",
    "resetDone": "Progress reset. All missions are open again.",
-   "backTo": "← Back to {name}"
+   "backTo": "← Back to {name}",
+   "co2": "CO₂",
+   "o2": "O₂"
   },
   "views": [
    [

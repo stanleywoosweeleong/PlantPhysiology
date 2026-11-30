@@ -635,10 +635,10 @@ function drawPsScene(I,T,C,a){
   add(svg,"path",{d:"M150 96Q250 78 356 84",stroke:"var(--on-leaf)","stroke-width":2,fill:"none",opacity:.6});
   const nc=2+Math.round(C/250),d=a>0?Math.max(1.4,5-a/9):6;
   for(let k=0;k<nc;k++)add(svg,"circle",{cx:340,cy:86,r:5,fill:"var(--ink)","class":"fin",style:`--d:${d}s;animation-delay:${(-k*d/nc).toFixed(2)}s`,transform:calm?`translate(${30+k*14},${-20-k*5})`:""});
-  lbl(svg,420,36,"CO₂","middle");
+  lbl(svg,lang==="zh"?378:420,36,S.ui.co2,"middle");
   const no=a>0?Math.min(6,1+Math.round(a/7)):0;
   for(let k=0;k<no;k++)add(svg,"circle",{cx:210,cy:70,r:5,fill:"var(--water)","class":"fout",style:`--d:${d}s;animation-delay:${(-k*d/no).toFixed(2)}s`,transform:calm?`translate(${-20-k*10},${-16-k*8})`:""});
-  if(no)lbl(svg,138,22,"O₂","middle");
+  if(no)lbl(svg,138,22,S.ui.o2,"middle");
   const ns=Math.max(0,Math.round(a/5));
   for(let k=0;k<ns;k++)add(svg,"rect",{x:186+(k%7)*20,y:80+Math.floor(k/7)*15-(k%2)*6,width:11,height:11,rx:2.5,fill:"var(--sunny)",stroke:"var(--soil)","stroke-width":1.5});
   lbl(svg,254,142,ns?S.ps.sugar:S.ps.noSugar,"middle");
@@ -718,10 +718,12 @@ function pillT(svg,x,y,t,fillc){const w=[...t].reduce((n,c)=>n+(c.charCodeAt(0)>
   add(svg,"text",{x,y:y+3,"text-anchor":"middle",style:"font-weight:700;font-size:12px;fill:var(--ink)"},t);}
 function drawCells(){
   const C=S.cells,svg=$("ty-cells");svg.textContent="";
+  /* a long CO2 word (Chinese) goes on two short lines so it fits before the cell */
+  const co2=(x,y,col)=>{const t=[...S.ui.co2];if(t.length<4)return lbl(svg,x,y,S.ui.co2,"start",col);const h=Math.ceil(t.length/2);lbl(svg,x,y-17,t.slice(0,h).join(""),"start",col);lbl(svg,x,y,t.slice(h).join(""),"start",col);};
   add(svg,"rect",{width:480,height:200,fill:"var(--sunk)"});
   if(tySel===0){
     add(svg,"rect",{x:150,y:36,width:200,height:110,rx:34,fill:"var(--leaf-soft)",stroke:"var(--leaf)","stroke-width":2.5});
-    pillT(svg,250,30,C.meso);arrowR(svg,40,92,150,"var(--muted)");lbl(svg,40,82,"CO₂","start");
+    pillT(svg,250,30,C.meso);arrowR(svg,40,92,150,"var(--muted)");lbl(svg,40,82,S.ui.co2,"start");
     cycleIcon(svg,222,92,20);add(svg,"text",{x:222,y:134,"text-anchor":"middle"},C.cycle);
     arrowR(svg,250,92,282,"var(--sunny)");cubes(svg,288,80,6);
   }else if(tySel===1){
@@ -729,14 +731,14 @@ function drawCells(){
     add(svg,"rect",{x:246,y:36,width:150,height:110,rx:30,fill:"var(--surface)",stroke:"var(--warn)","stroke-width":2.5});
     add(svg,"circle",{cx:440,cy:92,r:28,fill:"var(--water)",stroke:"var(--ink)","stroke-width":1.5});
     pillT(svg,131,30,C.meso);pillT(svg,321,30,C.bs);pillT(svg,440,52,C.vein);
-    arrowR(svg,6,92,56,"var(--muted)");lbl(svg,8,80,"CO₂","start");
+    arrowR(svg,6,92,56,"var(--muted)");co2(8,80);
     pillT(svg,131,92,C.acid4,"var(--sunny)");arrowR(svg,206,92,246,"var(--sun)");
     cycleIcon(svg,290,92,18);arrowR(svg,312,92,338,"var(--sunny)");cubes(svg,342,80,6);
   }else{
     add(svg,"rect",{x:0,y:0,width:238,height:160,fill:"var(--night)"});add(svg,"rect",{x:242,y:0,width:238,height:160,fill:"var(--sky)"});
     add(svg,"text",{x:14,y:24,style:"font-weight:700;fill:#fff"},C.night);add(svg,"text",{x:256,y:24,style:"font-weight:700;fill:var(--ink)"},C.day);
     [[50,0],[292,1]].forEach(([x,d])=>add(svg,"rect",{x,y:40,width:168,height:100,rx:30,fill:"var(--leaf-soft)",stroke:"var(--leaf)","stroke-width":2.5}));
-    arrowR(svg,12,90,50,"#f4ecc2");lbl(svg,12,80,"CO₂","start","#fff");
+    arrowR(svg,12,90,50,"#f4ecc2");co2(12,80,"#fff");
     add(svg,"rect",{x:112,y:64,width:66,height:56,rx:14,fill:"var(--sunny)",opacity:.85});add(svg,"text",{x:145,y:97,"text-anchor":"middle",style:"font-weight:700;font-size:12px;fill:var(--ink)"},C.malic);
     pillT(svg,376,32,C.closed);add(svg,"rect",{x:300,y:72,width:40,height:40,rx:10,fill:"var(--sunny)",opacity:.55});
     arrowR(svg,342,92,362,"var(--sun)");cycleIcon(svg,382,92,16);arrowR(svg,400,92,416,"var(--sunny)");cubes(svg,418,84,3);

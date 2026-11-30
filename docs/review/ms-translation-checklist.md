@@ -1,6 +1,6 @@
 # Bahasa Melayu translation review checklist
 
-For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 923 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 925 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *Ringkasan: senarai semak ini untuk penyemak bahasa. Setiap item menunjukkan teks Inggeris dan terjemahan Bahasa Melayu yang digunakan sekarang. Tandakan item yang betul; jika perlu dibetulkan, tulis ayat yang betul di bawahnya. Mulakan dengan istilah utama dan nasihat keselamatan.*
 
@@ -736,6 +736,12 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.ui.backTo`
   - EN: ← Back to {name}
   - BM: ← Kembali ke {name}
+- [ ] `j.ui.co2`
+  - EN: CO₂
+  - BM: CO₂
+- [ ] `j.ui.o2`
+  - EN: O₂
+  - BM: O₂
 - [ ] `j.views.0.0` · *label*
   - EN: Start
   - BM: Mula

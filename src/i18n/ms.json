@@ -202,7 +202,9 @@
    "resetAll": "Set semula semua kemajuan",
    "resetConfirm": "Tekan sekali lagi untuk set semula",
    "resetDone": "Kemajuan telah diset semula. Semua misi boleh dimainkan semula.",
-   "backTo": "← Kembali ke {name}"
+   "backTo": "← Kembali ke {name}",
+   "co2": "CO₂",
+   "o2": "O₂"
   },
   "views": [
    [
