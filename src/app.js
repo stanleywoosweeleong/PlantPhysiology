@@ -58,6 +58,16 @@ const REFS=[
  ["oecdmaize","OECD (2003). <i>Consensus document on the biology of Zea mays subsp. mays (maize)</i>. Series on Harmonisation of Regulatory Oversight in Biotechnology No. 27, ENV/JM/MONO(2003)11. OECD, Paris.","","https://one.oecd.org/document/ENV/JM/MONO(2003)11/en/pdf"],
  ["faotree","FAO. <i>Collection, storage and treatment of tree seeds</i>, section 6: Seed storage. Food and Agriculture Organization of the United Nations.","","https://www.fao.org/4/ad226e/AD226E06.htm"],
  ["hochholdinger","Hochholdinger F, Woll K, Sauer M, Dembinsky D (2004). Genetic dissection of root formation in maize (<i>Zea mays</i>) reveals root-type specific developmental programmes. <i>Annals of Botany</i> 93: 359–368.","10.1093/aob/mch056"],
+ ["jplbag", "NASA Jet Propulsion Laboratory (2024). <i>Transpiration demo</i> (science lesson). NASA/JPL Education.", "", "https://www.jpl.nasa.gov/edu/resources/lesson-plan/transpiration-demo/"],
+ ["usgsbag", "U.S. Geological Survey (2016). <i>Transpiration from plant leaves</i>. The Water Cycle for Kids, USGS Water Science School.", "", "https://water.usgs.gov/edu/gallery/watercyclekids/transpiration-bag.html"],
+ ["rhsdye", "Royal Horticultural Society. <i>Water transportation in plants</i> (school gardening resource). RHS, UK.", "", "https://www.rhs.org.uk/education-learning/school-gardening/resources/curriculum-linked/water-transportation-in-plants"],
+ ["jicxylem", "Piercy J (2021). <i>Visualise xylem</i> (activity sheet). John Innes Centre, Norwich.", "", "https://www.jic.ac.uk/app/uploads/2020/03/Visualise-xylem.pdf"],
+ ["vsvspotato", "Vanderbilt Student Volunteers for Science (2018). <i>Osmosis with potato slices</i> (lesson plan). Vanderbilt University.", "", "https://cdn.vanderbilt.edu/vu-my/wp-content/uploads/sites/1669/2018/07/14125824/Osmosis-in-Potato-Slices-Lesson-Plan.pdf"],
+ ["sciampotato", "Science Buddies, Lohner S (2020). <i>Make a potato shrink—with saltwater</i>. Scientific American.", "", "https://www.scientificamerican.com/article/make-a-potato-shrink-with-saltwater/"],
+ ["libreetiol", "Ha M, Morrow M, Algiers K. <i>Botany</i>, section 4.2.4: Etiolation and shade avoidance. LibreTexts / ASCCC OERI.", "", "https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/04:_Plant_Physiology_and_Regulation/4.02:_Environmental_Responses/4.2.04:_Etiolation_and_Shade_Avoidance"],
+ ["nybgseed", "New York Botanical Garden. <i>Seedling science</i> (lesson, grades 2–8). NYBG.", "", "https://www.nybg.org/content/uploads/2017/03/Seedling_Science_Layout_1.pdf"],
+ ["ucanrripe", "Blakey DW (2020). <i>Ripening fruit</i>. The Backyard Gardener, UC Agriculture and Natural Resources.", "", "https://ucanr.edu/blog/backyard-gardener/article/ripening-fruit"],
+ ["umdethylene", "Capino A, Farcuh M (2024). <i>Ethylene and the regulation of fruit ripening</i>. University of Maryland Extension.", "", "https://extension.umd.edu/resource/ethylene-and-regulation-fruit-ripening"],
  ["tyree","Tyree MT (1997). The cohesion–tension theory of sap ascent: current controversies. <i>Journal of Experimental Botany</i> 48: 1753–1765.","10.1093/jxb/48.10.1753"],
  ["grossiord","Grossiord C, Buckley TN, Cernusak LA, Novick KA, Poulter B, Siegwolf RTW, Sperry JS, McDowell NG (2020). Plant responses to rising vapor pressure deficit. <i>New Phytologist</i> 226: 1550–1566.","10.1111/nph.16485"],
  ["white","White PJ, Broadley MR (2003). Calcium in plants. <i>Annals of Botany</i> 92: 487–511.","10.1093/aob/mcg164"],
@@ -123,8 +133,8 @@ const REFS=[
  ["autio","Autio WR, Bramlage WJ. <i>Foliar Calcium Sprays for Apples</i>. Fact sheet F-119R. University of Massachusetts Extension.","","https://www.uvm.edu/~orchard/fruit/treefruit/tf_horticulture/AppleHortBasics/Readings/AutioFoliarCa.pdf"]
 ];
 /* how far the lesson claims citing each source were compared with it (from the citation check) */
-const CHECKED={full:"faotree uaexgerm ucdrag apg ainsworth ehleringer zhu peng buckley grossiord white fao56 knoblauch lemoine smith fao29 chaves hatfield bailey okco2 umncorn umdwilt ugadisease msu2 umnseeds openstax propg broschat_palm umn_graft chau_durian rossouw lopez_girdle osugi promusa openstax305 openstax303 openstax322 mg040 moreno udcalcium autio neumann winterholtum fu2011",
- partial:"hochholdinger oecdmaize magneschi kumarladha ncsudeep wiebold faogene scoffoni amthor maas manik faopostharvest msu9 fatima kitinoja langdale ming marshall07 openstax8",abstract:"gealy hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid postma yang2015 borland winter sage_sultmanis brownhu miwa"};
+const CHECKED={full:"jplbag usgsbag rhsdye jicxylem sciampotato libreetiol nybgseed ucanrripe umdethylene faotree uaexgerm ucdrag apg ainsworth ehleringer zhu peng buckley grossiord white fao56 knoblauch lemoine smith fao29 chaves hatfield bailey okco2 umncorn umdwilt ugadisease msu2 umnseeds openstax propg broschat_palm umn_graft chau_durian rossouw lopez_girdle osugi promusa openstax305 openstax303 openstax322 mg040 moreno udcalcium autio neumann winterholtum fu2011",
+ partial:"vsvspotato hochholdinger oecdmaize magneschi kumarladha ncsudeep wiebold faogene scoffoni amthor maas manik faopostharvest msu9 fatima kitinoja langdale ming marshall07 openstax8",abstract:"gealy hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid postma yang2015 borland winter sage_sultmanis brownhu miwa"};
 const chkOf=k=>Object.keys(CHECKED).find(c=>CHECKED[c].split(" ").includes(k))||"none";
 const refNo={};let pendingRef=null,returnTo=null,pendingScroll=null;
 $("refs").innerHTML=REFS.map((r,i)=>{refNo[r[0]]=i+1;
@@ -174,7 +184,7 @@ function confetti(){if(calm)return;const cols=["var(--sunny)","var(--leaf)","var
   for(let i=0;i<28;i++){const c=document.createElement("i");c.className="confetti";c.style.left=(Math.random()*96)+"%";c.style.background=cols[i%4];c.style.animationDelay=(Math.random()*0.3)+"s";document.body.appendChild(c);setTimeout(()=>c.remove(),1800);}}
 
 /* ---------- navigation ---------- */
-const VIEWS=["start","plant","light","respiration","water","transport","nutrients","hormones","germination","stress","quiz","glossary","sources"];
+const VIEWS=["start","plant","light","respiration","water","transport","nutrients","hormones","germination","stress","investigate","quiz","glossary","sources"];
 let cur=0;
 function paintNav(){
   $("nav").innerHTML=VIEWS.map((v,i)=>`<a href="#${v}">${S.views[i][0]}</a>`).join("");
@@ -629,6 +639,27 @@ function drawGloss(){
   wireCites();
 }
 $("gl-q").addEventListener("input",drawGloss);
+
+/* ---------- simple investigations: predict first, then see the result ---------- */
+const INV=[["bag", "water", 0], ["dye", "water", 1], ["potato", "water", 1], ["dark", "light", 1], ["ripe", "hormones", 0], ["seedtest", "germination", 1]];   // [key, related lesson, index of the expected answer]
+let invTried=store.get("cpfs-inv",{})||{},invPick={};
+function drawInv(){
+  const I=S.inv;$("inv-eyebrow").textContent=I.eyebrow;$("inv-title").textContent=I.title;$("inv-lede").textContent=I.lede;$("inv-safety").textContent=I.safety;
+  $("inv-list").innerHTML=I.items.map((it,n)=>{const [k,v,ans]=INV[n],vi=VIEWS.indexOf(v),pk=invPick[k],open=$("inv-"+k)&&$("inv-"+k).querySelector("details[open]");
+    return `<article class="card inv" id="inv-${k}"><h3>${it.title}</h3><p class="meta">${it.time} · <a href="#${v}">${fill(I.go,{n:vi,name:S.views[vi][0]})}</a></p>`+
+      `<details${open?" open":""}><summary>${I.how}</summary><h4>${I.need}</h4><ul>${it.need.map(x=>`<li>${cites(x)}</li>`).join("")}</ul>`+
+      `<h4>${I.steps}</h4><ol>${it.steps.map(x=>`<li>${cites(x)}</li>`).join("")}</ol></details>`+
+      `<p><b>${I.predict}</b> ${it.q}</p><div class="seg" role="group" aria-label="${it.q}">${it.opts.map((o,j)=>`<button type="button" data-inv="${k}" data-o="${j}" aria-pressed="${pk===j}"${pk!=null?" disabled":""}>${o}</button>`).join("")}</div>`+
+      (pk!=null?`<div class="readout" role="status"><p><b>${pk===ans?I.right:I.notQuite}</b> ${cites(it.result)}</p><p><b>${I.why}</b> ${cites(it.why)}</p></div>`:"")+
+      `<div class="row">${pk!=null?`<button type="button" class="btn" data-invagain="${k}">${I.again}</button>`:""}<button type="button" class="btn${invTried[k]?" on":""}" data-tried="${k}" aria-pressed="${!!invTried[k]}">${invTried[k]?I.triedDone:I.tried}</button></div></article>`;}).join("");
+  wireCites();
+}
+$("inv-list").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset;
+  if(d.inv!=null)invPick[d.inv]=+d.o;
+  else if(d.invagain)delete invPick[d.invagain];
+  else if(d.tried){if(invTried[d.tried])delete invTried[d.tried];else invTried[d.tried]=1;store.set("cpfs-inv",invTried);}
+  else return;
+  drawInv();});
 
 const SORT_TYPE="mdmdmdmdmdmdmdmd";
 let soI=0,soOK=0,soN=0,soDone=false,soStreak=0,soLast=null;
@@ -1181,7 +1212,7 @@ $("resetAll").onclick=()=>{
   if(!resetArm){$("resetAll").textContent=S.ui.resetConfirm;$("resetAll").classList.add("arm");
     resetArm=setTimeout(()=>{resetArm=null;$("resetAll").classList.remove("arm");$("resetAll").textContent=S.ui.resetAll;},4000);return;}
   clearTimeout(resetArm);resetArm=null;$("resetAll").classList.remove("arm");
-  stars={};store.set("cpfs-stars",stars);answers=[];MKEYS.forEach(resetTool);drawQuiz();paintMissions();toast(S.ui.resetDone);
+  stars={};store.set("cpfs-stars",stars);answers=[];invTried={};store.set("cpfs-inv",invTried);invPick={};drawInv();MKEYS.forEach(resetTool);drawQuiz();paintMissions();toast(S.ui.resetDone);
 };
 
 /* ---------- "go deeper" panels: findings taken from the cited sources ---------- */
@@ -1198,7 +1229,7 @@ function applyLang(){
   document.querySelectorAll(".farm h3").forEach(h=>h.insertAdjacentHTML("afterbegin",icon("tractor","24 24")));
   paintNav();paintCrops();drawStress();drawDeeper();
   const A=S.aria;[["hero","hero"],["md-svg","md"],["ps-scene","psScene"],["ps-chart","psChart"],["ty-svg","ty"],["rs-scene","rs"],["os-svg","os"],["vp-scene","vp"],["tr-svg","tr"],["barrel","barrel"],["sal-chart","sal"]].forEach(([id,k])=>{const e=$(id);if(e)e.setAttribute("aria-label",A[k]);});
-  drawWJ();drawPF();drawNut();drawDx();drawFF();drawGerm();drawGloss();$("gt-intro").innerHTML=cites(S.germ.test.intro);["n","k"].forEach(x=>$("gt-l"+x).textContent=S.germ.test[x]);$("gt-lp").textContent=S.germ.test.pct;$("gm-svg").setAttribute("aria-label",S.germ.aria);drawGt();wireCites();
+  drawWJ();drawPF();drawNut();drawDx();drawFF();drawGerm();drawGloss();drawInv();$("gt-intro").innerHTML=cites(S.germ.test.intro);["n","k"].forEach(x=>$("gt-l"+x).textContent=S.germ.test[x]);$("gt-lp").textContent=S.germ.test.pct;$("gm-svg").setAttribute("aria-label",S.germ.aria);drawGt();wireCites();
   $("chkIntro").textContent=S.ui.chkIntro;document.querySelectorAll("#refs .chk").forEach(e=>{e.textContent=S.ui.chk[e.className.split("chk-")[1]];});
   drawHero();drawPlant();drawSort();drawPhoto();drawTypes();drawResp();drawOsm();drawVpd();drawTrans();drawBarrel();drawSym();drawHor();drawSal();drawQuiz();
   $("uptoastmsg").textContent=S.ui.update;$("uptoastgo").textContent=S.ui.refresh;

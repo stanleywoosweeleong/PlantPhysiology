@@ -90,6 +90,15 @@ svg text{font-family:var(--body);fill:var(--muted);font-size:14px}
 .glalt{display:block;font-weight:600;font-size:.86rem;color:var(--muted);margin-top:2px}
 .gl dd{margin:6px 0 0}
 .gllink{display:inline-block;margin-top:6px;font-weight:700;font-size:.9rem}
+.inv{display:flex;flex-direction:column;gap:8px;scroll-margin-top:80px}
+.inv h3{margin:0}
+.inv .meta{margin:0;font-size:.9rem;color:var(--muted)}
+.inv details{border-top:1px solid var(--line);padding-top:6px}
+.inv summary{font-weight:700;cursor:pointer;min-height:36px;display:flex;align-items:center}
+.inv h4{margin:8px 0 4px;font-size:.95rem}
+.inv ul,.inv ol{margin:0;padding-left:1.3em}
+.inv .row{display:flex;gap:8px;flex-wrap:wrap}
+.inv .btn.on{background:var(--leaf-soft);border-color:var(--leaf)}
 .fields label{display:flex;flex-direction:column;gap:3px;font-weight:600;font-size:.92rem}
 select,input[type=number],input[type=search]{font:inherit;padding:10px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
 .cite{font-size:.72em;vertical-align:super;line-height:0;text-decoration:none;font-weight:700;padding:0 1px}
@@ -639,6 +648,13 @@ body.picking{overflow:hidden}
     <p class="small" id="gl-count" role="status" aria-live="polite"></p>
     <dl class="gloss" id="gl-list"></dl>
   </div>
+</section>
+
+<!-- INVESTIGATIONS -->
+<section class="view" id="view-investigate" hidden>
+  <div class="head"><p class="eyebrow" id="inv-eyebrow"></p><h2 id="inv-title"></h2><p class="lede" id="inv-lede"></p>
+  <p class="small" id="inv-safety"></p></div>
+  <div class="grid" id="inv-list"></div>
 </section>
 
 <!-- QUIZ -->

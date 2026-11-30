@@ -247,6 +247,9 @@
     "Kemarau, panas, banjir, garam dan teduhan"
    ],
    [
+    "Cuba sendiri"
+   ],
+   [
     "Kuiz"
    ],
    [
@@ -1562,6 +1565,165 @@
     ]
    },
    "count1": "1 istilah"
+  },
+  "inv": {
+   "eyebrow": "Amali",
+   "title": "Cuba sendiri",
+   "lede": "Enam penyiasatan mudah dengan barang dari rumah atau kebun. Buat ramalan dahulu, kemudian lihat sama ada anda betul.",
+   "safety": "Minta orang dewasa membantu apabila menggunakan pisau. Basuh tangan selepas memegang tanah dan tumbuhan.",
+   "how": "Cara melakukannya",
+   "need": "Anda perlukan",
+   "steps": "Langkah",
+   "predict": "Ramal:",
+   "right": "Ramalan yang baik.",
+   "notQuite": "Kurang tepat.",
+   "why": "Mengapa ia berlaku:",
+   "tried": "Saya sudah cuba",
+   "triedDone": "Sudah cuba ✓",
+   "again": "Ramal semula",
+   "go": "Pelajaran {n}: {name}",
+   "items": [
+    {
+     "title": "Tangkap air yang dilepaskan tumbuhan",
+     "time": "30 hingga 60 minit, pada hari cerah",
+     "need": [
+      "Sepohon tumbuhan sihat yang tumbuh di luar di bawah cahaya matahari",
+      "2 beg plastik lut sinar yang sama besar",
+      "2 gelang getah atau pengikat dawai",
+      "Sebatang pensel atau ranting mati yang lebih kurang sebesar batang tumbuhan"
+     ],
+     "steps": [
+      "Sarungkan satu beg pada sekumpulan daun dan ikat dengan ketat pada batang.[[jplbag]]",
+      "Ikat beg kedua dengan ketat pada pensel, dipegang pada ketinggian yang sama berdekatan. Inilah kawalan anda.[[jplbag]]",
+      "Tunggu 30 minit di bawah matahari, kemudian bandingkan bahagian dalam kedua-dua beg.[[jplbag]]"
+     ],
+     "q": "Beg yang mana akan lebih berkabus?",
+     "opts": [
+      "Beg pada daun",
+      "Beg pada pensel",
+      "Kedua-duanya sama"
+     ],
+     "result": "Beg pada daun menjadi berkabus dan mengumpul titisan air; kawalan menunjukkan sedikit atau tiada.[[jplbag]][[usgsbag]] Dalam udara lembap, kawalan mungkin sedikit berkabus juga, daripada lembapan yang sedia ada dalam udara yang terperangkap.[[jplbag]]",
+     "why": "Air itu naik dari akar dan keluar dari daun melalui stoma. Inilah transpirasi.[[openstax305]]"
+    },
+    {
+     "title": "Lihat air memanjat xilem",
+     "time": "Setengah jam hingga semalaman",
+     "need": [
+      "Sekuntum bunga putih, seperti teluki, atau sebatang saderi berdaun",
+      "Segelas air jernih",
+      "Pewarna makanan berasaskan air",
+      "Sebilah pisau (minta bantuan orang dewasa)"
+     ],
+     "steps": [
+      "Kacau beberapa titis pewarna makanan ke dalam air.[[jicxylem]]",
+      "Potong batang beberapa sentimeter dari bawah dan terus letakkan dalam air berwarna.[[rhsdye]]",
+      "Periksa kelopak atau daun selepas 30 minit, dan sekali lagi keesokan harinya.[[rhsdye]][[jicxylem]]",
+      "Potong batang secara melintang dan lihat hujung potongan dengan teliti.[[rhsdye]]"
+     ],
+     "q": "Di manakah warna itu akan kelihatan?",
+     "opts": [
+      "Kekal dalam gelas",
+      "Dalam kelopak atau urat daun",
+      "Tiada di mana-mana: pewarna tidak boleh masuk ke batang yang dipotong"
+     ],
+     "result": "Kelopak putih perlahan-lahan menjadi berwarna, dan potongan batang menunjukkan salur xilem yang berwarna.[[rhsdye]][[jicxylem]]",
+     "why": "Air yang menyejat dari daun dan kelopak menarik air berwarna naik melalui xilem.[[openstax305]]"
+    },
+    {
+     "title": "Hirisan kentang dalam air masin",
+     "time": "Kira-kira 30 minit",
+     "need": [
+      "Sebiji kentang",
+      "2 cawan air",
+      "Satu sudu teh garam",
+      "Kertas dan pensel",
+      "Sebilah pisau (minta bantuan orang dewasa)"
+     ],
+     "steps": [
+      "Potong dua hirisan nipis yang sama besar dan surih bentuk setiap hirisan di atas kertas.[[vsvspotato]]",
+      "Kacau satu sudu teh garam ke dalam satu cawan. Biarkan cawan yang satu lagi air biasa.[[vsvspotato]]",
+      "Masukkan satu hirisan ke dalam setiap cawan selama kira-kira 30 minit.[[vsvspotato]][[sciampotato]]",
+      "Keringkan hirisan, letakkan setiap satu di atas surihannya dan bengkokkan perlahan-lahan.[[vsvspotato]]"
+     ],
+     "q": "Bagaimanakah keadaan hirisan dari air masin?",
+     "opts": [
+      "Lebih besar dan lebih keras",
+      "Lebih kecil dan lembik",
+      "Tiada perbezaan"
+     ],
+     "result": "Hirisan dari air biasa sedikit lebih besar dan keras. Hirisan dari air masin lebih kecil dan lembik.[[vsvspotato]][[sciampotato]]",
+     "why": "Air bergerak ke arah keupayaan air yang lebih rendah. Air masin menarik air keluar dari sel kentang, jadi sel mengecut dan menjadi lembut. Atas sebab yang sama, air tanah yang masin menyukarkan akar menyerap air.[[openstax305]][[munns]]"
+    },
+    {
+     "title": "Anak benih dalam gelap",
+     "time": "Kira-kira 2 minggu",
+     "need": [
+      "Biji yang cepat bercambah seperti kacang hijau atau jagung",
+      "4 pasu kecil atau cawan berisi tanah",
+      "Ambang tingkap yang terang dan almari yang gelap"
+     ],
+     "steps": [
+      "Semai bilangan biji yang sama dalam setiap pasu dan siram.[[nybgseed]]",
+      "Letakkan separuh pasu di tempat terang dan separuh lagi dalam almari gelap.[[nybgseed]]",
+      "Terus siram selama kira-kira dua minggu, tanpa membiarkan cahaya sampai ke pasu dalam gelap.[[nybgseed]]",
+      "Bandingkan ketinggian, warna batang dan daun."
+     ],
+     "q": "Bagaimanakah rupa anak benih yang tumbuh dalam gelap?",
+     "opts": [
+      "Rendah, hijau dan rimbun",
+      "Tinggi, kurus dan kuning pucat",
+      "Tidak bercambah langsung"
+     ],
+     "result": "Anak benih yang tumbuh dalam gelap mempunyai batang panjang dan daun kecil, dan berwarna putih atau kuning kerana tiada klorofil.[[libreetiol]]",
+     "why": "Tanpa cahaya, anak benih tidak dapat membuat klorofil, jadi ia hidup daripada makanan simpanannya dan memanjang ke atas.[[libreetiol]][[openstax322]] Cuba satu lagi: sinari pasu dari satu sisi sahaja, dan pucuk akan membengkok ke arah cahaya.[[openstax]]"
+    },
+    {
+     "title": "Buah masak memasakkan buah lain",
+     "time": "Beberapa hari",
+     "need": [
+      "2 biji buah mentah yang serupa, seperti pisang, tomato atau avokado",
+      "1 biji pisang masak",
+      "Sebuah beg kertas atau plastik"
+     ],
+     "steps": [
+      "Masukkan satu buah mentah ke dalam beg bersama pisang masak dan tutup beg secara longgar.[[ucanrripe]]",
+      "Biarkan buah mentah yang satu lagi di luar dalam bilik yang sama.",
+      "Periksa kedua-duanya setiap hari dan bandingkan warna dan kelembutannya."
+     ],
+     "q": "Buah mentah yang mana mungkin masak dahulu?",
+     "opts": [
+      "Yang dalam beg bersama pisang masak",
+      "Yang dibiarkan di luar",
+      "Kedua-duanya serentak"
+     ],
+     "result": "Buah dalam beg biasanya masak lebih cepat: buah masak membebaskan etilena, dan beg mengekalkannya di sekeliling buah mentah.[[ucanrripe]][[umdethylene]] Perbezaannya mungkin kecil. Suhu juga penting, dan bilik yang sejuk melambatkan kedua-duanya.[[ucanrripe]]",
+     "why": "Etilena ialah hormon pemasakan bagi buah seperti pisang, tomato dan avokado.[[umdethylene]][[openstax]]"
+    },
+    {
+     "title": "Berapa banyak biji anda yang masih hidup?",
+     "time": "3 hingga 7 hari",
+     "need": [
+      "10 hingga 100 biji",
+      "Tuala kertas",
+      "Sebuah beg plastik"
+     ],
+     "steps": [
+      "Kira biji di atas tuala kertas yang lembap dan gulungkannya.[[uaexgerm]]",
+      "Simpan lembap, bukan basah kuyup, dalam beg plastik pada suhu bilik.[[uaexgerm]][[ucdrag]]",
+      "Selepas 3 hingga 7 hari, kira biji yang bercambah.[[uaexgerm]]",
+      "Gunakan kalkulator dalam Pelajaran 8 untuk mengira berapa banyak biji yang perlu disemai."
+     ],
+     "q": "Jika 35 daripada 50 biji bercambah, berapakah kadar percambahannya?",
+     "opts": [
+      "35%",
+      "70%",
+      "85%"
+     ],
+     "result": "35 ÷ 50 × 100 = 70%. Jika kurang daripada 85%, semai lebih banyak biji untuk menampungnya.[[uaexgerm]]",
+     "why": "Biji perlahan-lahan kehilangan daya hidup semasa disimpan, lebih cepat apabila panas dan lembap. Menguji sebelum menyemai mengelakkan tompok kosong di ladang.[[faogene]][[umnseeds]]"
+    }
+   ]
   }
  }
 }

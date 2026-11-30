@@ -1,6 +1,6 @@
 # Bahasa Melayu translation review checklist
 
-For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 1028 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 1136 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *Ringkasan: senarai semak ini untuk penyemak bahasa. Setiap item menunjukkan teks Inggeris dan terjemahan Bahasa Melayu yang digunakan sekarang. Tandakan item yang betul; jika perlu dibetulkan, tulis ayat yang betul di bawahnya. Mulakan dengan istilah utama dan nasihat keselamatan.*
 
@@ -800,12 +800,15 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Drought, heat, flood, salt and shade
   - BM: Kemarau, panas, banjir, garam dan teduhan
 - [ ] `j.views.10.0` · *label*
+  - EN: Try it yourself
+  - BM: Cuba sendiri
+- [ ] `j.views.11.0` · *label*
   - EN: Quiz
   - BM: Kuiz
-- [ ] `j.views.11.0` · *label*
+- [ ] `j.views.12.0` · *label*
   - EN: Glossary
   - BM: Glosari
-- [ ] `j.views.12.0` · *label*
+- [ ] `j.views.13.0` · *label*
   - EN: Sources
   - BM: Sumber
 - [ ] `j.missions.plant`
@@ -3262,6 +3265,327 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.gloss.count1`
   - EN: 1 word
   - BM: 1 istilah
+- [ ] `j.inv.eyebrow`
+  - EN: Hands-on
+  - BM: Amali
+- [ ] `j.inv.title`
+  - EN: Try it yourself
+  - BM: Cuba sendiri
+- [ ] `j.inv.lede`
+  - EN: Six simple investigations with things from home or the farm. Make a prediction first, then see whether you were right.
+  - BM: Enam penyiasatan mudah dengan barang dari rumah atau kebun. Buat ramalan dahulu, kemudian lihat sama ada anda betul.
+- [ ] `j.inv.safety`
+  - EN: Ask an adult to help with knives. Wash your hands after handling soil and plants.
+  - BM: Minta orang dewasa membantu apabila menggunakan pisau. Basuh tangan selepas memegang tanah dan tumbuhan.
+- [ ] `j.inv.how`
+  - EN: How to do it
+  - BM: Cara melakukannya
+- [ ] `j.inv.need`
+  - EN: You need
+  - BM: Anda perlukan
+- [ ] `j.inv.steps`
+  - EN: Steps
+  - BM: Langkah
+- [ ] `j.inv.predict`
+  - EN: Predict:
+  - BM: Ramal:
+- [ ] `j.inv.right`
+  - EN: Good prediction.
+  - BM: Ramalan yang baik.
+- [ ] `j.inv.notQuite`
+  - EN: Not quite.
+  - BM: Kurang tepat.
+- [ ] `j.inv.why`
+  - EN: Why it happens:
+  - BM: Mengapa ia berlaku:
+- [ ] `j.inv.tried`
+  - EN: I tried this
+  - BM: Saya sudah cuba
+- [ ] `j.inv.triedDone`
+  - EN: Tried ✓
+  - BM: Sudah cuba ✓
+- [ ] `j.inv.again`
+  - EN: Predict again
+  - BM: Ramal semula
+- [ ] `j.inv.go`
+  - EN: Lesson {n}: {name}
+  - BM: Pelajaran {n}: {name}
+- [ ] `j.inv.items.0.title`
+  - EN: Catch the water a plant gives off
+  - BM: Tangkap air yang dilepaskan tumbuhan
+- [ ] `j.inv.items.0.time`
+  - EN: 30 to 60 minutes, on a sunny day
+  - BM: 30 hingga 60 minit, pada hari cerah
+- [ ] `j.inv.items.0.need.0`
+  - EN: A healthy plant growing outdoors in the sun
+  - BM: Sepohon tumbuhan sihat yang tumbuh di luar di bawah cahaya matahari
+- [ ] `j.inv.items.0.need.1`
+  - EN: 2 clear plastic bags of the same size
+  - BM: 2 beg plastik lut sinar yang sama besar
+- [ ] `j.inv.items.0.need.2`
+  - EN: 2 rubber bands or twist ties
+  - BM: 2 gelang getah atau pengikat dawai
+- [ ] `j.inv.items.0.need.3`
+  - EN: A pencil or dead stick about as thick as the plant's stem
+  - BM: Sebatang pensel atau ranting mati yang lebih kurang sebesar batang tumbuhan
+- [ ] `j.inv.items.0.steps.0`
+  - EN: Slip one bag over a bunch of leaves and tie it tightly around the stem.[jplbag]
+  - BM: Sarungkan satu beg pada sekumpulan daun dan ikat dengan ketat pada batang.[jplbag]
+- [ ] `j.inv.items.0.steps.1`
+  - EN: Tie the other bag tightly over the pencil, held at the same height close by. This is your control.[jplbag]
+  - BM: Ikat beg kedua dengan ketat pada pensel, dipegang pada ketinggian yang sama berdekatan. Inilah kawalan anda.[jplbag]
+- [ ] `j.inv.items.0.steps.2`
+  - EN: Wait 30 minutes in the sun, then compare the inside of the two bags.[jplbag]
+  - BM: Tunggu 30 minit di bawah matahari, kemudian bandingkan bahagian dalam kedua-dua beg.[jplbag]
+- [ ] `j.inv.items.0.q`
+  - EN: Which bag will mist up more?
+  - BM: Beg yang mana akan lebih berkabus?
+- [ ] `j.inv.items.0.opts.0`
+  - EN: The bag over the leaves
+  - BM: Beg pada daun
+- [ ] `j.inv.items.0.opts.1`
+  - EN: The bag over the pencil
+  - BM: Beg pada pensel
+- [ ] `j.inv.items.0.opts.2`
+  - EN: Both the same
+  - BM: Kedua-duanya sama
+- [ ] `j.inv.items.0.result`
+  - EN: The bag over the leaves mists up and collects droplets; the control shows little or none.[jplbag][usgsbag] In humid air the control may mist a little too, from moisture already in the air it trapped.[jplbag]
+  - BM: Beg pada daun menjadi berkabus dan mengumpul titisan air; kawalan menunjukkan sedikit atau tiada.[jplbag][usgsbag] Dalam udara lembap, kawalan mungkin sedikit berkabus juga, daripada lembapan yang sedia ada dalam udara yang terperangkap.[jplbag]
+- [ ] `j.inv.items.0.why`
+  - EN: The water came up from the roots and left the leaves through the stomata. This is transpiration.[openstax305]
+  - BM: Air itu naik dari akar dan keluar dari daun melalui stoma. Inilah transpirasi.[openstax305]
+- [ ] `j.inv.items.1.title`
+  - EN: Watch water climb the xylem
+  - BM: Lihat air memanjat xilem
+- [ ] `j.inv.items.1.time`
+  - EN: Half an hour to overnight
+  - BM: Setengah jam hingga semalaman
+- [ ] `j.inv.items.1.need.0`
+  - EN: A white flower, such as a carnation, or a leafy celery stalk
+  - BM: Sekuntum bunga putih, seperti teluki, atau sebatang saderi berdaun
+- [ ] `j.inv.items.1.need.1`
+  - EN: A clear glass of water
+  - BM: Segelas air jernih
+- [ ] `j.inv.items.1.need.2`
+  - EN: Water-based food colouring
+  - BM: Pewarna makanan berasaskan air
+- [ ] `j.inv.items.1.need.3`
+  - EN: A knife (ask an adult)
+  - BM: Sebilah pisau (minta bantuan orang dewasa)
+- [ ] `j.inv.items.1.steps.0`
+  - EN: Stir a few drops of food colouring into the water.[jicxylem]
+  - BM: Kacau beberapa titis pewarna makanan ke dalam air.[jicxylem]
+- [ ] `j.inv.items.1.steps.1`
+  - EN: Cut the stem a few centimetres from the bottom and stand it in the coloured water straight away.[rhsdye]
+  - BM: Potong batang beberapa sentimeter dari bawah dan terus letakkan dalam air berwarna.[rhsdye]
+- [ ] `j.inv.items.1.steps.2`
+  - EN: Check the petals or leaves after 30 minutes, and again the next day.[rhsdye][jicxylem]
+  - BM: Periksa kelopak atau daun selepas 30 minit, dan sekali lagi keesokan harinya.[rhsdye][jicxylem]
+- [ ] `j.inv.items.1.steps.3`
+  - EN: Cut across the stem and look closely at the cut end.[rhsdye]
+  - BM: Potong batang secara melintang dan lihat hujung potongan dengan teliti.[rhsdye]
+- [ ] `j.inv.items.1.q`
+  - EN: Where will the colour show up?
+  - BM: Di manakah warna itu akan kelihatan?
+- [ ] `j.inv.items.1.opts.0`
+  - EN: It stays in the glass
+  - BM: Kekal dalam gelas
+- [ ] `j.inv.items.1.opts.1`
+  - EN: In the petals or leaf veins
+  - BM: Dalam kelopak atau urat daun
+- [ ] `j.inv.items.1.opts.2`
+  - EN: Nowhere: dye cannot enter a cut stem
+  - BM: Tiada di mana-mana: pewarna tidak boleh masuk ke batang yang dipotong
+- [ ] `j.inv.items.1.result`
+  - EN: The white petals slowly take on the colour, and the cut stem shows coloured xylem vessels.[rhsdye][jicxylem]
+  - BM: Kelopak putih perlahan-lahan menjadi berwarna, dan potongan batang menunjukkan salur xilem yang berwarna.[rhsdye][jicxylem]
+- [ ] `j.inv.items.1.why`
+  - EN: Water evaporating from the leaves and petals pulls the coloured water up through the xylem.[openstax305]
+  - BM: Air yang menyejat dari daun dan kelopak menarik air berwarna naik melalui xilem.[openstax305]
+- [ ] `j.inv.items.2.title`
+  - EN: Potato slices in salty water
+  - BM: Hirisan kentang dalam air masin
+- [ ] `j.inv.items.2.time`
+  - EN: About 30 minutes
+  - BM: Kira-kira 30 minit
+- [ ] `j.inv.items.2.need.0`
+  - EN: A potato
+  - BM: Sebiji kentang
+- [ ] `j.inv.items.2.need.1`
+  - EN: 2 cups of water
+  - BM: 2 cawan air
+- [ ] `j.inv.items.2.need.2`
+  - EN: A teaspoon of salt
+  - BM: Satu sudu teh garam
+- [ ] `j.inv.items.2.need.3`
+  - EN: Paper and a pencil
+  - BM: Kertas dan pensel
+- [ ] `j.inv.items.2.need.4`
+  - EN: A knife (ask an adult)
+  - BM: Sebilah pisau (minta bantuan orang dewasa)
+- [ ] `j.inv.items.2.steps.0`
+  - EN: Cut two thin slices of the same size and trace around each one on paper.[vsvspotato]
+  - BM: Potong dua hirisan nipis yang sama besar dan surih bentuk setiap hirisan di atas kertas.[vsvspotato]
+- [ ] `j.inv.items.2.steps.1`
+  - EN: Stir a teaspoon of salt into one cup. Leave the other cup plain.[vsvspotato]
+  - BM: Kacau satu sudu teh garam ke dalam satu cawan. Biarkan cawan yang satu lagi air biasa.[vsvspotato]
+- [ ] `j.inv.items.2.steps.2`
+  - EN: Put one slice in each cup for about 30 minutes.[vsvspotato][sciampotato]
+  - BM: Masukkan satu hirisan ke dalam setiap cawan selama kira-kira 30 minit.[vsvspotato][sciampotato]
+- [ ] `j.inv.items.2.steps.3`
+  - EN: Pat the slices dry, lay each on its tracing and bend it gently.[vsvspotato]
+  - BM: Keringkan hirisan, letakkan setiap satu di atas surihannya dan bengkokkan perlahan-lahan.[vsvspotato]
+- [ ] `j.inv.items.2.q`
+  - EN: What will the slice from the salty water be like?
+  - BM: Bagaimanakah keadaan hirisan dari air masin?
+- [ ] `j.inv.items.2.opts.0`
+  - EN: Bigger and stiffer
+  - BM: Lebih besar dan lebih keras
+- [ ] `j.inv.items.2.opts.1`
+  - EN: Smaller and floppy
+  - BM: Lebih kecil dan lembik
+- [ ] `j.inv.items.2.opts.2`
+  - EN: No different
+  - BM: Tiada perbezaan
+- [ ] `j.inv.items.2.result`
+  - EN: The slice from plain water is a little bigger and stiffer. The slice from salty water is smaller and limp.[vsvspotato][sciampotato]
+  - BM: Hirisan dari air biasa sedikit lebih besar dan keras. Hirisan dari air masin lebih kecil dan lembik.[vsvspotato][sciampotato]
+- [ ] `j.inv.items.2.why`
+  - EN: Water moves towards lower water potential. Salty water draws water out of the potato cells, so they shrink and go soft. Salty soil water makes it harder for roots to take water in for the same reason.[openstax305][munns]
+  - BM: Air bergerak ke arah keupayaan air yang lebih rendah. Air masin menarik air keluar dari sel kentang, jadi sel mengecut dan menjadi lembut. Atas sebab yang sama, air tanah yang masin menyukarkan akar menyerap air.[openstax305][munns]
+- [ ] `j.inv.items.3.title`
+  - EN: Seedlings in the dark
+  - BM: Anak benih dalam gelap
+- [ ] `j.inv.items.3.time`
+  - EN: About 2 weeks
+  - BM: Kira-kira 2 minggu
+- [ ] `j.inv.items.3.need.0`
+  - EN: Quick seeds such as mung bean or maize
+  - BM: Biji yang cepat bercambah seperti kacang hijau atau jagung
+- [ ] `j.inv.items.3.need.1`
+  - EN: 4 small pots or cups of soil
+  - BM: 4 pasu kecil atau cawan berisi tanah
+- [ ] `j.inv.items.3.need.2`
+  - EN: A bright windowsill and a dark cupboard
+  - BM: Ambang tingkap yang terang dan almari yang gelap
+- [ ] `j.inv.items.3.steps.0`
+  - EN: Sow the same number of seeds in each pot and water them.[nybgseed]
+  - BM: Semai bilangan biji yang sama dalam setiap pasu dan siram.[nybgseed]
+- [ ] `j.inv.items.3.steps.1`
+  - EN: Put half the pots in a bright place and half in a dark cupboard.[nybgseed]
+  - BM: Letakkan separuh pasu di tempat terang dan separuh lagi dalam almari gelap.[nybgseed]
+- [ ] `j.inv.items.3.steps.2`
+  - EN: Keep watering for about two weeks, without letting light reach the dark pots.[nybgseed]
+  - BM: Terus siram selama kira-kira dua minggu, tanpa membiarkan cahaya sampai ke pasu dalam gelap.[nybgseed]
+- [ ] `j.inv.items.3.steps.3`
+  - EN: Compare height, stem colour and leaves.
+  - BM: Bandingkan ketinggian, warna batang dan daun.
+- [ ] `j.inv.items.3.q`
+  - EN: How will the seedlings grown in the dark look?
+  - BM: Bagaimanakah rupa anak benih yang tumbuh dalam gelap?
+- [ ] `j.inv.items.3.opts.0`
+  - EN: Short, green and bushy
+  - BM: Rendah, hijau dan rimbun
+- [ ] `j.inv.items.3.opts.1`
+  - EN: Tall, thin and pale yellow
+  - BM: Tinggi, kurus dan kuning pucat
+- [ ] `j.inv.items.3.opts.2`
+  - EN: They will not sprout
+  - BM: Tidak bercambah langsung
+- [ ] `j.inv.items.3.result`
+  - EN: Seedlings grown in the dark have long stems and small leaves, and are white or yellow because they have no chlorophyll.[libreetiol]
+  - BM: Anak benih yang tumbuh dalam gelap mempunyai batang panjang dan daun kecil, dan berwarna putih atau kuning kerana tiada klorofil.[libreetiol]
+- [ ] `j.inv.items.3.why`
+  - EN: Without light a seedling cannot make chlorophyll, so it lives on its stored food and stretches upwards.[libreetiol][openstax322] Try one more: light a pot from one side only, and the shoots bend towards the light.[openstax]
+  - BM: Tanpa cahaya, anak benih tidak dapat membuat klorofil, jadi ia hidup daripada makanan simpanannya dan memanjang ke atas.[libreetiol][openstax322] Cuba satu lagi: sinari pasu dari satu sisi sahaja, dan pucuk akan membengkok ke arah cahaya.[openstax]
+- [ ] `j.inv.items.4.title`
+  - EN: One ripe fruit ripens another
+  - BM: Buah masak memasakkan buah lain
+- [ ] `j.inv.items.4.time`
+  - EN: A few days
+  - BM: Beberapa hari
+- [ ] `j.inv.items.4.need.0`
+  - EN: 2 similar unripe fruits, such as bananas, tomatoes or avocados
+  - BM: 2 biji buah mentah yang serupa, seperti pisang, tomato atau avokado
+- [ ] `j.inv.items.4.need.1`
+  - EN: 1 ripe banana
+  - BM: 1 biji pisang masak
+- [ ] `j.inv.items.4.need.2`
+  - EN: A paper or plastic bag
+  - BM: Sebuah beg kertas atau plastik
+- [ ] `j.inv.items.4.steps.0`
+  - EN: Put one unripe fruit in the bag with the ripe banana and close it loosely.[ucanrripe]
+  - BM: Masukkan satu buah mentah ke dalam beg bersama pisang masak dan tutup beg secara longgar.[ucanrripe]
+- [ ] `j.inv.items.4.steps.1`
+  - EN: Leave the other unripe fruit out in the same room.
+  - BM: Biarkan buah mentah yang satu lagi di luar dalam bilik yang sama.
+- [ ] `j.inv.items.4.steps.2`
+  - EN: Check both every day and compare their colour and softness.
+  - BM: Periksa kedua-duanya setiap hari dan bandingkan warna dan kelembutannya.
+- [ ] `j.inv.items.4.q`
+  - EN: Which unripe fruit will probably ripen first?
+  - BM: Buah mentah yang mana mungkin masak dahulu?
+- [ ] `j.inv.items.4.opts.0`
+  - EN: The one in the bag with the ripe banana
+  - BM: Yang dalam beg bersama pisang masak
+- [ ] `j.inv.items.4.opts.1`
+  - EN: The one left out
+  - BM: Yang dibiarkan di luar
+- [ ] `j.inv.items.4.opts.2`
+  - EN: Both at the same time
+  - BM: Kedua-duanya serentak
+- [ ] `j.inv.items.4.result`
+  - EN: The bagged fruit usually ripens sooner: ripe fruit gives off ethylene, and the bag keeps it around the unripe fruit.[ucanrripe][umdethylene] The difference may be small. Warmth matters too, and a cold room slows both.[ucanrripe]
+  - BM: Buah dalam beg biasanya masak lebih cepat: buah masak membebaskan etilena, dan beg mengekalkannya di sekeliling buah mentah.[ucanrripe][umdethylene] Perbezaannya mungkin kecil. Suhu juga penting, dan bilik yang sejuk melambatkan kedua-duanya.[ucanrripe]
+- [ ] `j.inv.items.4.why`
+  - EN: Ethylene is the ripening hormone of fruits such as banana, tomato and avocado.[umdethylene][openstax]
+  - BM: Etilena ialah hormon pemasakan bagi buah seperti pisang, tomato dan avokado.[umdethylene][openstax]
+- [ ] `j.inv.items.5.title`
+  - EN: How many of your seeds are alive?
+  - BM: Berapa banyak biji anda yang masih hidup?
+- [ ] `j.inv.items.5.time`
+  - EN: 3 to 7 days
+  - BM: 3 hingga 7 hari
+- [ ] `j.inv.items.5.need.0`
+  - EN: 10 to 100 seeds
+  - BM: 10 hingga 100 biji
+- [ ] `j.inv.items.5.need.1`
+  - EN: Paper towels
+  - BM: Tuala kertas
+- [ ] `j.inv.items.5.need.2`
+  - EN: A plastic bag
+  - BM: Sebuah beg plastik
+- [ ] `j.inv.items.5.steps.0`
+  - EN: Count the seeds onto a damp paper towel and roll it up.[uaexgerm]
+  - BM: Kira biji di atas tuala kertas yang lembap dan gulungkannya.[uaexgerm]
+- [ ] `j.inv.items.5.steps.1`
+  - EN: Keep it moist, not soaking, in a plastic bag at room temperature.[uaexgerm][ucdrag]
+  - BM: Simpan lembap, bukan basah kuyup, dalam beg plastik pada suhu bilik.[uaexgerm][ucdrag]
+- [ ] `j.inv.items.5.steps.2`
+  - EN: After 3 to 7 days, count the seeds that sprouted.[uaexgerm]
+  - BM: Selepas 3 hingga 7 hari, kira biji yang bercambah.[uaexgerm]
+- [ ] `j.inv.items.5.steps.3`
+  - EN: Use the calculator in Lesson 8 to work out how many seeds to sow.
+  - BM: Gunakan kalkulator dalam Pelajaran 8 untuk mengira berapa banyak biji yang perlu disemai.
+- [ ] `j.inv.items.5.q`
+  - EN: If 35 of 50 seeds sprout, what is the germination rate?
+  - BM: Jika 35 daripada 50 biji bercambah, berapakah kadar percambahannya?
+- [ ] `j.inv.items.5.opts.0`
+  - EN: 35%
+  - BM: 35%
+- [ ] `j.inv.items.5.opts.1`
+  - EN: 70%
+  - BM: 70%
+- [ ] `j.inv.items.5.opts.2`
+  - EN: 85%
+  - BM: 85%
+- [ ] `j.inv.items.5.result`
+  - EN: 35 ÷ 50 × 100 = 70%. Below 85%, sow more seed to make up for it.[uaexgerm]
+  - BM: 35 ÷ 50 × 100 = 70%. Jika kurang daripada 85%, semai lebih banyak biji untuk menampungnya.[uaexgerm]
+- [ ] `j.inv.items.5.why`
+  - EN: Seed slowly loses life in storage, faster when it is warm and damp. Testing before sowing avoids gaps in the field.[faogene][umnseeds]
+  - BM: Biji perlahan-lahan kehilangan daya hidup semasa disimpan, lebih cepat apabila panas dan lembap. Menguji sebelum menyemai mengelakkan tompok kosong di ladang.[faogene][umnseeds]
 
 ## Sending corrections
 

@@ -247,6 +247,9 @@
     "Drought, heat, flood, salt and shade"
    ],
    [
+    "Try it yourself"
+   ],
+   [
     "Quiz"
    ],
    [
@@ -1562,6 +1565,165 @@
     ]
    },
    "count1": "1 word"
+  },
+  "inv": {
+   "eyebrow": "Hands-on",
+   "title": "Try it yourself",
+   "lede": "Six simple investigations with things from home or the farm. Make a prediction first, then see whether you were right.",
+   "safety": "Ask an adult to help with knives. Wash your hands after handling soil and plants.",
+   "how": "How to do it",
+   "need": "You need",
+   "steps": "Steps",
+   "predict": "Predict:",
+   "right": "Good prediction.",
+   "notQuite": "Not quite.",
+   "why": "Why it happens:",
+   "tried": "I tried this",
+   "triedDone": "Tried ✓",
+   "again": "Predict again",
+   "go": "Lesson {n}: {name}",
+   "items": [
+    {
+     "title": "Catch the water a plant gives off",
+     "time": "30 to 60 minutes, on a sunny day",
+     "need": [
+      "A healthy plant growing outdoors in the sun",
+      "2 clear plastic bags of the same size",
+      "2 rubber bands or twist ties",
+      "A pencil or dead stick about as thick as the plant's stem"
+     ],
+     "steps": [
+      "Slip one bag over a bunch of leaves and tie it tightly around the stem.[[jplbag]]",
+      "Tie the other bag tightly over the pencil, held at the same height close by. This is your control.[[jplbag]]",
+      "Wait 30 minutes in the sun, then compare the inside of the two bags.[[jplbag]]"
+     ],
+     "q": "Which bag will mist up more?",
+     "opts": [
+      "The bag over the leaves",
+      "The bag over the pencil",
+      "Both the same"
+     ],
+     "result": "The bag over the leaves mists up and collects droplets; the control shows little or none.[[jplbag]][[usgsbag]] In humid air the control may mist a little too, from moisture already in the air it trapped.[[jplbag]]",
+     "why": "The water came up from the roots and left the leaves through the stomata. This is transpiration.[[openstax305]]"
+    },
+    {
+     "title": "Watch water climb the xylem",
+     "time": "Half an hour to overnight",
+     "need": [
+      "A white flower, such as a carnation, or a leafy celery stalk",
+      "A clear glass of water",
+      "Water-based food colouring",
+      "A knife (ask an adult)"
+     ],
+     "steps": [
+      "Stir a few drops of food colouring into the water.[[jicxylem]]",
+      "Cut the stem a few centimetres from the bottom and stand it in the coloured water straight away.[[rhsdye]]",
+      "Check the petals or leaves after 30 minutes, and again the next day.[[rhsdye]][[jicxylem]]",
+      "Cut across the stem and look closely at the cut end.[[rhsdye]]"
+     ],
+     "q": "Where will the colour show up?",
+     "opts": [
+      "It stays in the glass",
+      "In the petals or leaf veins",
+      "Nowhere: dye cannot enter a cut stem"
+     ],
+     "result": "The white petals slowly take on the colour, and the cut stem shows coloured xylem vessels.[[rhsdye]][[jicxylem]]",
+     "why": "Water evaporating from the leaves and petals pulls the coloured water up through the xylem.[[openstax305]]"
+    },
+    {
+     "title": "Potato slices in salty water",
+     "time": "About 30 minutes",
+     "need": [
+      "A potato",
+      "2 cups of water",
+      "A teaspoon of salt",
+      "Paper and a pencil",
+      "A knife (ask an adult)"
+     ],
+     "steps": [
+      "Cut two thin slices of the same size and trace around each one on paper.[[vsvspotato]]",
+      "Stir a teaspoon of salt into one cup. Leave the other cup plain.[[vsvspotato]]",
+      "Put one slice in each cup for about 30 minutes.[[vsvspotato]][[sciampotato]]",
+      "Pat the slices dry, lay each on its tracing and bend it gently.[[vsvspotato]]"
+     ],
+     "q": "What will the slice from the salty water be like?",
+     "opts": [
+      "Bigger and stiffer",
+      "Smaller and floppy",
+      "No different"
+     ],
+     "result": "The slice from plain water is a little bigger and stiffer. The slice from salty water is smaller and limp.[[vsvspotato]][[sciampotato]]",
+     "why": "Water moves towards lower water potential. Salty water draws water out of the potato cells, so they shrink and go soft. Salty soil water makes it harder for roots to take water in for the same reason.[[openstax305]][[munns]]"
+    },
+    {
+     "title": "Seedlings in the dark",
+     "time": "About 2 weeks",
+     "need": [
+      "Quick seeds such as mung bean or maize",
+      "4 small pots or cups of soil",
+      "A bright windowsill and a dark cupboard"
+     ],
+     "steps": [
+      "Sow the same number of seeds in each pot and water them.[[nybgseed]]",
+      "Put half the pots in a bright place and half in a dark cupboard.[[nybgseed]]",
+      "Keep watering for about two weeks, without letting light reach the dark pots.[[nybgseed]]",
+      "Compare height, stem colour and leaves."
+     ],
+     "q": "How will the seedlings grown in the dark look?",
+     "opts": [
+      "Short, green and bushy",
+      "Tall, thin and pale yellow",
+      "They will not sprout"
+     ],
+     "result": "Seedlings grown in the dark have long stems and small leaves, and are white or yellow because they have no chlorophyll.[[libreetiol]]",
+     "why": "Without light a seedling cannot make chlorophyll, so it lives on its stored food and stretches upwards.[[libreetiol]][[openstax322]] Try one more: light a pot from one side only, and the shoots bend towards the light.[[openstax]]"
+    },
+    {
+     "title": "One ripe fruit ripens another",
+     "time": "A few days",
+     "need": [
+      "2 similar unripe fruits, such as bananas, tomatoes or avocados",
+      "1 ripe banana",
+      "A paper or plastic bag"
+     ],
+     "steps": [
+      "Put one unripe fruit in the bag with the ripe banana and close it loosely.[[ucanrripe]]",
+      "Leave the other unripe fruit out in the same room.",
+      "Check both every day and compare their colour and softness."
+     ],
+     "q": "Which unripe fruit will probably ripen first?",
+     "opts": [
+      "The one in the bag with the ripe banana",
+      "The one left out",
+      "Both at the same time"
+     ],
+     "result": "The bagged fruit usually ripens sooner: ripe fruit gives off ethylene, and the bag keeps it around the unripe fruit.[[ucanrripe]][[umdethylene]] The difference may be small. Warmth matters too, and a cold room slows both.[[ucanrripe]]",
+     "why": "Ethylene is the ripening hormone of fruits such as banana, tomato and avocado.[[umdethylene]][[openstax]]"
+    },
+    {
+     "title": "How many of your seeds are alive?",
+     "time": "3 to 7 days",
+     "need": [
+      "10 to 100 seeds",
+      "Paper towels",
+      "A plastic bag"
+     ],
+     "steps": [
+      "Count the seeds onto a damp paper towel and roll it up.[[uaexgerm]]",
+      "Keep it moist, not soaking, in a plastic bag at room temperature.[[uaexgerm]][[ucdrag]]",
+      "After 3 to 7 days, count the seeds that sprouted.[[uaexgerm]]",
+      "Use the calculator in Lesson 8 to work out how many seeds to sow."
+     ],
+     "q": "If 35 of 50 seeds sprout, what is the germination rate?",
+     "opts": [
+      "35%",
+      "70%",
+      "85%"
+     ],
+     "result": "35 ÷ 50 × 100 = 70%. Below 85%, sow more seed to make up for it.[[uaexgerm]]",
+     "why": "Seed slowly loses life in storage, faster when it is warm and damp. Testing before sowing avoids gaps in the field.[[faogene]][[umnseeds]]"
+    }
+   ]
   }
  }
 }
