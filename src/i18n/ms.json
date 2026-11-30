@@ -47,11 +47,11 @@
   "h45": "Tanaman terbahagi kepada dua jenis utama. <b>Tanaman C3</b> (padi, gandum, kacang soya) paling sesuai dengan cuaca sederhana hingga panas. <b>Tanaman C4</b> (jagung, tebu, sorgum) mempunyai pam tambahan yang memekatkan karbon dioksida di dalam daun, jadi ia terus bekerja dalam cahaya terik dan cuaca panas.[[zhu]][[sage]][[ehleringer]]",
   "h46": "Tanaman yang sihat pun hanya menukar beberapa peratus cahaya matahari yang diterimanya menjadi bahan tumbuhan. Jadi setiap hari daun yang hilang adalah kerugian.[[zhu]]",
   "h47": "Di kebun",
-  "h48": "Tanam pada jarak yang membolehkan kanopi cepat bertaut, tetapi tidak sampai daun bawah terlindung teruk.",
-  "h49": "Lindungi daun daripada perosak dan penyakit. Daun yang rosak bermakna lantai kilang yang hilang.",
-  "h50": "Daun pucat yang kekurangan nitrogen tidak dapat menggunakan cahaya yang diterimanya.",
-  "h51": "Di ladang yang terbuka, panas dan cerah, tanaman C4 seperti jagung dan tebu paling pandai memanfaatkan cahaya.",
-  "h52": "Dalam rumah hijau yang tertutup, udara yang tidak bergerak boleh kekurangan karbon dioksida menjelang tengah hari. Buka pengudaraan.",
+  "h48": "Tanam pada jarak yang membolehkan kanopi cepat bertaut, tetapi tidak sampai daun bawah terlindung teruk.[[postma]]",
+  "h49": "Lindungi daun daripada perosak dan penyakit. Ia hidup dengan gula yang dibuat oleh pokok.[[lemoine]]",
+  "h50": "Daun pucat yang kekurangan nitrogen membuat kurang gula daripada cahaya yang diterimanya.[[evans]][[umncorn]]",
+  "h51": "Di ladang yang terbuka, panas dan cerah, tanaman C4 seperti jagung dan tebu paling pandai memanfaatkan cahaya.[[ehleringer]]",
+  "h52": "Dalam rumah hijau yang tertutup, udara yang tidak bergerak boleh kekurangan karbon dioksida pada waktu siang. Buka pengudaraan.[[okco2]]",
   "h53": "Pelajaran 3",
   "h54": "Respirasi: cara pokok membelanjakan gulanya",
   "h55": "Membuat gula hanyalah separuh cerita. Setiap sel hidup membakar gula dengan oksigen untuk mendapat tenaga bagi pertumbuhan dan penyelenggaraan. Inilah respirasi, dan ia berjalan siang dan malam.",
@@ -62,10 +62,10 @@
   "h60": "Respirasi semakin laju apabila cuaca panas. Petua kasar yang biasa ialah berganda bagi setiap kenaikan 10 °C, walaupun kenaikannya lebih landai dalam keadaan panas dan tumbuhan menyesuaikan diri sedikit sebanyak apabila panas itu berpanjangan.[[atkin]] Fotosintesis berhenti apabila matahari terbenam tetapi respirasi tidak, jadi malam yang panas merugikan. Dalam satu kajian padi jangka panjang di Filipina, hasil bijian musim kering jatuh kira-kira 10% bagi setiap kenaikan 1 °C suhu malam, walaupun para penyelidik tidak dapat memastikan bahawa respirasi sahaja yang menjadi puncanya.[[peng]]",
   "h61": "Akar juga berespirasi, dan ia memerlukan oksigen dari ruang udara di dalam tanah. Dalam tanah yang bertakung air, akar kekurangan oksigen dan terpaksa bergantung pada cara mendapatkan tenaga yang jauh kurang cekap.[[bailey]]",
   "h62": "Di kebun",
-  "h63": "Pastikan tanah gembur dan bersaliran baik supaya akar boleh bernafas. Batas tinggi membantu pada musim hujan.",
-  "h64": "Elakkan teduhan yang teruk dan tanaman yang terlalu rapat. Daun yang menerima cahaya di bawah titik keseimbangan lebih banyak merugikan pokok daripada menguntungkannya.",
-  "h65": "Buah, sayur dan bijian yang sudah dituai masih hidup dan masih membakar gula. Simpanan yang sejuk dan teduh melambatkan kehilangan ini.[[taiz]]",
-  "h66": "Jangkakan hasil yang lebih rendah pada musim yang malamnya panas, dan pilih varieti yang dibiak baka untuk keadaan itu jika ada.",
+  "h63": "Pastikan tanah gembur dan bersaliran baik supaya akar boleh bernafas. Batas tinggi membantu pada musim hujan.[[manik]][[umdwilt]]",
+  "h64": "Elakkan teduhan yang teruk dan tanaman yang terlalu rapat.[[postma]] Daun yang menerima cahaya di bawah titik keseimbangan lebih banyak merugikan pokok daripada menguntungkannya.",
+  "h65": "Buah, sayur dan tanaman ubi yang sudah dituai masih hidup dan masih membakar gula. Simpan di tempat yang sejuk, teduh dan berangin untuk melambatkan kehilangan ini.[[faopostharvest]]",
+  "h66": "Jangkakan hasil yang lebih rendah pada musim yang malamnya panas, dan pilih varieti yang dibiak baka untuk keadaan itu jika ada.[[peng]][[hatfield]]",
   "h67": "Pelajaran 4",
   "h68": "Air: menyerapnya, dan melepaskannya",
   "h69": "Akar menyerap air melalui osmosis. Hampir semua air itu kemudian terus melalui pokok dan tersejat dari daun. Inilah transpirasi. Aliran air itu menyejukkan daun dan membawa nutrien naik dari akar.",
@@ -78,11 +78,11 @@
   "h76": "Penyejatan dari daun menarik air naik dari akar dalam bentuk turus air yang tidak terputus di dalam batang. Pam tidak diperlukan. Jika tanah terlalu kering, turus air itu terputus dan daun layu.[[tyree]]",
   "h77": "Kuat atau lemahnya tarikan udara bergantung pada <b>kuasa pengeringnya</b> (defisit tekanan wap, VPD): udara panas dan kering menarik dengan kuat; udara sejuk dan lembap hampir tidak menarik. Angin dan cahaya terik menguatkan lagi tarikan itu.[[fao56]] Apabila tarikan kuat, pokok mengecilkan liangnya untuk menjimatkan air. Ini juga mengurangkan karbon dioksida yang masuk, jadi pembuatan gula dan pertumbuhan menjadi perlahan, walaupun tanah lembap.[[grossiord]]",
   "h78": "Di kebun",
-  "h79": "Jangan sekali-kali longgokkan baja pada batang atau akar, dan siram selepas membaja. Larutan baja yang pekat menarik air keluar dari sel akar. Inilah yang dipanggil pokok terbakar kerana baja.",
-  "h80": "Siram sebelum waktu paling panas, supaya pokok masuk ke waktu petang dengan bekalan air yang penuh.",
-  "h81": "Daun bergulung atau layu pada tengah hari walaupun tanah lembap berpunca daripada udara, bukan tanah. Jaring teduhan, penahan angin dan sungkupan membantu.",
+  "h79": "Jangan sekali-kali longgokkan baja pada biji benih, batang atau akar. Baja ialah garam, dan dos yang pekat dekat pokok muda menarik air keluar dari akarnya. Inilah yang dipanggil pokok terbakar kerana baja. Beri dos kecil secara berasingan.[[fao29]]",
+  "h80": "Siram pada waktu pagi, dan siram tanah, bukan daun. Daun yang basah pada waktu pagi cepat kering di bawah matahari, jadi penyakit berkurang.[[ugadisease]]",
+  "h81": "Daun yang layu pada tengah hari walaupun tanah lembap, dan pulih menjelang petang, biasanya bertindak balas terhadap udara yang panas, kering atau berangin. Tempoh singkat tidak memudaratkan. Jika daun terus layu, periksa sama ada tanah bertakung air atau akar berpenyakit.[[umdwilt]] Penahan angin mengurangkan tarikan angin.[[fao56]]",
   "h82": "Kalsium hanya bergerak bersama aliran air dan tidak boleh dipindahkan kemudian keluar dari daun tua. Bahagian yang kehilangan sedikit air, seperti buah dan daun muda di bahagian dalam, boleh kekurangan kalsium. Ini salah satu punca reput hujung buah dan hujung daun hangus.[[white]]",
-  "h83": "Udara yang sangat lembap membuatkan daun sentiasa basah dan menggalakkan penyakit kulat. Buka kanopi supaya udara dapat mengalir.",
+  "h83": "Udara yang sangat lembap membuatkan daun sentiasa basah dan menggalakkan penyakit kulat. Buka kanopi supaya udara dapat mengalir.[[ugadisease]]",
   "h84": "Pelajaran 5",
   "h85": "Pengangkutan: menghantar gula ke tempat yang memerlukannya",
   "h86": "Pokok mempunyai dua set saluran. Satu membawa air ke atas. Satu lagi membawa gula dari daun ke setiap bahagian yang tidak dapat membuat makanan sendiri. Pergerakan gula ini dipanggil translokasi.",
@@ -99,15 +99,15 @@
   "h97": "<b>Buang sulur dan tunas air</b> yang tidak dikehendaki. Ia ialah sinki yang mengambil gula daripada hasil tanaman.",
   "h98": "Pelajaran 6",
   "h99": "Nutrien: makanan pokok",
-  "h100": "Tumbuhan memerlukan 17 unsur. Tiga datang dari udara dan air. Empat belas lagi datang dari tanah, dan kekurangan mana-mana satu unsur akan mengehadkan seluruh tanaman.",
+  "h100": "Tumbuhan memerlukan 17 unsur. Tiga datang dari udara dan air. Empat belas lagi datang dari tanah, dan kekurangan mana-mana satu unsur akan mengehadkan seluruh tanaman.[[msu2]]",
   "h101": "Tong: apa yang menahan hasil anda? <span class=\"tag\">Hukum minimum</span>",
   "h102": "Sesuatu unsur dikatakan perlu apabila tumbuhan tidak dapat melengkapkan hidupnya tanpa unsur itu dan tiada unsur lain yang boleh menggantikannya.[[arnon]] Nikel ialah unsur terbaharu yang masuk ke dalam senarai ini: ia dibuktikan perlu pada tahun 1987.[[brown]]",
   "h103": "<b>Hukum minimum</b> yang lama, yang mula-mula dinyatakan oleh Carl Sprengel pada tahun 1828 dan dimasyhurkan oleh Liebig, menyatakan bahawa hasil ditentukan oleh nutrien yang paling kurang bekalannya.[[ploeg]] Ia sering digambarkan sebagai tong yang hanya boleh diisi setakat bilah tong yang paling pendek. Ini satu gambaran ringkas, kerana nutrien juga saling mempengaruhi, tetapi ia petua pertama yang baik.",
   "h104": "pH tanah mempengaruhi banyaknya setiap nutrien yang dapat dicapai oleh akar, tetapi bukan dengan cara yang mudah. Satu ulasan kajian baru-baru ini berhujah bahawa carta popular tentang ketersediaan nutrien mengikut pH mempunyai terlalu banyak pengecualian untuk dijadikan pegangan, jadi ujian tanah lebih bernilai daripada carta itu.[[hartemink]]",
   "h105": "Di kebun",
-  "h106": "Cari bilah tong yang paling pendek sebelum membeli baja. Nitrogen tambahan tidak akan membetulkan kekurangan kalium.",
-  "h107": "Lihat <b>di mana</b> simptom muncul. Sesetengah nutrien boleh bergerak di dalam pokok, jadi pokok mengambilnya dari daun tua untuk memberi makan daun baharu. Nutrien lain tidak boleh bergerak, jadi daun muda yang terjejas dahulu.[[marschner]]",
-  "h108": "Simptom boleh kelihatan seperti penyakit, kerosakan racun rumpai atau tanah bertakung air. Sahkan dengan ujian tanah atau ujian daun.",
+  "h106": "Cari bilah tong yang paling pendek sebelum membeli baja. Nitrogen tambahan tidak akan membetulkan kekurangan kalium.[[msu2]]",
+  "h107": "Lihat <b>di mana</b> simptom muncul. Sesetengah nutrien boleh bergerak di dalam pokok, jadi pokok mengambilnya dari daun tua untuk memberi makan daun baharu. Nutrien lain tidak boleh bergerak, jadi daun muda yang terjejas dahulu.[[marschner]][[msu9]]",
+  "h108": "Simptom boleh kelihatan seperti penyakit, kerosakan racun rumpai atau tanah bertakung air. Sahkan dengan ujian tanah atau ujian daun.[[msu9]]",
   "h109": "Pencari simptom <span class=\"tag\">Di mana ia muncul dahulu?</span>",
   "h110": "Simptom biasa diringkaskan daripada Marschner's Mineral Nutrition of Higher Plants[[marschner]] dan Taiz et al.[[taiz]] Lukisan daun dipermudahkan. Rupa simptom berbeza mengikut tanaman dan varieti.",
   "h111": "Pelajaran 7",
@@ -593,27 +593,27 @@
     [
      "Kemarau",
      "Antara tindak balas pertama ialah menutup liang daun dan memperlahankan pertumbuhan daun. Ini menjimatkan air tetapi mengurangkan pembuatan makanan, jadi pertumbuhan menjadi perlahan sebelum daun layu.[[chaves]]",
-     "guna sungkupan, utamakan pengairan semasa berbunga dan semasa pengisian bijian atau buah, kawal rumpai yang berebut air."
+     "guna sungkupan, utamakan pengairan semasa berbunga dan semasa pengisian bijian atau buah, kawal rumpai yang berebut air.[[fao56]][[ugadisease]]"
     ],
     [
      "Panas",
      "Suhu tinggi menjejaskan fotosintesis, dan malam yang panas membuatkan pokok membakar lebih banyak gulanya dalam respirasi. Debunga ialah bahagian yang paling lemah.[[wahid]][[hatfield]]",
-     "ubah tarikh menanam, pastikan tanaman cukup air supaya dapat menyejukkan dirinya, guna varieti yang tahan panas."
+     "ubah tarikh menanam, pastikan tanaman cukup air supaya dapat menyejukkan dirinya, guna varieti yang tahan panas.[[fatima]][[hatfield]]"
     ],
     [
      "Banjir",
      "Akar memerlukan oksigen. Dalam tanah bertakung air, oksigen berkurangan dalam masa beberapa jam, akar kekurangan tenaga, dan jika air terus bertakung akar akan mati.[[bailey]]",
-     "saliran, batas tinggi, dan tambahan baja nitrogen selepas air surut."
+     "saliran, batas tinggi, dan bagi jagung serta tanaman bijirin tanah tinggi lain yang menjadi pucat selepas air surut, baja nitrogen tabur atas sebaik sahaja ladang boleh dimasuki.[[manik]][[umncorn]]"
     ],
     [
      "Garam",
      "Garam di dalam tanah memegang air, jadi akar sukar menyerapnya. Kemudian garam terkumpul di dalam daun tua dan menghanguskannya dari tepi luar ke tengah.[[munns]][[fao29]]",
-     "uji air pengairan, larut lesapkan garam dengan air yang baik jika saliran mengizinkan, pilih tanaman yang tahan garam."
+     "uji air pengairan, larut lesapkan garam dengan air tambahan atau air hujan jika saliran mengizinkan, pilih tanaman yang tahan garam.[[fao29]]"
     ],
     [
      "Terlalu sedikit cahaya",
      "Anak benih yang disimpan dalam gelap atau teduhan teruk tumbuh tinggi, kurus dan pucat kerana memanjang mencari cahaya. Ia lemah dan mudah tumbang. Inilah etiolasi.[[taiz]]",
-     "beri anak benih di tapak semaian cahaya yang cukup, jarangkan awal, dan lasakkan dalam cahaya yang lebih kuat sebelum diubah ke ladang."
+     "beri anak benih di tapak semaian cahaya yang cukup, jarangkan awal, dan lasakkan dalam cahaya yang lebih kuat sebelum diubah ke ladang.[[umnseeds]]"
     ]
    ]
   },

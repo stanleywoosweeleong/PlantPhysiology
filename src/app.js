@@ -62,11 +62,23 @@ const REFS=[
  ["wahid","Wahid A, Gelani S, Ashraf M, Foolad MR (2007). Heat tolerance in plants: an overview. <i>Environmental and Experimental Botany</i> 61: 199–223.","10.1016/j.envexpbot.2007.05.011"],
  ["hatfield","Hatfield JL, Prueger JH (2015). Temperature extremes: effect on plant growth and development. <i>Weather and Climate Extremes</i> 10: 4–10.","10.1016/j.wace.2015.08.001"],
  ["maas","Maas EV, Hoffman GJ (1977). Crop salt tolerance — current assessment. <i>Journal of the Irrigation and Drainage Division, ASCE</i> 103: 115–134.","10.1061/JRCEA4.0001137"],
- ["fao29","Ayers RS, Westcot DW (1985). <i>Water quality for agriculture</i>. FAO Irrigation and Drainage Paper 29, Rev. 1. FAO, Rome.","","https://www.fao.org/4/t0234e/t0234e00.htm"]
+ ["fao29","Ayers RS, Westcot DW (1985). <i>Water quality for agriculture</i>. FAO Irrigation and Drainage Paper 29, Rev. 1. FAO, Rome.","","https://www.fao.org/4/t0234e/t0234e00.htm"],
+ /* practical guidance sources, added after a review of uncited farm advice */
+ ["postma","Postma JA, Hecht VL, Hikosaka K, Nord EA, Pons TL, Poorter H (2021). Dividing the pie: a quantitative review on plant density responses. <i>Plant, Cell &amp; Environment</i> 44: 1072–1094.","10.1111/pce.13968"],
+ ["okco2","Poudel M, Dunn B (2023). <i>Greenhouse Carbon Dioxide Supplementation</i>. Fact Sheet HLA-6723. Oklahoma Cooperative Extension Service, Oklahoma State University.","","https://pods.okstate.edu/fact-sheets/HLA-6723.pdf"],
+ ["umncorn","Coulter J, Naeve S, Malvick D, Fernandez F (reviewed 2021). <i>Flooded corn</i>. University of Minnesota Extension.","","https://extension.umn.edu/growing-corn/flooded-corn"],
+ ["manik","Manik SMN, Pengilley G, Dean G, Field B, Shabala S, Zhou M (2019). Soil and crop management practices to minimize the impact of waterlogging on crop productivity. <i>Frontiers in Plant Science</i> 10: 140.","10.3389/fpls.2019.00140"],
+ ["umdwilt","University of Maryland Extension (2023). <i>Wilting of vegetable plants</i>. Home and Garden Information Center, University of Maryland Extension.","","https://extension.umd.edu/resource/wilting-vegetable-plants"],
+ ["faopostharvest","FAO (1989). <i>Prevention of post-harvest food losses: fruits, vegetables and root crops. A training manual</i>. FAO Training Series No. 17/2. FAO, Rome.","","https://www.fao.org/4/t0073e/t0073e00.htm"],
+ ["ugadisease","Kashyap R (2026). <i>Disease Management in the Home Vegetable Garden</i>. Circular 862. University of Georgia Cooperative Extension.","","https://fieldreport.caes.uga.edu/publications/C862/disease-management-in-the-home-vegetable-garden/"],
+ ["msu2","Jones C, Olson-Rutz K (2016). <i>Plant Nutrition and Soil Fertility</i>. Nutrient Management Module No. 2 (4449-2). Montana State University Extension.","","https://landresources.montana.edu/nm/documents/soilmodulepdf/4449-2.pdf"],
+ ["msu9","McCauley A, Jones C, Jacobsen J (reprinted 2011). <i>Plant Nutrient Functions and Deficiency and Toxicity Symptoms</i>. Nutrient Management Module No. 9 (4449-9). Montana State University Extension.","","https://landresources.montana.edu/nm/documents/soilmodulepdf/4449-9.pdf"],
+ ["fatima","Fatima Z, Ahmed M, Hussain M, Abbas G, Ul-Allah S, Ahmad S, et al. (2020). The fingerprints of climate warming on cereal crops phenology and adaptation options. <i>Scientific Reports</i> 10: 18013.","10.1038/s41598-020-74740-3"],
+ ["umnseeds","University of Minnesota Extension (reviewed 2026). <i>Starting seeds indoors</i>. University of Minnesota Extension.","","https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors"]
 ];
 /* how far the lesson claims citing each source were compared with it (from the citation check) */
-const CHECKED={full:"apg ainsworth ehleringer zhu peng buckley grossiord white fao56 knoblauch lemoine smith fao29 chaves hatfield bailey",
- partial:"amthor maas",abstract:"hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid"};
+const CHECKED={full:"apg ainsworth ehleringer zhu peng buckley grossiord white fao56 knoblauch lemoine smith fao29 chaves hatfield bailey okco2 umncorn umdwilt ugadisease msu2 umnseeds",
+ partial:"amthor maas manik faopostharvest msu9 fatima",abstract:"hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid postma"};
 const chkOf=k=>Object.keys(CHECKED).find(c=>CHECKED[c].split(" ").includes(k))||"none";
 const refNo={};let pendingRef=null;
 $("refs").innerHTML=REFS.map((r,i)=>{refNo[r[0]]=i+1;

@@ -1,0 +1,350 @@
+{
+ "sources": [
+  {
+   "key": "msu2",
+   "reference": "Jones C, Olson-Rutz K (2016). Plant Nutrition and Soil Fertility. Nutrient Management Module No. 2 (publication 4449-2). Montana State University Extension, Bozeman, MT.",
+   "doi": "",
+   "url": "https://landresources.montana.edu/nm/documents/soilmodulepdf/4449-2.pdf",
+   "type": "extension",
+   "read": "full",
+   "covers": "General crop nutrition (not crop-specific): the 17 essential elements, 3 from air/water and 14 mineral; law of the minimum barrel figure."
+  },
+  {
+   "key": "msu9",
+   "reference": "McCauley A, Jones C, Jacobsen J (2009, reprinted 2011). Plant Nutrient Functions and Deficiency and Toxicity Symptoms. Nutrient Management Module No. 9 (publication 4449-9). Montana State University Extension, Bozeman, MT.",
+   "doi": "",
+   "url": "https://landresources.montana.edu/nm/documents/soilmodulepdf/4449-9.pdf",
+   "type": "extension",
+   "read": "partial",
+   "covers": "General field crops (examples are temperate cereals): mobile vs immobile nutrients, look-alike 'pseudo deficiency' causes, need for soil test or plant analysis. Author/title/number read from the document; the 2009 first-issue year is not printed on the pages read (only 'reprinted June 2011'), so cite as 2011 if a single year is wanted."
+  },
+  {
+   "key": "okco2",
+   "reference": "Poudel M, Dunn B (2023). Greenhouse Carbon Dioxide Supplementation. Fact Sheet HLA-6723. Oklahoma Cooperative Extension Service, Oklahoma State University, Stillwater, OK.",
+   "doi": "",
+   "url": "https://pods.okstate.edu/fact-sheets/HLA-6723.pdf",
+   "type": "extension",
+   "read": "full",
+   "covers": "Greenhouse crops in general: daytime CO2 drawdown in sealed houses, venting, enrichment. Not tropical-specific."
+  },
+  {
+   "key": "fao217",
+   "reference": "FAO (2013). Good Agricultural Practices for greenhouse vegetable crops: principles for Mediterranean climate areas. FAO Plant Production and Protection Paper 217 (editorial board: Baudoin W, Nono-Womdim R, Lutaladio N, Hodder A, Castilla N, Leonardi C, De Pascale S, Qaryouti M). FAO, Rome. ISBN 978-92-5-107649-1.",
+   "doi": "",
+   "url": "https://www.fao.org/4/i3284e/i3284e.pdf",
+   "type": "fao",
+   "read": "partial",
+   "covers": "Greenhouse vegetables, Mediterranean climate. Read: ch. 4 (climate control: CO2, humidity/condensation) and ch. 13 (quality of planting materials: hardening). OPTIONAL: everything it supports is also covered by okco2, ugadisease and umnseeds; keep it if an FAO source is preferred."
+  },
+  {
+   "key": "faopostharvest",
+   "reference": "FAO (1989). Prevention of post-harvest food losses: fruits, vegetables and root crops. A training manual. FAO Training Series No. 17/2 (compiled by Burden J, Wills RBH). FAO, Rome. ISBN 92-5-102766-8.",
+   "doi": "",
+   "url": "https://www.fao.org/4/t0073e/t0073e00.htm",
+   "type": "fao",
+   "read": "partial",
+   "covers": "Fresh fruit, vegetables and root crops in tropical/developing-country conditions (sections 4.7-4.10, 5.5, 7, 8 read). Does NOT cover grain."
+  },
+  {
+   "key": "manik",
+   "reference": "Manik SMN, Pengilley G, Dean G, Field B, Shabala S, Zhou M (2019). Soil and crop management practices to minimize the impact of waterlogging on crop productivity. Frontiers in Plant Science 10: 140.",
+   "doi": "10.3389/fpls.2019.00140",
+   "url": "https://doi.org/10.3389/fpls.2019.00140",
+   "type": "article",
+   "read": "partial",
+   "covers": "Open-access review, mostly dryland grain crops (wheat, barley, maize, canola, cotton), Australian emphasis but cites humid-tropical South Asia for raised beds. Read: drainage, raised bed, nutrient application sections and summary table."
+  },
+  {
+   "key": "umncorn",
+   "reference": "Coulter J, Naeve S, Malvick D, Fernandez F (reviewed 2021). Flooded corn. University of Minnesota Extension, St. Paul, MN.",
+   "doi": "",
+   "url": "https://extension.umn.edu/growing-corn/flooded-corn",
+   "type": "extension",
+   "read": "full",
+   "covers": "Maize only, US Midwest (temperate): nitrogen loss from saturated soil and when/how much supplemental N to side-dress."
+  },
+  {
+   "key": "umdwilt",
+   "reference": "University of Maryland Extension (updated 2023). Wilting of vegetable plants. Home and Garden Information Center, University of Maryland Extension, College Park, MD.",
+   "doi": "",
+   "url": "https://extension.umd.edu/resource/wilting-vegetable-plants",
+   "type": "extension",
+   "read": "full",
+   "covers": "Vegetables in general (temperate, home-garden scale): temporary heat/wind wilting vs drought and waterlogging; raised beds. No named author on the page."
+  },
+  {
+   "key": "ugadisease",
+   "reference": "Kashyap R (2026). Disease Management in the Home Vegetable Garden. Circular 862 (first published 2006; full review 2022; minor revision 7 August 2026). University of Georgia Cooperative Extension, Athens, GA.",
+   "doi": "",
+   "url": "https://fieldreport.caes.uga.edu/publications/C862/disease-management-in-the-home-vegetable-garden/",
+   "type": "extension",
+   "read": "full",
+   "covers": "Vegetables in a warm, wet summer climate (Georgia, USA): humidity/leaf wetness and foliar disease, spacing and trellising for airflow, watering method and time, mulch, drainage."
+  },
+  {
+   "key": "umnseeds",
+   "reference": "University of Minnesota Extension (reviewed 2026). Starting seeds indoors. University of Minnesota Extension, St. Paul, MN.",
+   "doi": "",
+   "url": "https://extension.umn.edu/planting-and-growing-guides/starting-seeds-indoors",
+   "type": "extension",
+   "read": "full",
+   "covers": "Vegetable and flower seedlings raised indoors (temperate home scale): light, thinning to one seedling per cell, hardening off. No author name found in the page text."
+  },
+  {
+   "key": "fatima",
+   "reference": "Fatima Z, Ahmed M, Hussain M, Abbas G, Ul-Allah S, Ahmad S, Ahmed N, Ali MA, Sarwar G, Haque E ul, Iqbal P, Hussain S (2020). The fingerprints of climate warming on cereal crops phenology and adaptation options. Scientific Reports 10: 18013.",
+   "doi": "10.1038/s41598-020-74740-3",
+   "url": "https://doi.org/10.1038/s41598-020-74740-3",
+   "type": "article",
+   "read": "partial",
+   "covers": "Open-access review, cereals (wheat, rice, maize, etc.), South Asia focus: sowing-date change and cultivar shifts as adaptation to warming."
+  },
+  {
+   "key": "postma",
+   "reference": "Postma JA, Hecht VL, Hikosaka K, Nord EA, Pons TL, Poorter H (2021). Dividing the pie: a quantitative review on plant density responses. Plant, Cell & Environment 44: 1072-1094.",
+   "doi": "10.1111/pce.13968",
+   "url": "https://doi.org/10.1111/pce.13968",
+   "type": "article",
+   "read": "partial",
+   "covers": "ABSTRACT ONLY (via Europe PMC; Wiley full text not reachable). Meta-analysis of 334 density experiments, many species: crowding raises yield per area but shades foliage and cuts photosynthesis per plant."
+  }
+ ],
+ "items": [
+  {
+   "where": "h.h48",
+   "claim": "Plant at a spacing that lets the canopy close quickly but does not leave lower leaves in deep shade.",
+   "verdict": "supported",
+   "cite": [
+    "postma"
+   ],
+   "evidence": "Abstract: 'Increasing density increases standing crop per area ... The reduction in biomass is caused by a lower photosynthetic rate, mainly due to shading of part of the foliage.' (Abstract only read; supports the trade-off, not a specific spacing.)",
+   "fix": ""
+  },
+  {
+   "where": "h.h49",
+   "claim": "Protect leaves from pests and disease. Damaged leaf area is lost factory floor.",
+   "verdict": "no_source_found",
+   "cite": [
+    "lemoine"
+   ],
+   "evidence": "No readable source found that states leaf-area loss from pests/disease cuts crop photosynthesis and yield in general terms. Nearest: lemoine (existing), section 'Effects of biotic stress': pests and pathogens 'develop at the expense of the sugars produced by plants'. That supports 'pests and disease take the plant's sugar', not the leaf-area wording.",
+   "fix": "Protect leaves from pests and disease. They live on the sugar the plant makes."
+  },
+  {
+   "where": "h.h50",
+   "claim": "Pale leaves short of nitrogen cannot use the light they receive.",
+   "verdict": "supported_with_changes",
+   "cite": [
+    "umncorn",
+    "msu9",
+    "evans"
+   ],
+   "evidence": "umncorn (maize), 'Symptoms of nitrogen deficiency': 'Nitrogen-deficient leaves also have a lower capacity for photosynthesis'. msu9: nitrogen is needed for 'chlorophyll'; deficiency gives 'general chlorosis of lower leaves'. Strictly the source says lower capacity, not 'cannot use'.",
+   "fix": "Pale leaves short of nitrogen make less sugar from the light they receive."
+  },
+  {
+   "where": "h.h51",
+   "claim": "In open, hot, sunny fields C4 crops such as maize and sugarcane make the most of the light.",
+   "verdict": "supported",
+   "cite": [
+    "ehleringer",
+    "okco2"
+   ],
+   "evidence": "ehleringer (already checked in full), Introduction: C4 advantages 'maximal under conditions of high light intensities, high temperatures, and limited water supply'. It names no crops; that maize and sugarcane are C4 is cited at h45 (zhu discusses maize as C4).",
+   "fix": ""
+  },
+  {
+   "where": "h.h52",
+   "claim": "In a closed greenhouse, still air can run short of carbon dioxide by midday. Ventilate.",
+   "verdict": "supported",
+   "cite": [
+    "okco2",
+    "fao217"
+   ],
+   "evidence": "okco2 p.1: 'Carbon dioxide level may drop to 150-200 ppm during the day in a sealed greenhouse'; 400 ppm 'can occur in a properly vented greenhouse'; night CO2 'is depleted within a few hours after sunrise, thus proper ventilation ...'. fao217 ch.4 'CO2 enrichment': CO2 'drops below the atmospheric level whenever ... consumption ... is greater than the supply rate through the greenhouse vents'; solution 'increase the ventilation rate'.",
+   "fix": ""
+  },
+  {
+   "where": "h.h63",
+   "claim": "Keep soil open and drained so roots can breathe. Raised beds help in wet seasons.",
+   "verdict": "supported",
+   "cite": [
+    "manik",
+    "umdwilt",
+    "bailey"
+   ],
+   "evidence": "manik, 'Raised Bed System': raised bed 'allowing water to drain away from the plant root zone and reducing the likelihood of waterlogging damage'. umdwilt: roots in poorly drained soils 'can quickly become deprived of needed oxygen ... Plant on raised beds if necessary.'",
+   "fix": ""
+  },
+  {
+   "where": "h.h64",
+   "claim": "Avoid heavy shade and crowding. Leaves below the break-even light cost the plant more than they earn.",
+   "verdict": "supported",
+   "cite": [
+    "postma"
+   ],
+   "evidence": "postma abstract: at high density 'reduction in biomass is caused by a lower photosynthetic rate, mainly due to shading of part of the foliage'; 'shading affects plants more than nutrient depletion'. Abstract only. The second sentence (leaves below the compensation point are a net cost) is textbook physiology and was not found in a readable source; keep [[taiz]]-level support or leave as explanation.",
+   "fix": ""
+  },
+  {
+   "where": "h.h65",
+   "claim": "Harvested fruit, vegetables and grain are still alive and still burning sugar. Cool, shaded storage slows the loss.",
+   "verdict": "supported_with_changes",
+   "cite": [
+    "faopostharvest"
+   ],
+   "evidence": "faopostharvest 4.7: 'Respiration uses stored starch or sugar and will stop when reserves of these are exhausted'. 4.10: produce left in the sun 'will achieve a high rate of respiration'. 5.5: 'putting it under open-sided shade'. 7/8: 'kept as cool as possible'. Manual covers fruit, vegetables and root crops only, not grain.",
+   "fix": "Harvested fruit, vegetables and root crops are still alive and still burning sugar. Keep them cool, shaded and aired to slow the loss."
+  },
+  {
+   "where": "h.h66",
+   "claim": "Expect lower yields in seasons with hot nights, and choose varieties bred for them where available.",
+   "verdict": "supported",
+   "cite": [
+    "peng",
+    "hatfield"
+   ],
+   "evidence": "peng (rice, irrigated, Philippines) abstract: 'Grain yield declined by 10% for each 1°C increase in growing-season minimum temperature in the dry season'. hatfield, Conclusions: larger impact on grain yield 'because of the increased minimum temperatures'; 'One potential strategy ... is to select varieties' (the variety advice there is about pollen shed in cool hours; rice cultivar differences noted). Evidence is rice and maize.",
+   "fix": ""
+  },
+  {
+   "where": "h.h79",
+   "claim": "Never pile fertiliser against the stem or roots, and water it in. A strong fertiliser solution pulls water out of root cells. This is fertiliser burn.",
+   "verdict": "supported_with_changes",
+   "cite": [
+    "fao29"
+   ],
+   "evidence": "fao29 section 2.4.4(iv) Fertilization: 'If placed too close to the germinating seedling or to the growing plant, the fertilizer may cause or aggravate a salinity or toxicity problem'; 'the less danger there is of salt burn'; advises small split doses. 'Water it in' is not in the source.",
+   "fix": "Never pile fertiliser against the seed, stem or roots. Fertilisers are salts, and a strong dose close to a young plant pulls water out of its roots. This is fertiliser burn. Give small doses, spread out."
+  },
+  {
+   "where": "h.h80",
+   "claim": "Irrigate before the hottest part of the day, so the plant enters the afternoon with a full supply.",
+   "verdict": "supported_with_changes",
+   "cite": [
+    "ugadisease"
+   ],
+   "evidence": "No source found for the stated reason ('enters the afternoon with a full supply'). What a source does support is morning watering for a different reason: ugadisease, 'Proper Watering': 'If sprinkler irrigation is used, water on sunny mornings when foliage will dry most quickly'; 'water deeply ... and only when needed'; water 'directed at the base of the plant and not the foliage'.",
+   "fix": "Water in the morning, and water the soil rather than the leaves. Leaves wetted in the morning sun dry quickly, which keeps disease down."
+  },
+  {
+   "where": "h.h81",
+   "claim": "Midday leaf rolling or wilting in moist soil is the air, not the soil. Shade nets, windbreaks and mulch help.",
+   "verdict": "supported_with_changes",
+   "cite": [
+    "umdwilt",
+    "fao56"
+   ],
+   "evidence": "umdwilt: 'Sometimes a plant wilts on a hot day because moisture is evaporating from the leaves faster than the roots can take it up. If there is ample soil moisture, the plant will absorb water in the evening'; 'Hot, drying winds can also cause temporary wilting even when soil moisture is adequate'; but also 'Wilting can be caused by drought or waterlogged soil' (roots 'deprived of needed oxygen'). fao56 ch.1: 'A windbreak reduces wind velocities and decreases the ET rate of the field directly beyond the barrier'. Mulch is NOT supported for this purpose: fao56 ch.10 says plastic mulch cuts soil evaporation 50-80% while transpiration rises 10-30%. No source read for shade nets.",
+   "fix": "Leaves that droop at midday in moist soil and recover by evening are usually reacting to hot, dry or windy air. Short spells do no harm. If they stay wilted, check for waterlogging or root disease. Windbreaks reduce the pull of the wind."
+  },
+  {
+   "where": "h.h83",
+   "claim": "Very humid air keeps leaves wet and favours fungal disease. Open the canopy for airflow.",
+   "verdict": "supported",
+   "cite": [
+    "ugadisease",
+    "fao217"
+   ],
+   "evidence": "ugadisease: dense vegetation creates 'a more humid environment in which most plant pathogens thrive'; 'Space plants properly to allow good air circulation. Wet conditions are prolonged if plants are crowded'; 'improved air circulation will dry the foliage more quickly and reduce disease severity'. fao217 ch.4: condensation 'is a symptom of high humidity' and allows 'germination of fungal pathogen spores, including Botrytis'.",
+   "fix": ""
+  },
+  {
+   "where": "h.h100",
+   "claim": "Plants need 17 elements. Three come from air and water. The other fourteen come from the soil, and a shortage of any single one limits the whole crop.",
+   "verdict": "supported",
+   "cite": [
+    "msu2"
+   ],
+   "evidence": "msu2 Summary: 'Plants need 17 elements, called nutrients ... Three of these nutrients come from air or water, whereas the other 14 are derived from the soil.' Plant Nutrition section: 'A limited supply of one of the essential nutrients can limit crop yield' (law of the minimum, Figure 1).",
+   "fix": ""
+  },
+  {
+   "where": "h.h106",
+   "claim": "Find the shortest stave before buying fertiliser. Extra nitrogen will not fix a potassium shortage.",
+   "verdict": "supported",
+   "cite": [
+    "msu2",
+    "msu9"
+   ],
+   "evidence": "msu2, law of the minimum (Figure 1, barrel): 'N is initially the factor that limits yield, but after N is supplied, phosphorus (P) levels control yield.' msu9 p.2-3: diagnose with 'soil testing', 'plant analysis' and visual observation. The source example is N then P, not N and K; the principle is the same.",
+   "fix": ""
+  },
+  {
+   "where": "h.h107",
+   "claim": "Look at where symptoms appear. Some nutrients can move inside the plant, so the plant strips old leaves to feed new ones. Others cannot move, so young leaves suffer first.",
+   "verdict": "supported",
+   "cite": [
+    "marschner",
+    "msu9"
+   ],
+   "evidence": "Already cited to marschner (book, not readable). msu9 gives open confirmation (earlier check record): mobile nutrients 'move out of older leaves to younger plant parts when supplies are inadequate'; immobile: symptoms 'initially occur in the younger or upper leaves'.",
+   "fix": ""
+  },
+  {
+   "where": "h.h108",
+   "claim": "Symptoms can look like disease, herbicide damage or waterlogging. Confirm with a soil or leaf test.",
+   "verdict": "supported",
+   "cite": [
+    "msu9"
+   ],
+   "evidence": "msu9 p.3: 'plant analysis or soil testing is necessary to confirm nutrient stress'; pseudo deficiency causes 'include ... disease, drought, excess water, genetic abnormalities, herbicide and pesticide residues, insects, and soil compaction'.",
+   "fix": ""
+  },
+  {
+   "where": "j.stress.items[0][2] (Drought, act)",
+   "claim": "mulch, irrigate at flowering and grain or fruit fill first, control weeds that compete for water.",
+   "verdict": "supported",
+   "cite": [
+    "fao56",
+    "ugadisease"
+   ],
+   "evidence": "fao56 ch.10: mulches used 'to reduce evaporation losses from the soil surface'. fao56 ch.8: yield decrease from water deficit in vegetative and ripening periods 'is relatively small, while during the flowering and yield formation periods it will be large'. Weeds: fao56 Table 12 gives higher water use with weeds (coffee Kc mid 0.95 bare vs 1.10 'with weeds'); ugadisease: mulches 'conserve soil moisture, reduce weed infestations'. No source read says in words that weeds compete for water.",
+   "fix": ""
+  },
+  {
+   "where": "j.stress.items[1][2] (Heat, act)",
+   "claim": "adjust planting date, keep the crop well watered so it can cool itself, use tolerant varieties.",
+   "verdict": "supported",
+   "cite": [
+    "fatima",
+    "hatfield"
+   ],
+   "evidence": "fatima (cereals): 'adaptation strategies such as change in sowing date and cultivars shifts are needed to offset such impacts'. hatfield (already in REFS): when water supply is limited 'stomatal conductance will decrease leading to a higher leaf temperatures'; abstract: 'Temperature effects are increased by water deficits'; 'select varieties which shed their pollen in the early morning'.",
+   "fix": ""
+  },
+  {
+   "where": "j.stress.items[2][2] (Flooding, act)",
+   "claim": "drainage, raised beds, and nitrogen top-up after the water has gone.",
+   "verdict": "supported_with_changes",
+   "cite": [
+    "manik",
+    "umncorn"
+   ],
+   "evidence": "Drainage and raised beds: manik (see h63). Nitrogen: umncorn (maize only): saturated soil can lose 'as much as 5 percent of the soil's nitrate-N' per day; 'detect N-deficient areas early, and ... sidedress supplemental N on these areas as soon as possible'; rate '30 to 40 pounds of N per acre' (about 35-45 kg N/ha), up to 60-70 lb/acre (about 65-80 kg/ha) in some cases; uptake is fastest from 8-leaf stage to silking. manik 'Nutrient Application': fertiliser lessened waterlogging damage in barley, wheat, maize, cotton, canola; 'increased rates of top-dressed urea significantly increased wheat grain yield on flooded sodic soils in India'; but use 'has been limited by lack of research'. So: supported for maize and wheat, when the crop shows nitrogen shortage and is still growing; not a general rule and not for paddy rice.",
+   "fix": "drainage, raised beds, and, for maize and other upland grain crops that turn pale after the water has gone, a nitrogen top-dressing as soon as you can get onto the field."
+  },
+  {
+   "where": "j.stress.items[3][2] (Salt, act)",
+   "claim": "test irrigation water, leach salts with good water where drainage allows, choose tolerant crops.",
+   "verdict": "supported",
+   "cite": [
+    "fao29"
+   ],
+   "evidence": "fao29 section 2.4: 'Drainage, leaching and changes to more salt tolerant crops are used to avoid the impact of long-term salinity build-up'; 'Leaching can only be done, however, if the drainage below the crop root zone is sufficient'; 2.4.2: water salinity 'can be obtained from laboratory analysis'. Note: the source leaches with extra irrigation water or rainfall ('Rainfall is often the most efficient'), not specifically 'good' water; 'leach salts with extra water or rain' would match it more closely.",
+   "fix": ""
+  },
+  {
+   "where": "j.stress.items[4][2] (Too little light, act)",
+   "claim": "give nursery seedlings enough light, thin them early, and harden them in stronger light before transplanting.",
+   "verdict": "supported",
+   "cite": [
+    "umnseeds",
+    "fao217"
+   ],
+   "evidence": "umnseeds: 'Windowsill-grown seedlings tend to be too tall, with thin, bent stems'; 'Once the seedlings have developed true leaves, cut all but the healthiest one off'; hardening off: 'If they are not gradually accustomed to the outdoor environment ... their leaves may be scorched by sun or wind'. fao217 ch.13: 'Young seedlings growing at high planting densities may have extended stems'; hardening = 'gradual exposure to conditions expected in the fields ... (light intensity ...)'. Scope: temperate indoor seedlings and Mediterranean greenhouse transplants; no tropical nursery source could be reached (AVRDC/WorldVeg site refused connections).",
+   "fix": ""
+  }
+ ],
+ "notes": "NEW SOURCES: 12 listed, more than the target of 8. Minimum useful set (8): msu2, msu9, okco2, faopostharvest, manik, umncorn, umdwilt, ugadisease. Then umnseeds (seedling light/thinning), fatima (planting date for heat). fao217 is optional (duplicates okco2/ugadisease/umnseeds but is an FAO publication). postma was read as ABSTRACT ONLY and should be marked 'abstract' in CHECKED if added. REUSED EXISTING: fao29 (fertiliser placement and salt actions), fao56 (mulch, critical growth stages, windbreak; chapters 1, 6, 8, 10 read from the cached copies), hatfield, peng, ehleringer, bailey, lemoine. chaves has no management advice (no mention of mulch, weeds or irrigation timing) so it does not support the drought actions. KEY FINDINGS: (1) h81: sources confirm temporary midday wilting in moist soil from heat/wind, but the same source lists waterlogging as a cause of wilting, and FAO-56 says mulch lowers soil evaporation while RAISING transpiration, so mulch (and unsourced shade nets) should be dropped from that bullet. (2) Flooding nitrogen top-up is supported only for maize (University of Minnesota) and wheat/other upland grains (Manik review), conditional on visible shortage; not for rice. (3) h65: the FAO manual covers fruit, vegetables and roots, not grain. (4) h80: the reason given in the app has no source; morning watering is supported for leaf-drying/disease reasons. (5) h49: no readable source for the leaf-area wording. NOT REACHED: Kaur et al. 2020 Agronomy Journal waterlogging review (Wiley, paywalled/blocked); AVRDC/WorldVeg tropical vegetable guides (avrdc.org returned empty replies, worldveg.tind.io returned a bot wall); Ontario CO2 factsheet (404 at old address); FAO weed-management paper (404). Most extension sources are temperate (USA); stated in 'covers'. URLS: every url in 'sources' returned HTTP 200 with the document in this session, except the two doi.org links (text was read through Europe PMC: PMC6379354 for manik, PMC7581754 for fatima, and the Europe PMC abstract for postma). MSU Module 2 confirmed by reading the PDF: Jones & Olson-Rutz, Sept. 2016, publication 4449-2. Wording: source says 'air or water'; app says 'air and water' (fine)."
+}

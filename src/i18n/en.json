@@ -47,11 +47,11 @@
   "h45": "Crops come in two main types. <b>C3 crops</b> (rice, wheat, soybean) do best in mild to warm weather. <b>C4 crops</b> (maize, sugarcane, sorghum) have an extra pump that concentrates carbon dioxide inside the leaf, so they keep working in strong sun and heat.[[zhu]][[sage]][[ehleringer]]",
   "h46": "Even a healthy crop turns only a few percent of the sunlight it receives into plant material, so every lost leaf-day counts.[[zhu]]",
   "h47": "On the farm",
-  "h48": "Plant at a spacing that lets the canopy close quickly but does not leave lower leaves in deep shade.",
-  "h49": "Protect leaves from pests and disease. Damaged leaf area is lost factory floor.",
-  "h50": "Pale leaves short of nitrogen cannot use the light they receive.",
-  "h51": "In open, hot, sunny fields C4 crops such as maize and sugarcane make the most of the light.",
-  "h52": "In a closed greenhouse, still air can run short of carbon dioxide by midday. Ventilate.",
+  "h48": "Plant at a spacing that lets the canopy close quickly but does not leave lower leaves in deep shade.[[postma]]",
+  "h49": "Protect leaves from pests and disease. They live on the sugar the plant makes.[[lemoine]]",
+  "h50": "Pale leaves short of nitrogen make less sugar from the light they receive.[[evans]][[umncorn]]",
+  "h51": "In open, hot, sunny fields C4 crops such as maize and sugarcane make the most of the light.[[ehleringer]]",
+  "h52": "In a closed greenhouse, still air can run short of carbon dioxide during the day. Ventilate.[[okco2]]",
   "h53": "Lesson 3",
   "h54": "Respiration: how the plant spends its sugar",
   "h55": "Making sugar is only half the story. Every living cell burns sugar with oxygen to get energy for growth and upkeep. This is respiration (respirasi), and it runs day and night.",
@@ -62,10 +62,10 @@
   "h60": "Respiration speeds up with warmth. A common rule of thumb is a doubling for every 10 °C, though the rise is flatter in hot conditions and plants partly adjust when the warmth lasts.[[atkin]] Photosynthesis stops at sunset but respiration does not, so warm nights are costly. In a long-running rice trial in the Philippines, dry-season grain yield fell about 10% for each 1 °C rise in night temperature, although the researchers could not say that respiration alone was the cause.[[peng]]",
   "h61": "Roots respire too, and they need oxygen from air spaces in the soil. In waterlogged soil they run short of oxygen and have to fall back on a far less efficient way of getting energy.[[bailey]]",
   "h62": "On the farm",
-  "h63": "Keep soil open and drained so roots can breathe. Raised beds help in wet seasons.",
-  "h64": "Avoid heavy shade and crowding. Leaves below the break-even light cost the plant more than they earn.",
-  "h65": "Harvested fruit, vegetables and grain are still alive and still burning sugar. Cool, shaded storage slows the loss.[[taiz]]",
-  "h66": "Expect lower yields in seasons with hot nights, and choose varieties bred for them where available.",
+  "h63": "Keep soil open and drained so roots can breathe. Raised beds help in wet seasons.[[manik]][[umdwilt]]",
+  "h64": "Avoid heavy shade and crowding.[[postma]] Leaves below the break-even light cost the plant more than they earn.",
+  "h65": "Harvested fruit, vegetables and root crops are still alive and still burning sugar. Keep them cool, shaded and aired to slow the loss.[[faopostharvest]]",
+  "h66": "Expect lower yields in seasons with hot nights, and choose varieties bred for them where available.[[peng]][[hatfield]]",
   "h67": "Lesson 4",
   "h68": "Water: getting it in, and letting it go",
   "h69": "Roots take water in by osmosis (penyerapan). Almost all of it then passes straight through the plant and evaporates from the leaves (transpirasi). That stream cools the leaf and carries nutrients up from the roots.",
@@ -78,11 +78,11 @@
   "h76": "Evaporation from the leaf pulls water up from the roots in unbroken threads inside the stem. No pump is needed. If the soil is too dry, the threads break and the leaf wilts.[[tyree]]",
   "h77": "How hard the air pulls depends on its <b>drying power</b> (vapour pressure deficit, VPD): hot, dry air pulls hard; cool, humid air barely pulls. Wind and bright sun increase the pull further.[[fao56]] When the pull is strong the plant narrows its pores to save water. That also cuts the carbon dioxide coming in, so sugar-making and growth slow down, even when the soil is moist.[[grossiord]]",
   "h78": "On the farm",
-  "h79": "Never pile fertiliser against the stem or roots, and water it in. A strong fertiliser solution pulls water out of root cells. This is fertiliser burn.",
-  "h80": "Irrigate before the hottest part of the day, so the plant enters the afternoon with a full supply.",
-  "h81": "Midday leaf rolling or wilting in moist soil is the air, not the soil. Shade nets, windbreaks and mulch help.",
+  "h79": "Never pile fertiliser against the seed, stem or roots. Fertilisers are salts, and a strong dose close to a young plant pulls water out of its roots. This is fertiliser burn. Give small doses, spread out.[[fao29]]",
+  "h80": "Water in the morning, and water the soil rather than the leaves. Leaves wetted in the morning sun dry quickly, which keeps disease down.[[ugadisease]]",
+  "h81": "Leaves that droop at midday in moist soil and recover by evening are usually reacting to hot, dry or windy air. Short spells do no harm. If they stay wilted, check for waterlogging or root disease.[[umdwilt]] Windbreaks reduce the pull of the wind.[[fao56]]",
   "h82": "Calcium travels only with the water stream and cannot be moved later out of old leaves. Parts that lose little water, such as fruit and young inner leaves, can run short. This is one cause of blossom-end rot and tip burn.[[white]]",
-  "h83": "Very humid air keeps leaves wet and favours fungal disease. Open the canopy for airflow.",
+  "h83": "Very humid air keeps leaves wet and favours fungal disease. Open the canopy for airflow.[[ugadisease]]",
   "h84": "Lesson 5",
   "h85": "Transport: moving sugar to where it is needed",
   "h86": "A plant has two sets of pipes. One carries water up. The other carries sugar from the leaves to every part that cannot feed itself. Moving sugar is called translocation (translokasi).",
@@ -99,15 +99,15 @@
   "h97": "<b>Remove suckers and water shoots</b> you do not want. They are sinks that take sugar from the crop.",
   "h98": "Lesson 6",
   "h99": "Nutrients: what the plant eats",
-  "h100": "Plants need 17 elements. Three come from air and water. The other fourteen come from the soil, and a shortage of any single one limits the whole crop.",
+  "h100": "Plants need 17 elements. Three come from air and water. The other fourteen come from the soil, and a shortage of any single one limits the whole crop.[[msu2]]",
   "h101": "The barrel: what is holding your yield back? <span class=\"tag\">Law of the minimum</span>",
   "h102": "An element is called essential when the plant cannot complete its life without it and no other element can take its place.[[arnon]] Nickel is the most recent addition: it was shown to be essential in 1987.[[brown]]",
   "h103": "The old <b>law of the minimum</b>, first stated by Carl Sprengel in 1828 and made famous by Liebig, says yield is set by the nutrient in shortest supply.[[ploeg]] It is often pictured as a barrel that can only fill to its shortest stave. It is a simplification, because nutrients also affect one another, but it is a good first rule.",
   "h104": "Soil pH affects how much of each nutrient the roots can reach, but not in a simple way. A recent review argues that the popular chart of nutrient availability against pH has too many exceptions to rely on, so a soil test is worth more than the chart.[[hartemink]]",
   "h105": "On the farm",
-  "h106": "Find the shortest stave before buying fertiliser. Extra nitrogen will not fix a potassium shortage.",
-  "h107": "Look at <b>where</b> symptoms appear. Some nutrients can move inside the plant, so the plant strips old leaves to feed new ones. Others cannot move, so young leaves suffer first.[[marschner]]",
-  "h108": "Symptoms can look like disease, herbicide damage or waterlogging. Confirm with a soil or leaf test.",
+  "h106": "Find the shortest stave before buying fertiliser. Extra nitrogen will not fix a potassium shortage.[[msu2]]",
+  "h107": "Look at <b>where</b> symptoms appear. Some nutrients can move inside the plant, so the plant strips old leaves to feed new ones. Others cannot move, so young leaves suffer first.[[marschner]][[msu9]]",
+  "h108": "Symptoms can look like disease, herbicide damage or waterlogging. Confirm with a soil or leaf test.[[msu9]]",
   "h109": "Symptom finder <span class=\"tag\">Where does it show first?</span>",
   "h110": "Typical symptoms summarised from Marschner's Mineral Nutrition of Higher Plants[[marschner]] and Taiz et al.[[taiz]] The leaf drawings are simplified. Appearance varies with crop and variety.",
   "h111": "Lesson 7",
@@ -593,27 +593,27 @@
     [
      "Drought",
      "Among the first responses are closing the leaf pores and slowing leaf growth. That saves water but cuts food-making, so growth slows before leaves wilt.[[chaves]]",
-     "mulch, irrigate at flowering and grain or fruit fill first, control weeds that compete for water."
+     "mulch, irrigate at flowering and grain or fruit fill first, control weeds that compete for water.[[fao56]][[ugadisease]]"
     ],
     [
      "Heat",
      "High temperature harms photosynthesis, and warm nights make the plant burn more of its sugar in respiration. Pollen is the weakest link.[[wahid]][[hatfield]]",
-     "adjust planting date, keep the crop well watered so it can cool itself, use tolerant varieties."
+     "adjust planting date, keep the crop well watered so it can cool itself, use tolerant varieties.[[fatima]][[hatfield]]"
     ],
     [
      "Flooding",
      "Roots need oxygen. In waterlogged soil oxygen runs short within hours, the roots run short of energy, and if the water stays they die.[[bailey]]",
-     "drainage, raised beds, and nitrogen top-up after the water has gone."
+     "drainage, raised beds, and, for maize and other upland grain crops that turn pale after the water has gone, a nitrogen top-dressing as soon as you can get onto the field.[[manik]][[umncorn]]"
     ],
     [
      "Salt",
      "Salt in the soil holds on to water, so roots struggle to drink. Later, salt builds up in the older leaves and scorches them from the outer edges inward.[[munns]][[fao29]]",
-     "test irrigation water, leach salts with good water where drainage allows, choose tolerant crops."
+     "test irrigation water, leach salts with extra water or rain where drainage allows, choose tolerant crops.[[fao29]]"
     ],
     [
      "Too little light",
      "Seedlings kept in the dark or deep shade grow tall, thin and pale as they stretch to find light. They are weak and fall over easily. This is etiolation.[[taiz]]",
-     "give nursery seedlings enough light, thin them early, and harden them in stronger light before transplanting."
+     "give nursery seedlings enough light, thin them early, and harden them in stronger light before transplanting.[[umnseeds]]"
     ]
    ]
   },
