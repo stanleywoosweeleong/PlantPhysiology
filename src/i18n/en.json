@@ -175,7 +175,9 @@
    "toast": "Mission complete! You earned a star.",
    "seeSource": "See source {n}",
    "menu": "All lessons",
-   "close": "Close"
+   "close": "Close",
+   "deeper": "Go deeper: what the research found",
+   "deeperNote": "These figures come from the cited studies. They apply to the crops and places where they were measured."
   },
   "views": [
    [
@@ -751,6 +753,16 @@
      "Without enough light, seedlings stretch and make little chlorophyll. This is etiolation."
     ]
    ]
+  },
+  "deeper": {
+   "plant": [],
+   "light": [],
+   "respiration": [],
+   "water": [],
+   "transport": [],
+   "nutrients": [],
+   "hormones": [],
+   "stress": []
   }
  }
 }

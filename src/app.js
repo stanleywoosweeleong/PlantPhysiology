@@ -490,13 +490,19 @@ $("quiz").addEventListener("click",e=>{const b=e.target.closest("button");if(!b|
   const r=drawQuiz();if(a===QKEY[qi]&&r.done===r.n&&r.ok>=11)confetti();});
 $("quiz-reset").onclick=()=>{answers=[];drawQuiz();};
 
+/* ---------- "go deeper" panels: findings taken from the cited sources ---------- */
+function drawDeeper(){
+  MKEYS.forEach(k=>{const box=$("dp-"+k),items=S.deeper[k]||[],was=box.querySelector("details[open]");
+    box.innerHTML=items.length?`<details${was?" open":""}><summary>${S.ui.deeper}</summary><ul>${items.map(t=>`<li>${cites(t)}</li>`).join("")}</ul><p class="small">${S.ui.deeperNote}</p></details>`:"";});
+}
+
 /* ---------- apply a language to the whole page ---------- */
 function applyLang(){
   S=PACKS[lang].j;H=PACKS[lang].h;
   root.setAttribute("lang",lang==="zh"?"zh-Hans":lang);$("langSel").value=lang;
   document.querySelectorAll("[data-t]").forEach(e=>{const v=H[e.getAttribute("data-t")];if(v!=null)e.innerHTML=cites(v);});
   document.querySelectorAll(".farm h3").forEach(h=>h.insertAdjacentHTML("afterbegin",icon("tractor","24 24")));
-  paintNav();paintCrops();drawStress();wireCites();
+  paintNav();paintCrops();drawStress();drawDeeper();wireCites();
   drawHero();drawPlant();drawSort();drawPhoto();drawResp();drawOsm();drawVpd();drawTrans();drawBarrel();drawSym();drawHor();drawSal();drawQuiz();
   paintMissions();paintDock();
 }

@@ -111,6 +111,14 @@ ol.refs li.hit{background:var(--leaf-soft)}
 table.cmp{border-collapse:collapse;width:100%;min-width:400px;font-size:.95rem}
 table.cmp th,table.cmp td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
 table.cmp th{font-family:var(--display);font-weight:600}
+.deeper:empty{display:none}
+.deeper details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:2px 16px}
+.deeper summary{font-family:var(--display);font-weight:600;font-size:1.05rem;min-height:48px;display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;color:var(--water)}
+.deeper summary::-webkit-details-marker{display:none}
+.deeper summary::before{content:"+";flex:none;width:26px;height:26px;border-radius:50%;background:var(--sunk);display:grid;place-items:center;font-size:1.2rem;line-height:1}
+.deeper details[open] summary::before{content:"\2212"}
+.deeper ul{margin:0 0 10px;padding-left:1.15em;display:flex;flex-direction:column;gap:9px}
+.deeper .small{padding-bottom:12px}
 .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.92rem;font-weight:600}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px}
 .legend b{font-variant-numeric:tabular-nums}
@@ -247,6 +255,7 @@ table.cmp th{font-family:var(--display);font-weight:600}
         <li data-t="h36"><b>Some weedkillers are selective.</b> Auxin-type products such as 2,4-D hit broadleaf (dicot) weeds much harder than grasses, which is why they can be used in rice and maize.<a class="cite" data-ref="grossmann"></a></li>
         <li data-t="h37"><b>Fibrous roots feed near the surface,</b> so monocot crops respond quickly to top-dressing and suffer quickly when the topsoil dries.</li>
       </ul></div>
+      <div class="deeper" id="dp-plant"></div>
     </div>
   </div>
 </section>
@@ -286,6 +295,7 @@ table.cmp th{font-family:var(--display);font-weight:600}
         <li data-t="h51">In open, hot, sunny fields C4 crops such as maize and sugarcane make the most of the light.</li>
         <li data-t="h52">In a closed greenhouse, still air can run short of carbon dioxide by midday. Ventilate.</li>
       </ul></div>
+      <div class="deeper" id="dp-light"></div>
     </div>
   </div>
 </section>
@@ -320,6 +330,7 @@ table.cmp th{font-family:var(--display);font-weight:600}
         <li data-t="h65">Harvested fruit, vegetables and grain are still alive and still burning sugar. Cool, shaded storage slows the loss.<a class="cite" data-ref="taiz"></a></li>
         <li data-t="h66">Expect lower yields in seasons with hot nights, and choose varieties bred for them where available.</li>
       </ul></div>
+      <div class="deeper" id="dp-respiration"></div>
     </div>
   </div>
 </section>
@@ -367,6 +378,7 @@ table.cmp th{font-family:var(--display);font-weight:600}
         <li data-t="h82">In still, humid weather, calcium delivery to fruit slows down because calcium only travels with the water stream. This is one cause of blossom-end rot and tip burn.<a class="cite" data-ref="white"></a></li>
         <li data-t="h83">Very humid air keeps leaves wet and favours fungal disease. Open the canopy for airflow.</li>
       </ul></div>
+      <div class="deeper" id="dp-water"></div>
     </div>
   </div>
 </section>
@@ -398,6 +410,7 @@ table.cmp th{font-family:var(--display);font-weight:600}
         <li data-t="h96"><b>Ring damage to the bark</b> from tools, wire or animals starves the roots and can kill a tree, even though water still moves up.</li>
         <li data-t="h97"><b>Remove suckers and water shoots</b> you do not want. They are sinks that take sugar from the crop.</li>
       </ul></div>
+      <div class="deeper" id="dp-transport"></div>
     </div>
   </div>
 </section>
@@ -423,6 +436,7 @@ table.cmp th{font-family:var(--display);font-weight:600}
         <li data-t="h107">Look at <b>where</b> symptoms appear. Some nutrients can move inside the plant, so the plant strips old leaves to feed new ones. Others cannot move, so young leaves suffer first.<a class="cite" data-ref="marschner"></a></li>
         <li data-t="h108">Symptoms can look like disease, herbicide damage or waterlogging. Confirm with a soil or leaf test.</li>
       </ul></div>
+      <div class="deeper" id="dp-nutrients"></div>
     </div>
   </div>
   <div class="tool">
@@ -448,7 +462,8 @@ table.cmp th{font-family:var(--display);font-weight:600}
     <li data-t="h116">Many things farmers have always done, such as pruning, pinching and ripening rooms, work by changing hormone balance.</li>
     <li data-t="h117">Keep ripe or damaged fruit away from produce you want to store. The ripening gas ethylene spreads through the air.<a class="cite" data-ref="barry"></a></li>
     <li data-t="h118">Commercial growth regulators are concentrated hormones. Follow the label rate and timing exactly.</li>
-  </ul></div></div>
+  </ul></div>
+      <div class="deeper" id="dp-hormones"></div></div>
 </section>
 
 <!-- STRESS -->
@@ -456,6 +471,7 @@ table.cmp th{font-family:var(--display);font-weight:600}
   <div class="head"><p class="eyebrow" data-t="h119">Lesson 8</p><h2 data-t="h120">Stress: when the factory slows down</h2>
   <p class="lede" data-t="h121">Drought, heat, flooding, salt and deep shade all cut yield, often before you can see anything wrong. Knowing what the plant is doing helps you act early.</p></div>
   <div class="grid" id="stress-grid"></div>
+  <div class="deeper" id="dp-stress" style="max-width:62ch"></div>
   <div class="tool">
     <h3 data-t="h122">Salt and yield calculator <span class="tag">Maas–Hoffman model</span></h3>
     <div class="mission" id="ms-stress"></div>

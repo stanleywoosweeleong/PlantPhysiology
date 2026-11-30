@@ -175,7 +175,9 @@
    "toast": "Misi selesai! Anda mendapat satu bintang.",
    "seeSource": "Lihat sumber {n}",
    "menu": "Semua pelajaran",
-   "close": "Tutup"
+   "close": "Tutup",
+   "deeper": "Lebih mendalam: apa yang ditemui oleh kajian",
+   "deeperNote": "Angka-angka ini datang daripada kajian yang dipetik. Ia terpakai bagi tanaman dan tempat yang diukur."
   },
   "views": [
    [
@@ -751,6 +753,16 @@
      "Tanpa cahaya yang cukup, anak benih memanjang dan membuat sedikit klorofil. Inilah etiolasi."
     ]
    ]
+  },
+  "deeper": {
+   "plant": [],
+   "light": [],
+   "respiration": [],
+   "water": [],
+   "transport": [],
+   "nutrients": [],
+   "hormones": [],
+   "stress": []
   }
  }
 }

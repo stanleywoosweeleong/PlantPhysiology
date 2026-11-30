@@ -175,7 +175,9 @@
    "toast": "任务完成！您赢得了一颗星。",
    "seeSource": "查看资料来源 {n}",
    "menu": "全部课程",
-   "close": "关闭"
+   "close": "关闭",
+   "deeper": "深入了解：研究发现了什么",
+   "deeperNote": "这些数字来自所引用的研究，只适用于当时测量的作物和地点。"
   },
   "views": [
    [
@@ -751,6 +753,16 @@
      "光不够时，幼苗会拼命伸长，叶绿素也造得很少。这就是黄化。"
     ]
    ]
+  },
+  "deeper": {
+   "plant": [],
+   "light": [],
+   "respiration": [],
+   "water": [],
+   "transport": [],
+   "nutrients": [],
+   "hormones": [],
+   "stress": []
   }
  }
 }
