@@ -250,6 +250,9 @@
     "Quiz"
    ],
    [
+    "Glossary"
+   ],
+   [
     "Sources"
    ]
   ],
@@ -1369,6 +1372,186 @@
      "The hollow coleoptile keeps growing up towards the better-aired water, like a snorkel, so oxygen can reach the seed.[[magneschi]]"
     ]
    ]
+  },
+  "gloss": {
+   "eyebrow": "Word list",
+   "title": "Glossary",
+   "lede": "Key words from all the lessons, in English, Chinese and Malay. Tap a lesson link to see the word in action.",
+   "search": "Search in any language",
+   "none": "No word matches. Try fewer letters.",
+   "count": "{n} words",
+   "go": "Lesson {n}: {name}",
+   "items": {
+    "monocot": [
+     "Monocot",
+     "A flowering plant whose seedling has one seed leaf, such as rice, maize and oil palm. Its leaves usually have parallel veins and its roots are fibrous.[[esau]]"
+    ],
+    "dicot": [
+     "Dicot",
+     "A flowering plant whose seedling has two seed leaves, such as beans, chilli and durian. Its leaves usually have a network of veins, and many have a taproot.[[esau]]"
+    ],
+    "cotyledon": [
+     "Seed leaf (cotyledon)",
+     "The first leaf or leaves of the embryo inside a seed. Monocots have one, dicots have two.[[esau]]"
+    ],
+    "xylem": [
+     "Xylem",
+     "Tubes that carry water and dissolved minerals one way, from the roots up to the leaves.[[taiz]]"
+    ],
+    "phloem": [
+     "Phloem",
+     "Tissue that carries sugar from the leaves to wherever it is needed or stored.[[taiz]]"
+    ],
+    "stomata": [
+     "Stomata",
+     "Tiny pores, mostly on the underside of leaves. Carbon dioxide comes in and water vapour goes out through them. Two guard cells open and close each pore.[[hetherington]][[taiz]]"
+    ],
+    "roothair": [
+     "Root hair",
+     "A fine outgrowth near the root tip that greatly increases the surface for taking up water and minerals.[[openstax303]]"
+    ],
+    "cambium": [
+     "Cambium",
+     "A thin layer of dividing cells between the xylem and phloem of dicot stems. It makes stems thicken, and grafting depends on it. Palms have none.[[umn_graft]][[broschat_palm]]"
+    ],
+    "pollination": [
+     "Pollination",
+     "The transfer of pollen from an anther to a stigma, by insects, wind, or within the same flower.[[openstax322]]"
+    ],
+    "doublefert": [
+     "Double fertilisation",
+     "In flowering plants, one sperm fertilises the egg, which becomes the embryo, and a second sperm fertilises the central cell, which becomes the endosperm.[[openstax322]]"
+    ],
+    "photosynthesis": [
+     "Photosynthesis",
+     "The process by which green leaves use light energy to make sugar from carbon dioxide and water, giving off oxygen.[[taiz]]"
+    ],
+    "chlorophyll": [
+     "Chlorophyll",
+     "The green pigment in leaves that captures light. The plant needs nitrogen and magnesium to build it.[[marschner]]"
+    ],
+    "c3": [
+     "C3 crop",
+     "A crop that fixes carbon dioxide straight into sugar in one kind of leaf cell. Most crops work this way, including rice, wheat and soybean.[[langdale]]"
+    ],
+    "c4": [
+     "C4 crop",
+     "A crop with an extra step that pumps carbon dioxide into the cells around its leaf veins, so it keeps working in heat and strong sun. Maize, sugarcane and sorghum are C4.[[langdale]][[sage]]"
+    ],
+    "cam": [
+     "CAM crop",
+     "A crop that opens its stomata at night, stores carbon dioxide as an acid and turns it into sugar by day, which saves water. Pineapple is an example.[[openstax8]][[ming]]"
+    ],
+    "respiration": [
+     "Respiration",
+     "The process by which every living cell uses oxygen to break down sugar for energy, day and night.[[taiz]]"
+    ],
+    "breakeven": [
+     "Break-even point",
+     "The light level at which a leaf makes exactly as much sugar as it uses up in respiration. Below it, the leaf costs the plant more than it earns.[[taiz]]"
+    ],
+    "waterpot": [
+     "Water potential",
+     "A measure of how freely water can move. Water flows from higher to lower water potential. Dissolved sugars and salts lower it; pressure raises it.[[openstax305]]"
+    ],
+    "osmosis": [
+     "Osmosis",
+     "The movement of water through a cell membrane towards lower water potential, usually towards the side with more dissolved substances.[[openstax305]]"
+    ],
+    "turgor": [
+     "Turgor",
+     "The pressure of water inside a plant cell pushing against its wall. It keeps leaves and young stems firm; when it falls, the plant wilts.[[openstax305]][[scoffoni]]"
+    ],
+    "transpiration": [
+     "Transpiration",
+     "The loss of water vapour from leaves, mainly through the stomata. It pulls water up through the xylem.[[openstax305]]"
+    ],
+    "cohesion": [
+     "Cohesion",
+     "The pull between water molecules that keeps the water in the xylem moving as one unbroken column.[[openstax305]]"
+    ],
+    "vpd": [
+     "Vapour pressure deficit (VPD)",
+     "The drying power of the air. Hot, dry air has a high VPD and pulls water from leaves faster; cool, humid air has a low VPD.[[fao56]]"
+    ],
+    "wilting": [
+     "Wilting",
+     "Drooping of leaves and young stems when their cells lose pressure because water is lost faster than the roots take it up.[[scoffoni]]"
+    ],
+    "source": [
+     "Source",
+     "A plant part that supplies sugar to the rest of the plant, mainly the mature leaves.[[knoblauch]]"
+    ],
+    "sink": [
+     "Sink",
+     "A plant part that uses or stores sugar, such as roots, shoot tips, flowers, fruit, seeds and tubers.[[knoblauch]]"
+    ],
+    "girdling": [
+     "Ring-barking (girdling)",
+     "Removing a ring of bark. This cuts the phloem, so sugar cannot pass the cut. Marcotting uses it on purpose.[[propg]][[lemoine]]"
+    ],
+    "macro": [
+     "Macronutrient",
+     "A nutrient needed in large amounts: nitrogen, phosphorus and potassium, and in moderate amounts calcium, magnesium and sulfur.[[msu2]]"
+    ],
+    "micro": [
+     "Micronutrient",
+     "A nutrient needed only in tiny amounts but just as essential, such as iron, zinc, boron and copper.[[msu2]]"
+    ],
+    "mobile": [
+     "Mobile nutrient",
+     "A nutrient the plant can move from old leaves to new growth, so a shortage usually shows on old leaves first.[[msu2]]"
+    ],
+    "chlorosis": [
+     "Chlorosis",
+     "Yellowing of leaf tissue caused by a lack of chlorophyll. It is often a sign of a nutrient shortage.[[msu9]]"
+    ],
+    "minimum": [
+     "Law of the minimum",
+     "The idea that yield is limited by the nutrient in shortest supply, pictured as a barrel that fills only to its shortest stave.[[ploeg]]"
+    ],
+    "apical": [
+     "Apical dominance",
+     "The shoot tip holding back the buds below it, mainly through auxin. Pinching out the tip lets the side buds grow.[[openstax]]"
+    ],
+    "germination": [
+     "Germination",
+     "The waking of a seed: the embryo starts growing again, the first root breaks out and the shoot grows up.[[openstax322]]"
+    ],
+    "dormancy": [
+     "Dormancy",
+     "A resting state in which a living seed or bud does not grow, even in good conditions, until something such as cold, light or a softened seed coat breaks it.[[openstax322]]"
+    ],
+    "radicle": [
+     "Radicle",
+     "The embryo's first root, the first part to break out of a germinating seed.[[openstax322]]"
+    ],
+    "coleoptile": [
+     "Coleoptile",
+     "The protective sheath around the young shoot of maize, rice and other grasses as it pushes up through the soil.[[openstax322]]"
+    ],
+    "endosperm": [
+     "Endosperm",
+     "The food store in seeds such as rice and maize. It feeds the embryo as the seed germinates.[[openstax322]]"
+    ],
+    "dampingoff": [
+     "Damping-off",
+     "A disease that kills young seedlings at the soil surface. Cool, wet soil favours it.[[umnseeds]]"
+    ],
+    "germrate": [
+     "Germination rate",
+     "The share of seeds that sprout in a test: seeds sprouted ÷ seeds tested × 100.[[uaexgerm]]"
+    ],
+    "salinity": [
+     "Salinity",
+     "The amount of salt in soil or water, measured as electrical conductivity in dS/m. Salty soil makes it harder for roots to take up water.[[fao29]][[munns]]"
+    ],
+    "waterlogging": [
+     "Waterlogging",
+     "Soil so full of water that air is pushed out of its pores, leaving roots short of oxygen.[[bailey]]"
+    ]
+   },
+   "count1": "1 word"
   }
  }
 }

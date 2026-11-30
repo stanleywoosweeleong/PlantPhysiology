@@ -250,6 +250,9 @@
     "Kuiz"
    ],
    [
+    "Glosari"
+   ],
+   [
     "Sumber"
    ]
   ],
@@ -1369,6 +1372,186 @@
      "Koleoptil yang berongga terus tumbuh ke arah air yang lebih banyak udara, seperti snorkel, supaya oksigen sampai ke biji.[[magneschi]]"
     ]
    ]
+  },
+  "gloss": {
+   "eyebrow": "Senarai istilah",
+   "title": "Glosari",
+   "lede": "Istilah penting daripada semua pelajaran, dalam bahasa Inggeris, Cina dan Melayu. Ketik pautan pelajaran untuk melihat istilah itu digunakan.",
+   "search": "Cari dalam mana-mana bahasa",
+   "none": "Tiada istilah yang sepadan. Cuba taip lebih sedikit huruf.",
+   "count": "{n} istilah",
+   "go": "Pelajaran {n}: {name}",
+   "items": {
+    "monocot": [
+     "Monokotiledon",
+     "Tumbuhan berbunga yang anak benihnya mempunyai satu daun benih, seperti padi, jagung dan kelapa sawit. Daunnya biasanya berurat selari dan akarnya serabut.[[esau]]"
+    ],
+    "dicot": [
+     "Dikotiledon",
+     "Tumbuhan berbunga yang anak benihnya mempunyai dua daun benih, seperti kacang, cili dan durian. Daunnya biasanya berurat jala, dan banyak yang mempunyai akar tunjang.[[esau]]"
+    ],
+    "cotyledon": [
+     "Daun benih (kotiledon)",
+     "Daun pertama atau sepasang daun pertama embrio di dalam biji. Monokotiledon ada satu, dikotiledon ada dua.[[esau]]"
+    ],
+    "xylem": [
+     "Xilem",
+     "Salur yang membawa air dan mineral terlarut sehala, dari akar naik ke daun.[[taiz]]"
+    ],
+    "phloem": [
+     "Floem",
+     "Tisu yang membawa gula dari daun ke tempat ia diperlukan atau disimpan.[[taiz]]"
+    ],
+    "stomata": [
+     "Stoma",
+     "Liang halus, kebanyakannya di bahagian bawah daun. Karbon dioksida masuk dan wap air keluar melaluinya. Dua sel pengawal membuka dan menutup setiap liang.[[hetherington]][[taiz]]"
+    ],
+    "roothair": [
+     "Akar rambut",
+     "Unjuran halus berhampiran hujung akar yang sangat menambah luas permukaan untuk menyerap air dan mineral.[[openstax303]]"
+    ],
+    "cambium": [
+     "Kambium",
+     "Lapisan nipis sel yang membahagi di antara xilem dan floem batang dikotiledon. Ia menebalkan batang, dan cantuman bergantung padanya. Palma tidak mempunyainya.[[umn_graft]][[broschat_palm]]"
+    ],
+    "pollination": [
+     "Pendebungaan",
+     "Pemindahan debunga dari anter ke stigma, oleh serangga, angin, atau dalam bunga yang sama.[[openstax322]]"
+    ],
+    "doublefert": [
+     "Persenyawaan ganda dua",
+     "Pada tumbuhan berbunga, satu sperma mensenyawakan sel telur, yang menjadi embrio, dan sperma kedua mensenyawakan sel tengah, yang menjadi endosperma.[[openstax322]]"
+    ],
+    "photosynthesis": [
+     "Fotosintesis",
+     "Proses daun hijau menggunakan tenaga cahaya untuk membuat gula daripada karbon dioksida dan air, sambil membebaskan oksigen.[[taiz]]"
+    ],
+    "chlorophyll": [
+     "Klorofil",
+     "Pigmen hijau dalam daun yang menangkap cahaya. Tumbuhan memerlukan nitrogen dan magnesium untuk membinanya.[[marschner]]"
+    ],
+    "c3": [
+     "Tanaman C3",
+     "Tanaman yang mengikat karbon dioksida terus menjadi gula dalam satu jenis sel daun. Kebanyakan tanaman begini, termasuk padi, gandum dan kacang soya.[[langdale]]"
+    ],
+    "c4": [
+     "Tanaman C4",
+     "Tanaman dengan satu langkah tambahan yang mengepam karbon dioksida ke dalam sel di sekeliling urat daun, jadi ia terus berfungsi dalam panas dan cahaya terik. Jagung, tebu dan sekoi ialah C4.[[langdale]][[sage]]"
+    ],
+    "cam": [
+     "Tanaman CAM",
+     "Tanaman yang membuka stoma pada waktu malam, menyimpan karbon dioksida sebagai asid dan menukarnya kepada gula pada waktu siang, sekali gus menjimatkan air. Nanas ialah contohnya.[[openstax8]][[ming]]"
+    ],
+    "respiration": [
+     "Respirasi",
+     "Proses setiap sel hidup menggunakan oksigen untuk memecahkan gula bagi mendapatkan tenaga, siang dan malam.[[taiz]]"
+    ],
+    "breakeven": [
+     "Titik keseimbangan",
+     "Aras cahaya ketika daun membuat gula tepat sebanyak yang digunakannya dalam respirasi. Di bawahnya, daun lebih banyak membelanjakan daripada memperoleh.[[taiz]]"
+    ],
+    "waterpot": [
+     "Keupayaan air",
+     "Ukuran sejauh mana air bebas bergerak. Air mengalir dari keupayaan air tinggi ke rendah. Gula dan garam terlarut menurunkannya; tekanan menaikkannya.[[openstax305]]"
+    ],
+    "osmosis": [
+     "Osmosis",
+     "Pergerakan air melalui membran sel ke arah keupayaan air yang lebih rendah, biasanya ke sebelah yang lebih banyak bahan terlarut.[[openstax305]]"
+    ],
+    "turgor": [
+     "Turgor",
+     "Tekanan air di dalam sel tumbuhan yang menolak dinding sel. Ia memastikan daun dan batang muda tegang; apabila ia turun, tumbuhan layu.[[openstax305]][[scoffoni]]"
+    ],
+    "transpiration": [
+     "Transpirasi",
+     "Kehilangan wap air dari daun, terutamanya melalui stoma. Ia menarik air naik melalui xilem.[[openstax305]]"
+    ],
+    "cohesion": [
+     "Kohesi",
+     "Tarikan antara molekul air yang memastikan air dalam xilem bergerak sebagai satu turus yang tidak terputus.[[openstax305]]"
+    ],
+    "vpd": [
+     "Defisit tekanan wap (VPD)",
+     "Kuasa pengering udara. Udara panas dan kering mempunyai VPD tinggi dan menarik air dari daun lebih cepat; udara sejuk dan lembap mempunyai VPD rendah.[[fao56]]"
+    ],
+    "wilting": [
+     "Layu",
+     "Daun dan batang muda terkulai apabila selnya kehilangan tekanan kerana air hilang lebih cepat daripada yang diserap oleh akar.[[scoffoni]]"
+    ],
+    "source": [
+     "Sumber",
+     "Bahagian tumbuhan yang membekalkan gula kepada bahagian lain, terutamanya daun matang.[[knoblauch]]"
+    ],
+    "sink": [
+     "Sinki",
+     "Bahagian tumbuhan yang menggunakan atau menyimpan gula, seperti akar, hujung pucuk, bunga, buah, biji dan ubi.[[knoblauch]]"
+    ],
+    "girdling": [
+     "Gelang kulit (girdling)",
+     "Membuang segelang kulit kayu. Ini memotong floem, jadi gula tidak dapat melepasi potongan itu. Tut menggunakannya dengan sengaja.[[propg]][[lemoine]]"
+    ],
+    "macro": [
+     "Makronutrien",
+     "Nutrien yang diperlukan dalam jumlah besar: nitrogen, fosforus dan kalium, dan dalam jumlah sederhana kalsium, magnesium dan sulfur.[[msu2]]"
+    ],
+    "micro": [
+     "Mikronutrien",
+     "Nutrien yang diperlukan dalam jumlah yang sangat sedikit tetapi sama penting, seperti ferum, zink, boron dan kuprum.[[msu2]]"
+    ],
+    "mobile": [
+     "Nutrien mudah alih",
+     "Nutrien yang boleh dipindahkan oleh tumbuhan dari daun tua ke pertumbuhan baharu, jadi kekurangannya biasanya kelihatan pada daun tua dahulu.[[msu2]]"
+    ],
+    "chlorosis": [
+     "Klorosis",
+     "Daun menjadi kuning kerana kekurangan klorofil. Ia sering menjadi tanda kekurangan nutrien.[[msu9]]"
+    ],
+    "minimum": [
+     "Hukum minimum",
+     "Idea bahawa hasil dihadkan oleh nutrien yang paling kurang, digambarkan sebagai tong yang hanya dapat diisi setinggi papan yang paling pendek.[[ploeg]]"
+    ],
+    "apical": [
+     "Dominasi apeks",
+     "Hujung pucuk menghalang tunas di bawahnya daripada tumbuh, terutamanya melalui auksin. Memangkas hujung pucuk membolehkan tunas sisi tumbuh.[[openstax]]"
+    ],
+    "germination": [
+     "Percambahan",
+     "Biji bangun: embrio mula tumbuh semula, akar pertama keluar dan pucuk tumbuh ke atas.[[openstax322]]"
+    ],
+    "dormancy": [
+     "Dorman",
+     "Keadaan rehat ketika biji atau tunas yang hidup tidak tumbuh, walaupun keadaan baik, sehingga sesuatu seperti kesejukan, cahaya atau kulit biji yang lembut memecahkannya.[[openstax322]]"
+    ],
+    "radicle": [
+     "Radikel",
+     "Akar pertama embrio, bahagian pertama yang keluar daripada biji yang bercambah.[[openstax322]]"
+    ],
+    "coleoptile": [
+     "Koleoptil",
+     "Sarung pelindung di sekeliling pucuk muda jagung, padi dan rumput lain semasa ia menembusi tanah.[[openstax322]]"
+    ],
+    "endosperm": [
+     "Endosperma",
+     "Simpanan makanan dalam biji seperti padi dan jagung. Ia memberi makan kepada embrio semasa biji bercambah.[[openstax322]]"
+    ],
+    "dampingoff": [
+     "Reput rebah",
+     "Penyakit yang membunuh anak benih di permukaan tanah. Tanah yang sejuk dan basah menggalakkannya.[[umnseeds]]"
+    ],
+    "germrate": [
+     "Kadar percambahan",
+     "Bahagian biji yang bercambah dalam ujian: biji yang bercambah ÷ biji yang diuji × 100.[[uaexgerm]]"
+    ],
+    "salinity": [
+     "Kemasinan",
+     "Jumlah garam dalam tanah atau air, diukur sebagai kekonduksian elektrik dalam dS/m. Tanah masin menyukarkan akar menyerap air.[[fao29]][[munns]]"
+    ],
+    "waterlogging": [
+     "Tanah bertakung air",
+     "Tanah yang terlalu penuh dengan air sehingga udara ditolak keluar dari liangnya, menyebabkan akar kekurangan oksigen.[[bailey]]"
+    ]
+   },
+   "count1": "1 istilah"
   }
  }
 }

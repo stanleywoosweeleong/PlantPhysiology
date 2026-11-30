@@ -84,8 +84,14 @@ svg text{font-family:var(--body);fill:var(--muted);font-size:14px}
 .fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
 .gm-ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:8px 14px}
 .gml{margin:0 0 4px;font-weight:700;font-size:.85rem;color:var(--muted)}
+.gloss{display:flex;flex-direction:column;gap:10px;margin:12px 0 0}
+.gl{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px;scroll-margin-top:80px}
+.gl dt{font-weight:800;font-size:1.05rem}
+.glalt{display:block;font-weight:600;font-size:.86rem;color:var(--muted);margin-top:2px}
+.gl dd{margin:6px 0 0}
+.gllink{display:inline-block;margin-top:6px;font-weight:700;font-size:.9rem}
 .fields label{display:flex;flex-direction:column;gap:3px;font-weight:600;font-size:.92rem}
-select,input[type=number]{font:inherit;padding:10px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+select,input[type=number],input[type=search]{font:inherit;padding:10px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
 .cite{font-size:.72em;vertical-align:super;line-height:0;text-decoration:none;font-weight:700;padding:0 1px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:12px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:6px}
@@ -622,6 +628,16 @@ body.picking{overflow:hidden}
       <svg id="sal-chart" viewBox="0 0 480 250" role="img" aria-label="Chart of relative yield against soil salinity"></svg>
     </div>
     <p class="small" data-t="h123">Salinity is the electrical conductivity of a saturated soil extract. Each crop tolerates salt up to a threshold, then loses a fixed share of yield for every extra unit. Thresholds and slopes are from Maas &amp; Hoffman<a class="cite" data-ref="maas"></a> as tabulated in FAO Irrigation and Drainage Paper 29.<a class="cite" data-ref="fao29"></a> Real losses also depend on climate, soil and variety.</p>
+  </div>
+</section>
+
+<!-- GLOSSARY -->
+<section class="view" id="view-glossary" hidden>
+  <div class="head"><p class="eyebrow" id="gl-eyebrow"></p><h2 id="gl-title"></h2><p class="lede" id="gl-lede"></p></div>
+  <div class="tool">
+    <input type="search" id="gl-q" autocomplete="off" spellcheck="false">
+    <p class="small" id="gl-count" role="status" aria-live="polite"></p>
+    <dl class="gloss" id="gl-list"></dl>
   </div>
 </section>
 

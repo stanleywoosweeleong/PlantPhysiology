@@ -174,7 +174,7 @@ function confetti(){if(calm)return;const cols=["var(--sunny)","var(--leaf)","var
   for(let i=0;i<28;i++){const c=document.createElement("i");c.className="confetti";c.style.left=(Math.random()*96)+"%";c.style.background=cols[i%4];c.style.animationDelay=(Math.random()*0.3)+"s";document.body.appendChild(c);setTimeout(()=>c.remove(),1800);}}
 
 /* ---------- navigation ---------- */
-const VIEWS=["start","plant","light","respiration","water","transport","nutrients","hormones","germination","stress","quiz","sources"];
+const VIEWS=["start","plant","light","respiration","water","transport","nutrients","hormones","germination","stress","quiz","glossary","sources"];
 let cur=0;
 function paintNav(){
   $("nav").innerHTML=VIEWS.map((v,i)=>`<a href="#${v}">${S.views[i][0]}</a>`).join("");
@@ -607,6 +607,25 @@ function drawGt(){const G=S.germ.test,n=Math.max(0,+$("gt-n").value||0),k=Math.m
   const p=n?k/n*100:0;$("gt-pct").textContent=n?Math.round(p)+"%":"–";
   $("gt-msg").innerHTML=!n?"":p===0?G.none:cites(fill(p>=85?G.good:G.low,{p:Math.round(p),s:Math.ceil(100/(p/100))}));wireCites();}
 $("gt-n").oninput=$("gt-k").oninput=drawGt;
+
+/* ---------- glossary: each word in all three languages, linked to its lesson ---------- */
+const GLOSS={"monocot": "plant", "dicot": "plant", "cotyledon": "plant", "xylem": "plant", "phloem": "plant", "stomata": "plant", "roothair": "plant", "cambium": "plant", "pollination": "plant", "doublefert": "plant", "photosynthesis": "light", "chlorophyll": "light", "c3": "light", "c4": "light", "cam": "light", "respiration": "respiration", "breakeven": "respiration", "waterpot": "water", "osmosis": "water", "turgor": "water", "transpiration": "water", "cohesion": "water", "vpd": "water", "wilting": "water", "source": "transport", "sink": "transport", "girdling": "transport", "macro": "nutrients", "micro": "nutrients", "mobile": "nutrients", "chlorosis": "nutrients", "minimum": "nutrients", "auxin": "hormones", "cytokinin": "hormones", "gibberellin": "hormones", "aba": "hormones", "ethylene": "hormones", "apical": "hormones", "germination": "germination", "dormancy": "germination", "radicle": "germination", "coleoptile": "germination", "endosperm": "germination", "dampingoff": "germination", "germrate": "germination", "salinity": "stress", "waterlogging": "stress"};
+const GL_HOR={"auxin": 0, "cytokinin": 1, "gibberellin": 2, "aba": 3, "ethylene": 4};   // hormone entries reuse the hormone cards' names and descriptions
+const glItem=(l,k)=>GL_HOR[k]!=null?PACKS[l].j.hor.hormones[GL_HOR[k]]:PACKS[l].j.gloss.items[k];
+function drawGloss(){
+  const G=S.gloss;$("gl-eyebrow").textContent=G.eyebrow;$("gl-title").textContent=G.title;$("gl-lede").textContent=G.lede;
+  $("gl-q").placeholder=G.search;$("gl-q").setAttribute("aria-label",G.search);
+  const others=Object.keys(PACKS).filter(x=>x!==lang),coll=new Intl.Collator(lang==="zh"?"zh-Hans-u-co-pinyin":lang);
+  const rows=Object.keys(GLOSS).map(k=>{const [t,d]=glItem(lang,k);return {k,t,d,alt:others.map(o=>[o,glItem(o,k)[0]])};}).sort((a,b)=>coll.compare(a.t,b.t));
+  const q=$("gl-q").value.trim().toLowerCase(),plain=d=>d.replace(/\[\[\w+\]\]/g,"").replace(/<[^>]+>/g,"");
+  const shown=rows.filter(r=>!q||[r.t,...r.alt.map(a=>a[1]),plain(r.d)].some(x=>x.toLowerCase().includes(q)));
+  $("gl-list").innerHTML=shown.map(r=>{const v=GLOSS[r.k],i=VIEWS.indexOf(v);
+    return `<div class="gl" id="gl-${r.k}"><dt>${r.t}<span class="glalt">${r.alt.map(([o,t])=>`<span lang="${o==="zh"?"zh-Hans":o}">${t}</span>`).join(" · ")}</span></dt>`+
+      `<dd>${cites(r.d)}<br><a class="gllink" href="#${v}">→ ${fill(G.go,{n:i,name:S.views[i][0]})}</a></dd></div>`;}).join("");
+  $("gl-count").textContent=!shown.length?G.none:shown.length===1?G.count1:fill(G.count,{n:shown.length});
+  wireCites();
+}
+$("gl-q").addEventListener("input",drawGloss);
 
 const SORT_TYPE="mdmdmdmdmdmdmdmd";
 let soI=0,soOK=0,soN=0,soDone=false,soStreak=0,soLast=null;
@@ -1176,7 +1195,7 @@ function applyLang(){
   document.querySelectorAll(".farm h3").forEach(h=>h.insertAdjacentHTML("afterbegin",icon("tractor","24 24")));
   paintNav();paintCrops();drawStress();drawDeeper();
   const A=S.aria;[["hero","hero"],["md-svg","md"],["ps-scene","psScene"],["ps-chart","psChart"],["ty-svg","ty"],["rs-scene","rs"],["os-svg","os"],["vp-scene","vp"],["tr-svg","tr"],["barrel","barrel"],["sal-chart","sal"]].forEach(([id,k])=>{const e=$(id);if(e)e.setAttribute("aria-label",A[k]);});
-  drawWJ();drawPF();drawNut();drawDx();drawFF();drawGerm();$("gt-intro").innerHTML=cites(S.germ.test.intro);["n","k"].forEach(x=>$("gt-l"+x).textContent=S.germ.test[x]);$("gt-lp").textContent=S.germ.test.pct;$("gm-svg").setAttribute("aria-label",S.germ.aria);drawGt();wireCites();
+  drawWJ();drawPF();drawNut();drawDx();drawFF();drawGerm();drawGloss();$("gt-intro").innerHTML=cites(S.germ.test.intro);["n","k"].forEach(x=>$("gt-l"+x).textContent=S.germ.test[x]);$("gt-lp").textContent=S.germ.test.pct;$("gm-svg").setAttribute("aria-label",S.germ.aria);drawGt();wireCites();
   $("chkIntro").textContent=S.ui.chkIntro;document.querySelectorAll("#refs .chk").forEach(e=>{e.textContent=S.ui.chk[e.className.split("chk-")[1]];});
   drawHero();drawPlant();drawSort();drawPhoto();drawTypes();drawResp();drawOsm();drawVpd();drawTrans();drawBarrel();drawSym();drawHor();drawSal();drawQuiz();
   $("uptoastmsg").textContent=S.ui.update;$("uptoastgo").textContent=S.ui.refresh;
