@@ -937,6 +937,24 @@
       "pendebungaan sendiri dan kacuk"
      ],
      "Epigeal: kotiledon diangkat ke atas tanah. Hipogeal: kotiledon kekal di bawah."
+    ],
+    [
+     "Sebidang ladang bertakung air selama beberapa hari. Mengapa akar mula menghadapi masalah?",
+     [
+      "Akar mendapat terlalu banyak gula",
+      "Akar kekurangan oksigen untuk respirasi",
+      "Air terlalu sejuk untuk diminum"
+     ],
+     "Akar juga berespirasi. Dalam tanah bertakung air, akar kekurangan oksigen dan terpaksa menggunakan cara yang jauh kurang cekap untuk mendapatkan tenaga."
+    ],
+    [
+     "Musim kering bermula. Apakah salah satu tindak balas pertama tanaman?",
+     [
+      "Menutup liang daun dan memperlahankan pertumbuhan daun",
+      "Menumbuhkan lebih banyak daun",
+      "Terus berbunga"
+     ],
+     "Menutup liang menjimatkan air tetapi mengurangkan pembuatan makanan, jadi pertumbuhan menjadi perlahan sebelum daun layu."
     ]
    ]
   },
@@ -2085,6 +2103,33 @@
      [
       "Di kebun",
       "Anak benih epigeal mesti menolak kotiledonnya naik melalui tanah, jadi semaian yang terlalu dalam melambatkannya dan melemahkan dirian tanaman. Semai pada kedalaman yang disyorkan.[[ncsudeep]]"
+     ]
+    ]
+   },
+   "needs": {
+    "title": "Apa yang diperlukan tumbuhan",
+    "tag": "",
+    "intro": "Setiap tanaman memerlukan beberapa perkara yang sama. Jika mana-mana satu kurang, ia mengehadkan pertumbuhan.[[osuenv]]",
+    "items": [
+     [
+      "Cahaya",
+      "Sumber tenaga untuk fotosintesis.[[openstax81]]"
+     ],
+     [
+      "Air",
+      "Bahan mentah fotosintesis,[[openstax81]] pembawa yang menaikkan mineral terlarut dari akar,[[openstax305]] dan tekanan yang memastikan sel dan daun tegang.[[osuenv]]"
+     ],
+     [
+      "Udara",
+      "Karbon dioksida untuk fotosintesis,[[openstax81]] dan oksigen, yang diperlukan oleh setiap sel hidup untuk respirasi. Akar mendapatkannya daripada ruang udara dalam tanah.[[bailey]]"
+     ],
+     [
+      "Tanah",
+      "Memegang akar dan menyimpan air serta nutrien mineral: daripada 17 unsur yang diperlukan tumbuhan, semuanya kecuali karbon, hidrogen dan oksigen datang dari tanah.[[osuenv]][[msu2]]"
+     ],
+     [
+      "Suhu yang sesuai",
+      "Suhu mempengaruhi fotosintesis, respirasi, transpirasi, percambahan dan pembungaan.[[osuenv]]"
      ]
     ]
    }

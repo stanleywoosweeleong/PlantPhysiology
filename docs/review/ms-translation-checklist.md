@@ -1,6 +1,6 @@
 # Bahasa Melayu translation review checklist
 
-For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 1328 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 1351 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *Ringkasan: senarai semak ini untuk penyemak bahasa. Setiap item menunjukkan teks Inggeris dan terjemahan Bahasa Melayu yang digunakan sekarang. Tandakan item yang betul; jika perlu dibetulkan, tulis ayat yang betul di bawahnya. Mulakan dengan istilah utama dan nasihat keselamatan.*
 
@@ -2917,6 +2917,45 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.info.emerge.items.2.1`
   - EN: Epigeal seedlings must push their seed leaves up through the soil, so sowing too deep delays them and weakens the stand. Sow at the recommended depth.[ncsudeep]
   - BM: Anak benih epigeal mesti menolak kotiledonnya naik melalui tanah, jadi semaian yang terlalu dalam melambatkannya dan melemahkan dirian tanaman. Semai pada kedalaman yang disyorkan.[ncsudeep]
+- [ ] `j.info.needs.title`
+  - EN: What a plant needs
+  - BM: Apa yang diperlukan tumbuhan
+- [ ] `j.info.needs.tag`
+  - EN: 
+  - BM: 
+- [ ] `j.info.needs.intro`
+  - EN: Every crop needs the same few things. If any one is short, it limits growth.[osuenv]
+  - BM: Setiap tanaman memerlukan beberapa perkara yang sama. Jika mana-mana satu kurang, ia mengehadkan pertumbuhan.[osuenv]
+- [ ] `j.info.needs.items.0.0`
+  - EN: Light
+  - BM: Cahaya
+- [ ] `j.info.needs.items.0.1`
+  - EN: The energy source for photosynthesis.[openstax81]
+  - BM: Sumber tenaga untuk fotosintesis.[openstax81]
+- [ ] `j.info.needs.items.1.0`
+  - EN: Water
+  - BM: Air
+- [ ] `j.info.needs.items.1.1`
+  - EN: A raw material for photosynthesis,[openstax81] the carrier that brings dissolved minerals up from the roots,[openstax305] and the pressure that keeps cells and leaves firm.[osuenv]
+  - BM: Bahan mentah fotosintesis,[openstax81] pembawa yang menaikkan mineral terlarut dari akar,[openstax305] dan tekanan yang memastikan sel dan daun tegang.[osuenv]
+- [ ] `j.info.needs.items.2.0`
+  - EN: Air
+  - BM: Udara
+- [ ] `j.info.needs.items.2.1`
+  - EN: Carbon dioxide for photosynthesis,[openstax81] and oxygen, which every living cell needs for respiration. Roots take theirs from air spaces in the soil.[bailey]
+  - BM: Karbon dioksida untuk fotosintesis,[openstax81] dan oksigen, yang diperlukan oleh setiap sel hidup untuk respirasi. Akar mendapatkannya daripada ruang udara dalam tanah.[bailey]
+- [ ] `j.info.needs.items.3.0`
+  - EN: Soil
+  - BM: Tanah
+- [ ] `j.info.needs.items.3.1`
+  - EN: It anchors the roots and holds the water and the mineral nutrients: of the 17 elements a plant needs, all but carbon, hydrogen and oxygen come from the soil.[osuenv][msu2]
+  - BM: Memegang akar dan menyimpan air serta nutrien mineral: daripada 17 unsur yang diperlukan tumbuhan, semuanya kecuali karbon, hidrogen dan oksigen datang dari tanah.[osuenv][msu2]
+- [ ] `j.info.needs.items.4.0`
+  - EN: Suitable warmth
+  - BM: Suhu yang sesuai
+- [ ] `j.info.needs.items.4.1`
+  - EN: Temperature affects photosynthesis, respiration, transpiration, germination and flowering.[osuenv]
+  - BM: Suhu mempengaruhi fotosintesis, respirasi, transpirasi, percambahan dan pembungaan.[osuenv]
 
 ### Try it yourself · Investigations
 
@@ -4039,6 +4078,36 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.quiz.items.24.2`
   - EN: Epigeal: seed leaves lifted above the soil. Hypogeal: they stay below.
   - BM: Epigeal: kotiledon diangkat ke atas tanah. Hipogeal: kotiledon kekal di bawah.
+- [ ] `j.quiz.items.25.0`
+  - EN: A field stays waterlogged for days. Why do the roots start to struggle?
+  - BM: Sebidang ladang bertakung air selama beberapa hari. Mengapa akar mula menghadapi masalah?
+- [ ] `j.quiz.items.25.1.0`
+  - EN: They get too much sugar
+  - BM: Akar mendapat terlalu banyak gula
+- [ ] `j.quiz.items.25.1.1`
+  - EN: They run short of oxygen for respiration
+  - BM: Akar kekurangan oksigen untuk respirasi
+- [ ] `j.quiz.items.25.1.2`
+  - EN: The water is too cold to drink
+  - BM: Air terlalu sejuk untuk diminum
+- [ ] `j.quiz.items.25.2`
+  - EN: Roots respire too. In waterlogged soil they run short of oxygen and fall back on a far less efficient way of getting energy.
+  - BM: Akar juga berespirasi. Dalam tanah bertakung air, akar kekurangan oksigen dan terpaksa menggunakan cara yang jauh kurang cekap untuk mendapatkan tenaga.
+- [ ] `j.quiz.items.26.0`
+  - EN: A dry spell begins. What is one of the crop's first responses?
+  - BM: Musim kering bermula. Apakah salah satu tindak balas pertama tanaman?
+- [ ] `j.quiz.items.26.1.0`
+  - EN: It closes its leaf pores and slows leaf growth
+  - BM: Menutup liang daun dan memperlahankan pertumbuhan daun
+- [ ] `j.quiz.items.26.1.1`
+  - EN: It grows more leaves
+  - BM: Menumbuhkan lebih banyak daun
+- [ ] `j.quiz.items.26.1.2`
+  - EN: It flowers at once
+  - BM: Terus berbunga
+- [ ] `j.quiz.items.26.2`
+  - EN: Closing the pores saves water but cuts food-making, so growth slows before leaves wilt.
+  - BM: Menutup liang menjimatkan air tetapi mengurangkan pembuatan makanan, jadi pertumbuhan menjadi perlahan sebelum daun layu.
 
 ### Go deeper panels (findings from the research)
 

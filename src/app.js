@@ -1314,9 +1314,9 @@ function drawSal(){
 $("sal-crop").onchange=$("sal-ec").oninput=drawSal;
 
 /* ---------- quiz: index of the right option for each question ---------- */
-const QKEY=[0,1,2,0,0,0,1,0,1,1,0,1,0,0,0,0,1,2,1,2,0,1,2,0,1];
+const QKEY=[0,1,2,0,0,0,1,0,1,1,0,1,0,0,0,0,1,2,1,2,0,1,2,0,1,1,0];
 /* answers are saved by question id; give a question a new id whenever its options are reordered */
-const QID=["q1","q2","q3","q4b","q5","q6","q7","q8","q9","q10","q11","q12","q13","q14","q15","q16","q17","q18","q19","q20","q21","q22","q23","q24","q25"];
+const QID=["q1","q2","q3","q4b","q5","q6","q7","q8","q9","q10","q11","q12","q13","q14","q15","q16","q17","q18","q19","q20","q21","q22","q23","q24","q25","q26","q27"];
 let answers=(()=>{let o=store.get("cpfs-quiz3",null);
   if(!o){o={};const old=store.get("cpfs-quiz2",null);   // older saves: question 4's options were reordered, so drop that answer
     if(Array.isArray(old))old.forEach((a,i)=>{if(a!=null&&i!==3&&QID[i])o[QID[i]]=a;});

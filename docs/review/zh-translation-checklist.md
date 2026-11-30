@@ -1,6 +1,6 @@
 # Chinese (Simplified) translation review checklist
 
-For the reviewer of the Chinese (Simplified) text in **Crop Physiology**. It covers all 1328 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Chinese (Simplified) text in **Crop Physiology**. It covers all 1351 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *摘要：这份清单供中文审稿人使用。每一项都并列英文原文和目前的中文译文。确认无误就打勾；需要修改的，请把正确的写法写在下面。请先处理“关键术语”和“与安全有关的建议”。*
 
@@ -2905,6 +2905,45 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
 - [ ] `j.info.emerge.items.2.1`
   - EN: Epigeal seedlings must push their seed leaves up through the soil, so sowing too deep delays them and weakens the stand. Sow at the recommended depth.[ncsudeep]
   - 中文: 子叶出土型的幼苗要把子叶顶出土面，所以播得太深会推迟出苗、让苗势变弱。请按建议的深度播种。[ncsudeep]
+- [ ] `j.info.needs.title`
+  - EN: What a plant needs
+  - 中文: 植物需要什么
+- [ ] `j.info.needs.tag`
+  - EN: 
+  - 中文: 
+- [ ] `j.info.needs.intro`
+  - EN: Every crop needs the same few things. If any one is short, it limits growth.[osuenv]
+  - 中文: 每种作物需要的都是同样几样东西。缺了任何一样，都会限制生长。[osuenv]
+- [ ] `j.info.needs.items.0.0`
+  - EN: Light
+  - 中文: 光
+- [ ] `j.info.needs.items.0.1`
+  - EN: The energy source for photosynthesis.[openstax81]
+  - 中文: 光合作用的能量来源。[openstax81]
+- [ ] `j.info.needs.items.1.0`
+  - EN: Water
+  - 中文: 水
+- [ ] `j.info.needs.items.1.1`
+  - EN: A raw material for photosynthesis,[openstax81] the carrier that brings dissolved minerals up from the roots,[openstax305] and the pressure that keeps cells and leaves firm.[osuenv]
+  - 中文: 光合作用的原料，[openstax81]把溶解的矿物质从根部带上来的载体，[openstax305]也是让细胞和叶片保持挺直的压力来源。[osuenv]
+- [ ] `j.info.needs.items.2.0`
+  - EN: Air
+  - 中文: 空气
+- [ ] `j.info.needs.items.2.1`
+  - EN: Carbon dioxide for photosynthesis,[openstax81] and oxygen, which every living cell needs for respiration. Roots take theirs from air spaces in the soil.[bailey]
+  - 中文: 光合作用需要的二氧化碳，[openstax81]以及每个活细胞进行呼吸作用需要的氧气。根从土壤的空隙中取得氧气。[bailey]
+- [ ] `j.info.needs.items.3.0`
+  - EN: Soil
+  - 中文: 土壤
+- [ ] `j.info.needs.items.3.1`
+  - EN: It anchors the roots and holds the water and the mineral nutrients: of the 17 elements a plant needs, all but carbon, hydrogen and oxygen come from the soil.[osuenv][msu2]
+  - 中文: 固定根部，并储存水分和矿质养分：植物需要的 17 种元素中，除了碳、氢、氧，其余都来自土壤。[osuenv][msu2]
+- [ ] `j.info.needs.items.4.0`
+  - EN: Suitable warmth
+  - 中文: 适宜的温度
+- [ ] `j.info.needs.items.4.1`
+  - EN: Temperature affects photosynthesis, respiration, transpiration, germination and flowering.[osuenv]
+  - 中文: 温度影响光合作用、呼吸作用、蒸腾作用、发芽和开花。[osuenv]
 
 ### Try it yourself · Investigations
 
@@ -4027,6 +4066,36 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
 - [ ] `j.quiz.items.24.2`
   - EN: Epigeal: seed leaves lifted above the soil. Hypogeal: they stay below.
   - 中文: 子叶出土型：子叶被举出土面；子叶留土型：子叶留在土里。
+- [ ] `j.quiz.items.25.0`
+  - EN: A field stays waterlogged for days. Why do the roots start to struggle?
+  - 中文: 田里积水好几天，根为什么开始吃不消？
+- [ ] `j.quiz.items.25.1.0`
+  - EN: They get too much sugar
+  - 中文: 糖太多了
+- [ ] `j.quiz.items.25.1.1`
+  - EN: They run short of oxygen for respiration
+  - 中文: 缺少呼吸作用需要的氧气
+- [ ] `j.quiz.items.25.1.2`
+  - EN: The water is too cold to drink
+  - 中文: 水太冷，喝不下
+- [ ] `j.quiz.items.25.2`
+  - EN: Roots respire too. In waterlogged soil they run short of oxygen and fall back on a far less efficient way of getting energy.
+  - 中文: 根也要呼吸。在积水的土壤里，根缺氧，只好改用效率低得多的方式取得能量。
+- [ ] `j.quiz.items.26.0`
+  - EN: A dry spell begins. What is one of the crop's first responses?
+  - 中文: 旱季开始了。作物最早的反应之一是什么？
+- [ ] `j.quiz.items.26.1.0`
+  - EN: It closes its leaf pores and slows leaf growth
+  - 中文: 关闭叶片气孔，放慢叶片生长
+- [ ] `j.quiz.items.26.1.1`
+  - EN: It grows more leaves
+  - 中文: 长出更多叶子
+- [ ] `j.quiz.items.26.1.2`
+  - EN: It flowers at once
+  - 中文: 立刻开花
+- [ ] `j.quiz.items.26.2`
+  - EN: Closing the pores saves water but cuts food-making, so growth slows before leaves wilt.
+  - 中文: 关闭气孔能省水，但也减少了制造养料，所以在叶子萎蔫之前，生长就已经变慢。
 
 ### Go deeper panels (findings from the research)
 

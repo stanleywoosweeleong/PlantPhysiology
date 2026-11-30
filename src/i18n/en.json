@@ -937,6 +937,24 @@
       "self- and cross-pollination"
      ],
      "Epigeal: seed leaves lifted above the soil. Hypogeal: they stay below."
+    ],
+    [
+     "A field stays waterlogged for days. Why do the roots start to struggle?",
+     [
+      "They get too much sugar",
+      "They run short of oxygen for respiration",
+      "The water is too cold to drink"
+     ],
+     "Roots respire too. In waterlogged soil they run short of oxygen and fall back on a far less efficient way of getting energy."
+    ],
+    [
+     "A dry spell begins. What is one of the crop's first responses?",
+     [
+      "It closes its leaf pores and slows leaf growth",
+      "It grows more leaves",
+      "It flowers at once"
+     ],
+     "Closing the pores saves water but cuts food-making, so growth slows before leaves wilt."
     ]
    ]
   },
@@ -2085,6 +2103,33 @@
      [
       "On the farm",
       "Epigeal seedlings must push their seed leaves up through the soil, so sowing too deep delays them and weakens the stand. Sow at the recommended depth.[[ncsudeep]]"
+     ]
+    ]
+   },
+   "needs": {
+    "title": "What a plant needs",
+    "tag": "",
+    "intro": "Every crop needs the same few things. If any one is short, it limits growth.[[osuenv]]",
+    "items": [
+     [
+      "Light",
+      "The energy source for photosynthesis.[[openstax81]]"
+     ],
+     [
+      "Water",
+      "A raw material for photosynthesis,[[openstax81]] the carrier that brings dissolved minerals up from the roots,[[openstax305]] and the pressure that keeps cells and leaves firm.[[osuenv]]"
+     ],
+     [
+      "Air",
+      "Carbon dioxide for photosynthesis,[[openstax81]] and oxygen, which every living cell needs for respiration. Roots take theirs from air spaces in the soil.[[bailey]]"
+     ],
+     [
+      "Soil",
+      "It anchors the roots and holds the water and the mineral nutrients: of the 17 elements a plant needs, all but carbon, hydrogen and oxygen come from the soil.[[osuenv]][[msu2]]"
+     ],
+     [
+      "Suitable warmth",
+      "Temperature affects photosynthesis, respiration, transpiration, germination and flowering.[[osuenv]]"
      ]
     ]
    }

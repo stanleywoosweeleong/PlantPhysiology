@@ -39,3 +39,6 @@ Browser tests (need Node and Playwright with Chromium): `node tests/update-test.
 
 `docs/review/ms-translation-checklist.md` is a checklist for a native Malay speaker. It lists every piece of text in the app with the English beside it, starting with the key terms to decide and the safety-relevant advice. Regenerate it after the text changes with `python3 tools/review_checklist.py ms` (the same tool works for `zh`).
 
+## For teachers
+
+`docs/teacher-guide.md` maps the KSSM Pertanian Form 5 chapter 1 topics to the app, summarises each lesson and investigation, and gives the quiz answer key. Regenerate it after content changes with `python3 tools/teacher_guide.py`. Translation review checklists for Malay and Chinese are in `docs/review/` (`python3 tools/review_checklist.py ms` or `zh`).
