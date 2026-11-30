@@ -1,0 +1,364 @@
+{
+ "access": [
+  {
+   "key": "amthor",
+   "how": "Publisher (OUP) blocked (403) and no open copy found; read only the abstract (EPA HERO record) and the paper's Table A1 (p. 19), reproduced as a one-page PDF by the Harvard BioNumbers database (BNID 103802/103803)",
+   "url": "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=103802",
+   "extent": "partial"
+  },
+  {
+   "key": "atkin",
+   "how": "Abstract only (Europe PMC / PubMed 12878019). Elsevier 403; ANU repository copy is embargoed",
+   "url": "https://europepmc.org/article/MED/12878019",
+   "extent": "abstract"
+  },
+  {
+   "key": "peng",
+   "how": "PMC full text (HTML)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC454199/",
+   "extent": "full"
+  },
+  {
+   "key": "bailey",
+   "how": "Abstract only (Europe PMC 18444902). Annual Reviews 403; no open copy found",
+   "url": "https://europepmc.org/article/MED/18444902",
+   "extent": "abstract"
+  },
+  {
+   "key": "maurel",
+   "how": "Abstract only (Europe PMC 18444909). Annual Reviews 403; HAL record has no file; ResearchGate 403",
+   "url": "https://europepmc.org/article/MED/18444909",
+   "extent": "abstract"
+  },
+  {
+   "key": "munns",
+   "how": "Abstract only (Europe PMC 18444910). Annual Reviews 403; no legitimate open copy found",
+   "url": "https://europepmc.org/article/MED/18444910",
+   "extent": "abstract"
+  },
+  {
+   "key": "buckley",
+   "how": "Publisher PDF hosted on the author's lab site (UC Davis Buckley lab), full text",
+   "url": "https://buckleylab.ucdavis.edu/wp-content/uploads/sites/511/2018/01/buckley-2005-stomatal-water-relations-review.pdf",
+   "extent": "full"
+  },
+  {
+   "key": "tyree",
+   "how": "Could not read. OUP 403 for article and PDF; only the abstract page was reachable and it does not describe the mechanism. No open copy found (searched USDA, Sperry lab, general web)",
+   "url": "https://doi.org/10.1093/jxb/48.10.1753",
+   "extent": "none"
+  },
+  {
+   "key": "grossiord",
+   "how": "Accepted manuscript PDF (peer-reviewed, pre-typeset) hosted on co-author Sperry's lab site, full text",
+   "url": "https://sperry.biology.utah.edu/publications/Grossiord_et_al_2020.pdf",
+   "extent": "full"
+  },
+  {
+   "key": "white",
+   "how": "PMC full text (HTML)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4243668/",
+   "extent": "full"
+  },
+  {
+   "key": "fao56",
+   "how": "FAO website HTML, Chapters 3, 4, 6 and 8 read",
+   "url": "https://www.fao.org/4/x0490e/x0490e07.htm",
+   "extent": "full"
+  },
+  {
+   "key": "taiz",
+   "how": "Textbook, not online",
+   "url": "",
+   "extent": "none"
+  }
+ ],
+ "checks": [
+  {
+   "lesson": "respiration",
+   "where": "h.h57",
+   "cite": "amthor",
+   "claim": "Whole-plant respiration is scaled so that it falls in the range reported by Amthor.",
+   "verdict": "supported",
+   "evidence": "Table A1 (p. 19), respiration/photosynthesis: 'Maize, rice, and wheat c. 0.3–0.6'; 'Alfalfa 0.35–0.49'. The app model at its default sliders (900 light, 31 °C day, 24 °C night) gives 39%.",
+   "fix": "No change needed. Note the model leaves the range at hot settings (about 71% at 35 °C day / 28 °C night), which is the model's doing, not Amthor's."
+  },
+  {
+   "lesson": "respiration",
+   "where": "h.h57",
+   "cite": "atkin",
+   "claim": "...with the temperature response from Atkin & Tjoelker.",
+   "verdict": "partly",
+   "evidence": "Abstract: 'The Q10 is often assumed to be 2.0 ... however, the Q10 is not constant (e.g. it declines near-linearly with increasing temperature)'. rdark() uses a fixed Q10 of 2. (Abstract only.)",
+   "fix": "Whole-plant respiration is scaled to fall in the range reported by Amthor, and rises with temperature by the common rule of doubling per 10 °C. Atkin & Tjoelker show that real plants respond less steeply at high temperature and adjust to the temperature they grow in."
+  },
+  {
+   "lesson": "respiration",
+   "where": "h.h58",
+   "cite": "amthor",
+   "claim": "Over a season a crop uses a large share of the sugar it makes, often a third to a half, just to stay alive and build new tissue.",
+   "verdict": "supported",
+   "evidence": "Table A1 (p. 19) 'annual (or seasonal) respiration as a fraction of ... photosynthesis': 'Maize, rice, and wheat c. 0.3–0.6'; 'Alfalfa 0.35–0.49'. Abstract: respiration supports growth and maintenance.",
+   "fix": "Optional, to match the table exactly: 'Over a season a crop respires roughly 30% to 60% of the sugar it makes.' Only Table A1 and the abstract were read, not the body text."
+  },
+  {
+   "lesson": "respiration",
+   "where": "h.h60",
+   "cite": "atkin",
+   "claim": "Respiration speeds up with warmth, roughly doubling for every 10 °C over the normal range.",
+   "verdict": "partly",
+   "evidence": "Abstract: 'Q10 is often assumed to be 2.0 (i.e. R doubles per 10 degrees C rise in temperature); however, the Q10 is not constant'; acclimation is 'in effect reducing the temperature sensitivity'. (Abstract only.)",
+   "fix": "Respiration speeds up with warmth. A common rule of thumb is a doubling for every 10 °C, but the rise is steeper in cool conditions and flatter in hot ones, and plants partly adjust when warmth lasts."
+  },
+  {
+   "lesson": "respiration",
+   "where": "h.h60",
+   "cite": "peng",
+   "claim": "In a long-running rice trial, grain yield fell about 10% for each 1 °C rise in night temperature.",
+   "verdict": "supported",
+   "evidence": "Abstract: 'Grain yield declined by 10% for each 1°C increase in growing-season minimum temperature in the dry season'. Rice cv. IR72, IRRI Farm, Philippines (14°11′N), yields 1992–2003, weather 1979–2003.",
+   "fix": "Optional precision: 'At the IRRI farm in the Philippines (1992–2003), dry-season rice yield fell about 10% for each 1 °C rise in the season's average night-time minimum temperature.' Caveats from the paper: no relationship was found in the wet season, and the authors say the mechanism is unknown and that respiration alone may not explain it, so the app should not present this as proof that respiration caused the loss."
+  },
+  {
+   "lesson": "respiration",
+   "where": "h.h61",
+   "cite": "bailey",
+   "claim": "Roots respire too, and they need oxygen from air spaces in the soil. In waterlogged or compacted soil they run short of energy and stop taking up water and nutrients.",
+   "verdict": "partly",
+   "evidence": "Abstract only: 'Flooding is frequently accompanied with a reduction of cellular O2 content ... This necessitates the production of ATP ... through anaerobic respiration.' Nothing in the abstract on compacted soil or on water and nutrient uptake stopping.",
+   "fix": "Roots respire too, and they need oxygen. In flooded soil they run short of oxygen and have to make do with a much less efficient way of getting energy. (The parts about compacted soil and about uptake of water and nutrients stopping could not be checked: only the abstract was readable. Keep them only with a second source.)"
+  },
+  {
+   "lesson": "respiration",
+   "where": "h.h65",
+   "cite": "taiz",
+   "claim": "Harvested fruit, vegetables and grain are still alive and still burning sugar. Cool, shaded storage slows the loss.",
+   "verdict": "not_accessed",
+   "evidence": "Textbook only; not online. No assigned paper covers post-harvest respiration.",
+   "fix": ""
+  },
+  {
+   "lesson": "water",
+   "where": "h.h71",
+   "cite": "taiz",
+   "claim": "Plant water relations after Taiz et al.",
+   "verdict": "not_accessed",
+   "evidence": "Textbook only; not online.",
+   "fix": ""
+  },
+  {
+   "lesson": "water",
+   "where": "h.h71",
+   "cite": "munns",
+   "claim": "Salt effects after Munns & Tester.",
+   "verdict": "partly",
+   "evidence": "Abstract only: 'tolerance to osmotic and ionic components of salinity stress'; 'a rapid, osmotic phase that inhibits growth of young leaves'. Confirms salt has an osmotic effect; the cell-level picture in the sketch could not be checked.",
+   "fix": "No wording change needed for the caption; verified at abstract level only."
+  },
+  {
+   "lesson": "water",
+   "where": "h.h73",
+   "cite": "fao56",
+   "claim": "Calculated with the saturation vapour pressure equation in FAO Irrigation and Drainage Paper 56. [vpdCalc: es = 0.6108·exp(17.27T/(T+237.3)) kPa; VPD = es·(1 − RH/100)]",
+   "verdict": "supported",
+   "evidence": "Chapter 3, Equation 11 (worked in Example 3: 'e°(Tmax) = 0.6108 exp[17.27(24.5)/(24.5 + 237.3)]' = 3.075 kPa). VPD defined as es − ea; ea = e°(T)·RH/100 is Eq. 10 rearranged and Eq. 54 (Chapter 4, hourly).",
+   "fix": "No change needed. The reference could say 'Chapter 3, Equation 11'. For daily averages FAO-56 prefers es as the mean of e°(Tmax) and e°(Tmin) (Eq. 12); the app's single temperature and humidity reading matches the hourly form (Eq. 54)."
+  },
+  {
+   "lesson": "water",
+   "where": "h.h73",
+   "cite": "grossiord",
+   "claim": "The coloured bands are rules of thumb for teaching. The comfortable range differs between crops. [bands: <0.4 weak, 0.4–1.6 comfortable, 1.6–2.5 strong, >2.5 very strong kPa]",
+   "verdict": "partly",
+   "evidence": "Section IV.1: 'stomatal sensitivity to VPDL is highly variable across- and within-species'. The paper gives no comfort bands or kPa thresholds for crops; it only uses 1 kPa as a reference point for conductance.",
+   "fix": "Keep the sentence but make clear the band limits are not from the paper: 'The coloured bands are our own rules of thumb for teaching, not measured limits. How strongly a plant reacts to dry air differs between species and even between varieties.' The numbers 0.4, 1.6 and 2.5 kPa need a separate source (for example greenhouse-crop guidance) or should stay labelled as illustrative."
+  },
+  {
+   "lesson": "water",
+   "where": "h.h74",
+   "cite": "maurel",
+   "claim": "Water moves through root cell membranes towards the side with more dissolved material. Root cells are normally richer in dissolved sugars and salts than the soil water, so water flows in and keeps the cells firm.",
+   "verdict": "partly",
+   "evidence": "Abstract only: aquaporins 'facilitate the transport of water' across 'plasma and intracellular membranes' and 'play a central role in water relations of roots'. The osmosis statement itself is not in the abstract.",
+   "fix": "No wording change needed, but Maurel only backs 'water crosses root cell membranes (through water channels)'. The osmosis part rests on Taiz, which was not accessed."
+  },
+  {
+   "lesson": "water",
+   "where": "h.h74",
+   "cite": "taiz",
+   "claim": "(same sentence, osmosis in root cells)",
+   "verdict": "not_accessed",
+   "evidence": "Textbook only; not online.",
+   "fix": ""
+  },
+  {
+   "lesson": "water",
+   "where": "h.h74",
+   "cite": "munns",
+   "claim": "If the soil water becomes saltier than the root, the flow stops or reverses and the plant wilts in wet soil.",
+   "verdict": "partly",
+   "evidence": "Abstract only: salinity has an 'osmotic' component with 'a rapid, osmotic phase that inhibits growth of young leaves'. The abstract speaks of slowed growth, not of flow reversing or wilting.",
+   "fix": "If the soil water is salty, roots find it harder to draw water in, and the first thing the plant does is slow the growth of its young leaves. In very salty soil a plant can wilt even though the soil is wet. (Second sentence not verifiable from the abstract; needs the full text or another source.)"
+  },
+  {
+   "lesson": "water",
+   "where": "h.h75",
+   "cite": "buckley",
+   "claim": "Water leaves through tiny pores called stomata. The same pores let carbon dioxide in. So the plant faces a trade: open pores to feed, or closed pores to save water. It cannot do both.",
+   "verdict": "supported",
+   "evidence": "Introduction: 'Stomata regulate leaf diffusive conductance, and thereby influence water loss and carbon gain.' Section IV.4 frames the goal as maximising 'carbon gained per unit of water lost'.",
+   "fix": ""
+  },
+  {
+   "lesson": "water",
+   "where": "h.h75",
+   "cite": "taiz",
+   "claim": "(same sentence, stomata trade-off)",
+   "verdict": "not_accessed",
+   "evidence": "Textbook only; not online. The claim is supported independently by Buckley.",
+   "fix": ""
+  },
+  {
+   "lesson": "water",
+   "where": "h.h76",
+   "cite": "tyree",
+   "claim": "Evaporation from the leaf pulls water up from the roots in unbroken threads inside the stem. No pump is needed. If the soil is too dry, the threads break and the leaf wilts.",
+   "verdict": "not_accessed",
+   "evidence": "Full text not obtainable (OUP 403; no open copy). The abstract only says the review will 'state the essential and testable elements of the C-T theory' and defends it against pressure-probe criticism.",
+   "fix": "Could not verify against Tyree. Partial independent support read this session: Grossiord (Introduction) says plants close stomata to 'avoid critical water tension within the xylem', and Buckley discusses 'runaway xylem cavitation'. An open paper that could be added: Wei, Tyree & Steudle 1999, Plant Physiology (PMC59486), maize experiments 'consistent with the cohesion-tension theory'."
+  },
+  {
+   "lesson": "water",
+   "where": "h.h77",
+   "cite": "grossiord",
+   "claim": "How hard the air pulls depends on its drying power (VPD): hot, dry air pulls hard; cool, humid air barely pulls. Wind and bright sun increase the pull further. When the pull is too strong the plant closes its pores and stops growing, even in wet soil.",
+   "verdict": "partly",
+   "evidence": "Introduction: 'High VPD typically causes plants to close their stomata to minimize water loss ... which occurs at the cost of reduced photosynthesis.' Summary: 'reduced photosynthesis and growth'. Reduced, not stopped; closure is gradual.",
+   "fix": "When the pull is strong the plant narrows its pores to save water. That also cuts the carbon dioxide coming in, so sugar-making and growth slow down, even when the soil is moist. (Wind and sun are better cited to FAO-56 Chapter 3, which names radiation, temperature, humidity and wind as the weather factors driving evapotranspiration.)"
+  },
+  {
+   "lesson": "water",
+   "where": "h.h82",
+   "cite": "white",
+   "claim": "In still, humid weather, calcium delivery to fruit slows down because calcium only travels with the water stream. This is one cause of blossom-end rot and tip burn.",
+   "verdict": "partly",
+   "evidence": "Nutrition section: 'Ca cannot be mobilized from older tissues and redistributed via the phloem. This forces the developing tissues to rely on the immediate supply of Ca in the xylem, which is dependent on transpiration.' Names tipburn and blossom end rot.",
+   "fix": "Mechanism and both disorders are supported. The paper does not itself mention still or humid weather; that is a reasonable inference. Safer wording: 'Calcium travels only with the water stream and cannot be moved later from old leaves. Parts that lose little water (fruit, young leaves, leaves inside a head) can run short, and anything that slows water loss, such as still, humid weather, makes it worse. This is one cause of blossom-end rot and tip burn.'"
+  }
+ ],
+ "deeper": [
+  {
+   "lesson": "respiration",
+   "cite": "peng",
+   "finding": "At the IRRI farm in the Philippines, nights warmed about three times faster than days: the yearly average minimum temperature rose 1.13 °C between 1979 and 2003, while the average maximum rose only 0.35 °C.",
+   "location": "Abstract; Results and Discussion, Fig. 1",
+   "quote": "annual mean maximum and minimum temperatures have increased by 0.35°C and 1.13°C, respectively, for the period 1979–2003"
+  },
+  {
+   "lesson": "respiration",
+   "cite": "peng",
+   "finding": "Warmer nights cut the whole rice plant, not only the grain: total above-ground dry matter fell about 10% per 1 °C of night warming, and there were fewer panicles and spikelets per square metre. Hotter days showed no such link with yield.",
+   "location": "Results and Discussion, Fig. 2 B, E, F",
+   "quote": "Biomass production decreased by ≈10% for each 1°C increase in minimum temperature"
+  },
+  {
+   "lesson": "respiration",
+   "cite": "peng",
+   "finding": "The night-temperature effect showed only in the dry season (January to April). In the wet season, where night temperature varied by just 0.6 °C between years and typhoons flattened crops, no link was found. The authors also say higher respiration alone may not explain the loss.",
+   "location": "Results and Discussion, paragraph after Fig. 1, and final paragraph",
+   "quote": "The physiological mechanisms that caused the observed decrease in rice yield ... are unknown"
+  },
+  {
+   "lesson": "respiration",
+   "cite": "amthor",
+   "finding": "Trees spend an even bigger share than field crops. Cereals respire about 30–60% of a season's photosynthesis, but tropical moist forests measured in Ivory Coast, Thailand and Puerto Rico respired 66–88%. A big standing body of living wood, roots and leaves costs a lot to keep alive, which is relevant to tree crops such as oil palm, rubber and durian.",
+   "location": "Table A1, p. 19 (Crop and Forest: Tropical moist rows)",
+   "quote": "Tropical moist: Ivory Coast 0.75; Puerto Rico 0.88; Southern Thailand 0.66"
+  },
+  {
+   "lesson": "respiration",
+   "cite": "atkin",
+   "finding": "The doubling rule is only a rough guide. The response to warming is steeper in cool conditions and flatter in hot ones, and a plant that stays in warmer conditions for some time adjusts so that it respires less than the rule predicts.",
+   "location": "Abstract (full text not read)",
+   "quote": "acclimation of R to temperature is common, in effect reducing the temperature sensitivity of R"
+  },
+  {
+   "lesson": "water",
+   "cite": "fao56",
+   "finding": "A crop's water need can be estimated as a crop factor (Kc) times the water used by a well-watered grass lawn (ETo). At full growth: rice 1.20, maize 1.20, sugarcane 1.25, tomato 1.15, banana 1.10 in the first year and 1.20 in the second, palm trees 1.00, cabbage 1.05, cucumber 1.00, lettuce 1.00, eggplant and sweet pepper 1.05, rubber 1.00, pineapple only 0.30. Oil palm is not listed by name; 'Palm Trees' is the nearest entry.",
+   "location": "Chapter 6, Table 12 (Kc mid column); ETc = Kc × ETo is Equation 58",
+   "quote": "Single (time-averaged) crop coefficients, Kc ... for non stressed, well-managed crops in subhumid climates"
+  },
+  {
+   "lesson": "water",
+   "cite": "fao56",
+   "finding": "Water need changes through the season. Sugarcane's crop factor climbs from 0.40 when young to 1.25 at full canopy and drops to 0.75 before harvest; first-year banana goes from 0.50 to 1.10; flooded rice starts high (1.05) because the standing water itself evaporates.",
+   "location": "Chapter 6, Table 12 (Kc ini, Kc mid, Kc end) and the paragraph before Table 14",
+   "quote": "For rice growing in paddy fields ... the ETc during the initial stage mainly consists of evaporation from the standing water"
+  },
+  {
+   "lesson": "water",
+   "cite": "fao56",
+   "finding": "Crops differ in how much of the stored soil water they can use before they start to suffer. Rice begins to suffer after about 20% is used, lettuce 30%, banana 35%, tomato 40%, maize 55%, sugarcane and palm trees 65%. On hot, dry days stress starts 10–25% sooner. Shallow-rooted, sensitive crops therefore need small, frequent irrigations.",
+   "location": "Chapter 8, Table 22 (depletion fraction p) and the paragraph before it",
+   "quote": "For hot dry weather conditions, where ETc is high, p is 10-25% less than the values presented in Table 22"
+  },
+  {
+   "lesson": "water",
+   "cite": "fao56",
+   "finding": "The same relative humidity means very different drying power at different temperatures, because warm air can hold far more water: the saturation pressure is 1.7 kPa at 15 °C but 3.1 kPa at 24.5 °C. This is why afternoon air dries plants much harder than morning air even if the humidity reading looks similar.",
+   "location": "Chapter 3, Air humidity section, Fig. 11 and Example 3 (Equation 11)",
+   "quote": "The higher the air temperature, the higher the storage capacity, the higher its saturation vapour pressure"
+  },
+  {
+   "lesson": "water",
+   "cite": "grossiord",
+   "finding": "Pores close gradually as the air dries, not at one switch point. A general rule fitted across many species has pore opening falling by about 60% of its 1 kPa value for each step of one in the natural log of VPD: by our arithmetic roughly 60% open at 2 kPa and a third open at 3 kPa, compared with 1 kPa. Plants with wide-open pores in mild air close fastest; desert species close less (factor 0.4).",
+   "location": "Section IV.1 (Oren et al. 1999 relation gs = gs,ref[1 − m·ln(VPD/VPDref)])",
+   "quote": "the parameter m is approx. 0.6 gsref for a large range of mesic species"
+  },
+  {
+   "lesson": "water",
+   "cite": "grossiord",
+   "finding": "Heat raises the drying power of air sharply even when humidity does not change. At a steady 20% humidity, warming from 25 °C to 35 °C lifts VPD from 2.5 to 4.5 kPa.",
+   "location": "Figure 2a caption",
+   "quote": "temperature increase from 25◦C to 35◦C resulting in an increase in VPD of 2.0 kPa (i.e. from 2.5 kPa to 4.5 kPa"
+  },
+  {
+   "lesson": "water",
+   "cite": "grossiord",
+   "finding": "In dry air a plant often uses more water, not less: the pores narrow, but total water loss still tends to rise and stay high, so the soil dries faster. Hot, dry spells therefore call for earlier irrigation even though the leaves are 'saving' water.",
+   "location": "Section V.1",
+   "quote": "although leaf water potentials and gs strongly decrease with rising VPD, transpiration rates tend to increase and remain high"
+  },
+  {
+   "lesson": "water",
+   "cite": "buckley",
+   "finding": "When air suddenly turns drier, pores first open a little wider for a few minutes before they close (2 to 25 minutes according to Grossiord). The closing is an active response of the guard cells to their own water status, not simple passive wilting.",
+   "location": "Summary and Section III (Buckley); Section III of Grossiord for the timing",
+   "quote": "transient ‘wrong-way’ responses and the equivalence of hydraulic supply and demand as stomatal effectors"
+  },
+  {
+   "lesson": "water",
+   "cite": "white",
+   "finding": "Calcium enters the plant's water pipes only at the very tips of roots and where side roots are emerging. Damaged or poorly growing root tips mean less calcium for fruit, even in calcium-rich soil.",
+   "location": "Nutrition section, 'Calcium uptake and movement to the xylem' (paragraph beginning 'Calcium is acquired from the soil solution')",
+   "quote": "The delivery of Ca to the xylem is restricted to the extreme root tip and to regions in which lateral roots are being initiated"
+  },
+  {
+   "lesson": "water",
+   "cite": "white",
+   "finding": "Calcium disorders hit three kinds of tissue that lose little water: young expanding leaves (tip burn of leafy vegetables), enclosed leaves (brown heart, black heart of celery), and fruit and pods (blossom-end rot of tomato, pepper and watermelon, empty pod in groundnut). The plant cannot move calcium there later from older leaves.",
+   "location": "Nutrition section, 'The calcium requirements of plants'; Fig. 1",
+   "quote": "Transpiration is low in young leaves, in enclosed tissues and in fruit"
+  },
+  {
+   "lesson": "water",
+   "cite": "white",
+   "finding": "Fruit cracking in tomato after rain or a jump in humidity is also linked to low calcium in the fruit wall.",
+   "location": "Nutrition section, 'The calcium requirements of plants'; Fig. 1a",
+   "quote": "‘cracking’ in tomato, cherry and apple fruit, occur in tissues lacking sufficient Ca upon hypo‐osmotic shock (following increased humidity or rainfall)"
+  }
+ ],
+ "notes": "Access: full text read for peng, white, grossiord (accepted manuscript), buckley, fao56. Abstract only for atkin, bailey, maurel, munns. amthor: abstract plus an image of Table A1 from the paper (via Harvard BioNumbers); the body text was not read, so whether Amthor states a range in the running text is unknown. The 0.3–0.6 cereal figure in Table A1 is itself credited to Amthor (1989, Respiration and Crop Productivity, Table 6.1). tyree: nothing usable. taiz: not online. Extra checks. (1) amthor: Table A1 gives respiration/photosynthesis of c. 0.3–0.6 for maize, rice and wheat and 0.35–0.49 for alfalfa, so 'a third to a half' sits inside the range but is a little narrow at the top. (2) atkin: abstract says Q10 is 'often assumed to be 2.0' but is not constant, declining near-linearly as temperature rises, and that acclimation reduces sensitivity; rdark() in src/app.js uses a fixed Q10 of 2 (1.2·2^((T−25)/10)). (3) peng: exact wording 'declined by 10% for each 1°C increase in growing-season minimum temperature in the dry season'; rice cultivar IR72; IRRI Farm, Philippines (14°11′N, 121°15′E); yield data 1992–2003, weather 1979–2003; body text says 'at least 10%' and ≈15% per 1 °C of mean temperature. (4) vpdCalc: matches FAO-56 Chapter 3 Equation 11 exactly (0.6108, 17.27, 237.3, kPa, °C); VPD = es − ea with ea = e°(T)·RH/100 (Eq. 10 rearranged; Eq. 54 in Chapter 4 for hourly data). The equations are images on the FAO site; the constants were confirmed from worked Example 3. (5) VPD bands: Grossiord gives no comfort bands and no 0.4/1.6/2.5 kPa thresholds. It says conductance declines progressively with VPD (roughly linearly in ln VPD), that sensitivity varies widely among and within species, that transpiration rises until a species-specific VPD threshold, and that the usual assumption of water-saturated air inside the leaf becomes doubtful above about 2 kPa. It is a review mostly about trees and ecosystems; crops are mentioned only in passing (high VPD 'responsible for reductions in crop production'). (6) white: supported as to mechanism (xylem-only supply dependent on transpiration; no phloem redistribution) and both disorders; 'still, humid weather' is an inference not stated in the paper. Stress-card citations of bailey and munns (STRESS_REF) belong to the stress lesson and were not judged here; note that both papers were readable at abstract level only. FAO-56 Table 12 values apply to a sub-humid climate (minimum humidity about 45%, wind about 2 m/s); FAO gives Equation 62 to adjust Kc mid for other climates, and in humid, calm conditions such as Malaysia the adjusted values come out slightly lower. Oil palm is not in Table 12 by name (entries are 'Date Palms' 0.95 and 'Palm Trees' 1.00 at mid-season). The percentages for pore opening at 2 and 3 kPa in the grossiord deeper finding are my own arithmetic from the published formula (1 − 0.6·ln 2 = 0.58; 1 − 0.6·ln 3 = 0.34), not numbers printed in the paper."
+}

@@ -1,0 +1,423 @@
+{
+ "access": [
+  {
+   "key": "fao29",
+   "how": "FAO web edition, chapters 1-5 downloaded as HTML",
+   "url": "https://www.fao.org/4/t0234e/t0234e00.htm",
+   "extent": "full"
+  },
+  {
+   "key": "maas",
+   "how": "Authors' submitted manuscript (scanned, OCR) hosted by USDA-ARS US Salinity Laboratory; text and table pages read as text and images. One table page (crops Oats to Rye, incl. onion, peanut, potato, rice) is missing from the scan. ASCE DOI page 403.",
+   "url": "https://www.ars.usda.gov/arsuserfiles/20360500/pdf_pubs/P572.pdf",
+   "extent": "partial"
+  },
+  {
+   "key": "chaves",
+   "how": "Full PDF on the authors' own university server (ISA, Universidade de Lisboa)",
+   "url": "https://fenix.isa.ulisboa.pt/downloadFile/563022967881096/Chaves_etal_2003.pdf",
+   "extent": "full"
+  },
+  {
+   "key": "hatfield",
+   "how": "Open-access article (CC BY-NC-ND); ScienceDirect returned 403 so the identical publisher PDF mirrored on a University of Oregon page was used",
+   "url": "https://pages.uoregon.edu/chendon/coffee_literature/old_literature/2015%20Weather%20Clim.%20Extremes,%20Temperature%20extremes%20on%20plant%20growth.pdf",
+   "extent": "full"
+  },
+  {
+   "key": "wahid",
+   "how": "Abstract only, from the Penn State research portal. ScienceDirect, Elsevier API, Europe PMC, Semantic Scholar, Unpaywall, OpenAlex gave no full text; a University of Zagreb course copy returned 403.",
+   "url": "https://pure.psu.edu/en/publications/heat-tolerance-in-plants-an-overview/",
+   "extent": "abstract"
+  },
+  {
+   "key": "bailey",
+   "how": "Publisher PDF (30 pages) hosted on a University of Sao Paulo (ESALQ) lab page, found by web search; Annual Reviews DOI page 403, no PMC copy. Note: this is a course/lab-hosted copy of a paywalled article, not an official open-access version.",
+   "url": "https://www.esalq.usp.br/lepse/imgs/conteudo_thumb/Flooding-Stress--Acclimations-and-Genetic-Diversity.pdf",
+   "extent": "full"
+  },
+  {
+   "key": "munns",
+   "how": "Abstract only (Europe PMC / PubMed 18444910). Annual Reviews 403; UWA repository record has no PDF; Adelaide handle 404; no PMC copy.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18444910/",
+   "extent": "abstract"
+  },
+  {
+   "key": "taiz",
+   "how": "Textbook, not online",
+   "url": "",
+   "extent": "none"
+  }
+ ],
+ "checks": [
+  {
+   "lesson": "stress",
+   "where": "app.js SAL: Bean",
+   "cite": "fao29",
+   "claim": "Bean: threshold 1.0 dS/m, yield loss 19% per dS/m",
+   "verdict": "supported",
+   "evidence": "FAO 29 Table 4, row 'Bean (Phaseolus vulgaris)': ECe 1.0 / 1.5 / 2.3 / 3.6 / 6.3 dS/m at 100/90/75/50/0% yield. Threshold = 1.0 (app 1.0). Slope from rounded end points = 100/(6.3-1.0) = 18.9 %/dS/m (app 19). App pair reproduces the row: 1.0 / 1.53 / 2.32 / 3.63 / 6.26 (FAO rounds to 2 significant figures). Maas & Hoffman 1977 manuscript table (USDA-ARS copy) gives A=1.0, B=19: identical.",
+   "fix": ""
+  },
+  {
+   "lesson": "stress",
+   "where": "app.js SAL: Onion",
+   "cite": "fao29",
+   "claim": "Onion: threshold 1.2 dS/m, yield loss 16% per dS/m",
+   "verdict": "supported",
+   "evidence": "FAO 29 Table 4, row 'Onion (Allium cepa)': ECe 1.2 / 1.8 / 2.8 / 4.3 / 7.4 dS/m at 100/90/75/50/0% yield. Threshold = 1.2 (app 1.2). Slope from rounded end points = 100/(7.4-1.2) = 16.1 %/dS/m (app 16). App pair reproduces the row: 1.2 / 1.82 / 2.76 / 4.33 / 7.45 (FAO rounds to 2 significant figures). The table page for this crop is missing from the USDA-ARS scan of Maas & Hoffman 1977, so only FAO 29 was checked.",
+   "fix": ""
+  },
+  {
+   "lesson": "stress",
+   "where": "app.js SAL: Lettuce",
+   "cite": "fao29",
+   "claim": "Lettuce: threshold 1.3 dS/m, yield loss 13% per dS/m",
+   "verdict": "supported",
+   "evidence": "FAO 29 Table 4, row 'Lettuce (Lactuca sativa)': ECe 1.3 / 2.1 / 3.2 / 5.1 / 9.0 dS/m at 100/90/75/50/0% yield. Threshold = 1.3 (app 1.3). Slope from rounded end points = 100/(9.0-1.3) = 13.0 %/dS/m (app 13). App pair reproduces the row: 1.3 / 2.07 / 3.22 / 5.15 / 8.99 (FAO rounds to 2 significant figures). Maas & Hoffman 1977 manuscript table (USDA-ARS copy) gives A=1.3, B=13: identical.",
+   "fix": ""
+  },
+  {
+   "lesson": "stress",
+   "where": "app.js SAL: Maize",
+   "cite": "fao29",
+   "claim": "Maize: threshold 1.7 dS/m, yield loss 12% per dS/m",
+   "verdict": "supported",
+   "evidence": "FAO 29 Table 4, row 'Corn (maize) (Zea mays)': ECe 1.7 / 2.5 / 3.8 / 5.9 / 10 dS/m at 100/90/75/50/0% yield. Threshold = 1.7 (app 1.7). Slope from rounded end points = 100/(10-1.7) = 12.0 %/dS/m (app 12). App pair reproduces the row: 1.7 / 2.53 / 3.78 / 5.87 / 10.03 (FAO rounds to 2 significant figures). Maas & Hoffman 1977 manuscript table (USDA-ARS copy) gives A=1.7, B=12: identical.",
+   "fix": ""
+  },
+  {
+   "lesson": "stress",
+   "where": "app.js SAL: Potato",
+   "cite": "fao29",
+   "claim": "Potato: threshold 1.7 dS/m, yield loss 12% per dS/m",
+   "verdict": "supported",
+   "evidence": "FAO 29 Table 4, row 'Potato (Solanum tuberosum)': ECe 1.7 / 2.5 / 3.8 / 5.9 / 10 dS/m at 100/90/75/50/0% yield. Threshold = 1.7 (app 1.7). Slope from rounded end points = 100/(10-1.7) = 12.0 %/dS/m (app 12). App pair reproduces the row: 1.7 / 2.53 / 3.78 / 5.87 / 10.03 (FAO rounds to 2 significant figures). The table page for this crop is missing from the USDA-ARS scan of Maas & Hoffman 1977, so only FAO 29 was checked.",
+   "fix": ""
+  },
+  {
+   "lesson": "stress",
+   "where": "app.js SAL: Sugarcane",
+   "cite": "fao29",
+   "claim": "Sugarcane: threshold 1.7 dS/m, yield loss 5.9% per dS/m",
+   "verdict": "supported",
+   "evidence": "FAO 29 Table 4, row 'Sugarcane (Saccharum officinarum)': ECe 1.7 / 3.4 / 5.9 / 10 / 19 dS/m at 100/90/75/50/0% yield. Threshold = 1.7 (app 1.7). Slope from rounded end points = 100/(19-1.7) = 5.8 %/dS/m (app 5.9). App pair reproduces the row: 1.7 / 3.39 / 5.94 / 10.17 / 18.65 (FAO rounds to 2 significant figures). Maas & Hoffman 1977 manuscript table (USDA-ARS copy) gives A=1.7, B=5.9: identical.",
+   "fix": ""
+  },
+  {
+   "lesson": "stress",
+   "where": "app.js SAL: Cabbage",
+   "cite": "fao29",
+   "claim": "Cabbage: threshold 1.8 dS/m, yield loss 9.7% per dS/m",
+   "verdict": "supported",
+   "evidence": "FAO 29 Table 4, row 'Cabbage (Brassica oleracea capitata)': ECe 1.8 / 2.8 / 4.4 / 7.0 / 12 dS/m at 100/90/75/50/0% yield. Threshold = 1.8 (app 1.8). Slope from rounded end points = 100/(12-1.8) = 9.8 %/dS/m (app 9.7). App pair reproduces the row: 1.8 / 2.83 / 4.38 / 6.95 / 12.11 (FAO rounds to 2 significant figures). Maas & Hoffman 1977 manuscript table (USDA-ARS copy) gives A=1.8, B=9.7: identical.",
+   "fix": ""
+  },
+  {
+   "lesson": "stress",
+   "where": "app.js SAL: Tomato",
+   "cite": "fao29",
+   "claim": "Tomato: threshold 2.5 dS/m, yield loss 9.9% per dS/m",
+   "verdict": "supported",
+   "evidence": "FAO 29 Table 4, row 'Tomato (Lycopersicon esculentum)': ECe 2.5 / 3.5 / 5.0 / 7.6 / 13 dS/m at 100/90/75/50/0% yield. Threshold = 2.5 (app 2.5). Slope from rounded end points = 100/(13-2.5) = 9.5 %/dS/m (app 9.9). App pair reproduces the row: 2.5 / 3.51 / 5.03 / 7.55 / 12.60 (FAO rounds to 2 significant figures). Maas & Hoffman 1977 manuscript table (USDA-ARS copy) gives A=2.5, B=9.9: identical. (End-point slope 9.5 differs from 9.9 only because 12.6 is printed as 13.)",
+   "fix": ""
+  },
+  {
+   "lesson": "stress",
+   "where": "app.js SAL: Rice (paddy)",
+   "cite": "fao29",
+   "claim": "Rice (paddy): threshold 3.0 dS/m, yield loss 12% per dS/m",
+   "verdict": "supported",
+   "evidence": "FAO 29 Table 4, row 'Rice (paddy) (Oriza sativa)': ECe 3.0 / 3.8 / 5.1 / 7.2 / 11 dS/m at 100/90/75/50/0% yield. Threshold = 3.0 (app 3.0). Slope from rounded end points = 100/(11-3.0) = 12.5 %/dS/m (app 12). App pair reproduces the row: 3.0 / 3.83 / 5.08 / 7.17 / 11.33 (FAO rounds to 2 significant figures). The table page for this crop is missing from the USDA-ARS scan of Maas & Hoffman 1977, so only FAO 29 was checked. (End-point slope 12.5 differs from 12 only because 11.3 is printed as 11; a slope of 12.5 would give 7.0 at 50%, not the printed 7.2.)",
+   "fix": ""
+  },
+  {
+   "lesson": "stress",
+   "where": "app.js SAL: Groundnut",
+   "cite": "fao29",
+   "claim": "Groundnut: threshold 3.2 dS/m, yield loss 29% per dS/m",
+   "verdict": "supported",
+   "evidence": "FAO 29 Table 4, row 'Groundnut (Peanut) (Arachis hypogaea)': ECe 3.2 / 3.5 / 4.1 / 4.9 / 6.6 dS/m at 100/90/75/50/0% yield. Threshold = 3.2 (app 3.2). Slope from rounded end points = 100/(6.6-3.2) = 29.4 %/dS/m (app 29). App pair reproduces the row: 3.2 / 3.54 / 4.06 / 4.92 / 6.65 (FAO rounds to 2 significant figures). The table page for this crop is missing from the USDA-ARS scan of Maas & Hoffman 1977, so only FAO 29 was checked.",
+   "fix": ""
+  },
+  {
+   "lesson": "stress",
+   "where": "app.js SAL: Soybean",
+   "cite": "fao29",
+   "claim": "Soybean: threshold 5.0 dS/m, yield loss 20% per dS/m",
+   "verdict": "supported",
+   "evidence": "FAO 29 Table 4, row 'Soybean (Glycine max)': ECe 5.0 / 5.5 / 6.3 / 7.5 / 10 dS/m at 100/90/75/50/0% yield. Threshold = 5.0 (app 5.0). Slope from rounded end points = 100/(10-5.0) = 20.0 %/dS/m (app 20). App pair reproduces the row: 5.0 / 5.50 / 6.25 / 7.50 / 10.00 (FAO rounds to 2 significant figures). Maas & Hoffman 1977 manuscript table (USDA-ARS copy) gives A=5.0, B=20: identical.",
+   "fix": ""
+  },
+  {
+   "lesson": "stress",
+   "where": "app.js SAL: Wheat",
+   "cite": "fao29",
+   "claim": "Wheat: threshold 6.0 dS/m, yield loss 7.1% per dS/m",
+   "verdict": "supported",
+   "evidence": "FAO 29 Table 4, row 'Wheat (Triticum aestivum)': ECe 6.0 / 7.4 / 9.5 / 13 / 20 dS/m at 100/90/75/50/0% yield. Threshold = 6.0 (app 6.0). Slope from rounded end points = 100/(20-6.0) = 7.1 %/dS/m (app 7.1). App pair reproduces the row: 6.0 / 7.41 / 9.52 / 13.04 / 20.08 (FAO rounds to 2 significant figures). Maas & Hoffman 1977 manuscript table (USDA-ARS copy) gives A=6.0, B=7.1: identical.",
+   "fix": ""
+  },
+  {
+   "lesson": "stress",
+   "where": "app.js SAL: Cotton",
+   "cite": "fao29",
+   "claim": "Cotton: threshold 7.7 dS/m, yield loss 5.2% per dS/m",
+   "verdict": "supported",
+   "evidence": "FAO 29 Table 4, row 'Cotton (Gossypium hirsutum)': ECe 7.7 / 9.6 / 13 / 17 / 27 dS/m at 100/90/75/50/0% yield. Threshold = 7.7 (app 7.7). Slope from rounded end points = 100/(27-7.7) = 5.2 %/dS/m (app 5.2). App pair reproduces the row: 7.7 / 9.62 / 12.51 / 17.32 / 26.93 (FAO rounds to 2 significant figures). Maas & Hoffman 1977 manuscript table (USDA-ARS copy) gives A=7.7, B=5.2: identical.",
+   "fix": ""
+  },
+  {
+   "lesson": "stress",
+   "where": "app.js SAL: Barley",
+   "cite": "fao29",
+   "claim": "Barley: threshold 8.0 dS/m, yield loss 5.0% per dS/m",
+   "verdict": "supported",
+   "evidence": "FAO 29 Table 4, row 'Barley (Hordeum vulgare)': ECe 8.0 / 10 / 13 / 18 / 28 dS/m at 100/90/75/50/0% yield. Threshold = 8.0 (app 8.0). Slope from rounded end points = 100/(28-8.0) = 5.0 %/dS/m (app 5.0). App pair reproduces the row: 8.0 / 10.00 / 13.00 / 18.00 / 28.00 (FAO rounds to 2 significant figures). Maas & Hoffman 1977 manuscript table (USDA-ARS copy) gives A=8.0, B=5.0: identical.",
+   "fix": ""
+  },
+  {
+   "lesson": "stress",
+   "where": "h.h123 (sentence 1)",
+   "cite": "fao29",
+   "claim": "Salinity is the electrical conductivity of a saturated soil extract.",
+   "verdict": "supported",
+   "evidence": "FAO 29 Table 4 footnote 2: 'ECe means average root zone salinity as measured by electrical conductivity of the saturation extract of the soil ... (dS/m) at 25°C'. Also section 2.2: 'Salinity measurement is normally done on a saturation extract of the soil'.",
+   "fix": "Optional precision: 'Soil salinity is measured as the electrical conductivity of a saturated soil extract (ECe, in dS/m).' Irrigation-water salinity (ECw) is a different number: ECe is about 1.5 x ECw at a 15-20% leaching fraction."
+  },
+  {
+   "lesson": "stress",
+   "where": "h.h123 (sentence 2)",
+   "cite": "maas",
+   "claim": "Each crop tolerates salt up to a threshold, then loses a fixed share of yield for every extra unit.",
+   "verdict": "supported",
+   "evidence": "Maas & Hoffman 1977 manuscript (USDA-ARS P572), text before the Table: 'yield was not decreased significantly until a threshold salinity level was exceeded, and that yield decreased approximately linearly'; equation Y = 100 - B(ECe - A). FAO 29 eq. (10) repeats it.",
+   "fix": "Optional: add 'approximately' and that the straight line is reliable mainly between 50 and 100% yield (FAO 29 section 2.4.3 i: deviations occur 'at yields considerably less than 50 percent')."
+  },
+  {
+   "lesson": "stress",
+   "where": "h.h123 (sentence 3)",
+   "cite": "maas",
+   "claim": "Thresholds and slopes are from Maas & Hoffman ...",
+   "verdict": "partly",
+   "evidence": "10 of the 14 app pairs were read directly in the Maas & Hoffman 1977 manuscript table and are identical (bean, lettuce, maize, sugarcane, cabbage, tomato, soybean, wheat, cotton, barley); the page holding onion, potato, rice and peanut is missing from the scan. FAO 29 Table 4 footnote 1: 'Adapted from Maas and Hoffman (1977) and Maas (1984)'.",
+   "fix": "Thresholds and slopes are from Maas & Hoffman (1977), with later updates by Maas (1984), as tabulated in FAO Irrigation and Drainage Paper 29. (All 14 app values are unaffected.)"
+  },
+  {
+   "lesson": "stress",
+   "where": "h.h123 (sentence 3)",
+   "cite": "fao29",
+   "claim": "... as tabulated in FAO Irrigation and Drainage Paper 29.",
+   "verdict": "partly",
+   "evidence": "FAO 29 Table 4 tabulates the threshold (ECe at 100% yield) and ECe at 90/75/50/0% yield, not the slope itself. Section 2.4.3 i: 'The (b) value can be determined from Table 4'; Example 4 gives cotton b = 5.2. All 14 app pairs reproduce the Table 4 rows.",
+   "fix": "Thresholds are tabulated in FAO Irrigation and Drainage Paper 29 (Table 4); the slopes are the Maas & Hoffman values, which reproduce that table."
+  },
+  {
+   "lesson": "stress",
+   "where": "h.h123 (sentence 4)",
+   "cite": "fao29",
+   "claim": "Real losses also depend on climate, soil and variety.",
+   "verdict": "supported",
+   "evidence": "FAO 29 Table 4 footnote 1: 'Absolute tolerances vary depending upon climate, soil conditions and cultural practices.' Section 2.4.3 ii also discusses varieties and growth stage.",
+   "fix": ""
+  },
+  {
+   "lesson": "stress",
+   "where": "j.stress.items[0] Drought (part 1)",
+   "cite": "chaves",
+   "claim": "The first response is closing the leaf pores.",
+   "verdict": "partly",
+   "evidence": "Chaves 2003, section 'Stomatal control of gas exchange...': 'Stomatal closure, together with leaf growth inhibition, are among the earliest responses to drought'. 'Among the earliest', jointly with slower leaf growth, not 'the first'.",
+   "fix": "Among the first responses are closing the leaf pores and slowing leaf growth."
+  },
+  {
+   "lesson": "stress",
+   "where": "j.stress.items[0] Drought (part 2)",
+   "cite": "chaves",
+   "claim": "That saves water but stops food-making, so growth slows long before leaves wilt.",
+   "verdict": "partly",
+   "evidence": "'stomatal closure is the major cause for the decline of CO2 uptake during mild stress' (reduces, not stops). 'leaf growth is severely inhibited at the onset of drought'; stomata close 'even when shoot water status was maintained at high turgor'. Growth inhibition is its own early response, not only a result of less photosynthesis.",
+   "fix": "That saves water but cuts food-making, and leaf growth slows at the very start of a dry spell, before leaves wilt."
+  },
+  {
+   "lesson": "stress",
+   "where": "j.stress.items[1] Heat (part 1)",
+   "cite": "wahid",
+   "claim": "High temperature damages the food-making machinery ...",
+   "verdict": "partly",
+   "evidence": "Abstract only (full text not obtained): 'high temperature may adversely affect photosynthesis, respiration, water relations and membrane stability'. The abstract supports harm to photosynthesis but the 'machinery damage' detail (photosystem II, enzymes) could not be read.",
+   "fix": "High temperature harms photosynthesis and cell membranes ... (wording that the abstract supports)."
+  },
+  {
+   "lesson": "stress",
+   "where": "j.stress.items[1] Heat (part 2)",
+   "cite": "hatfield",
+   "claim": "... and makes the plant burn sugar faster than it earns it.",
+   "verdict": "partly",
+   "evidence": "Hatfield & Prueger 2015, section 1.3: 'Minimum air temperatures affect nighttime plant respiration rates and can potentially reduce biomass accumulation and crop yield'. It does not say respiration exceeds photosynthesis; Wahid abstract only lists respiration as affected.",
+   "fix": "Warm nights make the plant burn more of its sugar in respiration, which can cut growth and yield."
+  },
+  {
+   "lesson": "stress",
+   "where": "j.stress.items[1] Heat (part 3)",
+   "cite": "hatfield",
+   "claim": "Pollen is the weakest link.",
+   "verdict": "supported",
+   "evidence": "Hatfield & Prueger 2015, section 1.2: 'One of the more susceptible phenological stages to high temperatures is the pollination stage.' Abstract: 'Pollination is one of the most sensitive phenological stages to temperature extremes across all species'.",
+   "fix": ""
+  },
+  {
+   "lesson": "stress",
+   "where": "j.stress.items[2] Flooding (part 1)",
+   "cite": "bailey",
+   "claim": "Roots need oxygen. In waterlogged soil they suffocate within days ...",
+   "verdict": "partly",
+   "evidence": "Bailey-Serres & Voesenek 2008, 'Genetic diversity...' section: 'the ~10,000-fold-slower diffusion of O2 in water rapidly limits its availability for mitochondrial respiration'; 'Cells cope with this energy crisis by relying primarily on glycolysis and fermentation'. Oxygen shortage starts within minutes to hours; the review gives no 'within days' figure for root death.",
+   "fix": "Roots need oxygen. In waterlogged soil oxygen runs short within hours, the roots run short of energy, and if the water stays they die."
+  },
+  {
+   "lesson": "stress",
+   "where": "j.stress.items[2] Flooding (part 2)",
+   "cite": "bailey",
+   "claim": "... and then they cannot take up water or nutrients, so a flooded crop can look droughted and hungry.",
+   "verdict": "unsupported",
+   "evidence": "The review (full text searched for uptake, nutrient, wilt, drought, aquaporin) does not discuss water or nutrient uptake by flooded roots or drought-like symptoms; it covers the energy crisis, elongation/quiescence strategies, aerenchyma and rice Sub1. Introduction: flooding restricts 'ATP synthesis and carbohydrate resources'.",
+   "fix": "Keep the sentence only with another source for this part (the plant-water-relations textbook already cited as taiz, or a waterlogging review); cite bailey only for the oxygen and energy shortage. Suggested wording: 'Short of energy, the roots take up less water and nutrients, so a flooded crop can wilt and yellow as if it were dry and hungry.'"
+  },
+  {
+   "lesson": "stress",
+   "where": "j.stress.items[3] Salt (part 1)",
+   "cite": "munns",
+   "claim": "Salt in the soil holds on to water, so roots struggle to drink.",
+   "verdict": "supported",
+   "evidence": "Abstract only (full text paywalled): 'Plant growth responds to salinity in two phases: a rapid, osmotic phase that inhibits growth of young leaves'. FAO 29 section 2.2 independently: salts reduce 'water available to the crop' via osmotic potential.",
+   "fix": ""
+  },
+  {
+   "lesson": "stress",
+   "where": "j.stress.items[3] Salt (part 2)",
+   "cite": "munns",
+   "claim": "Later, salt builds up in the leaves and poisons them from the edges inward.",
+   "verdict": "partly",
+   "evidence": "Abstract only: '... and a slower, ionic phase that accelerates senescence of mature leaves'. 'Later' and 'builds up in leaves' fit; the abstract says it is the older (mature) leaves that die early. 'From the edges inward' could not be checked without the full text.",
+   "fix": "Later, salt builds up in the older leaves and makes them yellow and die early. To keep 'from the edges inward', add [[fao29]] as the source: FAO 29 section 4.1.2 (Sodium, t0234e05.htm) says 'Symptoms appear first on the older leaves, starting at the outer edges and ... move progressively inward'; chloride injury (4.1.1) starts at the leaf tips. Suggested: 'Later, salt builds up in the older leaves and burns them from the tips and edges inward.'"
+  },
+  {
+   "lesson": "stress",
+   "where": "j.stress.items[4] Too little light",
+   "cite": "taiz",
+   "claim": "Seedlings kept in the dark or deep shade grow tall, thin and pale ... This is etiolation.",
+   "verdict": "not_accessed",
+   "evidence": "Textbook (Taiz et al.), not available online; not attempted beyond the brief's instruction.",
+   "fix": ""
+  }
+ ],
+ "deeper": [
+  {
+   "lesson": "stress",
+   "cite": "hatfield",
+   "finding": "Flowering is when heat does the most harm. Maize pollen starts to lose viability above about 35 °C; in rice, pollen viability falls once the day's maximum passes about 33 °C and reaches zero near 40 °C.",
+   "location": "Section 1.2 'Temperature extremes in climate'",
+   "quote": "pollen viability and production declines as daytime maximum temperature (Tmax) exceeds 33 °C and ceases when Tmax exceeds 40 °C"
+  },
+  {
+   "lesson": "stress",
+   "cite": "hatfield",
+   "finding": "Rice flowers open at about 9 to 11 in the morning, and heat above 33 °C in the 1 to 3 hours after flowering harms grain set, so varieties that flower earlier in the cool of the morning escape some of the damage.",
+   "location": "Section 1.2 and Section 4 Conclusions",
+   "quote": "select varieties which shed their pollen in the early morning when temperatures are cooler"
+  },
+  {
+   "lesson": "stress",
+   "cite": "hatfield",
+   "finding": "Hot nights matter as well as hot days: warmer nights raise night-time respiration and can lower yield. In rice, higher night (minimum) temperatures reduced grain yield.",
+   "location": "Section 1.3 'Annual crops'",
+   "quote": "higher minimum temperatures reduced grain yield in rice"
+  },
+  {
+   "lesson": "stress",
+   "cite": "hatfield",
+   "finding": "A heat-stressed tomato plant can look healthy and still give no fruit: the leaves keep working but the pollen is dead, so flowers do not set. Stress of more than about 4 °C above the crop's optimum can cause severe loss or total failure.",
+   "location": "Section 1.3 'Annual crops'",
+   "quote": "Tomatoes under heat stress fail to produce viable pollen while their leaves remain active."
+  },
+  {
+   "lesson": "stress",
+   "cite": "bailey",
+   "finding": "Oxygen moves through water about 10,000 times more slowly than through air, which is why roots in waterlogged soil run out of oxygen so quickly.",
+   "location": "Section 'Genetic diversity of strategies to survive flooding' (p. 316-317)",
+   "quote": "the ~10,000-fold-slower diffusion of O2 in water rapidly limits its availability for mitochondrial respiration"
+  },
+  {
+   "lesson": "stress",
+   "cite": "bailey",
+   "finding": "Without oxygen a root cell gets only 2 to 4 units of energy (ATP) from each sugar instead of 30 to 36, so flooded roots burn through their sugar reserves and starve.",
+   "location": "Section 'Management of the energy crisis' (p. 318)",
+   "quote": "yielding 2 to 4 mol ATP per mol hexose as compared with 30 to 36 mol ATP"
+  },
+  {
+   "lesson": "stress",
+   "cite": "bailey",
+   "finding": "Submergence-tolerant rice (carrying the SUB1A gene) survives a flood by 'holding its breath': it stops stretching and saves its sugar until the water goes down, whereas ordinary rice stretches upward, uses up its reserves and dies if the flood is deep.",
+   "location": "Section 'Genetic diversity...' and Figure 2",
+   "quote": "confer submergence tolerance through a 'quiescence' strategy in which cell elongation and carbohydrate metabolism is repressed"
+  },
+  {
+   "lesson": "stress",
+   "cite": "chaves",
+   "finding": "In a mild dry spell the fall in photosynthesis is mostly due to closed leaf pores and recovers with water; damage inside the leaf's food-making machinery begins only when the leaf has lost about 30% of its water (relative water content below 70%).",
+   "location": "Section 'Photosynthetic metabolism under drought' (p. 243-244)",
+   "quote": "effects at the chloroplastic level would arise at tissue relative water content (RWC) below 70%"
+  },
+  {
+   "lesson": "stress",
+   "cite": "chaves",
+   "finding": "Cereals such as rice and wheat store sugars in the stem before flowering and move them into the grain; mild, controlled soil drying during grain filling increases this transfer.",
+   "location": "Section 'Whole-plant responses / escape and avoidance' (p. 240-242), citing Yang et al. 2001 on rice",
+   "quote": "This ability to mobilise reserves is increased in droughted plants"
+  },
+  {
+   "lesson": "stress",
+   "cite": "chaves",
+   "finding": "Even well-watered plants partly close their leaf pores around midday when the air is hot and dry, and this midday dip gets stronger under high light and heat.",
+   "location": "Section 'Stomatal control of gas exchange...' (p. 243)",
+   "quote": "midday depression of stomatal conductance is an important regulatory response to control water loss"
+  },
+  {
+   "lesson": "stress",
+   "cite": "fao29",
+   "finding": "Rule of thumb for irrigation water: after some seasons the soil ends up about 1.5 times as salty as the water (ECe = 1.5 x ECw) if 15-20% extra water drains through. With only 5% drainage the soil becomes about 3.2 times as salty as the water; with 30% it is about the same as the water.",
+   "location": "Section 2.2 equations (4)-(6); Table 3; Table 4 footnote 2",
+   "quote": "The relationship between soil salinity and water salinity (ECe = 1.5 ECw) assumes a 15-20 percent leaching fraction"
+  },
+  {
+   "lesson": "stress",
+   "cite": "fao29",
+   "finding": "Paddy rice keeps full yield up to a soil salinity of 3.0 dS/m (irrigation water about 2.0 dS/m), drops to 90% at 3.8, to half at 7.2, and gives nothing near 11 dS/m.",
+   "location": "Table 4, row 'Rice (paddy)'",
+   "quote": "Rice (paddy) 3.0 2.0 3.8 2.6 5.1 3.4 7.2 4.8 11 7.6"
+  },
+  {
+   "lesson": "stress",
+   "cite": "fao29",
+   "finding": "Seeds and seedlings are often more sensitive than the established crop: surface-soil salinity above about 4 dS/m can slow or stop germination, and rain or a pre-planting irrigation helps wash salt out of the seed zone.",
+   "location": "Section 2.4.3 ii 'Factors affecting tolerance'",
+   "quote": "greater than 4 ds/m, it may inhibit or delay germination and early seedling growth"
+  },
+  {
+   "lesson": "stress",
+   "cite": "fao29",
+   "finding": "Salt-tolerance classes by the soil salinity at which yield starts to fall: sensitive below 1.3 dS/m (bean, onion, carrot, okra, mango, citrus, avocado), moderately sensitive 1.3-3.0 (maize, rice, most vegetables), moderately tolerant 3.0-6.0 (soybean, sorghum, cowpea, papaya, pineapple), tolerant 6.0-10 (barley, cotton, date palm).",
+   "location": "Table 5 and the rating table after Figure 10 (section 2.4.3 i)",
+   "quote": "Sensitive < 1.3 ds/m; Moderately sensitive 1.3 - 3.0 ds/m; Moderately tolerant 3.0 - 6.0 ds/m; Tolerant 6.0 - 10.0 ds/m"
+  },
+  {
+   "lesson": "stress",
+   "cite": "munns",
+   "finding": "Salt harms a crop in two stages: within a short time the young leaves grow more slowly because water is harder to take up, and later the older leaves die early as salt accumulates in them. (Abstract only; full text not read.)",
+   "location": "Abstract",
+   "quote": "a rapid, osmotic phase that inhibits growth of young leaves, and a slower, ionic phase that accelerates senescence of mature leaves"
+  }
+ ],
+ "notes": "SALINITY TABLE RESULT: all 14 SAL pairs in src/app.js agree with FAO 29 Rev.1 Table 4 (t0234e03.htm, section 2.4.3). Thresholds are identical to the ECe-at-100% column. Slopes are the original Maas & Hoffman B values; FAO prints only 2 significant figures, so the slope recomputed from the rounded end points (100/(ECe0-ECe100)) can differ slightly (tomato 9.5 vs 9.9, rice 12.5 vs 12, sugarcane 5.8 vs 5.9, cabbage 9.8 vs 9.7, bean 18.9 vs 19, groundnut 29.4 vs 29), but each app pair reproduces every printed column of its row. No change to SAL is needed. EXTRA CROPS from FAO 29 Table 4 not in the app, as [crop, threshold ECe dS/m, slope %/dS/m computed as 100/(ECe0-ECe100) from the rounded table, ECe at 0% yield]: [[\"Cucumber\", 2.5, 13, 10], [\"Pepper (Capsicum annuum, includes chilli)\", 1.5, 14, 8.6], [\"Spinach\", 2.0, 7.7, 15], [\"Sweet potato\", 1.5, 11, 11], [\"Sweet corn\", 1.7, 12, 10], [\"Radish\", 1.2, 13, 8.9], [\"Carrot\", 1.0, 14, 8.1], [\"Broccoli\", 2.8, 8.9, 14], [\"Celery\", 1.8, 6.2, 18], [\"Turnip\", 0.9, 9.0, 12], [\"Squash, zucchini\", 4.7, 9.7, 15], [\"Squash, scallop\", 3.2, 16, 9.4], [\"Beet, red\", 4.0, 9.1, 15], [\"Cowpea (grain)\", 4.9, 12, 13], [\"Sorghum\", 6.8, 16, 13], [\"Broadbean\", 1.5, 9.5, 12], [\"Corn (forage)\", 1.8, 7.6, 15], [\"Cowpea (forage)\", 2.5, 11, 12], [\"Sudan grass\", 2.8, 4.3, 26], [\"Bermuda grass\", 6.9, 6.2, 23], [\"Sesbania\", 2.3, 6.8, 17], [\"Date palm\", 4.0, 3.6, 32], [\"Orange\", 1.7, 16, 8.0], [\"Grapefruit\", 1.8, 16, 8.0], [\"Grape\", 1.5, 9.5, 12], [\"Strawberry\", 1.0, 33, 4]]. Slopes here are computed from rounded end points, so they can differ by a few tenths from the original Maas values (e.g. spinach 7.6, broccoli 9.2, zucchini 9.4, sesbania 7.0, bermuda grass 6.4, red beet 9.0, cowpea 12 in Maas 1984). For fruit crops marked with footnote 11 (grapefruit, grape) tolerance is based on tree/vine growth, not yield; footnote 10: fruit data assume rootstocks that do not accumulate Na or Cl quickly. NOT in Table 4 (no numbers available there): eggplant, banana, mango, papaya, avocado, pineapple, okra, watermelon, cassava, oil palm, coconut. Table 5 (qualitative only, from Maas 1984) rates: eggplant, watermelon, muskmelon, pumpkin, cauliflower, kale = moderately sensitive; okra, mango, avocado, lime, lemon, pummelo, tangerine, passion fruit, rose apple = sensitive; papaya, pineapple = moderately tolerant. Banana, cassava, oil palm, coconut and durian do not appear in either table. ECe DEFINITION AND ECw RELATION: Table 4 footnote 2 (t0234e03.htm): ECe = 'average root zone salinity as measured by electrical conductivity of the saturation extract of the soil, reported in deciSiemens per metre (dS/m) at 25°C'; ECw = EC of the irrigation water; 'ECe = 1.5 ECw' 'assumes a 15-20 percent leaching fraction and a 40-30-20-10 percent water use pattern'. Section 2.2 (t0234e02.htm) equations (4)-(6): ECsw = 3 ECw; ECe = 1.5 ECw; ECsw = 2 ECe. Table 3 (t0234e02.htm) gives the concentration factor X in ECe = X·ECw for other leaching fractions: LF 0.05: 3.2; 0.10: 2.1; 0.15: 1.6; 0.20: 1.3; 0.25: 1.2; 0.30: 1.0; 0.40: 0.9; 0.50: 0.8. FAO warns the ECw relation does not hold where salt comes from a shallow water table. Footnote 1: in gypsiferous soils crops tolerate about 2 dS/m higher ECe. Footnote 3: the 0% value is a theoretical extrapolation. The straight line is validated mainly for 50-100% yield (section 2.4.3 i), so the app's 'predicts no harvest' / 'reaches zero near z dS/m' messages are extrapolations and could say 'in theory'. MAAS & HOFFMAN vs FAO: FAO Table 4 mixes Maas & Hoffman 1977 with Maas 1984 updates (e.g. cowpea is 1.3/14 in the 1977 manuscript but 4.9 threshold in FAO; sorghum has no number in 1977). For the app's 14 crops the 1977 values that could be read are identical to the app. The 1977 paper reports salinity in mmho/cm, numerically equal to dS/m. SOURCES NOT FULLY READ: wahid and munns (abstracts only). The bailey copy is a university-lab-hosted publisher PDF, not an official open-access version. BETTER SOURCES: the flooding card's 'cannot take up water or nutrients / looks droughted and hungry' is not in Bailey-Serres & Voesenek; it needs a waterlogging/root-function source. 'Leaf burn from the edges inward' for salt is directly supported by FAO 29 section 4.1.2 Sodium (t0234e05.htm: 'starting at the outer edges and, as the severity increases, move progressively inward between the veins'), so fao29 can be added to the salt card's citations (STRESS_REF index 3). Related uses of my keys in other lessons, not assigned here but noticed: h.h61 [[bailey]] says waterlogged roots 'stop taking up water and nutrients' (same gap as the flooding card: the review supports the energy shortage, not the uptake statement); h.h74 [[munns]] 'the flow stops or reverses and the plant wilts in wet soil' could only be compared with the abstract (osmotic phase), which does not mention wilting or reversed flow."
+}

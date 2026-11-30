@@ -10,4 +10,7 @@ It is available in English, Chinese (Simplified) and Bahasa Melayu, switchable f
 - `src/template.html` holds the markup and styles, `src/app.js` the logic, and `src/i18n/en.json`, `zh.json` and `ms.json` the text for each language.
 - After editing any of them, run `python3 build.py`. It checks that every language pack has the same structure as English, then regenerates `src/app.html` and `index.html`.
 
+- `research/citation-check/` holds the record of the citation check: for each cited claim, the verdict, a short supporting quote and where in the source it was found, plus which sources could be read in full, in part, or not at all.
+- `tools_apply_patch.py` applies a small set of text changes to one language pack.
+
 Facts, equations and parameter values are credited to their sources in the app's Sources tab (DOIs checked against Crossref).

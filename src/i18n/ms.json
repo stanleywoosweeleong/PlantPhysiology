@@ -31,7 +31,7 @@
   "h29": "<b>Tanaman</b>",
   "h30": "Padi, jagung, tebu, kelapa sawit, kelapa, pisang, halia",
   "h31": "Cili, terung, kacang, getah, durian, betik, ubi kayu",
-  "h32": "Ahli botani kini memecahkan kumpulan dikotiledon lama kepada beberapa kumpulan lagi, tetapi petua dua kumpulan ini masih sesuai untuk tanaman.[[apg]]",
+  "h32": "Ahli botani kini memecahkan kumpulan dikotiledon lama kepada beberapa kumpulan lagi. Kebanyakan tanaman berdaun lebar ialah eudikot, manakala beberapa tanaman, seperti lada hitam, avokado dan durian belanda, tergolong dalam cabang yang lebih tua.[[apg]] Untuk keputusan harian di kebun, petua dua kumpulan ini masih sesuai.",
   "h33": "Di kebun",
   "h34": "<b>Cantuman dan cantuman mata tunas</b> memerlukan kambium. Jadi ia berjaya pada pokok dikotiledon seperti durian, mangga dan getah, tetapi tidak pada pokok palma.",
   "h35": "<b>Pokok palma hanya ada satu titik tumbuh.</b> Jika umbut kelapa sawit atau kelapa mati, seluruh pokok akan mati.",
@@ -42,9 +42,9 @@
   "h40": "Dalam fotosintesis, daun menggunakan cahaya matahari untuk menukar karbon dioksida dari udara dan air dari tanah menjadi gula, lalu membebaskan oksigen. Gula inilah yang membina bijian, buah, akar dan ubi.",
   "h41": "Simulator daun membuat makanan <span class=\"tag\">Model ilustrasi</span>",
   "h42": "Bentuk lengkung mengikut Marshall &amp; Biscoe[[marshall]]; kecekapan penggunaan cahaya dan kesan suhu mengikut Ehleringer &amp; Björkman[[ehleringer]] dan Sage &amp; Kubien.[[sage]] Tindak balas terhadap karbon dioksida mengikut Ainsworth &amp; Long.[[ainsworth]] Cahaya matahari penuh waktu tengah hari ialah kira-kira 2000 unit (µmol cahaya bagi setiap m² sesaat).",
-  "h43": "Lebih banyak cahaya memberi lebih banyak gula, tetapi hanya sampai satu tahap. Sehelai daun sudah penuh pada cahaya yang jauh lebih rendah daripada matahari penuh. Selepas itu, ada perkara lain yang menahannya: suhu, air, atau nutrien seperti nitrogen, yang diperlukan daun untuk membina jentera pembuat gulanya.[[farquhar]][[evans]]",
-  "h44": "Klorofil, iaitu pigmen hijau, menangkap cahaya. Daun memerlukan nitrogen dan magnesium untuk membina klorofil, dan ferum untuk menghasilkannya. Jadi daun yang pucat ialah kilang yang lemah.[[marschner]] Karbon dioksida ialah bahan mentahnya. Udara hanya mengandungi kira-kira 0.04% karbon dioksida, dan dalam cahaya terang bekalan yang sedikit inilah yang sering menahan daun.[[ainsworth]]",
-  "h45": "Tanaman terbahagi kepada dua jenis utama. <b>Tanaman C3</b> (padi, kacang soya, cili, tomato, kelapa sawit) paling sesuai dengan cuaca sederhana hingga panas. <b>Tanaman C4</b> (jagung, tebu, sorgum, sekoi) mempunyai pam tambahan yang memekatkan karbon dioksida di dalam daun, jadi ia terus bekerja dalam cahaya terik dan cuaca panas.[[sage]][[ehleringer]]",
+  "h43": "Lebih banyak cahaya memberi lebih banyak gula, tetapi hanya sampai satu tahap. Sehelai daun mula penuh pada kira-kira satu perempat daripada cahaya matahari penuh.[[zhu]] Selepas itu, ada perkara lain yang menahannya: suhu, air, atau nutrien seperti nitrogen, yang diperlukan daun untuk membina jentera pembuat gulanya.[[farquhar]][[evans]]",
+  "h44": "Klorofil, iaitu pigmen hijau, menangkap cahaya. Daun memerlukan nitrogen dan magnesium untuk membina klorofil, dan ferum untuk menghasilkannya. Jadi daun yang pucat ialah kilang yang lemah.[[marschner]] Karbon dioksida ialah bahan mentahnya. Udara hanya mengandungi kira-kira 0.04% karbon dioksida, dan dalam cahaya terang bekalan yang sedikit inilah yang sering menahan daun C3. Dalam ujian di ladang terbuka, menambah karbon dioksida kira-kira separuh lagi menaikkan fotosintesis dalam cahaya terang kira-kira satu pertiga pada tumbuhan C3, tetapi hanya kira-kira satu persepuluh pada tumbuhan C4.[[ainsworth]]",
+  "h45": "Tanaman terbahagi kepada dua jenis utama. <b>Tanaman C3</b> (padi, gandum, kacang soya) paling sesuai dengan cuaca sederhana hingga panas. <b>Tanaman C4</b> (jagung, tebu, sorgum) mempunyai pam tambahan yang memekatkan karbon dioksida di dalam daun, jadi ia terus bekerja dalam cahaya terik dan cuaca panas.[[zhu]][[sage]][[ehleringer]]",
   "h46": "Tanaman yang sihat pun hanya menukar beberapa peratus cahaya matahari yang diterimanya menjadi bahan tumbuhan. Jadi setiap hari daun yang hilang adalah kerugian.[[zhu]]",
   "h47": "Di kebun",
   "h48": "Tanam pada jarak yang membolehkan kanopi cepat bertaut, tetapi tidak sampai daun bawah terlindung teruk.",
@@ -56,11 +56,11 @@
   "h54": "Respirasi: cara pokok membelanjakan gulanya",
   "h55": "Membuat gula hanyalah separuh cerita. Setiap sel hidup membakar gula dengan oksigen untuk mendapat tenaga bagi pertumbuhan dan penyelenggaraan. Inilah respirasi, dan ia berjalan siang dan malam.",
   "h56": "Belanjawan gula sehari <span class=\"tag\">Model ilustrasi</span>",
-  "h57": "Siang 12 jam dan malam 12 jam untuk tanaman C3 seperti padi. Respirasi seluruh pokok diskalakan supaya berada dalam julat yang dilaporkan oleh Amthor[[amthor]], dengan kesan suhu daripada Atkin &amp; Tjoelker.[[atkin]] Unit adalah relatif.",
+  "h57": "Siang 12 jam dan malam 12 jam untuk tanaman C3 seperti padi. Respirasi seluruh pokok diskalakan supaya berada dalam julat yang dilaporkan oleh Amthor[[amthor]], dan ia meningkat mengikut petua biasa, iaitu berganda bagi setiap kenaikan 10 °C. Tumbuhan sebenar bertindak balas kurang curam dalam cuaca panas dan menyesuaikan diri dengan suhu tempat ia tumbuh.[[atkin]] Unit adalah relatif.",
   "h58": "Hanya bahagian hijau yang terkena cahaya membuat gula. Akar, batang, bunga, buah dan biji semuanya membelanjakannya. Sepanjang satu musim, tanaman menggunakan sebahagian besar gula yang dibuatnya, selalunya satu pertiga hingga separuh, hanya untuk terus hidup dan membina tisu baharu.[[amthor]]",
   "h59": "Pokok hanya membesar apabila ia membuat lebih banyak daripada yang dibelanjakan. Aras cahaya ketika kedua-duanya sama ialah <b>titik keseimbangan</b>. Anda boleh melihatnya pada carta dalam Pelajaran 2, di tempat lengkung melintasi sifar.",
-  "h60": "Respirasi semakin laju apabila cuaca panas, kira-kira berganda bagi setiap kenaikan 10 °C dalam julat biasa.[[atkin]] Fotosintesis berhenti apabila matahari terbenam tetapi respirasi tidak, jadi malam yang panas merugikan. Dalam satu kajian padi jangka panjang, hasil bijian jatuh kira-kira 10% bagi setiap kenaikan 1 °C suhu malam.[[peng]]",
-  "h61": "Akar juga berespirasi, dan ia memerlukan oksigen dari ruang udara di dalam tanah. Dalam tanah yang bertakung air atau padat, akar kekurangan tenaga dan berhenti menyerap air dan nutrien.[[bailey]]",
+  "h60": "Respirasi semakin laju apabila cuaca panas. Petua kasar yang biasa ialah berganda bagi setiap kenaikan 10 °C, walaupun kenaikannya lebih landai dalam keadaan panas dan tumbuhan menyesuaikan diri sedikit sebanyak apabila panas itu berpanjangan.[[atkin]] Fotosintesis berhenti apabila matahari terbenam tetapi respirasi tidak, jadi malam yang panas merugikan. Dalam satu kajian padi jangka panjang di Filipina, hasil bijian musim kering jatuh kira-kira 10% bagi setiap kenaikan 1 °C suhu malam, walaupun para penyelidik tidak dapat memastikan bahawa respirasi sahaja yang menjadi puncanya.[[peng]]",
+  "h61": "Akar juga berespirasi, dan ia memerlukan oksigen dari ruang udara di dalam tanah. Dalam tanah yang bertakung air, akar kekurangan oksigen dan terpaksa bergantung pada cara mendapatkan tenaga yang jauh kurang cekap.[[bailey]]",
   "h62": "Di kebun",
   "h63": "Pastikan tanah gembur dan bersaliran baik supaya akar boleh bernafas. Batas tinggi membantu pada musim hujan.",
   "h64": "Elakkan teduhan yang teruk dan tanaman yang terlalu rapat. Daun yang menerima cahaya di bawah titik keseimbangan lebih banyak merugikan pokok daripada menguntungkannya.",
@@ -72,16 +72,16 @@
   "h70": "Sel akar dalam air tanah <span class=\"tag\">Osmosis</span>",
   "h71": "Lakaran pengajaran bagi satu sel. Hubungan air tumbuhan mengikut Taiz et al.[[taiz]]; kesan garam mengikut Munns &amp; Tester.[[munns]]",
   "h72": "Meter kuasa pengering udara <span class=\"tag\">Formula FAO-56</span>",
-  "h73": "Dikira dengan persamaan tekanan wap tepu dalam FAO Irrigation and Drainage Paper 56.[[fao56]] Jalur berwarna ialah petua kasar untuk pengajaran. Julat selesa berbeza antara tanaman.[[grossiord]]",
-  "h74": "Air bergerak merentasi membran sel akar ke arah bahagian yang mempunyai lebih banyak bahan terlarut. Sel akar biasanya lebih kaya dengan gula dan garam terlarut berbanding air tanah, jadi air mengalir masuk dan mengekalkan sel dalam keadaan segah.[[maurel]][[taiz]] Jika air tanah menjadi lebih masin daripada akar, aliran itu berhenti atau berpatah balik, dan pokok layu walaupun tanah basah.[[munns]]",
+  "h73": "Dikira dengan persamaan tekanan wap tepu dalam FAO Irrigation and Drainage Paper 56.[[fao56]] Jalur berwarna ialah petua kasar kami sendiri untuk pengajaran, bukan had yang diukur. Kuat atau lemahnya tindak balas tumbuhan terhadap udara kering berbeza antara spesies, malah antara varieti.[[grossiord]]",
+  "h74": "Air bergerak merentasi membran sel akar ke arah bahagian yang mempunyai lebih banyak bahan terlarut. Sel akar biasanya lebih kaya dengan gula dan garam terlarut berbanding air tanah, jadi air mengalir masuk dan mengekalkan sel dalam keadaan segah.[[maurel]][[taiz]] Jika air tanah masin, akar lebih sukar menarik air masuk, dan tindak balas pertama pokok ialah memperlahankan pertumbuhan daun mudanya.[[munns]]",
   "h75": "Air keluar melalui liang halus yang dipanggil <b>stomata</b>. Liang yang sama membenarkan karbon dioksida masuk. Jadi pokok terpaksa memilih: buka liang untuk mendapat makanan, atau tutup liang untuk menjimatkan air. Ia tidak boleh membuat kedua-duanya.[[buckley]][[taiz]]",
   "h76": "Penyejatan dari daun menarik air naik dari akar dalam bentuk turus air yang tidak terputus di dalam batang. Pam tidak diperlukan. Jika tanah terlalu kering, turus air itu terputus dan daun layu.[[tyree]]",
-  "h77": "Kuat atau lemahnya tarikan udara bergantung pada <b>kuasa pengeringnya</b> (defisit tekanan wap, VPD): udara panas dan kering menarik dengan kuat; udara sejuk dan lembap hampir tidak menarik. Angin dan cahaya terik menguatkan lagi tarikan itu. Apabila tarikan terlalu kuat, pokok menutup liangnya dan berhenti membesar, walaupun tanah basah.[[grossiord]]",
+  "h77": "Kuat atau lemahnya tarikan udara bergantung pada <b>kuasa pengeringnya</b> (defisit tekanan wap, VPD): udara panas dan kering menarik dengan kuat; udara sejuk dan lembap hampir tidak menarik. Angin dan cahaya terik menguatkan lagi tarikan itu.[[fao56]] Apabila tarikan kuat, pokok mengecilkan liangnya untuk menjimatkan air. Ini juga mengurangkan karbon dioksida yang masuk, jadi pembuatan gula dan pertumbuhan menjadi perlahan, walaupun tanah lembap.[[grossiord]]",
   "h78": "Di kebun",
   "h79": "Jangan sekali-kali longgokkan baja pada batang atau akar, dan siram selepas membaja. Larutan baja yang pekat menarik air keluar dari sel akar. Inilah yang dipanggil pokok terbakar kerana baja.",
   "h80": "Siram sebelum waktu paling panas, supaya pokok masuk ke waktu petang dengan bekalan air yang penuh.",
   "h81": "Daun bergulung atau layu pada tengah hari walaupun tanah lembap berpunca daripada udara, bukan tanah. Jaring teduhan, penahan angin dan sungkupan membantu.",
-  "h82": "Dalam cuaca lembap dan tidak berangin, penghantaran kalsium ke buah menjadi perlahan kerana kalsium hanya bergerak bersama aliran air. Ini salah satu punca reput hujung buah dan hujung daun hangus.[[white]]",
+  "h82": "Kalsium hanya bergerak bersama aliran air dan tidak boleh dipindahkan kemudian keluar dari daun tua. Bahagian yang kehilangan sedikit air, seperti buah dan daun muda di bahagian dalam, boleh kekurangan kalsium. Ini salah satu punca reput hujung buah dan hujung daun hangus.[[white]]",
   "h83": "Udara yang sangat lembap membuatkan daun sentiasa basah dan menggalakkan penyakit kulat. Buka kanopi supaya udara dapat mengalir.",
   "h84": "Pelajaran 5",
   "h85": "Pengangkutan: menghantar gula ke tempat yang memerlukannya",
@@ -101,9 +101,9 @@
   "h99": "Nutrien: makanan pokok",
   "h100": "Tumbuhan memerlukan 17 unsur. Tiga datang dari udara dan air. Empat belas lagi datang dari tanah, dan kekurangan mana-mana satu unsur akan mengehadkan seluruh tanaman.",
   "h101": "Tong: apa yang menahan hasil anda? <span class=\"tag\">Hukum minimum</span>",
-  "h102": "Sesuatu unsur dikatakan perlu apabila tumbuhan tidak dapat melengkapkan hidupnya tanpa unsur itu dan tiada unsur lain yang boleh menggantikannya.[[arnon]] Nikel ialah unsur terakhir yang masuk ke dalam senarai ini.[[brown]]",
-  "h103": "<b>Hukum minimum</b> yang lama menyatakan bahawa hasil ditentukan oleh nutrien yang paling kurang bekalannya, seperti tong yang hanya boleh diisi setakat bilah tong yang paling pendek.[[ploeg]] Ini satu gambaran ringkas, kerana nutrien juga saling mempengaruhi, tetapi ia petua pertama yang baik.",
-  "h104": "pH tanah mengubah banyaknya setiap nutrien yang dapat dicapai oleh akar. Carta popular tentang ketersediaan nutrien mengikut pH hanyalah panduan kasar, jadi ujian tanah lebih bernilai daripada carta itu.[[hartemink]]",
+  "h102": "Sesuatu unsur dikatakan perlu apabila tumbuhan tidak dapat melengkapkan hidupnya tanpa unsur itu dan tiada unsur lain yang boleh menggantikannya.[[arnon]] Nikel ialah unsur terbaharu yang masuk ke dalam senarai ini: ia dibuktikan perlu pada tahun 1987.[[brown]]",
+  "h103": "<b>Hukum minimum</b> yang lama, yang mula-mula dinyatakan oleh Carl Sprengel pada tahun 1828 dan dimasyhurkan oleh Liebig, menyatakan bahawa hasil ditentukan oleh nutrien yang paling kurang bekalannya.[[ploeg]] Ia sering digambarkan sebagai tong yang hanya boleh diisi setakat bilah tong yang paling pendek. Ini satu gambaran ringkas, kerana nutrien juga saling mempengaruhi, tetapi ia petua pertama yang baik.",
+  "h104": "pH tanah mempengaruhi banyaknya setiap nutrien yang dapat dicapai oleh akar, tetapi bukan dengan cara yang mudah. Satu ulasan kajian baru-baru ini berhujah bahawa carta popular tentang ketersediaan nutrien mengikut pH mempunyai terlalu banyak pengecualian untuk dijadikan pegangan, jadi ujian tanah lebih bernilai daripada carta itu.[[hartemink]]",
   "h105": "Di kebun",
   "h106": "Cari bilah tong yang paling pendek sebelum membeli baja. Nitrogen tambahan tidak akan membetulkan kekurangan kalium.",
   "h107": "Lihat <b>di mana</b> simptom muncul. Sesetengah nutrien boleh bergerak di dalam pokok, jadi pokok mengambilnya dari daun tua untuk memberi makan daun baharu. Nutrien lain tidak boleh bergerak, jadi daun muda yang terjejas dahulu.[[marschner]]",
@@ -112,7 +112,7 @@
   "h110": "Simptom biasa diringkaskan daripada Marschner's Mineral Nutrition of Higher Plants[[marschner]] dan Taiz et al.[[taiz]] Lukisan daun dipermudahkan. Rupa simptom berbeza mengikut tanaman dan varieti.",
   "h111": "Pelajaran 7",
   "h112": "Hormon: pesanan dalaman pokok",
-  "h113": "Tumbuhan tidak mempunyai saraf. Sebaliknya, ia menghantar pesanan kimia. Lima hormon klasik menentukan masa untuk membesar, bercabang, masak, berehat atau berhenti.[[santner]][[davies]]",
+  "h113": "Tumbuhan tidak mempunyai saraf. Sebaliknya, ia menghantar pesanan kimia yang dipanggil hormon. Lima hormon klasik menentukan masa untuk membesar, bercabang, masak, berehat atau berhenti, dan sekurang-kurangnya lima jenis lagi telah ditemui sejak itu.[[santner]][[davies]]",
   "h114": "Pilih satu amalan kebun. Lihat pesanan yang anda hantar. <span class=\"tag\">Ketik untuk cuba</span>",
   "h115": "Di kebun",
   "h116": "Banyak perkara yang sudah lama diamalkan petani, seperti memangkas, mencantas pucuk dan bilik pemeraman, berkesan kerana mengubah imbangan hormon.",
@@ -122,7 +122,7 @@
   "h120": "Tekanan: apabila kilang menjadi perlahan",
   "h121": "Kemarau, panas, banjir, garam dan teduhan yang teruk semuanya mengurangkan hasil, selalunya sebelum anda nampak apa-apa yang tidak kena. Apabila anda tahu apa yang sedang berlaku dalam pokok, anda boleh bertindak awal.",
   "h122": "Kalkulator garam dan hasil <span class=\"tag\">Model Maas–Hoffman</span>",
-  "h123": "Kemasinan ialah kekonduksian elektrik bagi ekstrak tanah tepu. Setiap tanaman tahan garam hingga satu had, kemudian kehilangan bahagian hasil yang tetap bagi setiap unit tambahan. Nilai had dan kecerunan diambil daripada Maas &amp; Hoffman[[maas]] seperti yang dijadualkan dalam FAO Irrigation and Drainage Paper 29.[[fao29]] Kerugian sebenar juga bergantung pada iklim, tanah dan varieti.",
+  "h123": "Kemasinan ialah kekonduksian elektrik bagi ekstrak tanah tepu. Setiap tanaman tahan garam hingga satu had, kemudian kehilangan bahagian hasil yang tetap bagi setiap unit tambahan. Nilai had dijadualkan dalam FAO Irrigation and Drainage Paper 29[[fao29]], dan kecerunan ialah nilai Maas &amp; Hoffman yang menghasilkan semula jadual itu.[[maas]] Kerugian sebenar juga bergantung pada iklim, tanah dan varieti.",
   "h124": "Uji diri anda",
   "h125": "Kuiz kebun",
   "h126": "Soalan daripada kesemua lapan pelajaran. Ketik satu jawapan untuk melihat sama ada ia betul dan sebabnya.",
@@ -132,7 +132,7 @@
   "h130": "Monokotiledon",
   "h131": "Dikotiledon",
   "h132": "Tanaman seterusnya",
-  "h133": "Tanaman C3 (padi, cili)",
+  "h133": "Tanaman C3 (padi, kacang soya)",
   "h134": "Tanaman C4 (jagung, tebu)",
   "h135": "Cahaya matahari pada daun",
   "h136": "Suhu daun",
@@ -177,7 +177,14 @@
    "menu": "Semua pelajaran",
    "close": "Tutup",
    "deeper": "Lebih mendalam: apa yang ditemui oleh kajian",
-   "deeperNote": "Angka-angka ini datang daripada kajian yang dipetik. Ia terpakai bagi tanaman dan tempat yang diukur."
+   "deeperNote": "Angka-angka ini datang daripada kajian yang dipetik. Ia terpakai bagi tanaman dan tempat yang diukur.",
+   "chkIntro": "Setiap sumber ditanda untuk menunjukkan sejauh mana fakta pelajaran yang merujuknya telah dibandingkan dengan sumber itu.",
+   "chk": {
+    "full": "Disemak dengan teks penuh",
+    "partial": "Disemak dengan sebahagian teks",
+    "abstract": "Disemak dengan ringkasan sahaja",
+    "none": "Belum disemak dengan sumber"
+   }
   },
   "views": [
    [
@@ -430,7 +437,7 @@
    "mWeak": "Tarikan lemah. Aliran air melalui pokok perlahan, daun kekal lembap, dan penghantaran kalsium ke buah dan daun muda berkurang. Awasi penyakit kulat.",
    "mOk": "Selesa. Liang boleh kekal terbuka, jadi pokok dapat membuat makanan dan menyejukkan dirinya dengan baik, asalkan tanah ada air.",
    "mStrong": "Tarikan kuat. Tanaman cepat menggunakan air. Banyak tanaman mula menutup liangnya sekitar tengah hari, lalu pertumbuhan menjadi perlahan.",
-   "mVery": "Tarikan sangat kuat. Kebanyakan tanaman menutup liangnya untuk terus hidup. Pembuatan makanan terhenti dan daun menjadi panas, walaupun tanah basah.",
+   "mVery": "Tarikan sangat kuat. Kebanyakan tanaman mengecilkan liangnya dengan ketara untuk menjimatkan air. Pembuatan makanan menjadi sangat perlahan dan daun menjadi panas, walaupun tanah basah.",
    "open": "Liang buka",
    "closing": "Liang menutup",
    "shut": "Liang tutup",
@@ -585,22 +592,22 @@
    "items": [
     [
      "Kemarau",
-     "Tindak balas pertama ialah menutup liang daun. Ini menjimatkan air tetapi menghentikan pembuatan makanan, jadi pertumbuhan menjadi perlahan lama sebelum daun layu.",
+     "Antara tindak balas pertama ialah menutup liang daun dan memperlahankan pertumbuhan daun. Ini menjimatkan air tetapi mengurangkan pembuatan makanan, jadi pertumbuhan menjadi perlahan sebelum daun layu.",
      "guna sungkupan, utamakan pengairan semasa berbunga dan semasa pengisian bijian atau buah, kawal rumpai yang berebut air."
     ],
     [
      "Panas",
-     "Suhu tinggi merosakkan jentera pembuat makanan dan membuatkan pokok membakar gula lebih cepat daripada yang diperolehnya. Debunga ialah bahagian yang paling lemah.",
+     "Suhu tinggi menjejaskan fotosintesis, dan malam yang panas membuatkan pokok membakar lebih banyak gulanya dalam respirasi. Debunga ialah bahagian yang paling lemah.",
      "ubah tarikh menanam, pastikan tanaman cukup air supaya dapat menyejukkan dirinya, guna varieti yang tahan panas."
     ],
     [
      "Banjir",
-     "Akar memerlukan oksigen. Dalam tanah bertakung air, akar lemas dalam beberapa hari, kemudian tidak dapat menyerap air atau nutrien. Sebab itu tanaman yang ditenggelami air boleh kelihatan seperti kekeringan dan kelaparan.",
+     "Akar memerlukan oksigen. Dalam tanah bertakung air, oksigen berkurangan dalam masa beberapa jam, akar kekurangan tenaga, dan jika air terus bertakung akar akan mati.",
      "saliran, batas tinggi, dan tambahan baja nitrogen selepas air surut."
     ],
     [
      "Garam",
-     "Garam di dalam tanah memegang air, jadi akar sukar menyerapnya. Kemudian garam terkumpul di dalam daun dan meracuninya dari tepi ke tengah.",
+     "Garam di dalam tanah memegang air, jadi akar sukar menyerapnya. Kemudian garam terkumpul di dalam daun tua dan menghanguskannya dari tepi luar ke tengah.",
      "uji air pengairan, larut lesapkan garam dengan air yang baik jika saliran mengizinkan, pilih tanaman yang tahan garam."
     ],
     [
@@ -625,7 +632,16 @@
     "Kacang soya",
     "Gandum",
     "Kapas",
-    "Barli"
+    "Barli",
+    "Lobak merah",
+    "Cili",
+    "Keledek",
+    "Jagung manis",
+    "Oren",
+    "Bayam",
+    "Timun",
+    "Kacang mata hitam",
+    "Sorgum"
    ],
    "axisX": "Kemasinan tanah (dS/m)",
    "axisY": "Hasil (%)",
@@ -666,7 +682,7 @@
      "Tanaman mana yang terus bekerja paling baik dalam cahaya terik dan cuaca panas?",
      [
       "Padi (C3)",
-      "Cili (C3)",
+      "Kacang soya (C3)",
       "Jagung (C4)"
      ],
      "Tanaman C4 memekatkan karbon dioksida di dalam daun, sesuai untuk cuaca panas dan cahaya terang."
@@ -755,14 +771,50 @@
    ]
   },
   "deeper": {
-   "plant": [],
-   "light": [],
-   "respiration": [],
-   "water": [],
-   "transport": [],
-   "nutrients": [],
+   "plant": [
+    "Bukan semua tanaman berdaun lebar ialah dikotiledon mengikut pengertian moden. Lada hitam, avokado, kayu manis, buah pala dan durian belanda berada pada cabang lebih tua yang dipanggil magnoliid, berasingan daripada monokotiledon dan juga daripada kumpulan utama berdaun lebar.[[apg]]",
+    "Tumbuhan berbunga kini dikelaskan kepada 64 order dan 416 famili berdasarkan bukti DNA. Palma dan rumput, termasuk padi dan jagung, ialah order monokotiledon yang berasingan.[[apg]]"
+   ],
+   "light": [
+    "Di atas kertas, paling banyak tenaga matahari yang dapat ditukar oleh tanaman menjadi bahan tumbuhan ialah kira-kira 4.6% bagi tanaman C3 dan 6% bagi tanaman C4. Tanaman terbaik yang diukur di ladang mencapai kira-kira satu pertiga daripada nilai itu.[[zhu]]",
+    "Daun menggunakan cahaya lemah dengan baik dan cahaya kuat dengan teruk. Dalam cahaya matahari penuh, kurang daripada satu persepuluh cahaya yang ditangkapnya benar-benar digunakan. Sebab itu kanopi yang membahagikan cahaya kepada banyak daun lebih baik daripada kanopi yang daun atasnya mengambil semua cahaya.[[zhu]]",
+    "Satu titisan padi yang berbatang pendek dan berdaun tegak memberi kira-kira 30% lebih banyak bijian berbanding jenis biasa apabila ditanam rapat, kerana cahaya sampai ke daun bawah.[[zhu]]",
+    "Dalam ujian di ladang terbuka dengan karbon dioksida kira-kira satu setengah kali paras biasa, hasil tanaman naik hanya kira-kira 17% secara purata, dan kenaikan itu hilang apabila baja nitrogen rendah.[[ainsworth]]",
+    "Dalam cuaca panas, daun C3 membazirkan lebih banyak usahanya kerana oksigen mengganggu penangkapan karbon dioksida. Kerugiannya 14% pada 14 °C tetapi 47% pada 38 °C. Daun C4 tidak menunjukkan kerugian seperti itu.[[ehleringer]]"
+   ],
+   "respiration": [
+    "Di ladang penyelidikan tempat kajian padi itu dijalankan, malam menjadi panas kira-kira tiga kali lebih cepat daripada siang. Antara tahun 1979 dan 2003, purata suhu minimum malam naik 1.13 °C dan purata suhu maksimum siang naik 0.35 °C.[[peng]]",
+    "Malam yang lebih panas mengecilkan seluruh pokok padi, bukan bijian sahaja. Jumlah bahan kering jatuh kira-kira 10% bagi setiap 1 °C, dengan tangkai dan spikelet yang lebih sedikit. Siang yang lebih panas tidak menunjukkan kaitan seperti itu.[[peng]]",
+    "Kesan itu hanya kelihatan pada musim kering. Pada musim hujan, tiada kaitan ditemui.[[peng]]",
+    "Tanaman bijirin menggunakan kira-kira 30 hingga 60% daripada fotosintesis semusim untuk respirasi. Hutan lembap tropika menggunakan 66 hingga 88%, kerana kayu, akar dan daun yang banyak memerlukan kos yang tinggi untuk terus hidup.[[amthor]]"
+   ],
+   "water": [
+    "Keperluan air tanaman boleh dianggarkan sebagai faktor tanaman didarab dengan air yang digunakan oleh permukaan rumput yang cukup air. Pada pertumbuhan penuh, faktor itu kira-kira 1.20 bagi padi dan jagung, 1.25 bagi tebu, 1.15 bagi tomato, 1.10 hingga 1.20 bagi pisang, dan 1.00 bagi palma, timun dan salad.[[fao56]]",
+    "Tanaman berbeza dari segi banyaknya air simpanan tanah yang boleh digunakan sebelum ia mula terjejas: padi kira-kira 20%, salad 30%, pisang 35%, tomato 40%, jagung 55%, tebu dan palma 65%. Pada hari yang panas dan kering, tekanan bermula lebih awal.[[fao56]]",
+    "Panas menaikkan kuasa pengering udara dengan mendadak walaupun kelembapan tidak berubah. Pada kelembapan tetap 20%, kenaikan suhu dari 25 °C ke 35 °C menaikkannya dari 2.5 ke 4.5 kPa.[[grossiord]]",
+    "Dalam udara kering, tanaman sering menggunakan lebih banyak air, bukan kurang. Liang mengecil, tetapi jumlah kehilangan air masih cenderung meningkat, jadi tanah kering lebih cepat.[[grossiord]]",
+    "Kalsium masuk ke dalam saluran air pokok hanya di bahagian paling hujung akar. Hujung akar yang rosak atau kurang subur bermakna kurang kalsium untuk buah, walaupun tanah kaya dengan kalsium.[[white]]"
+   ],
+   "transport": [
+    "Daun matang yang sihat menyimpan sedikit sahaja daripada apa yang dibuatnya. Sehingga kira-kira 80% karbon yang diikatnya dihantar keluar melalui floem.[[lemoine]]",
+    "Pada gandum, jagung dan kacang soya, hasil biasanya dihadkan oleh bilangan bijian yang terbentuk dan sebesar mana bijian itu boleh membesar, bukan oleh banyaknya gula yang boleh dibuat oleh daun. Oleh itu, tekanan semasa berbunga amat merugikan.[[smith]]",
+    "Perosak dan penyakit bertindak sebagai sinki tambahan. Pada gandum yang dijangkiti karat daun, kulat itu mengambil gula mendahului bijian yang sedang berisi.[[lemoine]]",
+    "Memotong gelang floem hampir menghentikan gula daripada sampai ke akar. Dalam satu eksperimen, menggelang batang mengurangkan penghantaran ke akar sebanyak 95%.[[lemoine]]",
+    "Tekanan yang menggerakkan aliran itu telah diukur. Pada pokok menjalar sepanjang 7.5 m, tekanannya kira-kira 1.08 MPa di dalam floem daun dan 0.59 MPa di akar, iaitu beberapa kali ganda tekanan dalam tayar kereta.[[knoblauch]]"
+   ],
+   "nutrients": [
+    "Kekurangan nitrogen atau fosforus membuatkan pokok menghantar lebih banyak gulanya ke akar. Kekurangan magnesium atau kalium memberi kesan sebaliknya: gula tersekat di dalam daun kerana pemuatan ke dalam floem gagal, jadi akar dan buah kelaparan.[[lemoine]]"
+   ],
    "hormones": [],
-   "stress": []
+   "stress": [
+    "Masa berbunga ialah masa panas paling memudaratkan. Debunga jagung mula hilang daya hidupnya di atas kira-kira 35 °C. Pada padi, daya hidup debunga menurun apabila suhu maksimum siang melebihi kira-kira 33 °C dan menjadi sifar hampir 40 °C.[[hatfield]]",
+    "Pokok tomato yang tertekan oleh panas boleh kelihatan sihat tetapi tetap tidak berbuah. Daunnya terus bekerja tetapi debunganya sudah mati.[[hatfield]]",
+    "Oksigen bergerak melalui air kira-kira 10,000 kali lebih perlahan berbanding melalui udara. Sebab itu akar di dalam tanah bertakung air cepat kehabisan oksigen. Tanpa oksigen, sel akar hanya mendapat 2 hingga 4 unit tenaga daripada setiap gula, bukannya 30 hingga 36.[[bailey]]",
+    "Padi yang tahan banjir terus hidup dengan menghentikan pertumbuhan dan menyimpan gulanya sehingga air surut. Padi biasa memanjang ke atas, menghabiskan simpanannya dan mati jika banjir itu dalam.[[bailey]]",
+    "Dalam musim kering yang ringan, penurunan pembuatan makanan kebanyakannya berpunca daripada liang yang tertutup dan pulih selepas disiram. Kerosakan berkekalan di dalam daun bermula hanya apabila daun telah kehilangan kira-kira 30% airnya.[[chaves]]",
+    "Selepas beberapa musim, tanah menjadi kira-kira 1.5 kali lebih masin daripada air pengairan jika 15 hingga 20% air tambahan tersalir keluar. Dengan saliran 5% sahaja, tanah menjadi kira-kira 3.2 kali lebih masin.[[fao29]]",
+    "Biji benih dan anak benih sering lebih sensitif terhadap garam berbanding tanaman yang sudah teguh. Kemasinan tanah permukaan melebihi kira-kira 4 dS/m boleh melambatkan atau menghentikan percambahan.[[fao29]]"
+   ]
   }
  }
 }

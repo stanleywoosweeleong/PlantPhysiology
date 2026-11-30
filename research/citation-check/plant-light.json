@@ -1,0 +1,358 @@
+{
+ "access": [
+  {
+   "key": "esau",
+   "how": "Textbook (Wiley, DOI 10.1002/0470047380); not open. No attempt beyond DOI metadata.",
+   "url": "https://doi.org/10.1002/0470047380",
+   "extent": "none"
+  },
+  {
+   "key": "hetherington",
+   "how": "Europe PMC abstract only. Lancaster eprints record has no full text; nature.com closed; a third-party PDF link returned 404.",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/nature01843&format=json&resultType=core",
+   "extent": "abstract"
+  },
+  {
+   "key": "apg",
+   "how": "Full PDF from Naturalis Biodiversity Center institutional repository (publisher version, distributed under Dutch Copyright Act art. 25fa)",
+   "url": "https://repository.naturalis.nl/pub/801236/APG-IV-A.pdf",
+   "extent": "full"
+  },
+  {
+   "key": "grossmann",
+   "how": "Europe PMC abstract only (Wiley closed, no repository copy found). Also saw the author's related open 2007 note in Plant Signaling & Behavior (PMC2634233), which repeats the selectivity statement.",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1002/ps.1860&format=json&resultType=core",
+   "extent": "abstract"
+  },
+  {
+   "key": "farquhar",
+   "how": "Europe PMC / Springer abstract only. The utexas course PDF listed by Europe PMC is gone (503 / unrelated page); ANU repository has no file; CiteSeerX is offline.",
+   "url": "https://doi.org/10.1007/BF00386231",
+   "extent": "abstract"
+  },
+  {
+   "key": "evans",
+   "how": "Europe PMC abstract only (Springer closed; CiteSeerX offline).",
+   "url": "https://doi.org/10.1007/BF00377192",
+   "extent": "abstract"
+  },
+  {
+   "key": "ainsworth",
+   "how": "Full PDF from the senior author's lab site (Long Lab, University of Illinois), including Appendix 2 effect-size table",
+   "url": "https://lab.igb.illinois.edu/sites/longlab.igb.illinois.edu/files/2020-11/j.1469-8137.2004.01224.x.pdf",
+   "extent": "full"
+  },
+  {
+   "key": "sage",
+   "how": "Europe PMC abstract only. Wiley returned 403; no repository or author copy found; CiteSeerX offline.",
+   "url": "https://doi.org/10.1111/j.1365-3040.2007.01682.x",
+   "extent": "abstract"
+  },
+  {
+   "key": "ehleringer",
+   "how": "Full PDF (scan with OCR text) from the first author's own publications site",
+   "url": "https://ehleringer.net/uploads/3/1/8/3/31835701/016.pdf",
+   "extent": "full"
+  },
+  {
+   "key": "zhu",
+   "how": "Full PDF from the authors' RIPE project site, University of Illinois",
+   "url": "https://ripe.illinois.edu/sites/ripe.illinois.edu/files/2018-06/Photosynthetic.pdf",
+   "extent": "full"
+  },
+  {
+   "key": "marshall",
+   "how": "No full text and no abstract in Europe PMC/Semantic Scholar; OUP closed. Abstract seen only as quoted in a web-search result for the Scilit record (the Scilit page itself returned 403). Zhu et al. 2010 (read in full) cites this paper as a source of the non-rectangular hyperbola.",
+   "url": "https://doi.org/10.1093/jxb/31.1.29",
+   "extent": "abstract"
+  },
+  {
+   "key": "taiz",
+   "how": "Textbook, not online",
+   "url": "",
+   "extent": "none"
+  },
+  {
+   "key": "marschner",
+   "how": "Textbook, not online",
+   "url": "",
+   "extent": "none"
+  }
+ ],
+ "checks": [
+  {
+   "lesson": "plant",
+   "where": "h.h9",
+   "cite": "esau",
+   "claim": "Structure and function [of plant parts in the explorer] summarised from Esau's Plant Anatomy",
+   "verdict": "not_accessed",
+   "evidence": "Textbook, not available online.",
+   "fix": ""
+  },
+  {
+   "lesson": "plant",
+   "where": "h.h9",
+   "cite": "taiz",
+   "claim": "Structure and function summarised from ... Taiz et al.",
+   "verdict": "not_accessed",
+   "evidence": "Textbook, not available online.",
+   "fix": ""
+  },
+  {
+   "lesson": "plant",
+   "where": "h.h9 (and explorer card 'Stomata')",
+   "cite": "hetherington",
+   "claim": "Stomata are tiny pores; carbon dioxide enters and water vapour leaves through them (general role of stomata, attributed to Hetherington & Woodward).",
+   "verdict": "supported",
+   "evidence": "Abstract only: \"Stomata, the small pores on the surfaces of leaves and stalks, regulate the flow of gases in and out of leaves\"",
+   "fix": ""
+  },
+  {
+   "lesson": "plant",
+   "where": "explorer card 'Stomata' (source note h.h9)",
+   "cite": "hetherington",
+   "claim": "Mostly on the underside of leaves. Each has two guard cells that swell to open the pore and go limp to close it. Pores close in drought and darkness.",
+   "verdict": "not_accessed",
+   "evidence": "Only the abstract was readable; it does not mention guard cells, leaf side, drought or darkness. Tried DOI, Europe PMC, Semantic Scholar, Lancaster eprints, web search.",
+   "fix": ""
+  },
+  {
+   "lesson": "plant",
+   "where": "h.h11",
+   "cite": "esau",
+   "claim": "Flowering crops fall into two groups. Monocots sprout with one seed leaf. Dicots sprout with two. The difference runs through the whole plant.",
+   "verdict": "not_accessed",
+   "evidence": "Textbook, not available online. (APG IV, read in full, shows 'two groups' is a simplification; see h.h32.)",
+   "fix": ""
+  },
+  {
+   "lesson": "plant",
+   "where": "h.h32",
+   "cite": "apg",
+   "claim": "Botanists now split the old dicot group further, but the two-group rule still works well for crops.",
+   "verdict": "partly",
+   "evidence": "Introduction: \"a clade of all monocots, a clade of magnoliid families and a large eudicot (tricolpate) clade\"; plus the ANA grade. The paper never says the two-group rule works for crops.",
+   "fix": "Botanists now split the old dicot group: most broadleaf crops are 'eudicots', while a few, such as black pepper, avocado, cinnamon, nutmeg and soursop, belong to an older group called magnoliids.[[apg]] For everyday farm decisions the two-group rule still works well. (Second sentence is the app's own judgement and should sit outside the citation.)"
+  },
+  {
+   "lesson": "plant",
+   "where": "h.h36",
+   "cite": "grossmann",
+   "claim": "Some weedkillers are selective. Auxin-type products such as 2,4-D hit broadleaf (dicot) weeds much harder than grasses, which is why they can be used in rice and maize.",
+   "verdict": "supported",
+   "evidence": "Abstract only: auxin herbicides \"show systemic mobility and selective action, preferentially against dicot weeds in cereal crops\". Abstract names the chemical classes (phenoxycarboxylic acids etc.), not 2,4-D, rice or maize by name.",
+   "fix": ""
+  },
+  {
+   "lesson": "light",
+   "where": "h.h42",
+   "cite": "marshall",
+   "claim": "Curve shape [of the light-response curve in the simulator] after Marshall & Biscoe",
+   "verdict": "supported",
+   "evidence": "Abstract (seen only via search-result quotation): non-rectangular hyperbola with four parameters, Pnmax, Rd, alpha and theta. Zhu et al. 2010 ('Light Saturation') cites it for \"a nonrectangular hyperbola\". Weak access: full text not read.",
+   "fix": "No change needed, but note the paper is a C3 (winter wheat) model; the app applies the same curve form to C4 with a different theta."
+  },
+  {
+   "lesson": "light",
+   "where": "h.h42 and photo() phi",
+   "cite": "ehleringer",
+   "claim": "Light-use efficiency and temperature behaviour after Ehleringer & Björkman: C3 quantum yield falls with temperature (app: 0.078 - 0.00087*T), C4 stays constant near 0.054, crossover around 25 to 30 °C.",
+   "verdict": "supported",
+   "evidence": "Results/Fig. 3: C3 \"ranging from 0.069 ... at 14 C to 0.042 ... at 38 C\"; C4 \"remaining constant at a value of 0.053\". Discussion: \"crossover point at approximately 25 to 30 C\".",
+   "fix": "Optional tuning only: the paper's C3 line is a little steeper (about 0.0011 per °C; 0.069 at 14 °C, 0.052 at 30 °C, 0.042 at 38 °C) than the app's (0.066, 0.052, 0.045). The app's crossover is 27.6 °C; the paper says quantum yields are equal at about 30 °C. Paper values are per absorbed light and come from wild species (Encelia, Atriplex), not crops."
+  },
+  {
+   "lesson": "light",
+   "where": "h.h42 and photo() opt (C3 25 °C, C4 34 °C)",
+   "cite": "sage",
+   "claim": "Temperature behaviour after Sage & Kubien: C3 optimum temperature lower than the C4 optimum; the app uses 25 °C and 34 °C.",
+   "verdict": "not_accessed",
+   "evidence": "Only the abstract was readable and it gives no optimum temperatures. It discusses limitations 'at suboptimal' and 'supraoptimal' temperatures and C4 species 'from warm habitats' but no figures. Tried DOI, Wiley, Europe PMC, Semantic Scholar, OpenAlex, CiteSeerX, web search.",
+   "fix": "Cannot confirm 25 °C and 34 °C from the text obtained. Ehleringer & Björkman (read in full) do support the direction: C3 gains more carbon at low temperature and C4 at high temperature."
+  },
+  {
+   "lesson": "light",
+   "where": "h.h42, j.ps.co2c3, j.ps.co2c4 and photo() cf",
+   "cite": "ainsworth",
+   "claim": "Response to carbon dioxide after Ainsworth & Long: extra carbon dioxide lifts a C3 leaf a lot and does little for a C4 leaf.",
+   "verdict": "supported",
+   "evidence": "Section III.1: \"the magnitude of the response was three times greater in C3 than C4 species\". Appendix 2, Asat effect size: C3 1.337 (CI 1.304-1.371), C4 1.106 (CI 1.024-1.194), at 475-600 ppm.",
+   "fix": "Measured: light-saturated photosynthesis +34% in C3 and +11% in C4 species. The app's model gives about +30% (C3) and +4% (C4) for a 370 to 570 ppm step, so C3 matches and C4 is a little low but within the spirit of 'does little'. C4 crops at Maricopa and SoyFACE rose 20% and 15%, so 'little' is safer wording than 'nothing'."
+  },
+  {
+   "lesson": "light",
+   "where": "h.h42",
+   "cite": "(none)",
+   "claim": "Full midday sun is about 2000 units (µmol of light per m² per second).",
+   "verdict": "supported",
+   "evidence": "Not cited in the app, but Zhu et al. 2010, 'Light Saturation': \"one-half of the full sunlight (~1000 µmol m-2 s-1)\".",
+   "fix": "Could add [[zhu]] to this sentence."
+  },
+  {
+   "lesson": "light",
+   "where": "h.h43",
+   "cite": "farquhar",
+   "claim": "More light gives more sugar, but only up to a point. A single leaf fills up at well below full sun. After that, something else is holding it back: temperature, water, or nutrients such as nitrogen.",
+   "verdict": "partly",
+   "evidence": "Abstract only: model includes \"the dependence of electron transport on photon flux and the presence of a temperature dependent upper limit to electron transport\". No statement on full sun, water or nitrogen in the abstract.",
+   "fix": "Keep the sentence but add [[zhu]] for the saturation point: Zhu et al. state the curve bends at 'approximately one-quarter of full sunlight' and then 'approaches a plateau'. Farquhar (abstract) supports only the idea of a light-driven rate with a temperature-dependent ceiling."
+  },
+  {
+   "lesson": "light",
+   "where": "h.h43",
+   "cite": "evans",
+   "claim": "...nutrients such as nitrogen, which the leaf needs to build its sugar-making machinery.",
+   "verdict": "supported",
+   "evidence": "Abstract only: \"photosynthetic capacity of leaves is related to the nitrogen content primarily because the proteins of the Calvin cycle and thylakoids represent the majority of leaf nitrogen\".",
+   "fix": ""
+  },
+  {
+   "lesson": "light",
+   "where": "h.h44",
+   "cite": "marschner",
+   "claim": "A leaf needs nitrogen and magnesium to build chlorophyll and iron to make it, so a pale leaf is a weak factory.",
+   "verdict": "not_accessed",
+   "evidence": "Textbook, not available online. (Evans 1989 abstract supports the nitrogen-chlorophyll link: \"strong linear relationships between nitrogen and both RuBP carboxylase and chlorophyll\".)",
+   "fix": ""
+  },
+  {
+   "lesson": "light",
+   "where": "h.h44",
+   "cite": "ainsworth",
+   "claim": "Carbon dioxide is the raw material. Air holds only about 0.04% of it, and in bright light that small supply is often what holds a leaf back.",
+   "verdict": "partly",
+   "evidence": "Section III: \"Exposure to elevated [CO2] resulted in a 31% increase in the light-saturated leaf photosynthetic rate\"; C4 only +11% (Appendix 2). The paper does not give the 0.04% figure.",
+   "fix": "Air holds only about 0.04% of it, and in bright light that small supply is often what holds a C3 leaf back: in open-field trials, raising carbon dioxide by about half lifted bright-light photosynthesis of C3 plants by about a third, but C4 plants by only about a tenth.[[ainsworth]] (The 0.04% figure itself is not from this paper; Zhu et al. give 387 ppm for 2009.)"
+  },
+  {
+   "lesson": "light",
+   "where": "h.h45",
+   "cite": "sage",
+   "claim": "C3 crops (rice, soybean, chilli, tomato, oil palm) do best in mild to warm weather. C4 crops (maize, sugarcane, sorghum, millet) have an extra pump that concentrates carbon dioxide inside the leaf, so they keep working in strong sun and heat.",
+   "verdict": "not_accessed",
+   "evidence": "Abstract only; it contains no crop lists and no statement of C3 versus C4 temperature preference. See the ehleringer entry for what is supported.",
+   "fix": ""
+  },
+  {
+   "lesson": "light",
+   "where": "h.h45",
+   "cite": "ehleringer",
+   "claim": "C4 crops have an extra pump that concentrates carbon dioxide inside the leaf, so they keep working in strong sun and heat; C3 crops do best in mild to warm weather.",
+   "verdict": "partly",
+   "evidence": "Intro: advantages of C4 \"maximal under conditions of high light intensities, high temperatures, and limited water supply\". Discussion: \"ability of the C4 pathway to concentrate CO2 at the Calvin cycle carboxylation sites\". No crops were studied; no crop lists.",
+   "fix": "Mechanism and the heat/strong-sun advantage are supported. The crop lists are not in this paper (it measured wild Atriplex, Encelia, Plantago and Tidestromia). Zhu et al. 2010 names 'maize, sorghum, and sugar cane' as major C4 crops and treats rice, wheat and soybean as C3; add [[zhu]] for the lists. Millet, chilli, tomato and oil palm are not named in any source I read."
+  },
+  {
+   "lesson": "light",
+   "where": "h.h46",
+   "cite": "zhu",
+   "claim": "Even a healthy crop turns only a few percent of the sunlight it receives into plant material, so every lost leaf-day counts.",
+   "verdict": "supported",
+   "evidence": "Fig. 2 caption: \"theoretical maximal photosynthetic energy conversion efficiency (εc) is 4.6% for C3 and 6% for C4 plants\"; text: observed maximum \"approximately one-third of the theoretical\".",
+   "fix": ""
+  },
+  {
+   "lesson": "light",
+   "where": "photo() C4 CO2 response (K=50) and j.ps.co2c4",
+   "cite": "zhu",
+   "claim": "A C4 leaf already concentrates its own carbon dioxide, so extra CO2 does little.",
+   "verdict": "supported",
+   "evidence": "'What limits photosynthesis at light saturation?': \"light-saturated C4 photosynthesis in healthy leaves is generally CO2-saturated\".",
+   "fix": ""
+  }
+ ],
+ "deeper": [
+  {
+   "lesson": "light",
+   "cite": "zhu",
+   "finding": "On paper, the best a crop could do is turn about 4.6% (C3 crops such as rice) or 6% (C4 crops such as maize and sugarcane) of the sun's energy into plant material. The best crops measured in the field reach only about one-third of that.",
+   "location": "Fig. 2 caption; section 'Why the Maximum Observed εc Is Lower Than the Maximum Theoretical εc'",
+   "quote": "The observed maximal εc with few exceptions is approximately one-third of the theoretical"
+  },
+  {
+   "lesson": "light",
+   "cite": "zhu",
+   "finding": "A leaf uses weak light very well and strong light badly: its curve starts to bend at about a quarter of full sun, and in full sun less than one-tenth of the light it catches is actually used. This is why a canopy that shares light among many leaves beats one where the top leaves take it all.",
+   "location": "Section 'Light Saturation', text around Fig. 3",
+   "quote": "as little as 25% of the absorbed quanta are used; at full sunlight this value falls to <10%"
+  },
+  {
+   "lesson": "light",
+   "cite": "zhu",
+   "finding": "Upright leaves at the top of the crop let light pass down to lower leaves. A rice line with short stems and erect leaves gave about 30% more grain than the normal type when planted densely, and models suggest up to 40% more daily carbon gain on a sunny day from a well-graded leaf angle.",
+   "location": "Section on canopy architecture (near end of 'Opportunities' sections), citing ref. 85",
+   "quote": "semidwarf stature and erect leaves—and led to 30% more grain yield than wild type at high planting densities"
+  },
+  {
+   "lesson": "light",
+   "cite": "zhu",
+   "finding": "Crops burn a large share of the sugar they make just to stay alive and grow: breathing (respiration) gives back 30% to 60% of the carbon that photosynthesis takes in.",
+   "location": "Section 'Estimation of the Theoretical Maximal εc', respiration paragraph",
+   "quote": "Ratios of respiratory CO2 loss as a fraction of photosynthetic CO2 uptake for major crops vary from 30% to 60%"
+  },
+  {
+   "lesson": "light",
+   "cite": "ainsworth",
+   "finding": "In open-field trials where the air was enriched to roughly one and a half times normal carbon dioxide, bright-light photosynthesis rose about 34% in C3 plants but only about 11% in C4 plants, and leaf pores closed by about 20% in both, which saves water.",
+   "location": "Section III.1 'C3 vs C4 species'; Appendix 2 (Asat: C3 1.337, C4 1.106)",
+   "quote": "Stomatal conductance (gs) decreased on average by 20% in elevated [CO2] and there was no difference between C3 and C4 species"
+  },
+  {
+   "lesson": "light",
+   "cite": "ainsworth",
+   "finding": "More photosynthesis does not turn into the same amount of extra harvest. Crop yield rose only about 17% on average; rice rose about 10% and wheat about 14% (neither statistically certain), sorghum (C4) about 5%, and cotton about 42%.",
+   "location": "Section V.3 'Crop yield'; Appendix 2 (crop yield 1.173; rice 1.104, wheat 1.144, sorghum 1.048, cotton 1.422)",
+   "quote": "The average crop yield stimulation of 17% is lower than previous estimates"
+  },
+  {
+   "lesson": "light",
+   "cite": "ainsworth",
+   "finding": "Extra carbon dioxide only pays off when the crop has enough nitrogen: under low nitrogen fertiliser the yield gain disappeared. For the C4 crop sorghum there was no gain in wet conditions and a 28% gain only under drought, because the benefit came from saving water.",
+   "location": "Section V.3 'Crop yield'; Appendix 2 stress rows",
+   "quote": "under dry conditions there was a 28% increase in yield"
+  },
+  {
+   "lesson": "light",
+   "cite": "ehleringer",
+   "finding": "In dim light (shaded lower leaves, cloudy days) a C3 leaf is the better user of light when it is cool and a C4 leaf is the better user when it is hot; they are equal at roughly 25 to 30 °C. A C3 leaf's light-use efficiency fell from 0.069 at 14 °C to 0.042 at 38 °C, while the C4 leaf held steady at 0.053.",
+   "location": "Results, 'Temperature Dependence of the Quantum Yield', Fig. 3; final Discussion paragraphs",
+   "quote": "a C4 plant will have greater potential for C gain at high temperatures with a crossover point at approximately 25 to 30 C"
+  },
+  {
+   "lesson": "light",
+   "cite": "ehleringer",
+   "finding": "The reason a C3 leaf loses efficiency in heat is that oxygen in the air gets in the way of carbon dioxide capture (photorespiration): the loss was 14% at 14 °C but 47% at 38 °C. C4 leaves showed no such loss.",
+   "location": "Results, Fig. 4 text",
+   "quote": "At 14 C, O2 inhibition is only 14%, but is 47% at 38 C"
+  },
+  {
+   "lesson": "plant",
+   "cite": "apg",
+   "finding": "Not every broadleaf crop is a true 'dicot' in the modern sense. Black pepper (Piperaceae), avocado and cinnamon (Lauraceae), nutmeg (Myristicaceae) and soursop (Annonaceae) sit in an older branch called magnoliids, separate from both monocots and the main broadleaf group (eudicots). Mapping crops to families is mine; the paper lists the families and orders.",
+   "location": "Introduction (major groups); Appendix linear classification: Piperales, Magnoliales, Laurales under Magnoliids",
+   "quote": "a clade of all monocots, a clade of magnoliid families and a large eudicot (tricolpate) clade"
+  },
+  {
+   "lesson": "plant",
+   "cite": "apg",
+   "finding": "Flowering plants are now sorted into 64 orders and 416 families using DNA evidence; palms (Arecaceae, order Arecales) and grasses such as rice and maize (order Poales) are both monocot orders.",
+   "location": "Abstract; Appendix linear classification (Arecales, Poales under Monocots)",
+   "quote": "This brings the total number of orders and families recognized in the APG system to 64 and 416, respectively"
+  },
+  {
+   "lesson": "plant",
+   "cite": "grossmann",
+   "finding": "Auxin weedkillers work like an overdose of the plant's own growth hormone: they last longer inside the plant than natural auxin and move through the whole plant, causing stunting, early ageing and tissue decay in sensitive broadleaf weeds. One member of the group, quinclorac, is an exception that also kills grass weeds. (From the abstract only.)",
+   "location": "Abstract",
+   "quote": "An additional phenomenon is caused by the quinolinecarboxylic acid quinclorac, which also controls grass weeds"
+  },
+  {
+   "lesson": "light",
+   "cite": "evans",
+   "finding": "Most of the nitrogen in a leaf is locked in the proteins that do photosynthesis, so leaf nitrogen, chlorophyll (greenness) and food-making capacity rise and fall together within a crop. Shade-grown leaves put relatively more of their nitrogen into light-catching chlorophyll. (From the abstract only.)",
+   "location": "Abstract",
+   "quote": "Within species there are strong linear relationships between nitrogen and both RuBP carboxylase and chlorophyll"
+  }
+ ],
+ "notes": "Full text read: zhu, ainsworth, ehleringer, apg. Abstract only: hetherington, grossmann, farquhar, evans, sage, marshall (marshall abstract seen only as quoted in a search result). Not accessed: esau, taiz, marschner (textbooks). photo() summary: (1) Quantum yield: well supported by Ehleringer & Bjorkman; app C4 value 0.054 vs paper 0.053 (single species over 12-39 °C) and 0.0534 (mean of C4 species at 30 °C); app C3 slope 0.00087/°C is slightly shallower than the paper's ~0.0011/°C; app crossover 27.6 °C lies inside the paper's stated 25-30 °C. Paper values are per ABSORBED photon and measured at 325 µbar CO2; the app applies them to incident light at any CO2, although the paper shows C3 quantum yield also rises with CO2. (2) Optima 25 °C / 34 °C: could not be verified from Sage & Kubien (abstract has no numbers). If the full text stays unavailable, a candidate replacement to check is Yamori, Hikosaka & Way 2014, Photosynthesis Research 119:101-117 (DOI 10.1007/s11120-013-9874-6); I did not read it. (3) CO2: Ainsworth & Long measured Asat +33.7% for C3 (40 species) and +10.6% for C4 (5 species) at 475-600 ppm; crop yield +17%. App model gives about +30% / +4% for 370->570 ppm and +17% / +3% for 420->550 ppm. Appendix 2 also shows the C3 response is larger in warm conditions (+30% at 25 °C and above vs +19% below 25 °C), which the app's CO2 factor does not include. (4) Zhu: theoretical maximum 4.6% (C3) and 6.0% (C4) of total sunlight at 30 °C and 387 ppm, equal to 9.4% and 12.3% of photosynthetically active light; for field values the paper gives Monteith's short-term maxima as 0.029 (C3) and 0.042 (C4) and a record 0.078 for the C4 grass Echinochloa polystachya; soybean in Table 1 achieved 0.032. So 'a few percent' is accurate. (5) Grossmann: selectivity claim supported by abstract; the abstract does not name 2,4-D, rice or maize, and does not explain why grasses tolerate these herbicides. Suggested citation additions: [[zhu]] on h43 (saturation at about a quarter of full sun), on h42 (full sun about 2000 µmol) and on h45 (C4 crop list maize, sorghum, sugar cane). h32: the 'works well for crops' half is the app's judgement, not APG's. One oddity in Ainsworth & Long text extraction: rice FACE yield gain appears as '7-5%' (probably 7-15% in the original); I used the Appendix 2 value (1.104) instead."
+}

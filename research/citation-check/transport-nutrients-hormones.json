@@ -1,0 +1,376 @@
+{
+ "access": [
+  {
+   "key": "knoblauch",
+   "how": "Europe PMC full-text XML (PMC4946904), incl. eLife digest",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4946904/fullTextXML",
+   "extent": "full"
+  },
+  {
+   "key": "lemoine",
+   "how": "Europe PMC full-text XML (PMC3721551), read in full",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3721551/fullTextXML",
+   "extent": "full"
+  },
+  {
+   "key": "smith",
+   "how": "Europe PMC full-text XML (PMC6306447), read in full",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6306447/fullTextXML",
+   "extent": "full"
+  },
+  {
+   "key": "arnon",
+   "how": "No readable text. PMC record PMC437744 is scanned page images only (no abstract); PMC/Europe PMC PDF blocked by a browser challenge; OUP page is subscriber-only PDF. Criteria seen only second-hand (Univ. Wisconsin soil science course page; MSU Extension Module 2).",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC437744/",
+   "extent": "none"
+  },
+  {
+   "key": "brown",
+   "how": "Abstract only (Europe PMC record PMID 16665780; PMC1054342 page). Body is scanned images; PDF blocked.",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1054342/",
+   "extent": "abstract"
+  },
+  {
+   "key": "ploeg",
+   "how": "Abstract only (Semantic Scholar / OpenAlex). Wiley page 403; an open course copy at msstate.edu was unreachable from this session.",
+   "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.2136/sssaj1999.6351055x?fields=title,abstract",
+   "extent": "abstract"
+  },
+  {
+   "key": "hartemink",
+   "how": "Springer paywall + bot challenge; no abstract in Crossref/OpenAlex/Semantic Scholar. Only the abstract's conclusion as quoted in a web-search result snippet, plus a Crops & Soils magazine article about the paper (sciencesocieties.org). Did not use the unofficial course copy.",
+   "url": "https://www.sciencesocieties.org/publications/crops-soils/2024/march-april/soil-ph-and-nutrients-everything-is-local",
+   "extent": "abstract"
+  },
+  {
+   "key": "santner",
+   "how": "Abstract only (Europe PMC PMID 19553990). Nature full text closed; no PMC manuscript.",
+   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:19553990&format=json&resultType=core",
+   "extent": "abstract"
+  },
+  {
+   "key": "davies",
+   "how": "Book; not attempted beyond confirming it is not open.",
+   "url": "",
+   "extent": "none"
+  },
+  {
+   "key": "barry",
+   "how": "Springer paywall + bot challenge; no abstract in Crossref/OpenAlex/Semantic Scholar/Europe PMC. Nothing of the paper itself was read.",
+   "url": "https://doi.org/10.1007/s00344-007-9002-y",
+   "extent": "none"
+  },
+  {
+   "key": "taiz",
+   "how": "Textbook, not online.",
+   "url": "",
+   "extent": "none"
+  },
+  {
+   "key": "marschner",
+   "how": "Textbook, not online.",
+   "url": "",
+   "extent": "none"
+  }
+ ],
+ "checks": [
+  {
+   "lesson": "transport",
+   "where": "h.h88",
+   "cite": "lemoine",
+   "claim": "[Illustrative model] each leaf supplies sugar, roots and shoots take a share, fruits compete for the rest; 'The principle follows Lemoine et al.'",
+   "verdict": "supported",
+   "evidence": "'several sinks \"competing\" for the available photo-assimilates. This creates a priority system among sinks.' (section Source-sink relationships in plant and sugar allocation)",
+   "fix": ""
+  },
+  {
+   "lesson": "transport",
+   "where": "h.h88",
+   "cite": "smith",
+   "claim": "[Illustrative model] 'The principle follows ... Smith et al.' (the 30% and two-unit figures are the app's own assumptions and are labelled as such)",
+   "verdict": "supported",
+   "evidence": "'increases in yield are limited by the number and size of grain tissue' (section Harvest index...); 'typically that 50–80% of photoassimilates from a single mature leaf are transported into the phloem' (Characterizing the Source-Path-Sink)",
+   "fix": "No change needed. The 30% share for roots and shoots is not from either paper; the caption already says it is assumed."
+  },
+  {
+   "lesson": "transport",
+   "where": "h.h89",
+   "cite": "taiz",
+   "claim": "Xylem carries water and minerals one way, from roots to leaves, pulled by evaporation. Phloem carries sugar, mostly as sucrose, in whichever direction it is needed.",
+   "verdict": "not_accessed",
+   "evidence": "Textbook not online. Accessible sources support most of it: Lemoine 'In all cases, sucrose is the main form of carbon found in the phloem' (Sugar transport in the phloem); Knoblauch Introduction 'the xylem allows water to be pulled from the soil'; Knoblauch Results: one axis 'with two major sinks (root and shoot tip)', i.e. flow both down and up.",
+   "fix": "Keep text; add [[lemoine]] (sucrose) and [[knoblauch]] (xylem pull, two-way phloem flow) as additional citations. 'and minerals' and 'by evaporation' are not stated in those two papers."
+  },
+  {
+   "lesson": "transport",
+   "where": "h.h90",
+   "cite": "knoblauch",
+   "claim": "Mature leaves are the sources. Roots, shoot tips, flowers, fruit, seeds and tubers are the sinks. Leaves load sugar into the phloem, water follows by osmosis, and the pressure pushes the sugary sap towards the sinks, where it is unloaded.",
+   "verdict": "supported",
+   "evidence": "eLife digest: loading 'makes the fluid inside the vessels more concentrated so that water is drawn into the phloem... This creates pressure that pushes the fluid along the phloem tube towards the fruit, roots'. Abstract: 'Our results provide strong support for the Münch hypothesis'.",
+   "fix": "No change needed. Two small points: (1) Knoblauch names only leaves as sources and fruit, roots and shoot tip as sinks; the fuller sink list (young leaves, tubers, fruit, seeds, flowers) is in Lemoine, so [[lemoine]] could be added after the sink list. (2) The digest says the water is drawn in from the neighbouring xylem, a detail that could be added."
+  },
+  {
+   "lesson": "transport",
+   "where": "h.h91",
+   "cite": "lemoine",
+   "claim": "Sinks compete. Yield depends on both how much sugar the leaves make and how it is shared out among the parts you harvest.",
+   "verdict": "supported",
+   "evidence": "'The distribution of resources among sinks is also a key factor of plant productivity based on the harvest index'; 'several sinks \"competing\" for the available photo-assimilates' (Source-sink relationships section)",
+   "fix": ""
+  },
+  {
+   "lesson": "transport",
+   "where": "h.h91",
+   "cite": "smith",
+   "claim": "Sinks compete. Yield depends on both how much sugar the leaves make and how it is shared out among the parts you harvest.",
+   "verdict": "supported",
+   "evidence": "Abstract: 'yield is the cumulative result of both source and sink strength for photoassimilates and nutrients'; 'partitioning is thought to be a major determinant of yield' (Characterizing the Source-Path-Sink)",
+   "fix": "No change needed. Smith goes further than the app: 'yield is typically limited by sink capacity rather than source strength (i.e., photosynthesis) in the major crops of wheat, maize and soybean' (see deeper findings)."
+  },
+  {
+   "lesson": "transport",
+   "where": "h.h95 / h.h96 (uncited farm tips)",
+   "cite": "lemoine",
+   "claim": "Removing a ring of bark cuts the phloem ... Ring damage to the bark starves the roots",
+   "verdict": "supported",
+   "evidence": "Lemoine, Response to phosphorus limitation: with phloem girdling 'delivery to the roots of 14C-sucrose applied onto leaflets was reduced by 95% in stem-girdled plants' (white lupin).",
+   "fix": "These tips carry no citation; [[lemoine]] can be added to h96 (girdling stops sugar reaching roots). The marcotting claim that 'hormones collect above the cut and new roots form there' is not in any source I read."
+  },
+  {
+   "lesson": "nutrients",
+   "where": "h.h100",
+   "cite": "(none; uncited)",
+   "claim": "Plants need 17 elements. Three come from air and water. The other fourteen come from the soil, and a shortage of any single one limits the whole crop.",
+   "verdict": "supported",
+   "evidence": "Not in Arnon & Stout (1939) or Brown (1987). Confirmed by an open source: MSU Extension Nutrient Management Module 2: 'only 17 of them are essential for plant growth'; Table 1 gives C (Air), H (Water), O (Air/Water); 'The 14 mineral nutrients'. https://landresources.montana.edu/nm/documents/soilmodulepdf/4449-2.pdf",
+   "fix": "Text is right but has no citation. Cite an open source (e.g. MSU Extension Nutrient Management Module 2) or marschner. Do not rely on arnon/brown for the number 17."
+  },
+  {
+   "lesson": "nutrients",
+   "where": "h.h102",
+   "cite": "arnon",
+   "claim": "An element is called essential when the plant cannot complete its life without it and no other element can take its place.",
+   "verdict": "not_accessed",
+   "evidence": "Primary paper unreadable (scanned images, PDF blocked). Second-hand only: Univ. Wisconsin soils course page attributes to Arnon & Stout (1939): 'required for the completion of the life cycle', 'Must not be replaceable by another element', 'Must be directly involved in plant metabolism'. Brown et al. abstract: plants 'fail to complete their life cycle in the absence of Ni ... satisfies the essentiality criteria'.",
+   "fix": "The app's two conditions match the first two criteria as reported by secondary sources; the third (the element must be directly involved in the plant's nutrition/metabolism, not just correcting some other problem) is left out. Optional fuller sentence: 'An element is called essential when the plant cannot complete its life cycle without it, no other element can take its place, and it acts directly in the plant's own nutrition.' Exact 1939 wording still needs checking against the paper."
+  },
+  {
+   "lesson": "nutrients",
+   "where": "h.h102",
+   "cite": "brown",
+   "claim": "Nickel was the last to join the list.",
+   "verdict": "partly",
+   "evidence": "Abstract: 'we conclude that Ni should be added to the list of micronutrients essential for all higher plant growth' (barley; Plant Physiol 85:801).",
+   "fix": "The paper supports that nickel was proposed for the list in 1987; a 1987 paper cannot itself say it was 'the last'. Safer: 'Nickel is the most recent addition: it was shown to be essential in 1987.' (MSU Extension Module 2 lists Ni among the 17, consistent with this.)"
+  },
+  {
+   "lesson": "nutrients",
+   "where": "h.h103",
+   "cite": "ploeg",
+   "claim": "The old law of the minimum says yield is set by the nutrient in shortest supply, like a barrel that can only fill to its shortest stave.",
+   "verdict": "partly",
+   "evidence": "Abstract only: Sprengel published in 1828 an 'article on soil chemistry and mineral nutrition of plants that contained in essence the Law of the Minimum'; authors propose it 'be called the Sprengel-Liebig Law of the Minimum'. The abstract does not state the law's wording and does not mention the barrel.",
+   "fix": "The paper is a history-of-priority paper: it credits Carl Sprengel (1828), with Liebig (1840, 1855) restating it. The app does not name Liebig, so nothing is wrong, but the barrel image is not confirmed from what I could read (abstract). Suggested: 'The old law of the minimum, first stated by Carl Sprengel in 1828 and made famous by Liebig, says yield is set by the nutrient in shortest supply.[[ploeg]] It is often drawn as a barrel that can only fill to its shortest stave.' (Whitson & Walster 1912, quoted on Wikipedia, attribute the barrel drawing to 'Dr. Dobenecks'; I could not check whether van der Ploeg et al. discuss it.)"
+  },
+  {
+   "lesson": "nutrients",
+   "where": "h.h103",
+   "cite": "(none; uncited)",
+   "claim": "It is a simplification, because nutrients also affect one another, but it is a good first rule.",
+   "verdict": "not_accessed",
+   "evidence": "No citation in the app. The search-result summary of the Hartemink & Barrow companion abstract says 'nutrients interact and different plants respond differently to a change in pH' (not read directly).",
+   "fix": ""
+  },
+  {
+   "lesson": "nutrients",
+   "where": "h.h104",
+   "cite": "hartemink",
+   "claim": "Soil pH changes how much of each nutrient the roots can reach. The popular chart of nutrient availability against pH is a rough guide only, so a soil test is worth more than the chart.",
+   "verdict": "partly",
+   "evidence": "Abstract as quoted in a search-result snippet (paper itself paywalled): 'The soil pH cannot be used to predict or estimate plant nutrient availability, and the diagram should not be used as it suffers from numerous exceptions and barely represents any rules.'",
+   "fix": "The paper's conclusion is stronger than 'a rough guide only': the authors say the diagram should not be used at all. Suggested: 'Soil pH affects how much of each nutrient the roots can reach, but not in a simple way. The popular chart of nutrient availability against pH (Truog's diagram, 11 nutrients) has so many exceptions that its reviewers say it should not be used, so rely on a soil test, not the chart.' Verify against the full text before publishing: I saw only a snippet of the abstract and a magazine article about the paper (which adds that the diagram was 'designed for well-drained soils in humid regions' and that the original gave no data)."
+  },
+  {
+   "lesson": "nutrients",
+   "where": "h.h107",
+   "cite": "marschner",
+   "claim": "Look at where symptoms appear. Some nutrients can move inside the plant, so the plant strips old leaves to feed new ones. Others cannot move, so young leaves suffer first.",
+   "verdict": "not_accessed",
+   "evidence": "Textbook not online. Open source agrees: MSU Extension Module 9, 'Mobile and Immobile Nutrients': 'Mobile nutrients ... move out of older leaves to younger plant parts when supplies are inadequate'; immobile: 'deficiency symptoms will initially occur in the younger or upper leaves'. https://landresources.montana.edu/nm/documents/soilmodulepdf/4449-9.pdf",
+   "fix": "Keep text. An open extension source could be cited alongside Marschner."
+  },
+  {
+   "lesson": "nutrients",
+   "where": "h.h110",
+   "cite": "marschner",
+   "claim": "Typical symptoms summarised from Marschner's Mineral Nutrition of Higher Plants and Taiz et al. (j.sym.items, 12 nutrients)",
+   "verdict": "not_accessed",
+   "evidence": "Textbooks not online. See 'notes' for a nutrient-by-nutrient comparison with two open extension publications (MSU Module 9; Univ. Arizona AZ1106).",
+   "fix": ""
+  },
+  {
+   "lesson": "nutrients",
+   "where": "h.h110",
+   "cite": "taiz",
+   "claim": "Typical symptoms summarised from ... Taiz et al.",
+   "verdict": "not_accessed",
+   "evidence": "Textbook not online.",
+   "fix": ""
+  },
+  {
+   "lesson": "hormones",
+   "where": "h.h113",
+   "cite": "santner",
+   "claim": "Plants have no nerves. They send chemical messages instead. Five classic hormones decide when to grow, branch, ripen, rest or shut down.",
+   "verdict": "partly",
+   "evidence": "Abstract only: 'During the last 15 years the number of known plant hormones has grown from five to at least ten.' and 'Plant growth and development is regulated by a ... collection of small molecules called plant hormones.'",
+   "fix": "The abstract supports 'five' as the older, classic count but its point is that there are now at least ten. It does not list the roles (grow, branch, ripen, rest, shut down) or mention nerves. Suggested: 'Plants have no nerves. They send chemical messages called hormones instead. The five classic ones decide when to grow, branch, ripen, rest or shut down; at least five more have been found since.[[santner]]'"
+  },
+  {
+   "lesson": "hormones",
+   "where": "h.h113",
+   "cite": "davies",
+   "claim": "Five classic hormones decide when to grow, branch, ripen, rest or shut down.",
+   "verdict": "not_accessed",
+   "evidence": "Book, not online.",
+   "fix": ""
+  },
+  {
+   "lesson": "hormones",
+   "where": "h.h117",
+   "cite": "barry",
+   "claim": "Keep ripe or damaged fruit away from produce you want to store. The ripening gas ethylene spreads through the air.",
+   "verdict": "not_accessed",
+   "evidence": "Paper not readable (Springer paywall, no abstract available anywhere I could reach). Open textbook agrees on ripe fruit: OpenStax Biology 2e 30.6: 'Ethylene is unusual because it is a volatile gas'; 'the gas released by the first fruit to mature will speed up the maturation of the remaining fruit'. https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses",
+   "fix": "Keep text. 'Damaged' fruit giving off ethylene (wound ethylene) was not confirmed in anything I read."
+  },
+  {
+   "lesson": "hormones",
+   "where": "j.hor.hormones[0] Auxin",
+   "cite": "santner/davies (lesson sources; no marker)",
+   "claim": "Made in shoot tips and young leaves. Tells cells to lengthen, starts new roots, and keeps side buds asleep.",
+   "verdict": "not_accessed",
+   "evidence": "Santner abstract has no hormone roles. OpenStax Biology 2e 30.6 agrees: 'Apical dominance—the inhibition of lateral bud formation—is triggered by auxins produced in the apical meristem'; 'main hormones responsible for cell elongation'; 'IAA is used as a rooting hormone'.",
+   "fix": "No change. 'Young leaves' as a site of synthesis not confirmed in the source read."
+  },
+  {
+   "lesson": "hormones",
+   "where": "j.hor.hormones[1] Cytokinin",
+   "cite": "santner/davies (no marker)",
+   "claim": "Made mostly in roots. Drives cell division, wakes side buds and keeps leaves green for longer.",
+   "verdict": "not_accessed",
+   "evidence": "OpenStax: promotes 'cytokinesis (cell division)'; 'Cytokinins are known to delay senescence in leaf tissues'; counteracts auxin, giving bushier growth. On location it says only 'most abundant in growing tissues, such as roots, embryos, and fruits'.",
+   "fix": "'Made mostly in roots' is not confirmed by the open source read (it says where cytokinins are abundant, not where they are made). Needs Davies or Taiz to confirm; a safer wording is 'Made largely in root tips and other growing tissues.'"
+  },
+  {
+   "lesson": "hormones",
+   "where": "j.hor.hormones[2] Gibberellin",
+   "cite": "santner/davies (no marker)",
+   "claim": "Makes stems stretch, wakes seeds from dormancy and can enlarge fruit.",
+   "verdict": "not_accessed",
+   "evidence": "OpenStax: GAs 'stimulate shoot elongation, seed germination, and fruit and flower maturation'; 'GAs break dormancy'; 'Maturing grapes are routinely treated with GA to promote larger fruit size'.",
+   "fix": ""
+  },
+  {
+   "lesson": "hormones",
+   "where": "j.hor.hormones[3] ABA",
+   "cite": "santner/davies (no marker)",
+   "claim": "The stress signal. Closes leaf pores when water is short and keeps seeds and buds dormant.",
+   "verdict": "not_accessed",
+   "evidence": "OpenStax: low soil moisture raises ABA, 'which causes stomata to close'; 'ABA induces dormancy in seeds by blocking germination'.",
+   "fix": ""
+  },
+  {
+   "lesson": "hormones",
+   "where": "j.hor.hormones[4] Ethylene",
+   "cite": "barry (lesson source; no marker)",
+   "claim": "A gas. Triggers ripening in fruit such as banana, mango and tomato, and speeds leaf and fruit drop.",
+   "verdict": "not_accessed",
+   "evidence": "Barry & Giovannoni not readable. OpenStax: 'volatile gas'; 'promotion of fruit ripening'; 'Ethylene also triggers leaf and fruit abscission'. A 2024 open review (Front Plant Sci, PMC11082881) lists 'climacteric fruits, including kiwifruit ..., banana ..., pear ..., and tomato'.",
+   "fix": "Banana and tomato confirmed as climacteric in an open review; mango was not confirmed in anything I could read (it is commonly listed as climacteric, but check Barry & Giovannoni or a postharvest source before relying on it)."
+  },
+  {
+   "lesson": "hormones",
+   "where": "j.hor.prac (7 practice cards)",
+   "cite": "santner/davies/barry (no marker)",
+   "claim": "Pinching (auxin removed, cytokinin from roots); rooting powder (auxin); ripening bananas beside ripe fruit (ethylene); wilting/closing in dry spell (ABA); GA on seedless grapes; GA vs ABA in seed germination; root cytokinin delays leaf yellowing.",
+   "verdict": "not_accessed",
+   "evidence": "None of the assigned hormone sources was readable beyond the Santner abstract. OpenStax 30.6 agrees with each mechanism in general terms (apical dominance by auxin vs cytokinin; IAA as rooting hormone; ethylene from first ripe fruit; ABA closes stomata; GA on grapes; GA breaks dormancy while ABA blocks germination; cytokinins delay leaf senescence).",
+   "fix": "Not confirmed in the open source: that grape GA sprays 'lengthen the bunch', that cytokinin specifically travels from roots to leaves, and that 'drying roots' make the ABA. Fine to keep if Davies/Taiz support them."
+  }
+ ],
+ "deeper": [
+  {
+   "lesson": "transport",
+   "cite": "lemoine",
+   "finding": "A healthy mature leaf keeps little of what it makes: up to about 80% of the carbon it fixes is shipped out through the phloem (Smith et al. give 50–80%). Losing a leaf near the fruit therefore costs the fruit, not just the leaf.",
+   "location": "Section 'Sugar transport in the phloem', 2nd paragraph (also Smith et al., 'Characterizing the Source-Path-Sink')",
+   "quote": "According to many studies, up to 80% of photosynthetic fixed carbon can be exported by mature leaves."
+  },
+  {
+   "lesson": "transport",
+   "cite": "smith",
+   "finding": "In wheat, maize and soybean, yield is usually held back by how many grains are set and how big they can grow (the sinks), not by how much sugar the leaves can make. Stress at flowering and grain set, which cuts grain number, is therefore especially costly.",
+   "location": "Section 'Coupling Source Strength to Yield Potential', 2nd paragraph",
+   "quote": "yield is typically limited by sink capacity rather than source strength (i.e., photosynthesis) in the major crops of wheat, maize and soybean"
+  },
+  {
+   "lesson": "transport",
+   "cite": "lemoine",
+   "finding": "Drought hurts most at flowering and fruit or grain set, because the roots then compete with the new flowers, seeds and fruit for sugar. In rice, drought makes leaves age early, which pushes sugar to the grain but shortens the grain-filling period.",
+   "location": "Section 'Effects of water deficit', last three paragraphs",
+   "quote": "photo-assimilate allocation to newly established sinks such as flowers, seeds, and fruit, can be compromised by competition with roots under drought stress"
+  },
+  {
+   "lesson": "transport",
+   "cite": "lemoine",
+   "finding": "Pests and diseases are extra sinks that steal sugar from the crop. In wheat with leaf rust, the fungus's spore production took priority over grain filling; aphids likewise divert sugar and nitrogen away from the shoot tip.",
+   "location": "Section 'Mutualistic and pathogenic microbes', 3rd paragraph; section 'Aphids'",
+   "quote": "fungal sporulation had a competitive priority for photo-assimilates over grain filling"
+  },
+  {
+   "lesson": "transport",
+   "cite": "lemoine",
+   "finding": "Cutting the phloem ring almost completely stops sugar reaching the roots: in white lupin, girdling the stem cut delivery of labelled sugar to the roots by 95%. This is why ring damage to bark starves roots.",
+   "location": "Section 'Response to phosphorus limitation', 3rd paragraph",
+   "quote": "delivery to the roots of 14C-sucrose applied onto leaflets was reduced by 95% in stem-girdled plants"
+  },
+  {
+   "lesson": "transport",
+   "cite": "knoblauch",
+   "finding": "The pressure-flow idea has now been measured, not just assumed: in a 7.5 m morning glory vine the sap pressure was about 1.08 MPa in leaf phloem and 0.59 MPa at the root, enough to drive the flow (about 0.2 MPa is needed per metre). In a 17.5 m vine the plant raised leaf-phloem pressure above 2.2 MPa and widened its sieve tubes.",
+   "location": "Results, 'Sieve tube turgor' paragraphs; Figures 2 and 4",
+   "quote": "Sieve tube turgor in source leaves ... averaged 1.08 MPa ... a sink turgor of 0.59 MPa"
+  },
+  {
+   "lesson": "nutrients",
+   "cite": "lemoine",
+   "finding": "A shortage of nitrogen or phosphorus makes the plant send more of its sugar to the roots (more root, less shoot). A shortage of magnesium or potassium does the opposite of helping: sugar gets stuck in the leaves because loading into the phloem fails, so roots and fruit are starved even though the leaf is full.",
+   "location": "Section 'Effects of mineral deficiency' and Figure 2",
+   "quote": "enhanced carbohydrate transport to the roots has been demonstrated for N and Pi limitation, but not for K or Mg deficiency"
+  },
+  {
+   "lesson": "nutrients",
+   "cite": "brown",
+   "finding": "Nickel is needed in tiny amounts but really is essential: barley grown without it produced grain that germinated about half as well, and grain with less than 30 billionths of a gram of nickel per gram would not grow at all. (Abstract only was read.)",
+   "location": "Abstract",
+   "quote": "Grain containing less than 30 nanograms per gram dry weight was inviable."
+  },
+  {
+   "lesson": "nutrients",
+   "cite": "ploeg",
+   "finding": "The law of the minimum is older than Liebig: Carl Sprengel published it in essence in 1828, and the authors propose calling it the Sprengel-Liebig law. (Abstract only was read.)",
+   "location": "Abstract",
+   "quote": "in 1828 another, extended journal article on soil chemistry and mineral nutrition of plants that contained in essence the Law of the Minimum"
+  },
+  {
+   "lesson": "hormones",
+   "cite": "santner",
+   "finding": "The 'five classic hormones' are no longer the whole story: by 2009 at least ten kinds of plant hormone were known. (Abstract only was read; the newer ones, such as brassinosteroids, jasmonates and strigolactones, are not named in the abstract.)",
+   "location": "Abstract",
+   "quote": "the number of known plant hormones has grown from five to at least ten"
+  }
+ ],
+ "notes": "ACCESS LIMITS. Read in full: knoblauch, lemoine, smith. Abstract only: brown, ploeg, santner; hartemink only as an abstract sentence quoted in a search snippet plus a magazine article about it. Nothing readable: arnon (scanned images; PMC and Europe PMC PDFs sit behind a browser challenge), barry (Springer paywall, no abstract in any index), davies, taiz, marschner (books). Hosts that failed: link.springer.com (challenge), acsess.onlinelibrary.wiley.com (403), www.spar.msstate.edu and vufind-test.katalog.k.utb.cz (unreachable from this session). A person with library access should check Arnon & Stout p. 371-375, Hartemink & Barrow's conclusions, van der Ploeg et al. for the barrel, and Barry & Giovannoni for mango. SYMPTOM FINDER (j.sym.items) compared with two open extension sources, NOT with Marschner/Taiz: [MSU] Montana State Univ. Extension Nutrient Management Module 9 (https://landresources.montana.edu/nm/documents/soilmodulepdf/4449-9.pdf) and [AZ] Univ. of Arizona Cooperative Extension AZ1106 (https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1106.pdf). Confirmed: N ([MSU] 'general chlorosis of lower leaves, stunted and slow growth'); P ([MSU] 'generally turn dark green ... and appear stunted', older leaves 'purplish discoloration', 'maturity is delayed'); K ([MSU] older leaves 'leaf burn at margins', 'reduced straw or stalk strength ... resulting in lodging'); Mg ([MSU] 'interveinal chlorosis ... while the midrib remains green', listed as mobile; [AZ] older leaves); S ([MSU] resembles N but 'symptoms initially occur in younger leaves'); Fe ([MSU] 'interveinal chlorosis with a sharp distinction between veins and chlorotic areas in young leaves', leaf becomes 'whitish-yellow'; [AZ] 'Uptake is strongly affected by pH'); Mn ([MSU] interveinal chlorosis in young leaves, more diffuse than Fe; [AZ] 'Dead spots or patches'); Zn ([AZ] 'Terminal leaves may be rosetted'; [MSU] Zn needed for 'internode elongation', 'severe stunting'); Ca ([MSU] young leaves distorted, tips 'wither and die'; [AZ] 'Causes blossom-end rot'); B ([MSU] 'death of the main growing point', 'flower buds may fail to form', pollination and seed viability poor); Mo ([MSU] 'often resemble N deficiency symptoms ... in legumes'; both sources put Mo with the mobile nutrients / older leaves, matching the app's 'old' class). Differences or unconfirmed details: (1) Zn: [MSU] says zinc is only 'somewhat immobile' and symptoms 'initially appear on middle leaves', whereas the app files it under 'young leaves first' ([AZ] agrees with the app: 'new leaves'). (2) Cu: [MSU] gives 'chlorosis in younger leaves, stunted growth, delayed maturity, lodging' and poor grain production and fill (supports 'poor grain set in cereals'); [AZ] gives 'Leaves are dark green, plant is stunted'. Neither mentions young leaf tips wilting, twisting or dying back. (3) B: 'stems and fruit crack or go hollow' not mentioned in either. (4) Ca: 'tip burn in leafy vegetables' not mentioned in either. (5) Mo: 'whiptail in cauliflower' not mentioned in either. (6) Mn: [MSU] names grey speck in oats and marsh spot in peas. (7) K: [MSU] says chlorosis starts at the leaf tip and runs along the margins, leaving the midrib green, consistent with 'edges and tips'. (8) j.sym.why.tip ('travels only with the water stream and cannot be re-used') was not checked; [MSU] simply lists B and Ca as immobile. Items (2)-(5) are standard textbook symptoms but need Marschner or a vegetable-crop extension source to confirm. HORMONES. No assigned hormone source could be read beyond the Santner abstract, so j.hor.* was compared with OpenStax Biology 2e section 30.6 (https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses), an open textbook; it agrees with all five hormone descriptions except that it does not say cytokinins are 'made mostly in roots'. OpenStax also notes ABA 'plays only a minor role in the abscission process', consistent with the app giving leaf/fruit drop to ethylene. OTHER. h.h100 (17 elements; 3 from air and water; 14 from soil) has no citation; MSU Extension Module 2 (https://landresources.montana.edu/nm/documents/soilmodulepdf/4449-2.pdf) states exactly this and also gives the essentiality criteria in plain words (it adds a fourth: most plants need the element). Knoblauch et al. is a test of pressure flow in one species (morning glory); wording such as 'strong support' is more accurate than 'proved'. Flow speeds measured there were 123 and 256 micrometres per second (my conversion: roughly 0.4 to 0.9 m per hour). Smith et al. is about seed crops (wheat, maize, soybean, rice, common bean) and contains nothing on fruit trees or oil palm; Lemoine has grape berry, rice, maize, tomato, potato and sugarcane examples but no tropical tree crops."
+}
