@@ -1,138 +1,209 @@
 <title>Crop Physiology Field School</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Source+Sans+3:wght@400;600;700&display=swap">
 <style>
-/* Layout: sticky lesson tabs on top; each lesson is one column of plain-language notes with a hands-on tool beside or below it. */
+/* Layout: phone first. One column: lesson title, a living picture you can play with, then short notes. Chips on top, back/next dock at the bottom. Two columns from 900px. */
 :root{
-  --bg:#f2f5ec; --surface:#ffffff; --sunk:#e7ecdf; --ink:#18220f; --muted:#56634b; --line:#d2dac6;
-  --leaf:#2c6a27; --leaf-soft:#dcebd3; --sun:#a85f00; --water:#1b6a97; --warn:#ad3a1c; --on-leaf:#ffffff;
-  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --bg:#f3f8ea; --surface:#ffffff; --sunk:#e6f0d9; --ink:#15230e; --muted:#51624a; --line:#cddbbd;
+  --leaf:#2c7a27; --leaf-soft:#d8efcd; --sun:#a86200; --sunny:#f5b833; --sky:#cfeaf8; --night:#27365f;
+  --water:#1a6c9d; --soil:#8b5b37; --warn:#b0391b; --on-leaf:#ffffff;
+  --display:"Fredoka","Trebuchet MS",system-ui,sans-serif;
   --body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
 }
 @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
-  --bg:#11160e; --surface:#1a2116; --sunk:#232c1e; --ink:#e9efe0; --muted:#a4b199; --line:#333f2c;
-  --leaf:#8fd07a; --leaf-soft:#243620; --sun:#f0b24e; --water:#72c3ec; --warn:#f28d6e; --on-leaf:#10200c; color-scheme:dark } }
+  --bg:#0e140b; --surface:#172014; --sunk:#212d1b; --ink:#eaf3df; --muted:#a7b79b; --line:#35442d;
+  --leaf:#8fd879; --leaf-soft:#213a1c; --sun:#f4b955; --sunny:#f5b833; --sky:#16384d; --night:#080d1f;
+  --water:#76c8f0; --soil:#70482b; --warn:#f4937a; --on-leaf:#0e1f0a; color-scheme:dark } }
 :root[data-theme="dark"]{
-  --bg:#11160e; --surface:#1a2116; --sunk:#232c1e; --ink:#e9efe0; --muted:#a4b199; --line:#333f2c;
-  --leaf:#8fd07a; --leaf-soft:#243620; --sun:#f0b24e; --water:#72c3ec; --warn:#f28d6e; --on-leaf:#10200c; color-scheme:dark }
+  --bg:#0e140b; --surface:#172014; --sunk:#212d1b; --ink:#eaf3df; --muted:#a7b79b; --line:#35442d;
+  --leaf:#8fd879; --leaf-soft:#213a1c; --sun:#f4b955; --sunny:#f5b833; --sky:#16384d; --night:#080d1f;
+  --water:#76c8f0; --soil:#70482b; --warn:#f4937a; --on-leaf:#0e1f0a; color-scheme:dark }
 
 *{box-sizing:border-box}
-body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.5}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
-h1,h2,h3{font-family:var(--display);line-height:1.15;text-wrap:balance;margin:0}
-h1{font-size:clamp(1.7rem,5vw,2.5rem);font-weight:700}
-h2{font-size:1.45rem;font-weight:700}
-h3{font-size:1.08rem;font-weight:700}
-p{margin:0}
-a{color:var(--leaf)}
+h1,h2,h3{font-family:var(--display);line-height:1.15;text-wrap:balance;margin:0;font-weight:600}
+h1{font-size:clamp(1.75rem,7vw,2.6rem)} h2{font-size:1.5rem} h3{font-size:1.1rem}
+p{margin:0} a{color:var(--leaf)}
 :focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
 
+/* header */
 header.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--surface);border-bottom:1px solid var(--line)}
-.bar-in{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.brand{display:flex;align-items:baseline;gap:10px;padding-block:10px 4px;flex-wrap:wrap}
-.brand b{font-family:var(--display);font-size:1.1rem}
-.brand span{color:var(--muted);font-size:.9rem}
-nav{display:flex;gap:6px;overflow-x:auto;padding-block:6px 10px;scrollbar-width:thin}
-nav a{flex:none;text-decoration:none;color:var(--ink);padding:7px 13px;border-radius:999px;border:1px solid var(--line);font-weight:600;font-size:.95rem}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.brand{display:flex;align-items:center;gap:10px;padding-block:8px 2px}
+.brand b{font-family:var(--display);font-size:1.12rem;font-weight:600;flex:1;min-width:0}
+.pill{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:var(--sunk);font-weight:700;font-size:.9rem;font-variant-numeric:tabular-nums}
+.pill svg{width:16px;height:16px}
+.icon-btn{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid var(--line);background:var(--surface);display:grid;place-items:center}
+.icon-btn svg{width:22px;height:22px}
+nav{display:flex;gap:6px;overflow-x:auto;padding-block:6px 10px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;text-decoration:none;color:var(--ink);padding:8px 14px;border-radius:999px;border:1px solid var(--line);font-weight:600;font-size:.95rem;min-height:40px;display:flex;align-items:center}
 nav a[aria-current="page"]{background:var(--leaf);color:var(--on-leaf);border-color:var(--leaf)}
 
-main{max-width:1080px;margin:0 auto;padding-block:26px 60px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-section.view{display:flex;flex-direction:column;gap:22px}
-.lede{font-size:1.12rem;max-width:62ch;color:var(--muted)}
+main{padding-block:20px 110px}
+section.view{display:flex;flex-direction:column;gap:18px}
+.head{display:flex;flex-direction:column;gap:8px;max-width:62ch}
+.lede{font-size:1.08rem;color:var(--muted)}
 .eyebrow{font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;color:var(--leaf);font-weight:700}
-.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:26px;align-items:start}
-@media (max-width:820px){.split{grid-template-columns:minmax(0,1fr)}}
-.notes{display:flex;flex-direction:column;gap:14px;min-width:0;max-width:62ch}
+.split{display:flex;flex-direction:column;gap:18px}
+.tools{display:flex;flex-direction:column;gap:18px;min-width:0}
+@media (min-width:900px){.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start} main{padding-top:28px}}
+.notes{display:flex;flex-direction:column;gap:13px;min-width:0;max-width:62ch}
 .notes ul{margin:0;padding-left:1.15em;display:flex;flex-direction:column;gap:7px}
-.farm{border-left:4px solid var(--sun);padding:4px 0 4px 14px}
-.farm h3{color:var(--sun);margin-bottom:6px}
-.tool{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:14px;min-width:0}
-.tool>h3{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
-.tag{font-family:var(--body);font-size:.75rem;font-weight:600;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
-.ctl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center}
+.farm{background:var(--sunk);border-radius:14px;padding:14px 16px}
+.farm h3{color:var(--sun);margin-bottom:8px;display:flex;align-items:center;gap:8px}
+.farm h3 svg{width:22px;height:22px;flex:none}
+.tool{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.tool>h3{display:flex;justify-content:space-between;gap:6px 10px;align-items:baseline;flex-wrap:wrap}
+.tag{font-family:var(--body);font-size:.72rem;font-weight:700;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.mission{display:flex;gap:10px;align-items:center;border:2px dashed var(--sun);border-radius:12px;padding:8px 12px;font-weight:600;font-size:.95rem}
+.mission svg{width:26px;height:26px;flex:none}
+.mission.done{border-style:solid;border-color:var(--leaf);background:var(--leaf-soft)}
+.ctl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px;align-items:center}
 .ctl label{font-weight:600}
-.ctl output{font-variant-numeric:tabular-nums;font-weight:700}
-.ctl input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--leaf);height:28px}
+.ctl output{font-variant-numeric:tabular-nums;font-weight:700;text-align:right}
+.ctl input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--leaf);height:40px;margin:0}
 .seg{display:flex;gap:6px;flex-wrap:wrap}
-.seg button,.btn{font:inherit;font-weight:600;padding:8px 13px;border-radius:8px;border:1px solid var(--line);background:var(--sunk);color:var(--ink);cursor:pointer}
-.seg button[aria-pressed="true"]{background:var(--leaf);color:var(--on-leaf);border-color:var(--leaf)}
-.btn.primary{background:var(--leaf);color:var(--on-leaf);border-color:var(--leaf)}
-.readout{background:var(--sunk);border-radius:8px;padding:12px 14px;display:flex;flex-direction:column;gap:4px}
-.readout .big{font-family:var(--display);font-size:1.7rem;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1}
-.readout .unit{font-size:.9rem;color:var(--muted);font-weight:600}
-.small{font-size:.88rem;color:var(--muted)}
+.seg button,.btn{font-weight:600;padding:9px 14px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--sunk);color:var(--ink)}
+.seg button[aria-pressed="true"],.btn.primary{background:var(--leaf);color:var(--on-leaf);border-color:var(--leaf)}
+.btn:disabled{opacity:.5;cursor:default}
+.readout{background:var(--sunk);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:4px}
+.readout .big{font-family:var(--display);font-size:1.8rem;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.1}
+.unit{font-size:.9rem;color:var(--muted);font-weight:600;font-family:var(--body)}
+.small{font-size:.86rem;color:var(--muted)}
 svg{display:block;width:100%;height:auto}
-svg text{font-family:var(--body);fill:var(--muted);font-size:12px}
-.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px}
+svg text{font-family:var(--body);fill:var(--muted);font-size:14px}
+.scene{border-radius:14px;overflow:hidden}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
 .fields label{display:flex;flex-direction:column;gap:3px;font-weight:600;font-size:.92rem}
-.fields input,.fields select,select{font:inherit;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+select{font:inherit;padding:10px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
 .cite{font-size:.72em;vertical-align:super;line-height:0;text-decoration:none;font-weight:700;padding:0 1px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:6px}
 .card.on{border-color:var(--leaf);background:var(--leaf-soft)}
-.card .sym{font-family:var(--display);font-weight:700;color:var(--leaf);font-size:1.25rem}
-.gauge{position:relative;height:22px;border-radius:6px;overflow:hidden;display:flex}
+.card .sym{font-family:var(--display);font-weight:600;color:var(--leaf);font-size:1.3rem}
+.card .pic{width:64px;height:64px;flex:none}
+.card .leafpic{width:120px;max-width:100%}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.gauge{height:22px;border-radius:8px;overflow:hidden;display:flex}
 .gauge i{display:block;height:100%}
 .needle{position:relative;height:14px}
 .needle b{position:absolute;top:0;width:0;height:0;border-left:7px solid transparent;border-right:7px solid transparent;border-bottom:12px solid var(--ink);transform:translateX(-7px)}
-.lessons{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
-.lessons a{text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:6px}
-.lessons a:hover{border-color:var(--leaf)}
-.lessons a span{color:var(--muted);font-size:.95rem}
-.lessons a em{font-style:normal;color:var(--leaf);font-weight:700;font-size:.9rem}
-.q{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.lessons{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:12px}
+.lessons a{text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px;display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 12px;align-items:center}
+.lessons a svg{width:52px;height:52px;grid-row:span 2}
+.lessons a span{color:var(--muted);font-size:.93rem}
+.lessons a.done{border-color:var(--leaf)}
+.lessons a .star{color:var(--leaf);font-weight:700;font-size:.85rem;grid-column:2}
+.q{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px}
 .q .opts{display:flex;flex-direction:column;gap:7px}
-.q .opts button{font:inherit;text-align:left;padding:10px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.q .opts button{text-align:left;padding:11px 12px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg)}
 .q .opts button.right{border-color:var(--leaf);background:var(--leaf-soft);font-weight:700}
 .q .opts button.wrong{border-color:var(--warn);color:var(--warn)}
-ol.refs{margin:0;padding-left:1.6em;display:flex;flex-direction:column;gap:10px;max-width:80ch}
-ol.refs li:target,ol.refs li.hit{background:var(--leaf-soft)}
-.note{background:var(--sunk);border-radius:8px;padding:14px;max-width:80ch}
-.hb{display:grid;grid-template-columns:9.5em minmax(0,1fr) 3.2em;gap:8px;align-items:center;font-size:.95rem}
-.hb i{display:block;height:18px;border-radius:4px;min-width:2px}
-.hb b{font-variant-numeric:tabular-nums;text-align:right}
+ol.refs{margin:0;padding-left:1.7em;display:flex;flex-direction:column;gap:10px;max-width:80ch;overflow-wrap:anywhere}
+ol.refs li.hit{background:var(--leaf-soft)}
+.note{background:var(--sunk);border-radius:14px;padding:14px;max-width:80ch}
 .scroll{overflow-x:auto}
-table.cmp{border-collapse:collapse;width:100%;min-width:420px;font-size:.97rem}
+table.cmp{border-collapse:collapse;width:100%;min-width:400px;font-size:.95rem}
 table.cmp th,table.cmp td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
-table.cmp th{font-family:var(--display)}
-.pp{fill:var(--line);stroke:var(--muted);stroke-width:1.5}
-.pp.on{fill:var(--leaf);stroke:var(--leaf)}
-.pl{stroke:var(--muted);stroke-width:5;fill:none;stroke-linecap:round}
-.pl.on{stroke:var(--leaf)}
-@media (prefers-reduced-motion:no-preference){.card,.seg button,nav a{transition:background-color .15s,border-color .15s}}
+table.cmp th{font-family:var(--display);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.92rem;font-weight:600}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px}
+.legend b{font-variant-numeric:tabular-nums}
+
+/* dock */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--surface);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+.dock .wrap{display:flex;align-items:center;gap:10px;padding-block:8px}
+.dock .where{flex:1;text-align:center;font-weight:700;font-size:.92rem;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dock .btn{min-width:92px}
+.toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--leaf);color:var(--on-leaf);padding:10px 18px;border-radius:999px;font-weight:700;z-index:20;width:max-content;max-width:calc(100% - 32px);text-align:center}
+.confetti{position:fixed;top:-12px;width:10px;height:14px;z-index:30;pointer-events:none;border-radius:2px}
+
+/* illustration parts */
+.dim{opacity:.22}
+.fin,.fout,.rise{opacity:.9}
+@media (prefers-reduced-motion:no-preference){
+  .card,.seg button,nav a,.mission{transition:background-color .15s,border-color .15s}
+  .spin{animation:spin 30s linear infinite;transform-box:fill-box;transform-origin:center}
+  .ray{animation:dash 1.2s linear infinite}
+  .fin{animation:fin var(--d,3s) linear infinite}
+  .fout{animation:fout var(--d,3s) linear infinite}
+  .rise{animation:rise var(--d,2.5s) linear infinite}
+  .sway{animation:sway 4s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom center}
+  .confetti{animation:fall 1.3s ease-in forwards}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes dash{to{stroke-dashoffset:-24}}
+  @keyframes fin{0%{transform:translate(110px,-34px);opacity:0}25%{opacity:1}100%{transform:translate(0,0);opacity:0}}
+  @keyframes fout{0%{transform:translate(0,0);opacity:0}25%{opacity:1}100%{transform:translate(-70px,-55px);opacity:0}}
+  @keyframes rise{0%{transform:translateY(0);opacity:0}25%{opacity:1}100%{transform:translateY(-46px);opacity:0}}
+  @keyframes sway{0%,100%{transform:rotate(-1.5deg)}50%{transform:rotate(1.5deg)}}
+  @keyframes fall{to{transform:translateY(105vh) rotate(540deg);opacity:.2}}
+}
 </style>
 
-<header class="bar"><div class="bar-in">
-  <div class="brand"><b>Crop Physiology Field School</b><span>How plants work, and what that means in your field</span></div>
+<header class="bar"><div class="wrap">
+  <div class="brand"><b>Crop Physiology Field School</b>
+    <span class="pill" title="Missions completed"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3l5 11 12 1.300-9 8 2.600 11.700L20 29l-10.600 6 2.600-11.700-9-8L15 14z" fill="var(--sunny)"/></svg><span id="starCount">0/8</span></span>
+    <button class="icon-btn" id="themeBtn" aria-label="Switch between light and dark mode"></button>
+  </div>
   <nav id="nav" aria-label="Lessons"></nav>
 </div></header>
 
-<main>
+<main class="wrap">
 <!-- START -->
 <section class="view" id="view-start">
-  <div class="notes">
-    <p class="eyebrow">Plant physiology for farmers</p>
-    <h1>A crop is a living factory. Learn how to keep it running.</h1>
-    <p class="lede">Eight short lessons that follow the plant science chapter of the Form 5 agriculture syllabus (Sains Tumbuhan). Each one explains one thing the plant does, lets you try it with a hands-on tool, and tells you what to do about it on the farm. Every fact is linked to the published research it comes from.</p>
+  <div class="split">
+    <div class="head">
+      <p class="eyebrow">Plant science for farmers</p>
+      <h1>A crop is a living factory. Come and run one.</h1>
+      <p class="lede">Eight short lessons that follow the plant science chapter of the Form 5 agriculture syllabus (Sains Tumbuhan). Play with a living picture, read what it means on your farm, and finish a mission to earn a star.</p>
+      <div class="row"><a class="btn primary" href="#plant" style="text-decoration:none;display:inline-flex;align-items:center">Start lesson 1</a><span class="small" id="startProgress"></span></div>
+    </div>
+    <svg id="hero" class="scene" viewBox="0 0 360 250" role="img" aria-label="A plant taking in light, carbon dioxide and water, releasing oxygen and moving sugar to its roots"></svg>
   </div>
   <div class="lessons" id="lessonCards"></div>
-  <p class="small">The tools use simplified models with typical values. They teach the principle. They do not replace local advice, soil tests or leaf tests for your own crop.</p>
+  <p class="small">The tools use simplified models with typical values. They teach the principle. They do not replace local advice, soil tests or leaf tests for your own crop. Every fact is linked to the published research it comes from.</p>
 </section>
 
 <!-- PLANT -->
 <section class="view" id="view-plant" hidden>
-  <div class="notes"><p class="eyebrow">Lesson 1</p><h2>Know your plant: parts and plumbing</h2>
+  <div class="head"><p class="eyebrow">Lesson 1</p><h2>Know your plant: parts and plumbing</h2>
   <p class="lede">Every crop is built from the same few parts. Knowing what each part does, and which of two big groups your crop belongs to, explains a lot of everyday farm practice.</p></div>
   <div class="split">
+    <div class="tools">
     <div class="tool">
       <h3>Plant explorer <span class="tag">Tap a part</span></h3>
       <div class="seg" id="pl-seg" role="group" aria-label="Plant part"></div>
-      <svg id="pl-svg" viewBox="0 0 300 250" role="img" aria-label="Simple drawing of a plant with flower, leaves, stem and roots" style="max-width:300px;align-self:center"></svg>
+      <svg id="pl-svg" class="scene" viewBox="0 0 300 250" role="img" aria-label="A plant with flower, leaves, fruit, stem and roots" style="max-width:340px;align-self:center"></svg>
       <div class="readout"><h3 id="pl-name"></h3><span id="pl-what"></span><span class="small" id="pl-farm"></span></div>
       <p class="small">Structure and function summarised from Esau's Plant Anatomy<a class="cite" data-ref="esau"></a>, Taiz et al.<a class="cite" data-ref="taiz"></a> and Hetherington &amp; Woodward on stomata.<a class="cite" data-ref="hetherington"></a></p>
     </div>
+    <div class="tool">
+      <h3>Monocot or dicot? <span class="tag">Quick sorter</span></h3>
+      <div class="mission" id="ms-plant"></div>
+      <div class="readout"><span class="unit">Which group does this crop belong to?</span><span class="big" id="so-crop"></span><span id="so-msg"></span></div>
+      <div class="seg"><button id="so-m" class="btn">Monocot</button><button id="so-d" class="btn">Dicot</button><button id="so-next" class="btn primary">Next crop</button></div>
+      <p class="small" id="so-score"></p>
+    </div>
+    </div>
     <div class="notes">
       <p>Flowering crops fall into two groups. <b>Monocots</b> (monokotiledon) sprout with one seed leaf. <b>Dicots</b> (dikotiledon) sprout with two. The difference runs through the whole plant.<a class="cite" data-ref="esau"></a></p>
+      <svg class="scene" viewBox="0 0 480 200" role="img" aria-label="A monocot seedling with one blade, parallel veins and fibrous roots beside a dicot seedling with two seed leaves, net veins and a taproot">
+        <rect width="480" height="200" fill="var(--sky)"/><rect y="112" width="480" height="88" fill="var(--soil)"/>
+        <line x1="240" y1="0" x2="240" y2="200" stroke="var(--surface)" stroke-width="3"/>
+        <g stroke="#f0dfbe" stroke-width="2.500" fill="none" stroke-linecap="round"><path d="M70 112l-26 36M70 112l-13 46M70 112v50M70 112l13 46M70 112l26 36"/></g>
+        <path d="M70 114Q58 62 78 22Q84 66 70 114Z" fill="var(--leaf)"/>
+        <path d="M168 104Q142 60 168 12Q194 60 168 104Z" fill="var(--leaf)"/>
+        <g stroke="var(--on-leaf)" stroke-width="1.500" fill="none" opacity=".7"><path d="M168 100V16M160 96Q152 60 162 22M176 96Q184 60 174 22"/></g>
+        <g stroke="#f0dfbe" stroke-linecap="round" fill="none"><path d="M310 112v62" stroke-width="5"/><path d="M310 130l-20 12M310 142l22 12M310 154l-16 12" stroke-width="2.500"/></g>
+        <path d="M310 112V62" stroke="var(--leaf)" stroke-width="4"/>
+        <ellipse cx="292" cy="58" rx="19" ry="9" transform="rotate(-18 292 58)" fill="var(--leaf)"/><ellipse cx="328" cy="58" rx="19" ry="9" transform="rotate(18 328 58)" fill="var(--leaf)"/>
+        <path d="M410 104Q362 62 410 12Q458 62 410 104Z" fill="var(--leaf)"/>
+        <g stroke="var(--on-leaf)" stroke-width="1.500" fill="none" opacity=".7"><path d="M410 100V16M410 84l-22-14M410 84l22-14M410 64l-24-12M410 64l24-12M410 44l-16-10M410 44l16-10M394 74l-6-12M426 74l6-12"/></g>
+        <text x="120" y="190" text-anchor="middle" style="fill:#fff;font-size:17px;font-weight:700">Monocot</text><text x="360" y="190" text-anchor="middle" style="fill:#fff;font-size:17px;font-weight:700">Dicot</text>
+      </svg>
       <div class="scroll"><table class="cmp">
         <tr><th></th><th>Monocot</th><th>Dicot</th></tr>
         <tr><td><b>Seed leaves</b></td><td>One</td><td>Two</td></tr>
@@ -151,19 +222,31 @@ table.cmp th{font-family:var(--display)}
       </ul></div>
     </div>
   </div>
-  <div class="tool" style="max-width:560px">
-    <h3>Monocot or dicot? <span class="tag">Quick sorter</span></h3>
-    <div class="readout"><span class="unit">Which group does this crop belong to?</span><span class="big" id="so-crop"></span><span id="so-msg"></span></div>
-    <div class="seg"><button id="so-m" class="btn">Monocot</button><button id="so-d" class="btn">Dicot</button><button id="so-next" class="btn primary">Next crop</button></div>
-    <p class="small" id="so-score"></p>
-  </div>
 </section>
 
 <!-- LIGHT -->
 <section class="view" id="view-light" hidden>
-  <div class="notes"><p class="eyebrow">Lesson 2</p><h2>Photosynthesis: how a leaf makes food</h2>
+  <div class="head"><p class="eyebrow">Lesson 2</p><h2>Photosynthesis: how a leaf makes food</h2>
   <p class="lede">In photosynthesis (fotosintesis), leaves use sunlight to turn carbon dioxide from the air and water from the soil into sugar, and give off oxygen. Sugar is what builds grain, fruit, roots and tubers.</p></div>
   <div class="split">
+    <div class="tool">
+      <h3>Leaf food-making simulator <span class="tag">Illustrative model</span></h3>
+      <div class="mission" id="ms-light"></div>
+      <svg id="ps-scene" class="scene" viewBox="0 0 480 150" role="img" aria-label="Sun shining on a leaf, carbon dioxide going in, oxygen coming out and sugar forming"></svg>
+      <div class="seg" role="group" aria-label="Crop type">
+        <button id="ps-c3" aria-pressed="true">C3 crop (rice, chilli)</button>
+        <button id="ps-c4" aria-pressed="false">C4 crop (maize, sugarcane)</button>
+      </div>
+      <div class="ctl"><label for="ps-light">Sunlight on the leaf</label><output id="ps-light-o"></output>
+        <input type="range" id="ps-light" min="0" max="2000" step="25" value="900"></div>
+      <div class="ctl"><label for="ps-temp">Leaf temperature</label><output id="ps-temp-o"></output>
+        <input type="range" id="ps-temp" min="8" max="45" step="1" value="30"></div>
+      <div class="ctl"><label for="ps-co2">Carbon dioxide in the air</label><output id="ps-co2-o"></output>
+        <input type="range" id="ps-co2" min="150" max="1200" step="10" value="420"></div>
+      <div class="readout"><span class="unit">Sugar-making rate</span><span class="big" id="ps-rate"></span><span id="ps-msg"></span></div>
+      <svg id="ps-chart" viewBox="0 0 480 270" role="img" aria-label="Chart of sugar-making rate against light for C3 and C4 leaves"></svg>
+      <p class="small">Curve shape after Marshall &amp; Biscoe<a class="cite" data-ref="marshall"></a>; light-use efficiency and temperature behaviour after Ehleringer &amp; Björkman<a class="cite" data-ref="ehleringer"></a> and Sage &amp; Kubien.<a class="cite" data-ref="sage"></a> Response to carbon dioxide after Ainsworth &amp; Long.<a class="cite" data-ref="ainsworth"></a> Full midday sun is about 2000 units (µmol of light per m² per second).</p>
+    </div>
     <div class="notes">
       <p>More light gives more sugar, but only up to a point. A single leaf fills up at well below full sun. After that, something else is holding it back: temperature, water, or nutrients such as nitrogen, which the leaf needs to build its sugar-making machinery.<a class="cite" data-ref="farquhar"></a><a class="cite" data-ref="evans"></a></p>
       <p>The green pigment chlorophyll catches the light. A leaf needs nitrogen and magnesium to build chlorophyll and iron to make it, so a pale leaf is a weak factory.<a class="cite" data-ref="marschner"></a> Carbon dioxide is the raw material. Air holds only about 0.04% of it, and in bright light that small supply is often what holds a leaf back.<a class="cite" data-ref="ainsworth"></a></p>
@@ -177,30 +260,28 @@ table.cmp th{font-family:var(--display)}
         <li>In a closed greenhouse, still air can run short of carbon dioxide by midday. Ventilate.</li>
       </ul></div>
     </div>
-    <div class="tool">
-      <h3>Leaf food-making simulator <span class="tag">Illustrative model</span></h3>
-      <div class="seg" role="group" aria-label="Crop type">
-        <button id="ps-c3" aria-pressed="true">C3 crop (rice, chilli)</button>
-        <button id="ps-c4" aria-pressed="false">C4 crop (maize, sugarcane)</button>
-      </div>
-      <div class="ctl"><label for="ps-light">Sunlight on the leaf</label><output id="ps-light-o"></output>
-        <input type="range" id="ps-light" min="0" max="2000" step="25" value="900"></div>
-      <div class="ctl"><label for="ps-temp">Leaf temperature</label><output id="ps-temp-o"></output>
-        <input type="range" id="ps-temp" min="8" max="45" step="1" value="30"></div>
-      <div class="ctl"><label for="ps-co2">Carbon dioxide in the air</label><output id="ps-co2-o"></output>
-        <input type="range" id="ps-co2" min="150" max="1200" step="10" value="420"></div>
-      <svg id="ps-chart" viewBox="0 0 480 270" role="img" aria-label="Chart of sugar-making rate against light for C3 and C4 leaves"></svg>
-      <div class="readout"><span class="unit">Sugar-making rate</span><span class="big" id="ps-rate"></span><span id="ps-msg"></span></div>
-      <p class="small">Curve shape after Marshall &amp; Biscoe<a class="cite" data-ref="marshall"></a>; light-use efficiency and temperature behaviour after Ehleringer &amp; Björkman<a class="cite" data-ref="ehleringer"></a> and Sage &amp; Kubien.<a class="cite" data-ref="sage"></a> Response to carbon dioxide after Ainsworth &amp; Long.<a class="cite" data-ref="ainsworth"></a> Full midday sun is about 2000 units (µmol of light per m² per second).</p>
-    </div>
   </div>
 </section>
 
 <!-- RESPIRATION -->
 <section class="view" id="view-respiration" hidden>
-  <div class="notes"><p class="eyebrow">Lesson 3</p><h2>Respiration: how the plant spends its sugar</h2>
+  <div class="head"><p class="eyebrow">Lesson 3</p><h2>Respiration: how the plant spends its sugar</h2>
   <p class="lede">Making sugar is only half the story. Every living cell burns sugar with oxygen to get energy for growth and upkeep. This is respiration (respirasi), and it runs day and night.</p></div>
   <div class="split">
+    <div class="tool">
+      <h3>One day's sugar budget <span class="tag">Illustrative model</span></h3>
+      <div class="mission" id="ms-respiration"></div>
+      <svg id="rs-scene" class="scene" viewBox="0 0 480 190" role="img" aria-label="Day and night with sugar cubes made, spent and kept"></svg>
+      <div class="legend" id="rs-legend"></div>
+      <div class="ctl"><label for="rs-light">Average daylight on the leaf</label><output id="rs-light-o"></output>
+        <input type="range" id="rs-light" min="50" max="1800" step="25" value="900"></div>
+      <div class="ctl"><label for="rs-day">Day temperature</label><output id="rs-day-o"></output>
+        <input type="range" id="rs-day" min="20" max="40" step="1" value="31"></div>
+      <div class="ctl"><label for="rs-night">Night temperature</label><output id="rs-night-o"></output>
+        <input type="range" id="rs-night" min="15" max="32" step="1" value="24"></div>
+      <div class="readout"><span class="unit">Sugar kept for growth and yield</span><span class="big" id="rs-val"></span><span id="rs-msg"></span></div>
+      <p class="small">A 12-hour day and 12-hour night for a C3 crop such as rice. Whole-plant respiration is scaled so that it falls in the range reported by Amthor<a class="cite" data-ref="amthor"></a>, with the temperature response from Atkin &amp; Tjoelker.<a class="cite" data-ref="atkin"></a> Units are relative.</p>
+    </div>
     <div class="notes">
       <p>Only green parts in the light make sugar. Roots, stems, flowers, fruit and seeds all spend it. Over a season a crop uses a large share of the sugar it makes, often a third to a half, just to stay alive and build new tissue.<a class="cite" data-ref="amthor"></a></p>
       <p>A plant grows only when it makes more than it spends. The light level where the two are equal is the <b>break-even point</b> (titik keseimbangan). You can see it on the chart in Lesson 2, where the curve crosses zero.</p>
@@ -213,26 +294,40 @@ table.cmp th{font-family:var(--display)}
         <li>Expect lower yields in seasons with hot nights, and choose varieties bred for them where available.</li>
       </ul></div>
     </div>
-    <div class="tool">
-      <h3>One day's sugar budget <span class="tag">Illustrative model</span></h3>
-      <div class="ctl"><label for="rs-light">Average daylight on the leaf</label><output id="rs-light-o"></output>
-        <input type="range" id="rs-light" min="50" max="1800" step="25" value="900"></div>
-      <div class="ctl"><label for="rs-day">Day temperature</label><output id="rs-day-o"></output>
-        <input type="range" id="rs-day" min="20" max="40" step="1" value="31"></div>
-      <div class="ctl"><label for="rs-night">Night temperature</label><output id="rs-night-o"></output>
-        <input type="range" id="rs-night" min="15" max="32" step="1" value="24"></div>
-      <div id="rs-bars" style="display:flex;flex-direction:column;gap:8px"></div>
-      <div class="readout"><span class="unit">Sugar kept for growth and yield</span><span class="big" id="rs-val"></span><span id="rs-msg"></span></div>
-      <p class="small">A 12-hour day and 12-hour night for a C3 crop such as rice. Whole-plant respiration is scaled so that it falls in the range reported by Amthor<a class="cite" data-ref="amthor"></a>, with the temperature response from Atkin &amp; Tjoelker.<a class="cite" data-ref="atkin"></a> Units are relative.</p>
-    </div>
   </div>
 </section>
 
 <!-- WATER -->
 <section class="view" id="view-water" hidden>
-  <div class="notes"><p class="eyebrow">Lesson 4</p><h2>Water: getting it in, and letting it go</h2>
+  <div class="head"><p class="eyebrow">Lesson 4</p><h2>Water: getting it in, and letting it go</h2>
   <p class="lede">Roots take water in by osmosis (penyerapan). Almost all of it then passes straight through the plant and evaporates from the leaves (transpirasi). That stream cools the leaf and carries nutrients up from the roots.</p></div>
   <div class="split">
+    <div class="tools">
+    <div class="tool">
+      <h3>Root cell in soil water <span class="tag">Osmosis</span></h3>
+      <div class="ctl"><label for="os-c">Salts and fertiliser in the soil water</label><output id="os-c-o"></output>
+        <input type="range" id="os-c" min="0" max="100" step="1" value="12"></div>
+      <svg id="os-svg" class="scene" viewBox="0 0 480 190" role="img" aria-label="A plant cell swelling or shrinking as water moves in or out, and a plant standing or wilting"></svg>
+      <div class="readout"><h3 id="os-state"></h3><span id="os-msg"></span></div>
+      <p class="small">A teaching sketch of one cell. Plant water relations after Taiz et al.<a class="cite" data-ref="taiz"></a>; salt effects after Munns &amp; Tester.<a class="cite" data-ref="munns"></a></p>
+    </div>
+    <div class="tool">
+      <h3>Air drying-power meter <span class="tag">FAO-56 formula</span></h3>
+      <div class="mission" id="ms-water"></div>
+      <svg id="vp-scene" class="scene" viewBox="0 0 480 130" role="img" aria-label="A leaf pore opening and closing, with water vapour escaping"></svg>
+      <div class="ctl"><label for="vp-t">Air temperature</label><output id="vp-t-o"></output>
+        <input type="range" id="vp-t" min="5" max="45" step="1" value="32"></div>
+      <div class="ctl"><label for="vp-rh">Relative humidity</label><output id="vp-rh-o"></output>
+        <input type="range" id="vp-rh" min="10" max="100" step="1" value="55"></div>
+      <div class="readout"><span class="unit">Drying power of the air (VPD)</span><span class="big" id="vp-val"></span><span id="vp-msg"></span></div>
+      <div>
+        <div class="gauge" aria-hidden="true"><i style="width:8%;background:var(--water)"></i><i style="width:24%;background:var(--leaf)"></i><i style="width:18%;background:var(--sunny)"></i><i style="width:50%;background:var(--warn)"></i></div>
+        <div class="needle"><b id="vp-needle"></b></div>
+        <svg viewBox="0 0 480 16" aria-hidden="true"><text x="0" y="12">0</text><text x="38" y="12">0.4</text><text x="154" y="12">1.6</text><text x="240" y="12">2.5</text><text x="480" y="12" text-anchor="end">5 kPa</text></svg>
+      </div>
+      <p class="small">Calculated with the saturation vapour pressure equation in FAO Irrigation and Drainage Paper 56.<a class="cite" data-ref="fao56"></a> The coloured bands are rules of thumb for teaching. The comfortable range differs between crops.<a class="cite" data-ref="grossiord"></a></p>
+    </div>
+    </div>
     <div class="notes">
       <p>Water moves through root cell membranes towards the side with more dissolved material. Root cells are normally richer in dissolved sugars and salts than the soil water, so water flows in and keeps the cells firm.<a class="cite" data-ref="maurel"></a><a class="cite" data-ref="taiz"></a> If the soil water becomes saltier than the root, the flow stops or reverses and the plant wilts in wet soil.<a class="cite" data-ref="munns"></a></p>
       <p>Water leaves through tiny pores called <b>stomata</b>. The same pores let carbon dioxide in. So the plant faces a trade: open pores to feed, or closed pores to save water. It cannot do both.<a class="cite" data-ref="buckley"></a><a class="cite" data-ref="taiz"></a></p>
@@ -246,38 +341,25 @@ table.cmp th{font-family:var(--display)}
         <li>Very humid air keeps leaves wet and favours fungal disease. Open the canopy for airflow.</li>
       </ul></div>
     </div>
-    <div style="display:flex;flex-direction:column;gap:18px;min-width:0">
-    <div class="tool">
-      <h3>Root cell in soil water <span class="tag">Osmosis</span></h3>
-      <div class="ctl"><label for="os-c">Salts and fertiliser dissolved in the soil water</label><output id="os-c-o"></output>
-        <input type="range" id="os-c" min="0" max="100" step="1" value="12"></div>
-      <svg id="os-svg" viewBox="0 0 480 190" role="img" aria-label="A plant cell swelling or shrinking as water moves in or out"></svg>
-      <div class="readout"><h3 id="os-state"></h3><span id="os-msg"></span></div>
-      <p class="small">A teaching sketch of one cell. Plant water relations after Taiz et al.<a class="cite" data-ref="taiz"></a>; salt effects after Munns &amp; Tester.<a class="cite" data-ref="munns"></a></p>
-    </div>
-    <div class="tool">
-      <h3>Air drying-power meter <span class="tag">FAO-56 formula</span></h3>
-      <div class="ctl"><label for="vp-t">Air temperature</label><output id="vp-t-o"></output>
-        <input type="range" id="vp-t" min="5" max="45" step="1" value="32"></div>
-      <div class="ctl"><label for="vp-rh">Relative humidity</label><output id="vp-rh-o"></output>
-        <input type="range" id="vp-rh" min="10" max="100" step="1" value="55"></div>
-      <div class="readout"><span class="unit">Drying power of the air (VPD)</span><span class="big" id="vp-val"></span><span id="vp-msg"></span></div>
-      <div>
-        <div class="gauge" aria-hidden="true"><i style="width:8%;background:var(--water)"></i><i style="width:24%;background:var(--leaf)"></i><i style="width:18%;background:var(--sun)"></i><i style="width:50%;background:var(--warn)"></i></div>
-        <div class="needle"><b id="vp-needle"></b></div>
-        <svg viewBox="0 0 480 16" aria-hidden="true"><text x="0" y="12">0</text><text x="38" y="12">0.4</text><text x="154" y="12">1.6</text><text x="240" y="12">2.5</text><text x="455" y="12">5 kPa</text></svg>
-      </div>
-      <p class="small">Calculated with the saturation vapour pressure equation in FAO Irrigation and Drainage Paper 56.<a class="cite" data-ref="fao56"></a> The coloured bands are rules of thumb for teaching. The comfortable range differs between crops.<a class="cite" data-ref="grossiord"></a></p>
-    </div>
-    </div>
   </div>
 </section>
 
 <!-- TRANSPORT -->
 <section class="view" id="view-transport" hidden>
-  <div class="notes"><p class="eyebrow">Lesson 5</p><h2>Transport: moving sugar to where it is needed</h2>
+  <div class="head"><p class="eyebrow">Lesson 5</p><h2>Transport: moving sugar to where it is needed</h2>
   <p class="lede">A plant has two sets of pipes. One carries water up. The other carries sugar from the leaves to every part that cannot feed itself. Moving sugar is called translocation (translokasi).</p></div>
   <div class="split">
+    <div class="tool">
+      <h3>Leaves and fruit: who gets the sugar? <span class="tag">Illustrative model</span></h3>
+      <div class="mission" id="ms-transport"></div>
+      <svg id="tr-svg" class="scene" viewBox="0 0 480 230" role="img" aria-label="A tree with leaves feeding fruits, fruit size changing with the balance"></svg>
+      <div class="ctl"><label for="tr-l">Healthy leaves (sources)</label><output id="tr-l-o"></output>
+        <input type="range" id="tr-l" min="4" max="40" step="1" value="20"></div>
+      <div class="ctl"><label for="tr-f">Fruits on the plant (sinks)</label><output id="tr-f-o"></output>
+        <input type="range" id="tr-f" min="1" max="30" step="1" value="14"></div>
+      <div class="readout"><span class="unit">Size each fruit can reach</span><span class="big" id="tr-val"></span><span id="tr-msg"></span></div>
+      <p class="small">Assumes each leaf supplies one unit of sugar, roots and shoots take 30%, and a fruit needs two units to reach full size. Real figures differ for every crop. The principle follows Lemoine et al.<a class="cite" data-ref="lemoine"></a> and Smith et al.<a class="cite" data-ref="smith"></a></p>
+    </div>
     <div class="notes">
       <p><b>Xylem</b> carries water and minerals one way, from roots to leaves, pulled by evaporation. <b>Phloem</b> carries sugar, mostly as sucrose, in whichever direction it is needed.<a class="cite" data-ref="taiz"></a></p>
       <p>Mature leaves are the <b>sources</b>. Roots, shoot tips, flowers, fruit, seeds and tubers are the <b>sinks</b>. Leaves load sugar into the phloem, water follows by osmosis, and the pressure pushes the sugary sap towards the sinks, where it is unloaded.<a class="cite" data-ref="knoblauch"></a></p>
@@ -290,24 +372,21 @@ table.cmp th{font-family:var(--display)}
         <li><b>Remove suckers and water shoots</b> you do not want. They are sinks that take sugar from the crop.</li>
       </ul></div>
     </div>
-    <div class="tool">
-      <h3>Leaves and fruit: who gets the sugar? <span class="tag">Illustrative model</span></h3>
-      <div class="ctl"><label for="tr-l">Healthy leaves (sources)</label><output id="tr-l-o"></output>
-        <input type="range" id="tr-l" min="4" max="40" step="1" value="20"></div>
-      <div class="ctl"><label for="tr-f">Fruits on the plant (sinks)</label><output id="tr-f-o"></output>
-        <input type="range" id="tr-f" min="1" max="30" step="1" value="14"></div>
-      <svg id="tr-svg" viewBox="0 0 480 200" role="img" aria-label="Leaves above and fruits below, with fruit size changing"></svg>
-      <div class="readout"><span class="unit">Size each fruit can reach</span><span class="big" id="tr-val"></span><span id="tr-msg"></span></div>
-      <p class="small">Assumes each leaf supplies one unit of sugar, roots and shoots take 30%, and a fruit needs two units to reach full size. Real figures differ for every crop. The principle follows Lemoine et al.<a class="cite" data-ref="lemoine"></a> and Smith et al.<a class="cite" data-ref="smith"></a></p>
-    </div>
   </div>
 </section>
 
 <!-- NUTRIENTS -->
 <section class="view" id="view-nutrients" hidden>
-  <div class="notes"><p class="eyebrow">Lesson 6</p><h2>Nutrients: what the plant eats</h2>
+  <div class="head"><p class="eyebrow">Lesson 6</p><h2>Nutrients: what the plant eats</h2>
   <p class="lede">Plants need 17 elements. Three come from air and water. The other fourteen come from the soil, and a shortage of any single one limits the whole crop.</p></div>
   <div class="split">
+    <div class="tool">
+      <h3>The barrel: what is holding your yield back? <span class="tag">Law of the minimum</span></h3>
+      <div class="mission" id="ms-nutrients"></div>
+      <svg id="barrel" class="scene" viewBox="0 0 480 220" role="img" aria-label="Barrel with staves of different heights, filled to the shortest one"></svg>
+      <div id="barrel-ctl" style="display:flex;flex-direction:column;gap:4px"></div>
+      <div class="readout"><span class="unit">Yield the crop can reach</span><span class="big" id="barrel-val"></span><span id="barrel-msg"></span></div>
+    </div>
     <div class="notes">
       <p>An element is called essential when the plant cannot complete its life without it and no other element can take its place.<a class="cite" data-ref="arnon"></a> Nickel was the last to join the list.<a class="cite" data-ref="brown"></a></p>
       <p>The old <b>law of the minimum</b> says yield is set by the nutrient in shortest supply, like a barrel that can only fill to its shortest stave.<a class="cite" data-ref="ploeg"></a> It is a simplification, because nutrients also affect one another, but it is a good first rule.</p>
@@ -318,27 +397,22 @@ table.cmp th{font-family:var(--display)}
         <li>Symptoms can look like disease, herbicide damage or waterlogging. Confirm with a soil or leaf test.</li>
       </ul></div>
     </div>
-    <div class="tool">
-      <h3>The barrel: what is holding your yield back? <span class="tag">Law of the minimum</span></h3>
-      <div id="barrel-ctl" style="display:flex;flex-direction:column;gap:8px"></div>
-      <svg id="barrel" viewBox="0 0 480 220" role="img" aria-label="Barrel with staves of different heights"></svg>
-      <div class="readout"><span class="unit">Yield the crop can reach</span><span class="big" id="barrel-val"></span><span id="barrel-msg"></span></div>
-    </div>
   </div>
   <div class="tool">
     <h3>Symptom finder <span class="tag">Where does it show first?</span></h3>
     <div class="seg" role="group" aria-label="Where symptoms show" id="sym-seg"></div>
     <div class="grid" id="sym-grid"></div>
-    <p class="small">Typical symptoms summarised from Marschner's Mineral Nutrition of Higher Plants<a class="cite" data-ref="marschner"></a> and Taiz et al.<a class="cite" data-ref="taiz"></a> Appearance varies with crop and variety.</p>
+    <p class="small">Typical symptoms summarised from Marschner's Mineral Nutrition of Higher Plants<a class="cite" data-ref="marschner"></a> and Taiz et al.<a class="cite" data-ref="taiz"></a> The leaf drawings are simplified. Appearance varies with crop and variety.</p>
   </div>
 </section>
 
 <!-- HORMONES -->
 <section class="view" id="view-hormones" hidden>
-  <div class="notes"><p class="eyebrow">Lesson 7</p><h2>Hormones: the plant's internal messages</h2>
+  <div class="head"><p class="eyebrow">Lesson 7</p><h2>Hormones: the plant's internal messages</h2>
   <p class="lede">Plants have no nerves. They send chemical messages instead. Five classic hormones decide when to grow, branch, ripen, rest or shut down.<a class="cite" data-ref="santner"></a><a class="cite" data-ref="davies"></a></p></div>
   <div class="tool">
     <h3>Pick a farm practice. See which message you are sending. <span class="tag">Tap to try</span></h3>
+    <div class="mission" id="ms-hormones"></div>
     <div class="seg" id="hor-seg" role="group" aria-label="Farm practice"></div>
     <div class="readout"><span id="hor-msg"></span></div>
     <div class="grid" id="hor-grid"></div>
@@ -352,56 +426,68 @@ table.cmp th{font-family:var(--display)}
 
 <!-- STRESS -->
 <section class="view" id="view-stress" hidden>
-  <div class="notes"><p class="eyebrow">Lesson 8</p><h2>Stress: when the factory slows down</h2>
+  <div class="head"><p class="eyebrow">Lesson 8</p><h2>Stress: when the factory slows down</h2>
   <p class="lede">Drought, heat, flooding, salt and deep shade all cut yield, often before you can see anything wrong. Knowing what the plant is doing helps you act early.</p></div>
-  <div class="grid">
-    <div class="card"><h3>Drought</h3><p>The first response is closing the leaf pores. That saves water but stops food-making, so growth slows long before leaves wilt.<a class="cite" data-ref="chaves"></a></p><p class="small"><b>Act:</b> mulch, irrigate at flowering and grain or fruit fill first, control weeds that compete for water.</p></div>
-    <div class="card"><h3>Heat</h3><p>High temperature damages the food-making machinery and makes the plant burn sugar faster than it earns it. Pollen is the weakest link.<a class="cite" data-ref="wahid"></a><a class="cite" data-ref="hatfield"></a></p><p class="small"><b>Act:</b> adjust planting date, keep the crop well watered so it can cool itself, use tolerant varieties.</p></div>
-    <div class="card"><h3>Flooding</h3><p>Roots need oxygen. In waterlogged soil they suffocate within days, and then they cannot take up water or nutrients, so a flooded crop can look droughted and hungry.<a class="cite" data-ref="bailey"></a></p><p class="small"><b>Act:</b> drainage, raised beds, and nitrogen top-up after the water has gone.</p></div>
-    <div class="card"><h3>Salt</h3><p>Salt in the soil holds on to water, so roots struggle to drink. Later, salt builds up in the leaves and poisons them from the edges inward.<a class="cite" data-ref="munns"></a></p><p class="small"><b>Act:</b> test irrigation water, leach salts with good water where drainage allows, choose tolerant crops.</p></div>
-    <div class="card"><h3>Too little light</h3><p>Seedlings kept in the dark or deep shade grow tall, thin and pale as they stretch to find light. They are weak and fall over easily. This is etiolation.<a class="cite" data-ref="taiz"></a></p><p class="small"><b>Act:</b> give nursery seedlings enough light, thin them early, and harden them in stronger light before transplanting.</p></div>
-  </div>
+  <div class="grid" id="stress-grid"></div>
   <div class="tool">
     <h3>Salt and yield calculator <span class="tag">Maas–Hoffman model</span></h3>
+    <div class="mission" id="ms-stress"></div>
     <div class="split">
       <div style="display:flex;flex-direction:column;gap:14px;min-width:0">
         <div class="fields"><label for="sal-crop">Crop<select id="sal-crop"></select></label></div>
-        <div class="ctl"><label for="sal-ec">Soil salinity (EC of saturated soil extract)</label><output id="sal-ec-o"></output>
+        <div class="ctl"><label for="sal-ec">Soil salinity</label><output id="sal-ec-o"></output>
           <input type="range" id="sal-ec" min="0" max="30" step="0.1" value="4"></div>
         <div class="readout"><span class="unit">Expected yield compared with non-salty soil</span><span class="big" id="sal-val"></span><span id="sal-msg"></span></div>
       </div>
       <svg id="sal-chart" viewBox="0 0 480 250" role="img" aria-label="Chart of relative yield against soil salinity"></svg>
     </div>
-    <p class="small">Each crop tolerates salt up to a threshold, then loses a fixed share of yield for every extra unit of salinity. Thresholds and slopes are from Maas &amp; Hoffman<a class="cite" data-ref="maas"></a> as tabulated in FAO Irrigation and Drainage Paper 29.<a class="cite" data-ref="fao29"></a> Real losses also depend on climate, soil and variety.</p>
+    <p class="small">Salinity is the electrical conductivity of a saturated soil extract. Each crop tolerates salt up to a threshold, then loses a fixed share of yield for every extra unit. Thresholds and slopes are from Maas &amp; Hoffman<a class="cite" data-ref="maas"></a> as tabulated in FAO Irrigation and Drainage Paper 29.<a class="cite" data-ref="fao29"></a> Real losses also depend on climate, soil and variety.</p>
   </div>
 </section>
 
 <!-- QUIZ -->
 <section class="view" id="view-quiz" hidden>
-  <div class="notes"><p class="eyebrow">Check yourself</p><h2>Field quiz</h2>
+  <div class="head"><p class="eyebrow">Check yourself</p><h2>Field quiz</h2>
   <p class="lede">Questions from all eight lessons. Tap an answer to see whether it is right and why.</p></div>
-  <div class="readout" style="max-width:420px"><span class="unit">Your score</span><span class="big" id="quiz-score"></span>
+  <div class="readout" style="max-width:460px"><span class="unit">Your score</span><span class="big" id="quiz-score"></span><span id="quiz-rank"></span>
     <button class="btn" id="quiz-reset" style="align-self:flex-start">Start again</button></div>
   <div id="quiz" style="display:flex;flex-direction:column;gap:12px;max-width:70ch"></div>
 </section>
 
 <!-- SOURCES -->
 <section class="view" id="view-sources" hidden>
-  <div class="notes"><p class="eyebrow">Where the facts come from</p><h2>Sources</h2>
+  <div class="head"><p class="eyebrow">Where the facts come from</p><h2>Sources</h2>
   <p class="lede">Numbers in the lessons point to this list of published research and reference works.</p></div>
-  <div class="note"><b>How this material was prepared.</b> The choice and order of topics follow chapter 1 (Sains Tumbuhan) of the Malaysian KSSM Pertanian Tingkatan 5 syllabus. Scientific facts and equations are not owned by anyone, but the credit for discovering them is, so each one is cited. The charts are drawn by this app from simple equations and published parameter values, and are labelled as illustrative where they simplify.</div>
+  <div class="note"><b>How this material was prepared.</b> The choice and order of topics follow chapter 1 (Sains Tumbuhan) of the Malaysian KSSM Pertanian Tingkatan 5 syllabus. Scientific facts and equations are not owned by anyone, but the credit for discovering them is, so each one is cited. The pictures and charts are drawn by this app from simple equations and published parameter values, and are labelled as illustrative where they simplify.</div>
   <ol class="refs" id="refs"></ol>
 </section>
 </main>
 
+<div class="dock"><div class="wrap">
+  <button class="btn" id="prevBtn">Back</button>
+  <span class="where" id="whereLbl"></span>
+  <button class="btn primary" id="nextBtn">Next</button>
+</div></div>
+
 <script>
 (function(){
 "use strict";
-var $=function(id){return document.getElementById(id)};
-var NS="http://www.w3.org/2000/svg";
+const $=id=>document.getElementById(id);
+const NS="http://www.w3.org/2000/svg";
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const calm=!!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches);
+
+/* ---------- theme ---------- */
+const root=document.documentElement;
+const SUN='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="var(--sunny)"/><g stroke="var(--sunny)" stroke-width="2" stroke-linecap="round"><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></g></svg>';
+const MOON='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z" fill="var(--ink)"/></svg>';
+function isDark(){const t=root.getAttribute("data-theme");return t?t==="dark":!!(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches);}
+function paintTheme(){$("themeBtn").innerHTML=isDark()?SUN:MOON;}
+(function(){const t=store.get("cpfs-theme",null);if(t==="dark"||t==="light")root.setAttribute("data-theme",t);paintTheme();})();
+$("themeBtn").onclick=()=>{const t=isDark()?"light":"dark";root.setAttribute("data-theme",t);store.set("cpfs-theme",t);paintTheme();};
 
 /* ---------- references ---------- */
-var REFS=[
+const REFS=[
  ["esau","Evert RF (2006). <i>Esau's Plant Anatomy: Meristems, Cells, and Tissues of the Plant Body</i>, 3rd edition. Wiley, Hoboken, NJ.","10.1002/0470047380"],
  ["taiz","Taiz L, Zeiger E, Møller IM, Murphy A (2015). <i>Plant Physiology and Development</i>, 6th edition. Sinauer Associates, Sunderland, MA.",""],
  ["hetherington","Hetherington AM, Woodward FI (2003). The role of stomata in sensing and driving environmental change. <i>Nature</i> 424: 901–908.","10.1038/nature01843"],
@@ -442,195 +528,281 @@ var REFS=[
  ["maas","Maas EV, Hoffman GJ (1977). Crop salt tolerance — current assessment. <i>Journal of the Irrigation and Drainage Division, ASCE</i> 103: 115–134.","10.1061/JRCEA4.0001137"],
  ["fao29","Ayers RS, Westcot DW (1985). <i>Water quality for agriculture</i>. FAO Irrigation and Drainage Paper 29, Rev. 1. FAO, Rome.","","https://www.fao.org/4/t0234e/t0234e00.htm"]
 ];
-var refNo={};
-$("refs").innerHTML=REFS.map(function(r,i){refNo[r[0]]=i+1;
-  var link=r[2]?' <a href="https://doi.org/'+r[2]+'" target="_blank" rel="noopener">doi:'+r[2]+'</a>':(r[3]?' <a href="'+r[3]+'" target="_blank" rel="noopener">fao.org</a>':'');
-  return '<li id="ref-'+r[0]+'">'+r[1]+link+'</li>';}).join("");
-Array.prototype.forEach.call(document.querySelectorAll("a.cite"),function(a){
-  var k=a.getAttribute("data-ref");a.textContent="["+refNo[k]+"]";a.href="#sources";a.title="See source "+refNo[k];
-  a.addEventListener("click",function(e){e.preventDefault();pendingRef=k;if(location.hash==="#sources")show();else location.hash="sources";});
-});
-var pendingRef=null;
+const refNo={};let pendingRef=null;
+$("refs").innerHTML=REFS.map((r,i)=>{refNo[r[0]]=i+1;
+  const link=r[2]?` <a href="https://doi.org/${r[2]}" target="_blank" rel="noopener">doi:${r[2]}</a>`:(r[3]?` <a href="${r[3]}" target="_blank" rel="noopener">fao.org</a>`:"");
+  return `<li id="ref-${r[0]}">${r[1]}${link}</li>`;}).join("");
+function wireCites(scope){scope.querySelectorAll("a.cite:not([href])").forEach(a=>{
+  const k=a.getAttribute("data-ref");a.textContent="["+refNo[k]+"]";a.href="#sources";a.title="See source "+refNo[k];
+  a.addEventListener("click",e=>{e.preventDefault();pendingRef=k;if(location.hash==="#sources")show();else location.hash="sources";});});}
+
+/* ---------- icons ---------- */
+const IC={
+ plant:'<path d="M20 37V17" stroke="var(--leaf)" stroke-width="3" stroke-linecap="round"/><path d="M20 23C8 23 5 12 5 6c11 0 15 7 15 17z" fill="var(--leaf)"/><path d="M20 28c11 0 14-8 14-14-10 0-14 6-14 14z" fill="var(--leaf)" opacity=".65"/>',
+ light:'<circle cx="20" cy="20" r="8" fill="var(--sunny)"/><g stroke="var(--sunny)" stroke-width="3" stroke-linecap="round"><path d="M20 3v5M20 32v5M3 20h5M32 20h5M8 8l3.500 3.500M28.500 28.500L32 32M32 8l-3.500 3.500M11.500 28.500L8 32"/></g>',
+ respiration:'<path d="M20 3c7 9 11 13 11 21a11 11 0 0 1-22 0c0-5 3-9 5-12 1 4 3 6 5 6 1-5 0-10 1-15z" fill="var(--sunny)"/><path d="M20 22c3 3 5 5 5 8a5 5 0 0 1-10 0c0-3 2-5 5-8z" fill="var(--warn)"/>',
+ water:'<path d="M20 3C11 16 7 21 7 27a13 13 0 0 0 26 0c0-6-4-11-13-24z" fill="var(--water)"/><path d="M13 27a7 7 0 0 0 6 7" stroke="var(--surface)" stroke-width="2.500" fill="none" stroke-linecap="round"/>',
+ transport:'<path d="M13 35V9M13 5l-6 8h12z" stroke="var(--water)" stroke-width="3" fill="var(--water)" stroke-linejoin="round"/><path d="M27 5v26M27 35l-6-8h12z" stroke="var(--sunny)" stroke-width="3" fill="var(--sunny)" stroke-linejoin="round"/>',
+ nutrients:'<rect x="5" y="12" width="7" height="24" rx="2" fill="var(--soil)"/><rect x="14" y="5" width="7" height="31" rx="2" fill="var(--soil)"/><rect x="23" y="18" width="7" height="18" rx="2" fill="var(--warn)"/><rect x="32" y="9" width="5" height="27" rx="2" fill="var(--soil)"/><rect x="5" y="24" width="32" height="12" fill="var(--water)" opacity=".55"/>',
+ hormones:'<circle cx="20" cy="20" r="4" fill="var(--leaf)"/><g fill="none" stroke="var(--leaf)" stroke-width="2.500" stroke-linecap="round"><path d="M12 12a11 11 0 0 0 0 16M28 12a11 11 0 0 1 0 16"/><path d="M6.500 7a18 18 0 0 0 0 26M33.500 7a18 18 0 0 1 0 26" opacity=".5"/></g>',
+ stress:'<rect x="16" y="4" width="8" height="24" rx="4" fill="none" stroke="var(--ink)" stroke-width="2"/><circle cx="20" cy="31" r="6" fill="var(--warn)"/><rect x="18" y="12" width="4" height="18" fill="var(--warn)"/>',
+ target:'<circle cx="20" cy="20" r="16" fill="none" stroke="var(--sun)" stroke-width="3"/><circle cx="20" cy="20" r="9" fill="none" stroke="var(--sun)" stroke-width="3"/><circle cx="20" cy="20" r="3" fill="var(--sun)"/>',
+ star:'<path d="M20 3l5 11 12 1.300-9 8 2.600 11.700L20 29l-10.600 6 2.600-11.700-9-8L15 14z" fill="var(--sunny)" stroke="var(--leaf)" stroke-width="1.500" stroke-linejoin="round"/>',
+ tractor:'<circle cx="8" cy="17" r="5" fill="none" stroke="var(--sun)" stroke-width="2.500"/><circle cx="19" cy="18.500" r="3" fill="none" stroke="var(--sun)" stroke-width="2.500"/><path d="M5 11V5h7l2 6h6v5" fill="none" stroke="var(--sun)" stroke-width="2.500" stroke-linejoin="round"/>'
+};
+const icon=(k,vb)=>`<svg viewBox="0 0 ${vb||"40 40"}" aria-hidden="true">${IC[k]}</svg>`;
+document.querySelectorAll(".farm h3").forEach(h=>h.insertAdjacentHTML("afterbegin",icon("tractor","24 24")));
+
+/* ---------- missions and stars ---------- */
+const MISSIONS={
+ plant:"Sort 5 crops in a row without a mistake.",
+ light:"Push a C3 leaf above 30. Light alone will not get you there.",
+ respiration:"Keep at least 75% of the day's sugar.",
+ water:"It is a hot day. Set 34 °C or more and still get the needle into the green band.",
+ transport:"Grow at least 12 fruits, all at full size.",
+ nutrients:"Fill the barrel to the brim.",
+ hormones:"Try all seven farm practices.",
+ stress:"Find the salinity where rice loses half its yield."
+};
+let stars=store.get("cpfs-stars",{})||{};
+function paintMissions(){
+  Object.keys(MISSIONS).forEach(k=>{const m=$("ms-"+k),d=!!stars[k];m.className="mission"+(d?" done":"");
+    m.innerHTML=icon(d?"star":"target")+`<span>${d?"Mission complete. ":"Mission: "}${MISSIONS[k]}</span>`;});
+  const n=Object.keys(MISSIONS).filter(k=>stars[k]).length;
+  $("starCount").textContent=n+"/8";
+  $("startProgress").textContent=n?n+" of 8 missions complete":"";
+  document.querySelectorAll("#lessonCards a").forEach(a=>{const k=a.getAttribute("href").slice(1);a.classList.toggle("done",!!stars[k]);a.querySelector(".star").textContent=stars[k]?"★ Mission complete":"";});
+}
+let ready=false,toastT;
+function mission(k,ok){if(!ready||!ok||stars[k])return;stars[k]=true;store.set("cpfs-stars",stars);paintMissions();toast("Mission complete! You earned a star.");confetti();}
+function toast(msg){let t=document.querySelector(".toast");if(!t){t=document.createElement("div");t.className="toast";t.setAttribute("role","status");document.body.appendChild(t);}
+  t.textContent=msg;t.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>{t.hidden=true},2600);}
+function confetti(){if(calm)return;const cols=["var(--sunny)","var(--leaf)","var(--water)","var(--warn)"];
+  for(let i=0;i<28;i++){const c=document.createElement("i");c.className="confetti";c.style.left=(Math.random()*96)+"%";c.style.background=cols[i%4];c.style.animationDelay=(Math.random()*0.3)+"s";document.body.appendChild(c);setTimeout(()=>c.remove(),1800);}}
 
 /* ---------- navigation ---------- */
-var VIEWS=[["start","Start"],["plant","The plant","Parts, plumbing, and monocots versus dicots","Plant explorer + sorter"],["light","Photosynthesis","How a leaf makes food from light, air and water","Leaf simulator"],["respiration","Respiration","How the plant spends its sugar, day and night","Daily sugar budget"],["water","Water","Uptake by osmosis and loss from the leaves","Root cell + drying-power meter"],["transport","Transport","Moving sugar from leaves to fruit and roots","Leaves and fruit model"],["nutrients","Nutrients","What the plant eats and how to read hunger signs","Barrel + symptom finder"],["hormones","Hormones","The messages behind pruning, rooting and ripening","Practice matcher"],["stress","Stress","Drought, heat, flood, salt and shade","Salt calculator"],["quiz","Quiz"],["sources","Sources"]];
-$("nav").innerHTML=VIEWS.map(function(v){return '<a href="#'+v[0]+'">'+v[1]+'</a>'}).join("");
-$("lessonCards").innerHTML=VIEWS.filter(function(v){return v[2]}).map(function(v,i){return '<a href="#'+v[0]+'"><em>Lesson '+(i+1)+'</em><h3>'+v[1]+'</h3><span>'+v[2]+'</span><span class="tag">'+v[3]+'</span></a>'}).join("");
+const VIEWS=[["start","Start"],["plant","The plant","Parts, plumbing, monocots and dicots"],["light","Photosynthesis","How a leaf makes food"],["respiration","Respiration","How the plant spends its sugar"],["water","Water","Getting it in and letting it go"],["transport","Transport","Moving sugar to fruit and roots"],["nutrients","Nutrients","What the plant eats, and hunger signs"],["hormones","Hormones","The messages behind pruning and ripening"],["stress","Stress","Drought, heat, flood, salt and shade"],["quiz","Quiz"],["sources","Sources"]];
+$("nav").innerHTML=VIEWS.map(v=>`<a href="#${v[0]}">${v[1]}</a>`).join("");
+$("lessonCards").innerHTML=VIEWS.filter(v=>v[2]).map((v,i)=>`<a href="#${v[0]}">${icon(v[0])}<h3>${i+1}. ${v[1]}</h3><span>${v[2]}</span><span class="star"></span></a>`).join("");
+let cur=0;
 function show(){
-  var h=(location.hash||"#start").slice(1);
-  if(!VIEWS.some(function(v){return v[0]===h}))h="start";
-  VIEWS.forEach(function(v){$("view-"+v[0]).hidden=v[0]!==h});
-  Array.prototype.forEach.call($("nav").children,function(a){
+  let h=(location.hash||"#start").slice(1);
+  cur=VIEWS.findIndex(v=>v[0]===h);if(cur<0){cur=0;h="start";}
+  VIEWS.forEach(v=>{$("view-"+v[0]).hidden=v[0]!==h});
+  [...$("nav").children].forEach(a=>{
     if(a.getAttribute("href")==="#"+h){a.setAttribute("aria-current","page");if(a.scrollIntoView)a.scrollIntoView({block:"nearest",inline:"center"});}
     else a.removeAttribute("aria-current");});
-  Array.prototype.forEach.call(document.querySelectorAll("li.hit"),function(l){l.classList.remove("hit")});
-  if(h==="sources"&&pendingRef){var li=$("ref-"+pendingRef);li.classList.add("hit");li.scrollIntoView({block:"center"});pendingRef=null;}
+  $("prevBtn").disabled=cur===0;$("nextBtn").disabled=cur===VIEWS.length-1;
+  $("whereLbl").textContent=cur>=1&&cur<=8?`Lesson ${cur} of 8`:VIEWS[cur][1];
+  $("nextBtn").textContent=cur===0?"Begin":"Next";
+  document.querySelectorAll("li.hit").forEach(l=>l.classList.remove("hit"));
+  if(h==="sources"&&pendingRef){const li=$("ref-"+pendingRef);li.classList.add("hit");li.scrollIntoView({block:"center"});pendingRef=null;}
   else window.scrollTo(0,0);
 }
 window.addEventListener("hashchange",show);
+$("prevBtn").onclick=()=>{if(cur>0)location.hash=VIEWS[cur-1][0]};
+$("nextBtn").onclick=()=>{if(cur<VIEWS.length-1)location.hash=VIEWS[cur+1][0]};
 
 /* ---------- svg helpers ---------- */
-function el(tag,attrs,text){var e=document.createElementNS(NS,tag);for(var k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;return e;}
-function axes(svg,o){ // o:{x0,x1,y0,y1,xt,yt,xl,yl,W,H}
-  svg.textContent="";var L=46,R=12,T=12,B=40,W=o.W,H=o.H;
-  var sx=function(x){return L+(x-o.x0)/(o.x1-o.x0)*(W-L-R)},sy=function(y){return H-B-(y-o.y0)/(o.y1-o.y0)*(H-T-B)};
-  o.yt.forEach(function(t){svg.appendChild(el("line",{x1:L,x2:W-R,y1:sy(t),y2:sy(t),stroke:"var(--line)","stroke-width":1}));
-    svg.appendChild(el("text",{x:L-6,y:sy(t)+4,"text-anchor":"end"},t));});
-  o.xt.forEach(function(t){svg.appendChild(el("text",{x:sx(t),y:H-B+16,"text-anchor":"middle"},t));});
-  svg.appendChild(el("text",{x:(L+W-R)/2,y:H-6,"text-anchor":"middle"},o.xl));
-  svg.appendChild(el("text",{x:12,y:(T+H-B)/2,"text-anchor":"middle",transform:"rotate(-90 12 "+(T+H-B)/2+")"},o.yl));
-  return {sx:sx,sy:sy};
+function el(tag,attrs,text){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;return e;}
+function add(svg,tag,attrs,text){const e=el(tag,attrs,text);svg.appendChild(e);return e;}
+function axes(svg,o){
+  svg.textContent="";const L=46,R=22,T=12,B=40,W=o.W,H=o.H;
+  const sx=x=>L+(x-o.x0)/(o.x1-o.x0)*(W-L-R),sy=y=>H-B-(y-o.y0)/(o.y1-o.y0)*(H-T-B);
+  o.yt.forEach(t=>{add(svg,"line",{x1:L,x2:W-R,y1:sy(t),y2:sy(t),stroke:"var(--line)","stroke-width":1});add(svg,"text",{x:L-6,y:sy(t)+4,"text-anchor":"end"},t);});
+  o.xt.forEach(t=>add(svg,"text",{x:sx(t),y:H-B+16,"text-anchor":"middle"},t));
+  add(svg,"text",{x:(L+W-R)/2,y:H-6,"text-anchor":"middle"},o.xl);
+  add(svg,"text",{x:12,y:(T+H-B)/2,"text-anchor":"middle",transform:`rotate(-90 12 ${(T+H-B)/2})`},o.yl);
+  return {sx,sy};
 }
 function path(svg,pts,s,color,width,dash){
-  var d=pts.map(function(p,i){return (i?"L":"M")+s.sx(p[0]).toFixed(1)+" "+s.sy(p[1]).toFixed(1)}).join("");
-  var a={d:d,fill:"none",stroke:color,"stroke-width":width,"stroke-linejoin":"round"};if(dash)a["stroke-dasharray"]=dash;svg.appendChild(el("path",a));
+  const a={d:pts.map((p,i)=>(i?"L":"M")+s.sx(p[0]).toFixed(1)+" "+s.sy(p[1]).toFixed(1)).join(""),fill:"none",stroke:color,"stroke-width":width,"stroke-linejoin":"round"};
+  if(dash)a["stroke-dasharray"]=dash;add(svg,"path",a);
 }
+/* a small plant in a 300 x 250 box, ground at y=170. hl = part to keep bright (others dim), or null */
+function plantGroup(hl){
+  const g=el("g",{}),c=k=>(hl&&hl!==k?"dim":"");
+  [[150,170,150,240,5],[150,180,105,228,3],[150,180,195,228,3],[150,195,78,214,3],[150,195,222,214,3]].forEach(r=>add(g,"line",{x1:r[0],y1:r[1],x2:r[2],y2:r[3],stroke:"#f0dfbe","stroke-width":r[4],"stroke-linecap":"round","class":c("root")}));
+  const top=el("g",{"class":hl?"":"sway"});g.appendChild(top);
+  add(top,"line",{x1:150,y1:172,x2:150,y2:54,stroke:"var(--leaf)","stroke-width":7,"stroke-linecap":"round","class":c("stem")});
+  [[100,125,-25],[200,105,25],[105,82,-25]].forEach(l=>add(top,"ellipse",{cx:l[0],cy:l[1],rx:46,ry:15,transform:`rotate(${l[2]} ${l[0]} ${l[1]})`,fill:"var(--leaf)","class":c("leaf")}));
+  add(top,"path",{d:"M182 118q10 4 8 16",stroke:"var(--leaf)","stroke-width":2.5,fill:"none","class":c("flower")});
+  add(top,"circle",{cx:190,cy:144,r:11,fill:"var(--warn)","class":c("flower")});
+  for(let k=0;k<6;k++){const an=k*Math.PI/3;add(top,"circle",{cx:150+16*Math.cos(an),cy:38+16*Math.sin(an),r:10,fill:"#f6c9dd","class":c("flower")});}
+  add(top,"circle",{cx:150,cy:38,r:9,fill:"var(--sunny)","class":c("flower")});
+  return g;
+}
+function backdrop(svg,w,h,gy){add(svg,"rect",{width:w,height:h,fill:"var(--sky)"});add(svg,"rect",{y:gy,width:w,height:h-gy,fill:"var(--soil)"});}
+function sunAt(svg,x,y,r,op){const g=add(svg,"g",{opacity:op==null?1:op});const rays=add(g,"g",{"class":"spin"});
+  for(let k=0;k<8;k++){const an=k*Math.PI/4;add(rays,"line",{x1:x+(r+5)*Math.cos(an),y1:y+(r+5)*Math.sin(an),x2:x+(r+13)*Math.cos(an),y2:y+(r+13)*Math.sin(an),stroke:"var(--sunny)","stroke-width":4,"stroke-linecap":"round"});}
+  add(g,"circle",{cx:x,cy:y,r:r,fill:"var(--sunny)"});return g;}
+const lbl=(svg,x,y,t,anchor,fill)=>add(svg,"text",{x,y,"text-anchor":anchor||"start",style:`font-weight:700;font-size:16px;fill:${fill||"var(--ink)"}`},t);
 
-/* ---------- photosynthesis ---------- */
-var psType="c3";
-function rdark(T){return 1.2*Math.pow(2,(T-25)/10);}
-function photo(type,I,T,C){
-  var c4=type==="c4",opt=c4?34:25,wd=c4?12:13,K=c4?50:700;
-  var tf=Math.exp(-Math.pow((T-opt)/wd,2)),cf=(C/(C+K))/(420/(420+K));
-  var amax=(c4?42:28)*tf*cf, phi=c4?0.054:Math.max(0.02,0.078-0.00087*T), th=c4?0.85:0.7;
-  var s=phi*I+amax;
-  return (s-Math.sqrt(Math.max(0,s*s-4*th*phi*I*amax)))/(2*th)-rdark(T);
-}
-function drawPhoto(){
-  var I=+$("ps-light").value,T=+$("ps-temp").value,C=+$("ps-co2").value;
-  $("ps-light-o").textContent=I+" units ("+Math.round(I/20)+"% of full sun)";$("ps-temp-o").textContent=T+" °C";
-  $("ps-co2-o").textContent=(C/10000).toFixed(3)+"% ("+C+" ppm)"+(C===420?", today's air":"");
-  var svg=$("ps-chart"),s=axes(svg,{W:480,H:270,x0:0,x1:2000,y0:-5,y1:60,xt:[0,500,1000,1500,2000],yt:[0,10,20,30,40,50,60],xl:"Sunlight on the leaf (µmol m⁻² s⁻¹)",yl:"Sugar-making rate"});
-  var ends={};
-  ["c3","c4"].forEach(function(t){var pts=[];for(var x=0;x<=2000;x+=25)pts.push([x,photo(t,x,T,C)]);
-    var on=t===psType;path(svg,pts,s,t==="c3"?"var(--leaf)":"var(--sun)",on?3.5:2,on?null:"5 4");ends[t]=pts[pts.length-1][1];});
-  ["c3","c4"].forEach(function(t){var hi=ends[t]>=ends[t==="c3"?"c4":"c3"];
-    svg.appendChild(el("text",{x:s.sx(2000)-4,y:s.sy(ends[t])+(hi?-8:16),"text-anchor":"end",style:"font-weight:700;fill:"+(t==="c3"?"var(--leaf)":"var(--sun)")},t==="c3"?"C3 crop":"C4 crop"));});
-  var a=photo(psType,I,T,C),be=null;
-  for(var x=0;x<=2000;x+=5){if(photo(psType,x,T,C)>=0){be=x;break;}}
-  if(be!==null&&be>0){svg.appendChild(el("circle",{cx:s.sx(be),cy:s.sy(0),r:4,fill:"var(--warn)"}));
-    svg.appendChild(el("text",{x:s.sx(be)+8,y:s.sy(0)+15,style:"fill:var(--warn);font-weight:700"},"break-even"));}
-  svg.appendChild(el("line",{x1:s.sx(I),x2:s.sx(I),y1:s.sy(-5),y2:s.sy(a),stroke:"var(--muted)","stroke-width":1,"stroke-dasharray":"3 3"}));
-  svg.appendChild(el("circle",{cx:s.sx(I),cy:s.sy(a),r:7,fill:"var(--surface)",stroke:"var(--ink)","stroke-width":3}));
-  $("ps-rate").innerHTML=a.toFixed(1)+' <span class="unit">µmol CO₂ per m² per second</span>';
-  var full=photo(psType,2000,T,C),other=photo(psType==="c3"?"c4":"c3",I,T,C),m;
-  if(a<=0)m="The leaf is using more sugar than it makes. It is below its break-even point: too dark, or too hot, to grow.";
-  else if(a<0.6*full)m="Light is the limit here. More light would give more food. This is what shaded lower leaves experience.";
-  else if(a<0.9*full)m="The leaf is starting to fill up. Extra light now gives a smaller and smaller gain.";
-  else m="The leaf is full. More light will not help. Carbon dioxide, temperature, water or nutrients now set the pace.";
-  if(be!==null&&a>0)m+=" Break-even light for this leaf is about "+be+" units.";
-  var opt=psType==="c4"?34:25;
-  if(Math.abs(T-opt)>9)m+=" The temperature is far from this crop type's comfort zone, which pulls the whole curve down.";
-  if(C>=600&&psType==="c3")m+=" Extra carbon dioxide lifts a C3 leaf a lot.";
-  if(C>=600&&psType==="c4")m+=" Extra carbon dioxide does little for a C4 leaf, which already concentrates its own.";
-  if(other>a+2)m+=" A "+(psType==="c3"?"C4":"C3")+" crop would do better in these conditions.";
-  $("ps-msg").textContent=m;
-}
-function setPs(t){psType=t;$("ps-c3").setAttribute("aria-pressed",t==="c3");$("ps-c4").setAttribute("aria-pressed",t==="c4");drawPhoto();}
-$("ps-c3").onclick=function(){setPs("c3")};$("ps-c4").onclick=function(){setPs("c4")};
-$("ps-light").oninput=$("ps-temp").oninput=$("ps-co2").oninput=drawPhoto;
+/* ---------- hero ---------- */
+(function(){const svg=$("hero");backdrop(svg,360,250,170);sunAt(svg,306,42,20);
+  const p=plantGroup(null);p.setAttribute("transform","translate(30,0)");svg.appendChild(p);
+  const arrow=(d,col)=>add(svg,"path",{d,fill:"none",stroke:col,"stroke-width":3,"stroke-dasharray":"6 6","stroke-linecap":"round","class":"ray"});
+  arrow("M286 60L240 96","var(--sunny)");lbl(svg,250,70,"light","end");
+  arrow("M340 128H268","var(--muted)");lbl(svg,350,150,"CO₂ in","end");
+  arrow("M112 76L62 46","var(--water)");lbl(svg,12,36,"O₂ out");
+  arrow("M96 238L160 208","#bfe3f7");lbl(svg,10,200,"water and","start","#fff");lbl(svg,10,218,"minerals up","start","#fff");
+  arrow("M198 176V226","var(--sunny)");lbl(svg,210,206,"sugar down","start","#fff");
+})();
 
 /* ---------- plant explorer ---------- */
-var PARTS=[
+const PARTS=[
  ["root","Root (akar)","root","Anchors the plant and takes up water and dissolved minerals, mostly through fine root hairs just behind the growing tips. Some roots store food, as in cassava and sweet potato.","On the farm: the young fine roots do most of the feeding, so avoid cutting them when weeding or tilling. Hard, compacted or waterlogged soil stops them growing."],
  ["stem","Stem (batang)","stem","Holds the leaves up to the light and carries water up and sugar down. Some stems store food, as in sugarcane and the underground stems of ginger.","On the farm: borers, wounds and tight ties interrupt the pipes inside, so everything above the damage suffers."],
  ["leaf","Leaf (daun)","leaf","The food factory. Green chlorophyll catches light to make sugar. Leaves also breathe and lose water.","On the farm: yield follows healthy leaf area. Old yellow leaves have lost their chlorophyll and contribute little."],
- ["flower","Flower (bunga)","flower","The reproductive organ. Pollen from the male part (anther) must reach the female part (stigma) before fruit and seed can form.","On the farm: no pollination, no fruit. Protect pollinating insects and avoid spraying insecticide on open flowers."],
+ ["flower","Flower and fruit (bunga)","flower","The reproductive organ. Pollen from the male part (anther) must reach the female part (stigma) before fruit and seed can form.","On the farm: no pollination, no fruit. Protect pollinating insects and avoid spraying insecticide on open flowers."],
  ["stomata","Stomata","leaf","Tiny pores, mostly on the underside of leaves. Each has two guard cells that swell to open the pore and go limp to close it. Carbon dioxide enters and water vapour leaves through them.","On the farm: pores close in drought and darkness. Many leaf sprays work better when they reach the underside."],
  ["xylem","Xylem","stem","Hollow tubes of dead cells that carry water and minerals one way, from roots to leaves. Their thick walls also give stems and wood their strength.","On the farm: wilt diseases block these tubes, which is why a plant can wilt in wet soil."],
  ["phloem","Phloem","stem","Living tubes that carry sugar from the leaves to roots, shoots, flowers and fruit. In trees they lie just under the bark.","On the farm: cutting a ring of bark cuts the phloem. This is used on purpose in marcotting, and by accident it can kill a tree."],
  ["cambium","Cambium","stem","A thin layer of dividing cells between xylem and phloem. It adds new pipes each year and makes dicot stems thicker. Monocots lack it.","On the farm: a graft takes only when the cambium of scion and rootstock touch. Line them up carefully."],
  ["epidermis","Epidermis","leaf","The plant's skin, a single layer of cells covered with a waxy coat that keeps water in and germs out.","On the farm: wounds are open doors for disease. The waxy coat makes spray bead up, so a wetting agent helps it spread."]];
-var plSel=2;
+let plSel=2;
 function drawPlant(){
-  $("pl-seg").innerHTML=PARTS.map(function(p,i){return '<button data-i="'+i+'" aria-pressed="'+(i===plSel)+'">'+p[1].split(" (")[0]+'</button>'}).join("");
-  var p=PARTS[plSel],o=p[2],svg=$("pl-svg");svg.textContent="";
-  var c=function(k,base){return base+(o===k?" on":"")};
-  svg.appendChild(el("line",{x1:20,x2:280,y1:170,y2:170,stroke:"var(--muted)","stroke-width":1,"stroke-dasharray":"4 4"}));
-  [[150,170,150,245],[150,180,105,230],[150,180,195,230],[150,195,75,215],[150,195,225,215]].forEach(function(r){svg.appendChild(el("line",{x1:r[0],y1:r[1],x2:r[2],y2:r[3],"class":c("root","pl"),style:"stroke-width:"+(r[2]===150?5:3)}));});
-  svg.appendChild(el("line",{x1:150,y1:170,x2:150,y2:52,"class":c("stem","pl"),style:"stroke-width:7"}));
-  [[100,125,-25],[200,105,25],[105,82,-25]].forEach(function(l){svg.appendChild(el("ellipse",{cx:l[0],cy:l[1],rx:46,ry:15,transform:"rotate("+l[2]+" "+l[0]+" "+l[1]+")","class":c("leaf","pp")}));});
-  for(var k=0;k<6;k++){var an=k*Math.PI/3;svg.appendChild(el("circle",{cx:150+17*Math.cos(an),cy:36+17*Math.sin(an),r:10,"class":c("flower","pp")}));}
-  svg.appendChild(el("circle",{cx:150,cy:36,r:9,fill:"var(--sun)"}));
-  svg.appendChild(el("text",{x:24,y:186},"soil"));
+  $("pl-seg").innerHTML=PARTS.map((p,i)=>`<button data-i="${i}" aria-pressed="${i===plSel}">${p[1].split(" (")[0].replace(" and fruit","")}</button>`).join("");
+  const p=PARTS[plSel],svg=$("pl-svg");svg.textContent="";backdrop(svg,300,250,170);svg.appendChild(plantGroup(p[2]));
   $("pl-name").textContent=p[1];$("pl-what").textContent=p[3];$("pl-farm").textContent=p[4];
 }
-$("pl-seg").addEventListener("click",function(e){var b=e.target.closest("button");if(b){plSel=+b.getAttribute("data-i");drawPlant();}});
+$("pl-seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){plSel=+b.getAttribute("data-i");drawPlant();}});
 
-var SORT=[["Rice (padi)","m","A grass: fibrous roots and narrow leaves with parallel veins."],["Chilli (cili)","d","Net-veined leaves, a taproot and flower parts in fives."],["Oil palm (kelapa sawit)","m","Palms have a single growing point, fibrous roots and no cambium."],["Rubber (getah)","d","A woody trunk that thickens every year thanks to its cambium."],["Banana (pisang)","m","Its trunk is really a roll of leaf bases. The true stem is underground."],["Durian","d","A woody, branching tree that can be grafted."],["Maize (jagung)","m","A grass, like rice and sugarcane."],["Groundnut (kacang tanah)","d","A legume. The seed splits into two halves, the two seed leaves."],["Ginger (halia)","m","Parallel-veined leaves rising from an underground stem."],["Papaya (betik)","d","Broad, net-veined, hand-shaped leaves."],["Pineapple (nanas)","m","Long, parallel-veined leaves in a rosette."],["Eggplant (terung)","d","Same family as chilli and tomato."],["Coconut (kelapa)","m","A palm, like oil palm."],["Cassava (ubi kayu)","d","A woody shrub with net-veined, hand-shaped leaves."],["Lemongrass (serai)","m","A grass."],["Long bean (kacang panjang)","d","A legume, like groundnut and soybean."]];
-var soI=0,soOK=0,soN=0,soDone=false;
+const SORT=[["Rice (padi)","m","A grass: fibrous roots and narrow leaves with parallel veins."],["Chilli (cili)","d","Net-veined leaves, a taproot and flower parts in fives."],["Oil palm (kelapa sawit)","m","Palms have a single growing point, fibrous roots and no cambium."],["Rubber (getah)","d","A woody trunk that thickens every year thanks to its cambium."],["Banana (pisang)","m","Its trunk is really a roll of leaf bases. The true stem is underground."],["Durian","d","A woody, branching tree that can be grafted."],["Maize (jagung)","m","A grass, like rice and sugarcane."],["Groundnut (kacang tanah)","d","A legume. The seed splits into two halves, the two seed leaves."],["Ginger (halia)","m","Parallel-veined leaves rising from an underground stem."],["Papaya (betik)","d","Broad, net-veined, hand-shaped leaves."],["Pineapple (nanas)","m","Long, parallel-veined leaves in a rosette."],["Eggplant (terung)","d","Same family as chilli and tomato."],["Coconut (kelapa)","m","A palm, like oil palm."],["Cassava (ubi kayu)","d","A woody shrub with net-veined, hand-shaped leaves."],["Lemongrass (serai)","m","A grass."],["Long bean (kacang panjang)","d","A legume, like groundnut and soybean."]];
+let soI=0,soOK=0,soN=0,soDone=false,soStreak=0;
 function drawSort(msg){
   $("so-crop").textContent=SORT[soI][0];$("so-msg").textContent=msg||"Choose a group.";
   $("so-m").disabled=$("so-d").disabled=soDone;
-  $("so-score").textContent=soN?soOK+" right out of "+soN:"";
+  $("so-score").textContent=soN?`${soOK} right out of ${soN}. Current streak: ${soStreak}.`:"";
 }
-function sortAns(a){if(soDone)return;var c=SORT[soI];soN++;var ok=a===c[1];if(ok)soOK++;soDone=true;
-  drawSort((ok?"Correct. ":"Not quite. ")+"It is a "+(c[1]==="m"?"monocot":"dicot")+". "+c[2]);}
-$("so-m").onclick=function(){sortAns("m")};$("so-d").onclick=function(){sortAns("d")};
-$("so-next").onclick=function(){soI=(soI+1)%SORT.length;soDone=false;drawSort();};
+function sortAns(a){if(soDone)return;const c=SORT[soI],ok=a===c[1];soN++;if(ok){soOK++;soStreak++;}else soStreak=0;soDone=true;
+  drawSort((ok?"Correct. ":"Not quite. ")+"It is a "+(c[1]==="m"?"monocot":"dicot")+". "+c[2]);mission("plant",soStreak>=5);}
+$("so-m").onclick=()=>sortAns("m");$("so-d").onclick=()=>sortAns("d");
+$("so-next").onclick=()=>{soI=(soI+1)%SORT.length;soDone=false;drawSort();};
+
+/* ---------- photosynthesis ---------- */
+let psType="c3";
+const rdark=T=>1.2*Math.pow(2,(T-25)/10);
+function photo(type,I,T,C){
+  const c4=type==="c4",opt=c4?34:25,wd=c4?12:13,K=c4?50:700;
+  const tf=Math.exp(-Math.pow((T-opt)/wd,2)),cf=(C/(C+K))/(420/(420+K));
+  const amax=(c4?42:28)*tf*cf, phi=c4?0.054:Math.max(0.02,0.078-0.00087*T), th=c4?0.85:0.7, s=phi*I+amax;
+  return (s-Math.sqrt(Math.max(0,s*s-4*th*phi*I*amax)))/(2*th)-rdark(T);
+}
+function drawPsScene(I,T,C,a){
+  const svg=$("ps-scene"),f=I/2000;svg.textContent="";
+  add(svg,"rect",{width:480,height:150,fill:"var(--sky)"});add(svg,"rect",{width:480,height:150,fill:"var(--night)",opacity:((1-f)*0.75).toFixed(2)});
+  sunAt(svg,58,46,10+f*14,(0.25+0.75*f).toFixed(2));
+  for(let k=0;k<3;k++)add(svg,"line",{x1:86,y1:54+k*8,x2:180,y2:74+k*10,stroke:"var(--sunny)","stroke-width":3,"stroke-dasharray":"6 6","stroke-linecap":"round",opacity:f.toFixed(2),"class":"ray"});
+  add(svg,"path",{d:"M150 96Q240 18 356 84Q262 152 150 96Z",fill:"var(--leaf)",opacity:a>0?1:.6});
+  add(svg,"path",{d:"M150 96Q250 78 356 84",stroke:"var(--on-leaf)","stroke-width":2,fill:"none",opacity:.6});
+  const nc=2+Math.round(C/250),d=a>0?Math.max(1.4,5-a/9):6;
+  for(let k=0;k<nc;k++)add(svg,"circle",{cx:340,cy:86,r:5,fill:"var(--ink)","class":"fin",style:`--d:${d}s;animation-delay:${(-k*d/nc).toFixed(2)}s`,transform:calm?`translate(${30+k*14},${-20-k*5})`:""});
+  lbl(svg,420,36,"CO₂","middle");
+  const no=a>0?Math.min(6,1+Math.round(a/7)):0;
+  for(let k=0;k<no;k++)add(svg,"circle",{cx:210,cy:70,r:5,fill:"var(--water)","class":"fout",style:`--d:${d}s;animation-delay:${(-k*d/no).toFixed(2)}s`,transform:calm?`translate(${-20-k*10},${-16-k*8})`:""});
+  if(no)lbl(svg,138,22,"O₂","middle");
+  const ns=Math.max(0,Math.round(a/5));
+  for(let k=0;k<ns;k++)add(svg,"rect",{x:186+(k%7)*20,y:80+Math.floor(k/7)*15-(k%2)*6,width:11,height:11,rx:2.5,fill:"var(--sunny)",stroke:"var(--soil)","stroke-width":1.5});
+  lbl(svg,254,142,ns?"sugar":"no spare sugar","middle");
+  const hot=T>36,cold=T<16,h=(T-8)/37*84,tc=hot?"var(--warn)":cold?"var(--water)":"var(--sunny)";
+  add(svg,"rect",{x:448,y:20,width:14,height:92,rx:7,fill:"var(--surface)",stroke:"var(--ink)","stroke-width":2});
+  add(svg,"rect",{x:451,y:108-h,width:8,height:h,rx:4,fill:tc});
+  add(svg,"circle",{cx:455,cy:118,r:11,fill:tc,stroke:"var(--ink)","stroke-width":2});
+}
+function drawPhoto(){
+  const I=+$("ps-light").value,T=+$("ps-temp").value,C=+$("ps-co2").value;
+  $("ps-light-o").textContent=Math.round(I/20)+"% of full sun";$("ps-temp-o").textContent=T+" °C";
+  $("ps-co2-o").textContent=(C/10000).toFixed(3)+"%"+(C===420?" (today's air)":"");
+  const svg=$("ps-chart"),s=axes(svg,{W:480,H:270,x0:0,x1:2000,y0:-5,y1:60,xt:[0,500,1000,1500,2000],yt:[0,10,20,30,40,50,60],xl:"Sunlight on the leaf (µmol m⁻² s⁻¹)",yl:"Sugar-making rate"});
+  const ends={};
+  ["c3","c4"].forEach(t=>{const pts=[];for(let x=0;x<=2000;x+=25)pts.push([x,photo(t,x,T,C)]);
+    const on=t===psType;path(svg,pts,s,t==="c3"?"var(--leaf)":"var(--sun)",on?3.5:2,on?null:"5 4");ends[t]=pts[pts.length-1][1];});
+  ["c3","c4"].forEach(t=>{const hi=ends[t]>=ends[t==="c3"?"c4":"c3"];
+    add(svg,"text",{x:s.sx(2000)-4,y:s.sy(ends[t])+(hi?-8:16),"text-anchor":"end",style:"font-weight:700;fill:"+(t==="c3"?"var(--leaf)":"var(--sun)")},t==="c3"?"C3 crop":"C4 crop");});
+  const a=photo(psType,I,T,C);let be=null;
+  for(let x=0;x<=2000;x+=5){if(photo(psType,x,T,C)>=0){be=x;break;}}
+  if(be!==null&&be>0){add(svg,"circle",{cx:s.sx(be),cy:s.sy(0),r:4,fill:"var(--warn)"});add(svg,"text",{x:s.sx(be)+8,y:s.sy(0)+15,style:"fill:var(--warn);font-weight:700"},"break-even");}
+  add(svg,"line",{x1:s.sx(I),x2:s.sx(I),y1:s.sy(-5),y2:s.sy(a),stroke:"var(--muted)","stroke-width":1,"stroke-dasharray":"3 3"});
+  add(svg,"circle",{cx:s.sx(I),cy:s.sy(a),r:7,fill:"var(--surface)",stroke:"var(--ink)","stroke-width":3});
+  $("ps-rate").innerHTML=a.toFixed(1)+' <span class="unit">µmol CO₂ per m² per second</span>';
+  const full=photo(psType,2000,T,C),other=photo(psType==="c3"?"c4":"c3",I,T,C);let m;
+  if(a<=0)m="The leaf is using more sugar than it makes. It is below its break-even point: too dark, or too hot, to grow.";
+  else if(a<0.6*full)m="Light is the limit here. More light would give more food. This is what shaded lower leaves experience.";
+  else if(a<0.9*full)m="The leaf is starting to fill up. Extra light now gives a smaller and smaller gain.";
+  else m="The leaf is full. More light will not help. Carbon dioxide, temperature, water or nutrients now set the pace.";
+  if(be!==null&&a>0)m+=` Break-even light for this leaf is about ${be} units.`;
+  if(Math.abs(T-(psType==="c4"?34:25))>9)m+=" The temperature is far from this crop type's comfort zone, which pulls the whole curve down.";
+  if(C>=600&&psType==="c3")m+=" Extra carbon dioxide lifts a C3 leaf a lot.";
+  if(C>=600&&psType==="c4")m+=" Extra carbon dioxide does little for a C4 leaf, which already concentrates its own.";
+  if(other>a+2)m+=` A ${psType==="c3"?"C4":"C3"} crop would do better in these conditions.`;
+  $("ps-msg").textContent=m;drawPsScene(I,T,C,a);mission("light",psType==="c3"&&a>=30);
+}
+function setPs(t){psType=t;$("ps-c3").setAttribute("aria-pressed",t==="c3");$("ps-c4").setAttribute("aria-pressed",t==="c4");drawPhoto();}
+$("ps-c3").onclick=()=>setPs("c3");$("ps-c4").onclick=()=>setPs("c4");
+$("ps-light").oninput=$("ps-temp").oninput=$("ps-co2").oninput=drawPhoto;
 
 /* ---------- respiration budget ---------- */
 function drawResp(){
-  var I=+$("rs-light").value,Td=+$("rs-day").value,Tn=+$("rs-night").value;
-  $("rs-light-o").textContent=I+" units";$("rs-day-o").textContent=Td+" °C";$("rs-night-o").textContent=Tn+" °C";
-  var made=(photo("c3",I,Td,420)+rdark(Td))*12,day=2.5*rdark(Td)*12,night=2.5*rdark(Tn)*12,kept=made-day-night;
-  var rows=[["Made in the light",made,"var(--leaf)"],["Spent by day",day,"var(--sun)"],["Spent at night",night,"var(--warn)"],["Kept for growth",Math.max(0,kept),"var(--water)"]];
-  $("rs-bars").innerHTML=rows.map(function(r){return '<div class="hb"><span>'+r[0]+'</span><i style="width:'+Math.min(100,r[1]/340*100).toFixed(1)+'%;background:'+r[2]+'"></i><b>'+Math.round(r[1])+'</b></div>'}).join("");
-  var share=Math.round((day+night)/made*100);
-  $("rs-val").innerHTML=Math.round(kept)+' <span class="unit">units ('+Math.max(0,100-share)+'% of what was made)</span>';
-  var m=kept<=0?"The plant spent more than it made today. It is living off its reserves and cannot grow."
-    :"Respiration used "+share+"% of the day's sugar.";
-  if(Tn>=27&&kept>0)m+=" The warm night is expensive. Try lowering the night temperature and watch the red bar shrink.";
+  const I=+$("rs-light").value,Td=+$("rs-day").value,Tn=+$("rs-night").value;
+  $("rs-light-o").textContent=Math.round(I/20)+"% of full sun";$("rs-day-o").textContent=Td+" °C";$("rs-night-o").textContent=Tn+" °C";
+  const made=(photo("c3",I,Td,420)+rdark(Td))*12,day=2.5*rdark(Td)*12,night=2.5*rdark(Tn)*12,kept=made-day-night;
+  const svg=$("rs-scene");svg.textContent="";
+  add(svg,"rect",{width:240,height:70,fill:"var(--sky)"});add(svg,"rect",{x:240,width:240,height:70,fill:"var(--night)"});
+  sunAt(svg,44,35,8+I/1800*10);lbl(svg,84,31,"Day","start");lbl(svg,84,52,Td+" °C","start");
+  add(svg,"circle",{cx:284,cy:35,r:15,fill:"#f4ecc2"});add(svg,"circle",{cx:292,cy:29,r:13,fill:"var(--night)"});
+  [[400,18],[440,40],[372,50],[458,16]].forEach(p=>add(svg,"circle",{cx:p[0],cy:p[1],r:2,fill:"#f4ecc2"}));
+  lbl(svg,320,31,"Night","start","#fff");lbl(svg,320,52,Tn+" °C","start","#fff");
+  add(svg,"rect",{y:70,width:480,height:120,fill:"var(--sunk)"});
+  const U=8,n=Math.max(1,Math.round(made/U)),nd=Math.min(n,Math.round(day/U)),nn=Math.min(n-nd,Math.round(night/U)),nk=Math.max(0,n-nd-nn);
+  for(let k=0;k<n;k++){const col=k<nk?"var(--leaf)":k<nk+nd?"var(--sunny)":"var(--warn)",spent=k>=nk;
+    const x=16+(k%20)*22.6,y=84+Math.floor(k/20)*24;
+    add(svg,"rect",{x,y,width:18,height:18,rx:4,fill:col,opacity:spent?.55:1});
+    if(spent)add(svg,"path",{d:`M${x+4} ${y+4}l10 10M${x+14} ${y+4}l-10 10`,stroke:"var(--ink)","stroke-width":1.5,opacity:.6});}
+  $("rs-legend").innerHTML=[["var(--leaf)","Kept",Math.max(0,kept)],["var(--sunny)","Burned by day",day],["var(--warn)","Burned at night",night]].map(r=>`<span><i style="background:${r[0]}"></i>${r[1]} <b>${Math.round(r[2])}</b></span>`).join("")+`<span>Made <b>${Math.round(made)}</b></span>`;
+  const share=Math.round((day+night)/made*100);
+  $("rs-val").innerHTML=Math.round(kept)+` <span class="unit">units (${Math.max(0,100-share)}% of what was made)</span>`;
+  let m=kept<=0?"The plant spent more than it made today. It is living off its reserves and cannot grow.":`Each cube is a share of the day's sugar. Respiration burned ${share}% of it.`;
+  if(Tn>=27&&kept>0)m+=" The warm night is expensive. Lower the night temperature and watch the red cubes disappear.";
   if(I<300)m+=" In dull light the leaf makes little, so the fixed running costs take a bigger share.";
   if(Td>=36)m+=" At this day temperature the leaf makes less and spends more.";
-  $("rs-msg").textContent=m;
+  $("rs-msg").textContent=m;mission("respiration",kept/made>=0.75);
 }
 $("rs-light").oninput=$("rs-day").oninput=$("rs-night").oninput=drawResp;
 
 /* ---------- osmosis ---------- */
 function drawOsm(){
-  var v=+$("os-c").value,d=v-35,svg=$("os-svg");svg.textContent="";
-  $("os-c-o").textContent=v<10?"Very little":v<30?"Low":v<45?"About the same as the cell":v<70?"High":"Very high";
-  var sh=d>8?Math.min(1,(d-8)/50):0,sc=1-0.4*sh,W=190,H=150,cx=240,cy=95;
-  svg.appendChild(el("rect",{x:cx-W/2,y:cy-H/2,width:W,height:H,rx:10,fill:"var(--sunk)",stroke:"var(--ink)","stroke-width":4}));
-  var w=(W-10)*sc,h=(H-10)*sc;
-  svg.appendChild(el("rect",{x:cx-w/2,y:cy-h/2,width:w,height:h,rx:8,fill:"var(--leaf-soft)",stroke:"var(--leaf)","stroke-width":2.5}));
-  svg.appendChild(el("rect",{x:cx-w*0.36,y:cy-h*0.34,width:w*0.72,height:h*0.68,rx:8,fill:"var(--water)",opacity:.45}));
-  svg.appendChild(el("text",{x:cx,y:cy+4,"text-anchor":"middle",style:"fill:var(--ink);font-weight:700"},"water store"));
-  svg.appendChild(el("text",{x:cx,y:cy-H/2-6,"text-anchor":"middle"},"cell wall"));
-  var st,m,arrowL="",arrowR="";
-  if(d<-8){st="Firm cell";arrowL="→ → →";arrowR="← ← ←";m="The soil water is more dilute than the cell, so water moves in. The cell swells against its wall and becomes firm. Firm cells hold leaves and soft stems upright.";}
-  else if(d<=8){st="Balanced";m="Soil water and cell are about equally concentrated. Water moves in and out at the same rate, so there is no net gain. The plant cannot take up the extra water it needs on a hot day.";}
-  else{st=sh>0.5?"Shrunken cell":"Limp cell";arrowL="← ← ←";arrowR="→ → →";m="The soil water is more concentrated than the cell, so water is pulled out. The cell contents shrink away from the wall and the plant wilts even though the soil is wet. This is what too much fertiliser or salty water does to roots.";}
-  svg.appendChild(el("text",{x:cx-W/2-14,y:cy+7,"text-anchor":"end",style:"font-size:22px;fill:var(--water);font-weight:700"},arrowL));
-  svg.appendChild(el("text",{x:cx+W/2+14,y:cy+7,style:"font-size:22px;fill:var(--water);font-weight:700"},arrowR));
-  if(arrowL)svg.appendChild(el("text",{x:cx-W/2-14,y:cy+28,"text-anchor":"end"},d<0?"water in":"water out"));
+  const v=+$("os-c").value,d=v-35,svg=$("os-svg");svg.textContent="";
+  $("os-c-o").textContent=v<10?"Very little":v<30?"Low":v<45?"Same as the cell":v<70?"High":"Very high";
+  const sh=d>8?Math.min(1,(d-8)/50):0,sc=1-0.4*sh,W=170,H=140,cx=170,cy=98;
+  add(svg,"rect",{width:480,height:190,fill:"var(--sunk)"});
+  add(svg,"rect",{x:cx-W/2,y:cy-H/2,width:W,height:H,rx:12,fill:"var(--surface)",stroke:"var(--ink)","stroke-width":4});
+  const w=(W-10)*sc,h=(H-10)*sc;
+  add(svg,"rect",{x:cx-w/2,y:cy-h/2,width:w,height:h,rx:10,fill:"var(--leaf-soft)",stroke:"var(--leaf)","stroke-width":2.5});
+  add(svg,"rect",{x:cx-w*0.36,y:cy-h*0.34,width:w*0.72,height:h*0.68,rx:10,fill:"var(--water)",opacity:.5});
+  add(svg,"text",{x:cx,y:cy+4,"text-anchor":"middle",style:"fill:var(--ink);font-weight:700"},"water store");
+  add(svg,"text",{x:cx,y:cy-H/2-7,"text-anchor":"middle"},"root cell");
+  let st,m,aL="",aR="";
+  if(d<-8){st="Firm cell, upright plant";aL="→ →";aR="← ←";m="The soil water is more dilute than the cell, so water moves in. The cell swells against its wall and becomes firm. Firm cells hold leaves and soft stems upright.";}
+  else if(d<=8){st="Balanced, plant goes limp";m="Soil water and cell are about equally concentrated. Water moves in and out at the same rate, so there is no net gain. The plant cannot take up the extra water it needs on a hot day.";}
+  else{st=sh>0.5?"Shrunken cell, wilted plant":"Limp cell, drooping plant";aL="← ←";aR="→ →";m="The soil water is more concentrated than the cell, so water is pulled out. The cell contents shrink away from the wall and the plant wilts even though the soil is wet. This is what too much fertiliser or salty water does to roots.";}
+  const as="font-size:22px;fill:var(--water);font-weight:700";
+  add(svg,"text",{x:cx-W/2-8,y:cy+7,"text-anchor":"end",style:as},aL);add(svg,"text",{x:cx+W/2+8,y:cy+7,style:as},aR);
+  if(aL)add(svg,"text",{x:cx-W/2-8,y:cy+28,"text-anchor":"end"},d<0?"water in":"water out");
+  /* the whole plant bends over as its cells lose water */
+  const b=d<-8?0:d<=8?0.35:0.5+0.5*sh,px=380,tipx=px+b*62,tipy=40+b*72,col=b>0.7?"#b9a04a":"var(--leaf)";
+  add(svg,"rect",{x:320,y:160,width:160,height:30,fill:"var(--soil)"});
+  add(svg,"path",{d:`M${px} 162Q${px} 90 ${tipx} ${tipy}`,fill:"none",stroke:col,"stroke-width":6,"stroke-linecap":"round"});
+  const lf=(x,y,rot)=>add(svg,"ellipse",{cx:x,cy:y,rx:28,ry:10,transform:`rotate(${rot} ${x} ${y})`,fill:col});
+  lf(px-22+b*14,112+b*10,-28+b*70);lf(px+24+b*24,96+b*22,24+b*50);lf(tipx+18,tipy+b*14,10+b*70);
   $("os-state").textContent=st;$("os-msg").textContent=m;
 }
 $("os-c").oninput=drawOsm;
 
-/* ---------- source and sink ---------- */
-function drawTrans(){
-  var L=+$("tr-l").value,F=+$("tr-f").value,svg=$("tr-svg");svg.textContent="";
-  $("tr-l-o").textContent=L;$("tr-f-o").textContent=F;
-  var supply=0.7*L,size=Math.min(1,supply/(2*F)),i;
-  for(i=0;i<L;i++){var lx=22+(i%20)*23,ly=18+Math.floor(i/20)*24;svg.appendChild(el("ellipse",{cx:lx,cy:ly,rx:10,ry:6,fill:"var(--leaf)",transform:"rotate(-20 "+lx+" "+ly+")"}));}
-  svg.appendChild(el("text",{x:240,y:80,"text-anchor":"middle",style:"font-weight:700"},"sugar moves down the phloem  ↓"));
-  for(i=0;i<F;i++){var fx=28+(i%15)*30.3,fy=118+Math.floor(i/15)*40;svg.appendChild(el("circle",{cx:fx,cy:fy,r:(4+10*Math.sqrt(size)).toFixed(1),fill:"var(--sun)"}));}
-  $("tr-val").innerHTML=Math.round(size*100)+'<span class="unit">% of full size</span>';
-  var total=(F*size).toFixed(1),m="Total harvest is worth about "+total+" full-size fruits. ";
-  if(size<0.6)m+="There are too many fruits for the leaf area, so all of them stay small. Thinning some would give larger fruit for nearly the same total weight.";
-  else if(size<1)m+="The leaves cannot quite fill every fruit. A little thinning, or healthier leaves, would bring them to full size.";
-  else if(supply>3*F)m+="The leaves make far more sugar than these fruits can take. The surplus goes to roots, shoots and storage, and the plant could carry more fruit.";
-  else m+="Leaves and fruit are in balance.";
-  $("tr-msg").textContent=m;
-}
-$("tr-l").oninput=$("tr-f").oninput=drawTrans;
-
-/* ---------- 2. VPD ---------- */
-function vpdCalc(T,RH){return 0.6108*Math.exp(17.27*T/(T+237.3))*(1-RH/100);}
+/* ---------- VPD ---------- */
+const vpdCalc=(T,RH)=>0.6108*Math.exp(17.27*T/(T+237.3))*(1-RH/100);
 function drawVpd(){
-  var T=+$("vp-t").value,RH=+$("vp-rh").value,v=vpdCalc(T,RH);
+  const T=+$("vp-t").value,RH=+$("vp-rh").value,v=vpdCalc(T,RH);
   $("vp-t-o").textContent=T+" °C";$("vp-rh-o").textContent=RH+" %";
   $("vp-val").innerHTML=v.toFixed(2)+' <span class="unit">kPa</span>';
   $("vp-needle").style.left=Math.min(100,v/5*100)+"%";
@@ -638,93 +810,168 @@ function drawVpd(){
    :v<1.6?"Comfortable. Pores can stay open, so the plant feeds and cools itself well, provided the soil has water."
    :v<2.5?"Strong pull. The crop uses water fast. Many crops begin to close their pores around midday, which slows growth."
    :"Very strong pull. Most crops close their pores to survive. Food-making stops and leaves heat up, even if the soil is wet.";
+  const svg=$("vp-scene");svg.textContent="";
+  const gap=v<0.4?16:v<1.6?18:v<2.5?8:1,cx=150,cy=84;
+  add(svg,"rect",{width:480,height:130,fill:"var(--sky)"});add(svg,"rect",{y:52,width:480,height:78,fill:"var(--leaf)"});
+  add(svg,"text",{x:470,y:120,"text-anchor":"end",style:"fill:var(--on-leaf);font-weight:700"},"leaf surface, magnified");
+  add(svg,"ellipse",{cx,cy,rx:gap/2+1,ry:20,fill:"var(--night)"});
+  [-1,1].forEach(sg=>add(svg,"ellipse",{cx:cx+sg*(gap/2+11),cy,rx:12,ry:28,fill:"var(--leaf-soft)",stroke:"var(--ink)","stroke-width":2}));
+  const flow=Math.min(7,Math.round(gap*v/4)),dur=Math.max(1.2,3.2-v/2);
+  for(let k=0;k<flow;k++)add(svg,"circle",{cx:cx-10+(k%3)*10,cy:54-(calm?k*6:0),r:4,fill:"var(--water)","class":"rise",style:`--d:${dur}s;animation-delay:${(-k*dur/flow).toFixed(2)}s`});
+  lbl(svg,cx+60,24,gap>=16?"Pore open":gap>1?"Pore closing":"Pore shut","start");
+  lbl(svg,cx+60,44,flow?(flow>4?"water rushing out":"water vapour out"):(gap<=1?"no water out, no CO₂ in":"hardly any water out"),"start","var(--muted)");
+  mission("water",T>=34&&v>=0.4&&v<1.6);
 }
 $("vp-t").oninput=$("vp-rh").oninput=drawVpd;
 
-/* ---------- 3a. barrel ---------- */
-var STAVES=[["Nitrogen",85],["Phosphorus",70],["Potassium",45],["Water",90],["Sunlight",95]];
-$("barrel-ctl").innerHTML=STAVES.map(function(s,i){return '<div class="ctl"><label for="bar-'+i+'">'+s[0]+'</label><output id="bar-o-'+i+'"></output><input type="range" id="bar-'+i+'" min="5" max="100" step="5" value="'+s[1]+'"></div>'}).join("");
+/* ---------- source and sink ---------- */
+function drawTrans(){
+  const L=+$("tr-l").value,F=+$("tr-f").value,svg=$("tr-svg");svg.textContent="";
+  $("tr-l-o").textContent=L;$("tr-f-o").textContent=F;
+  const supply=0.7*L,size=Math.min(1,supply/(2*F));
+  backdrop(svg,480,230,208);
+  add(svg,"path",{d:"M228 208Q236 150 232 96H248Q244 150 252 208Z",fill:"var(--soil)"});
+  add(svg,"ellipse",{cx:240,cy:58,rx:220,ry:54,fill:"var(--leaf)",opacity:.25});
+  for(let i=0;i<L;i++){const lx=40+(i%20)*21,ly=36+Math.floor(i/20)*30+((i%2)*10);add(svg,"ellipse",{cx:lx,cy:ly,rx:11,ry:6.5,fill:"var(--leaf)",transform:`rotate(-22 ${lx} ${ly})`});}
+  add(svg,"line",{x1:240,y1:100,x2:240,y2:204,stroke:"var(--sunny)","stroke-width":5,"stroke-dasharray":"2 10","stroke-linecap":"round","class":"ray"});
+  const xs=[];for(let k=0;k<15;k++)xs.push(k<7?30+k*28:282+(k-7)*24);
+  for(let i=0;i<F;i++){const fx=xs[i%15],fy=128+Math.floor(i/15)*40,r=4+9*Math.sqrt(size);
+    add(svg,"line",{x1:fx,y1:fy-r-9,x2:fx,y2:fy-r,stroke:"var(--soil)","stroke-width":2});
+    add(svg,"circle",{cx:fx,cy:fy,r:r.toFixed(1),fill:size>=1?"var(--warn)":"var(--sunny)",stroke:"var(--soil)","stroke-width":1.5});}
+  $("tr-val").innerHTML=Math.round(size*100)+'<span class="unit">% of full size</span>';
+  let m=`Total harvest is worth about ${(F*size).toFixed(1)} full-size fruits. `;
+  if(size<0.6)m+="There are too many fruits for the leaf area, so all of them stay small. Thinning some would give larger fruit for nearly the same total weight.";
+  else if(size<1)m+="The leaves cannot quite fill every fruit. A little thinning, or healthier leaves, would bring them to full size.";
+  else if(supply>3*F)m+="The leaves make far more sugar than these fruits can take. The surplus goes to roots, shoots and storage, and the plant could carry more fruit.";
+  else m+="Leaves and fruit are in balance. Ripe red fruit all round.";
+  $("tr-msg").textContent=m;mission("transport",F>=12&&size>=1);
+}
+$("tr-l").oninput=$("tr-f").oninput=drawTrans;
+
+/* ---------- barrel ---------- */
+const STAVES=[["Nitrogen",85],["Phosphorus",70],["Potassium",45],["Water",90],["Sunlight",95]];
+$("barrel-ctl").innerHTML=STAVES.map((s,i)=>`<div class="ctl"><label for="bar-${i}">${s[0]}</label><output id="bar-o-${i}"></output><input type="range" id="bar-${i}" min="5" max="100" step="5" value="${s[1]}"></div>`).join("");
 function drawBarrel(){
-  var svg=$("barrel");svg.textContent="";
-  var vals=STAVES.map(function(s,i){var v=+$("bar-"+i).value;$("bar-o-"+i).textContent=v+"% of need";return v});
-  var mn=Math.min.apply(null,vals),idx=vals.indexOf(mn),n=vals.length,w=70,gap=8,x0=(480-(n*w+(n-1)*gap))/2,base=188,H=160;
-  svg.appendChild(el("rect",{x:x0,y:base-mn/100*H,width:n*w+(n-1)*gap,height:mn/100*H,fill:"var(--water)",opacity:.35}));
-  vals.forEach(function(v,i){var x=x0+i*(w+gap),h=v/100*H,low=v===mn;
-    svg.appendChild(el("rect",{x:x,y:base-h,width:w,height:h,rx:3,fill:"none",stroke:low?"var(--warn)":"var(--muted)","stroke-width":low?4:2}));
-    svg.appendChild(el("text",{x:x+w/2,y:base+16,"text-anchor":"middle",style:low?"font-weight:700;fill:var(--warn)":""},STAVES[i][0]));
-    svg.appendChild(el("text",{x:x+w/2,y:base-h-6,"text-anchor":"middle"},v+"%"));});
-  svg.appendChild(el("line",{x1:x0-6,x2:x0+n*w+(n-1)*gap+6,y1:base,y2:base,stroke:"var(--ink)","stroke-width":3}));
+  const svg=$("barrel");svg.textContent="";
+  const vals=STAVES.map((s,i)=>{const v=+$("bar-"+i).value;$("bar-o-"+i).textContent=v+"% of need";return v});
+  const mn=Math.min(...vals),idx=vals.indexOf(mn),n=vals.length,w=76,gap=4,tw=n*w+(n-1)*gap,x0=(480-tw)/2,base=190,H=160;
+  add(svg,"rect",{width:480,height:220,fill:"var(--sunk)"});
+  vals.forEach((v,i)=>{const x=x0+i*(w+gap),h=v/100*H,low=v===mn;
+    add(svg,"rect",{x,y:base-h,width:w,height:h,rx:5,fill:"var(--soil)",stroke:low?"var(--warn)":"none","stroke-width":4});
+    add(svg,"text",{x:x+w/2,y:base-h-6,"text-anchor":"middle",style:"font-weight:700;fill:"+(low?"var(--warn)":"var(--muted)")},v+"%");});
+  add(svg,"rect",{x:x0,y:base-mn/100*H,width:tw,height:mn/100*H,fill:"var(--water)",opacity:.65});
+  add(svg,"rect",{x:x0-4,y:base-7,width:tw+8,height:7,rx:3,fill:"var(--ink)",opacity:.6});
+  vals.forEach((v,i)=>add(svg,"text",{x:x0+i*(w+gap)+w/2,y:base+18,"text-anchor":"middle",style:"font-weight:700;fill:"+(v===mn?"var(--warn)":"var(--ink)")},STAVES[i][0]));
   $("barrel-val").innerHTML=mn+'<span class="unit">% of potential</span>';
-  var ties=vals.filter(function(v){return v===mn}).length;
-  $("barrel-msg").textContent=mn===100?"Nothing is short. The crop can reach its full potential.":(ties>1?"Several inputs are equally short. ":STAVES[idx][0]+" is the shortest stave. ")+"Adding more of anything else will not raise yield until this is fixed.";
+  const ties=vals.filter(v=>v===mn).length;
+  $("barrel-msg").textContent=mn===100?"Nothing is short. The barrel is full and the crop can reach its full potential.":(ties>1?"Several staves are equally short. ":STAVES[idx][0]+" is the shortest stave, so the yield leaks out there. ")+"Adding more of anything else will not raise yield until this is fixed.";
+  mission("nutrients",mn===100);
 }
-STAVES.forEach(function(s,i){$("bar-"+i).oninput=drawBarrel});
+STAVES.forEach((s,i)=>{$("bar-"+i).oninput=drawBarrel});
 
-/* ---------- 3b. symptoms ---------- */
-var SYM=[
- ["N","Nitrogen","old","Whole leaf turns pale green then yellow, starting with the oldest leaves. Plants are small and thin."],
- ["P","Phosphorus","old","Stunted plants with dark, dull green leaves. Older leaves may turn purple or bronze. Maturity is delayed."],
- ["K","Potassium","old","Edges and tips of older leaves turn yellow, then brown and scorched. Weak stems, more lodging."],
- ["Mg","Magnesium","old","Older leaves yellow between the veins while the veins stay green."],
- ["S","Sulfur","young","Even pale yellowing like nitrogen shortage, but it shows on the young leaves first."],
- ["Fe","Iron","young","Young leaves turn yellow to almost white between sharply green veins. Common on high-pH soils."],
- ["Mn","Manganese","young","Yellowing between veins on younger leaves, often with small dead spots."],
- ["Zn","Zinc","young","Small, narrow leaves and short internodes, so shoots look bunched like a rosette."],
- ["Cu","Copper","young","Young leaf tips wilt, twist or die back. Poor grain set in cereals."],
- ["Ca","Calcium","tip","Growing points and young leaf edges die. Blossom-end rot in tomato and pepper, tip burn in leafy vegetables."],
- ["B","Boron","tip","Growing tips die, stems and fruit crack or go hollow, flowers drop and fruit set is poor."],
- ["Mo","Molybdenum","old","Looks like nitrogen shortage, especially in legumes. Narrow, strap-like leaves (whiptail) in cauliflower."]
+/* ---------- symptoms ---------- */
+function leafPic(kind,i){
+  const P="M8 40Q55-4 112 40Q55 84 8 40Z",G="#4c9a3a",Y="#e6d552",B="#8a5a2b";
+  const veins=(c,w)=>`<path d="M8 40H112M35 40l14-16M35 40l14 16M58 40l14-18M58 40l14 18M80 40l12-13M80 40l12 13" stroke="${c}" stroke-width="${w}" fill="none" stroke-linecap="round"/>`;
+  const clip=`<clipPath id="lc${i}"><path d="${P}"/></clipPath>`;let b;
+  if(kind==="pale")b=`<path d="${P}" fill="#cfdc6c"/>`+veins("#a9bd4e",2);
+  else if(kind==="purple")b=`<path d="${P}" fill="#2f6e3a"/><path d="${P}" fill="#8a3f95" opacity=".55"/>`+veins("#33243f",2);
+  else if(kind==="margin")b=clip+`<path d="${P}" fill="${G}"/><g clip-path="url(#lc${i})"><path d="${P}" fill="none" stroke="${Y}" stroke-width="28"/><path d="${P}" fill="none" stroke="${B}" stroke-width="13"/></g>`+veins("#2f6e2a",2);
+  else if(kind==="inter")b=`<path d="${P}" fill="${Y}"/>`+veins(G,6);
+  else if(kind==="white")b=`<path d="${P}" fill="#f4f1cc"/>`+veins(G,3);
+  else if(kind==="spots")b=`<path d="${P}" fill="${Y}"/>`+veins(G,5)+`<g fill="${B}"><circle cx="46" cy="30" r="3"/><circle cx="68" cy="52" r="3"/><circle cx="72" cy="28" r="2.500"/><circle cx="44" cy="52" r="2.500"/><circle cx="92" cy="46" r="2.500"/></g>`;
+  else if(kind==="small")return `<svg class="leafpic" viewBox="0 0 120 80" aria-hidden="true">${[-40,-14,14,40].map(r=>`<path d="M60 76Q53 46 60 22Q67 46 60 76Z" fill="#9cc257" stroke="#5f8a2c" transform="rotate(${r} 60 76)"/>`).join("")}</svg>`;
+  else{b=clip+`<path d="${P}" fill="${G}"/><g clip-path="url(#lc${i})"><rect x="78" width="10" height="80" fill="${Y}"/><rect x="86" width="40" height="80" fill="${B}"/></g>`+veins("#2f6e2a",2);
+    if(kind==="crack")b+=`<path d="M40 22l8 10-6 8 9 9-5 9" stroke="#3a2a1a" stroke-width="2.500" fill="none"/>`;}
+  return `<svg class="leafpic" viewBox="0 0 120 80" aria-hidden="true">${b}<path d="${P}" fill="none" stroke="#33501f" stroke-opacity=".5"/></svg>`;
+}
+const SYM=[
+ ["N","Nitrogen","old","pale","Whole leaf turns pale green then yellow, starting with the oldest leaves. Plants are small and thin."],
+ ["P","Phosphorus","old","purple","Stunted plants with dark, dull green leaves. Older leaves may turn purple or bronze. Maturity is delayed."],
+ ["K","Potassium","old","margin","Edges and tips of older leaves turn yellow, then brown and scorched. Weak stems, more lodging."],
+ ["Mg","Magnesium","old","inter","Older leaves yellow between the veins while the veins stay green."],
+ ["S","Sulfur","young","pale","Even pale yellowing like nitrogen shortage, but it shows on the young leaves first."],
+ ["Fe","Iron","young","white","Young leaves turn yellow to almost white between sharply green veins. Common on high-pH soils."],
+ ["Mn","Manganese","young","spots","Yellowing between veins on younger leaves, often with small dead spots."],
+ ["Zn","Zinc","young","small","Small, narrow leaves and short internodes, so shoots look bunched like a rosette."],
+ ["Cu","Copper","young","tip","Young leaf tips wilt, twist or die back. Poor grain set in cereals."],
+ ["Ca","Calcium","tip","tip","Growing points and young leaf edges die. Blossom-end rot in tomato and pepper, tip burn in leafy vegetables."],
+ ["B","Boron","tip","crack","Growing tips die, stems and fruit crack or go hollow, flowers drop and fruit set is poor."],
+ ["Mo","Molybdenum","old","pale","Looks like nitrogen shortage, especially in legumes. Narrow, strap-like leaves (whiptail) in cauliflower."]
 ];
-var symF="all",SYMF=[["all","Show all"],["old","Older, lower leaves first"],["young","Young, upper leaves first"],["tip","Growing tips and fruit"]];
+let symF="all";const SYMF=[["all","Show all"],["old","Older, lower leaves first"],["young","Young, upper leaves first"],["tip","Growing tips and fruit"]];
 function drawSym(){
-  $("sym-seg").innerHTML=SYMF.map(function(f){return '<button data-f="'+f[0]+'" aria-pressed="'+(f[0]===symF)+'">'+f[1]+'</button>'}).join("");
-  var why={old:"This nutrient can move inside the plant, so old leaves are stripped to feed new growth.",young:"This nutrient cannot move much once it is in a leaf, so new growth goes short first.",tip:"This nutrient travels only with the water stream and cannot be re-used, so the newest, fastest-growing parts suffer."};
-  $("sym-grid").innerHTML=SYM.filter(function(s){return symF==="all"||s[2]===symF}).map(function(s){return '<div class="card"><span class="sym">'+s[0]+'</span><h3>'+s[1]+'</h3><p>'+s[3]+'</p><p class="small">'+why[s[2]]+'</p></div>'}).join("");
+  $("sym-seg").innerHTML=SYMF.map(f=>`<button data-f="${f[0]}" aria-pressed="${f[0]===symF}">${f[1]}</button>`).join("");
+  const why={old:"This nutrient can move inside the plant, so old leaves are stripped to feed new growth.",young:"This nutrient cannot move much once it is in a leaf, so new growth goes short first.",tip:"This nutrient travels only with the water stream and cannot be re-used, so the newest, fastest-growing parts suffer."};
+  $("sym-grid").innerHTML=SYM.map((s,i)=>symF==="all"||s[2]===symF?`<div class="card">${leafPic(s[3],i)}<div class="row"><span class="sym">${s[0]}</span><h3>${s[1]}</h3></div><p>${s[4]}</p><p class="small">${why[s[2]]}</p></div>`:"").join("");
 }
-$("sym-seg").addEventListener("click",function(e){var b=e.target.closest("button");if(b){symF=b.getAttribute("data-f");drawSym();}});
+$("sym-seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){symF=b.getAttribute("data-f");drawSym();}});
 
-/* ---------- 4. hormones ---------- */
-var HOR=[["auxin","Auxin","Made in shoot tips and young leaves. Tells cells to lengthen, starts new roots, and keeps side buds asleep."],
+/* ---------- hormones ---------- */
+const HPIC={
+ auxin:'<path d="M32 6v34" stroke="var(--leaf)" stroke-width="5" stroke-linecap="round"/><ellipse cx="20" cy="18" rx="12" ry="5" transform="rotate(-25 20 18)" fill="var(--leaf)"/><ellipse cx="44" cy="14" rx="12" ry="5" transform="rotate(25 44 14)" fill="var(--leaf)"/><g stroke="var(--soil)" stroke-width="3" stroke-linecap="round"><path d="M32 40v18M32 42l-14 12M32 42l14 12M32 46l-8 14M32 46l8 14"/></g>',
+ cytokinin:'<path d="M32 60V34M32 34L16 16M32 34l16-18M32 44L20 34M32 44l12-10" stroke="var(--leaf)" stroke-width="4" stroke-linecap="round" fill="none"/><g fill="var(--leaf)"><circle cx="16" cy="14" r="6"/><circle cx="48" cy="14" r="6"/><circle cx="18" cy="32" r="5"/><circle cx="46" cy="32" r="5"/><circle cx="32" cy="24" r="5"/></g>',
+ gibberellin:'<path d="M24 60V10" stroke="var(--leaf)" stroke-width="5" stroke-linecap="round"/><g fill="var(--leaf)"><ellipse cx="14" cy="46" rx="9" ry="4"/><ellipse cx="34" cy="30" rx="9" ry="4"/><ellipse cx="14" cy="16" rx="9" ry="4"/></g><path d="M50 56V14M50 8l-7 10h14z" stroke="var(--sun)" stroke-width="3" fill="var(--sun)" stroke-linejoin="round"/>',
+ aba:'<rect x="4" y="10" width="56" height="44" rx="8" fill="var(--leaf)"/><ellipse cx="25" cy="32" rx="8" ry="17" fill="var(--leaf-soft)" stroke="var(--ink)" stroke-width="2"/><ellipse cx="39" cy="32" rx="8" ry="17" fill="var(--leaf-soft)" stroke="var(--ink)" stroke-width="2"/>',
+ ethylene:'<circle cx="24" cy="40" r="18" fill="var(--sunny)"/><path d="M24 22q2-10 10-12" stroke="var(--soil)" stroke-width="3" fill="none" stroke-linecap="round"/><g stroke="var(--muted)" stroke-width="3" fill="none" stroke-linecap="round"><path d="M46 30q5-5 0-10q-5-5 0-10M56 36q5-5 0-10q-5-5 0-10"/></g>'};
+const HOR=[["auxin","Auxin","Made in shoot tips and young leaves. Tells cells to lengthen, starts new roots, and keeps side buds asleep."],
  ["cytokinin","Cytokinin","Made mostly in roots. Drives cell division, wakes side buds and keeps leaves green for longer."],
  ["gibberellin","Gibberellin","Makes stems stretch, wakes seeds from dormancy and can enlarge fruit."],
  ["aba","Abscisic acid (ABA)","The stress signal. Closes leaf pores when water is short and keeps seeds and buds dormant."],
  ["ethylene","Ethylene","A gas. Triggers ripening in fruit such as banana, mango and tomato, and speeds leaf and fruit drop."]];
-var PRAC=[["Pinching out the shoot tip","auxin","Removing the tip removes the main source of auxin. Side buds are released and the plant becomes bushier, helped by cytokinin from the roots."],
+const PRAC=[["Pinching out the shoot tip","auxin","Removing the tip removes the main source of auxin. Side buds are released and the plant becomes bushier, helped by cytokinin from the roots."],
  ["Dipping cuttings in rooting powder","auxin","Rooting powders contain a form of auxin, which tells the cut stem to start new roots."],
  ["Ripening bananas next to ripe fruit","ethylene","Ripe fruit gives off ethylene gas, which switches on ripening in the fruit beside it."],
  ["Crop wilts and closes up in a dry spell","aba","Drying roots and leaves make ABA, which closes the leaf pores to save water."],
  ["Spraying grapes to get larger berries","gibberellin","Gibberellin sprays lengthen the bunch and enlarge the berries of seedless grapes."],
  ["Soaking hard-to-sprout seed","gibberellin","Gibberellin tells the seed to break down its stored food and start growing. ABA does the opposite."],
  ["Healthy roots keep leaves green longer","cytokinin","Roots send cytokinin up to the leaves, which delays yellowing. Damaged roots mean early leaf ageing."]];
-var horSel=0;
+let horSel=0;const horSeen={0:1};
 function drawHor(){
-  $("hor-seg").innerHTML=PRAC.map(function(p,i){return '<button data-i="'+i+'" aria-pressed="'+(i===horSel)+'">'+p[0]+'</button>'}).join("");
-  var p=PRAC[horSel];$("hor-msg").innerHTML="<b>"+HOR.filter(function(h){return h[0]===p[1]})[0][1]+".</b> "+p[2];
-  $("hor-grid").innerHTML=HOR.map(function(h){return '<div class="card'+(h[0]===p[1]?" on":"")+'"><h3>'+h[1]+'</h3><p>'+h[2]+'</p></div>'}).join("");
+  $("hor-seg").innerHTML=PRAC.map((p,i)=>`<button data-i="${i}" aria-pressed="${i===horSel}">${p[0]}</button>`).join("");
+  const p=PRAC[horSel];$("hor-msg").innerHTML="<b>"+HOR.find(h=>h[0]===p[1])[1]+".</b> "+p[2];
+  $("hor-grid").innerHTML=HOR.map(h=>`<div class="card${h[0]===p[1]?" on":""}"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true">${HPIC[h[0]]}</svg><h3>${h[1]}</h3><p>${h[2]}</p></div>`).join("");
+  mission("hormones",Object.keys(horSeen).length>=PRAC.length);
 }
-$("hor-seg").addEventListener("click",function(e){var b=e.target.closest("button");if(b){horSel=+b.getAttribute("data-i");drawHor();}});
+$("hor-seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){horSel=+b.getAttribute("data-i");horSeen[horSel]=1;drawHor();}});
+
+/* ---------- stress cards ---------- */
+const SPIC={
+ drought:'<circle cx="46" cy="16" r="9" fill="var(--sunny)"/><rect x="4" y="40" width="56" height="18" rx="3" fill="var(--soil)"/><path d="M14 40l6 8-4 10M32 40l-4 7 6 11M48 40l4 9-5 9" stroke="var(--ink)" stroke-width="2" fill="none"/><path d="M22 40q-2-12 8-18" stroke="#b9a04a" stroke-width="4" fill="none" stroke-linecap="round"/>',
+ heat:'<rect x="26" y="6" width="12" height="36" rx="6" fill="var(--surface)" stroke="var(--ink)" stroke-width="2.500"/><circle cx="32" cy="48" r="10" fill="var(--warn)" stroke="var(--ink)" stroke-width="2.500"/><rect x="29" y="14" width="6" height="32" rx="3" fill="var(--warn)"/>',
+ flood:'<path d="M32 44V16" stroke="var(--leaf)" stroke-width="4" stroke-linecap="round"/><ellipse cx="22" cy="20" rx="11" ry="5" transform="rotate(-20 22 20)" fill="var(--leaf)"/><ellipse cx="43" cy="16" rx="11" ry="5" transform="rotate(20 43 16)" fill="var(--leaf)"/><path d="M2 38q7-7 15 0t15 0 15 0 15 0V60H2z" fill="var(--water)" opacity=".8"/>',
+ salt:'<rect x="4" y="38" width="56" height="20" rx="3" fill="var(--soil)"/><g fill="var(--surface)" stroke="var(--ink)" stroke-width="1.500"><rect x="10" y="30" width="9" height="9" transform="rotate(12 14 34)"/><rect x="27" y="27" width="11" height="11" transform="rotate(-8 32 32)"/><rect x="45" y="31" width="8" height="8" transform="rotate(20 49 35)"/></g><path d="M32 26q-2-10 6-18" stroke="#b9a04a" stroke-width="4" fill="none" stroke-linecap="round"/>',
+ shade:'<path d="M12 26a10 10 0 0 1 10-12 13 13 0 0 1 25 2 9 9 0 0 1 3 18H14a8 8 0 0 1-2-8z" fill="var(--muted)"/><path d="M32 60V36" stroke="#b9c96a" stroke-width="3" stroke-linecap="round"/><ellipse cx="26" cy="42" rx="6" ry="3" fill="#b9c96a"/><ellipse cx="38" cy="48" rx="6" ry="3" fill="#b9c96a"/>'};
+const STRESS=[
+ ["drought","Drought","The first response is closing the leaf pores. That saves water but stops food-making, so growth slows long before leaves wilt.",["chaves"],"mulch, irrigate at flowering and grain or fruit fill first, control weeds that compete for water."],
+ ["heat","Heat","High temperature damages the food-making machinery and makes the plant burn sugar faster than it earns it. Pollen is the weakest link.",["wahid","hatfield"],"adjust planting date, keep the crop well watered so it can cool itself, use tolerant varieties."],
+ ["flood","Flooding","Roots need oxygen. In waterlogged soil they suffocate within days, and then they cannot take up water or nutrients, so a flooded crop can look droughted and hungry.",["bailey"],"drainage, raised beds, and nitrogen top-up after the water has gone."],
+ ["salt","Salt","Salt in the soil holds on to water, so roots struggle to drink. Later, salt builds up in the leaves and poisons them from the edges inward.",["munns"],"test irrigation water, leach salts with good water where drainage allows, choose tolerant crops."],
+ ["shade","Too little light","Seedlings kept in the dark or deep shade grow tall, thin and pale as they stretch to find light. They are weak and fall over easily. This is etiolation.",["taiz"],"give nursery seedlings enough light, thin them early, and harden them in stronger light before transplanting."]];
+$("stress-grid").innerHTML=STRESS.map(s=>`<div class="card"><div class="row"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true">${SPIC[s[0]]}</svg><h3>${s[1]}</h3></div><p>${s[2]}${s[3].map(r=>`<a class="cite" data-ref="${r}"></a>`).join("")}</p><p class="small"><b>Act:</b> ${s[4]}</p></div>`).join("");
 
 /* ---------- salinity ---------- */
-var SAL=[["Bean",1.0,19],["Onion",1.2,16],["Lettuce",1.3,13],["Maize",1.7,12],["Potato",1.7,12],["Sugarcane",1.7,5.9],["Cabbage",1.8,9.7],["Tomato",2.5,9.9],["Rice (paddy)",3.0,12],["Groundnut",3.2,29],["Soybean",5.0,20],["Wheat",6.0,7.1],["Cotton",7.7,5.2],["Barley",8.0,5.0]];
-$("sal-crop").innerHTML=SAL.map(function(c,i){return '<option value="'+i+'"'+(i===8?" selected":"")+'>'+c[0]+'</option>'}).join("");
-function salY(c,ec){return Math.max(0,Math.min(100,100-c[2]*(ec-c[1])));}
+const SAL=[["Bean",1.0,19],["Onion",1.2,16],["Lettuce",1.3,13],["Maize",1.7,12],["Potato",1.7,12],["Sugarcane",1.7,5.9],["Cabbage",1.8,9.7],["Tomato",2.5,9.9],["Rice (paddy)",3.0,12],["Groundnut",3.2,29],["Soybean",5.0,20],["Wheat",6.0,7.1],["Cotton",7.7,5.2],["Barley",8.0,5.0]];
+$("sal-crop").innerHTML=SAL.map((c,i)=>`<option value="${i}"${i===8?" selected":""}>${c[0]}</option>`).join("");
+const salY=(c,ec)=>Math.max(0,Math.min(100,100-c[2]*(ec-c[1])));
 function drawSal(){
-  var c=SAL[+$("sal-crop").value],ec=+$("sal-ec").value,y=salY(c,ec);
+  const ci=+$("sal-crop").value,c=SAL[ci],ec=+$("sal-ec").value,y=salY(c,ec);
   $("sal-ec-o").textContent=ec.toFixed(1)+" dS/m";
   $("sal-val").innerHTML=Math.round(y)+'<span class="unit">%</span>';
-  var zero=c[1]+100/c[2];
-  $("sal-msg").textContent=(ec<=c[1]?c[0]+" tolerates salt up to about "+c[1]+" dS/m. No loss is expected yet."
-    :y>0?"Above "+c[1]+" dS/m, "+c[0].toLowerCase()+" loses about "+c[2]+"% of yield for each extra dS/m."
-    :"At this salinity the model predicts no harvest for "+c[0].toLowerCase()+".")+" Predicted yield reaches zero near "+zero.toFixed(0)+" dS/m.";
-  var svg=$("sal-chart"),s=axes(svg,{W:480,H:250,x0:0,x1:30,y0:0,y1:100,xt:[0,5,10,15,20,25,30],yt:[0,25,50,75,100],xl:"Soil salinity (dS/m)",yl:"Yield (%)"});
+  const zero=c[1]+100/c[2];
+  $("sal-msg").textContent=(ec<=c[1]?`${c[0]} tolerates salt up to about ${c[1]} dS/m. No loss is expected yet.`
+    :y>0?`Above ${c[1]} dS/m, ${c[0].toLowerCase()} loses about ${c[2]}% of yield for each extra dS/m.`
+    :`At this salinity the model predicts no harvest for ${c[0].toLowerCase()}.`)+` Predicted yield reaches zero near ${zero.toFixed(0)} dS/m.`;
+  const svg=$("sal-chart"),s=axes(svg,{W:480,H:250,x0:0,x1:30,y0:0,y1:100,xt:[0,5,10,15,20,25,30],yt:[0,25,50,75,100],xl:"Soil salinity (dS/m)",yl:"Yield (%)"});
   path(svg,[[0,100],[c[1],100],[Math.min(30,zero),salY(c,Math.min(30,zero))],[30,salY(c,30)]],s,"var(--leaf)",3.5);
-  svg.appendChild(el("line",{x1:s.sx(ec),x2:s.sx(ec),y1:s.sy(0),y2:s.sy(y),stroke:"var(--muted)","stroke-width":1,"stroke-dasharray":"3 3"}));
-  svg.appendChild(el("circle",{cx:s.sx(ec),cy:s.sy(y),r:7,fill:"var(--surface)",stroke:"var(--ink)","stroke-width":3}));
+  add(svg,"line",{x1:s.sx(ec),x2:s.sx(ec),y1:s.sy(0),y2:s.sy(y),stroke:"var(--muted)","stroke-width":1,"stroke-dasharray":"3 3"});
+  add(svg,"circle",{cx:s.sx(ec),cy:s.sy(y),r:7,fill:"var(--surface)",stroke:"var(--ink)","stroke-width":3});
+  mission("stress",ci===8&&y>=45&&y<=55);
 }
 $("sal-crop").onchange=$("sal-ec").oninput=drawSal;
 
 /* ---------- quiz ---------- */
-var QUIZ=[
+const QUIZ=[
  ["Why can a durian tree be grafted but an oil palm cannot?",["Durian has cambium and the palm does not","Palms have no leaves","Durian has fibrous roots"],0,"A graft joins where the cambium of the two pieces meets. Monocots such as palms have no cambium."],
  ["A leaf in full midday sun is already 'full' of light. What is most likely to raise its food-making now?",["Even more light","Fixing a water, nutrient or carbon dioxide shortage","Removing neighbouring plants"],1,"Once light is no longer the limit, another factor sets the pace."],
  ["Which crop keeps working best in strong sun and heat?",["Rice (C3)","Chilli (C3)","Maize (C4)"],2,"C4 crops concentrate carbon dioxide in the leaf, which suits heat and bright light."],
@@ -738,21 +985,24 @@ var QUIZ=[
  ["Why does one ripe mango speed up the ripening of the others in the box?",["It releases ethylene gas","It warms the box","It uses up the oxygen"],0,"Ethylene is a gas hormone that switches on ripening."],
  ["Seedlings raised in a dark corner are tall, thin and pale. What went wrong?",["Too much water","Too little light","Too much fertiliser"],1,"Without enough light, seedlings stretch and make little chlorophyll. This is etiolation."]
 ];
-var answers=[];
-try{answers=JSON.parse(localStorage.getItem("cpfs-quiz2")||"[]")||[]}catch(e){}
+let answers=store.get("cpfs-quiz2",[])||[];
 function drawQuiz(){
-  $("quiz").innerHTML=QUIZ.map(function(q,i){var a=answers[i];
-    return '<div class="q"><h3>'+(i+1)+'. '+q[0]+'</h3><div class="opts">'+q[1].map(function(o,j){
-      var cls=a==null?"":(j===q[2]?"right":(j===a?"wrong":""));
-      return '<button data-q="'+i+'" data-a="'+j+'" class="'+cls+'"'+(a!=null?" disabled":"")+'>'+o+'</button>'}).join("")+'</div>'+
-      (a!=null?'<p><b>'+(a===q[2]?"Correct.":"Not quite.")+'</b> '+q[3]+'</p>':'')+'</div>'}).join("");
-  var done=answers.filter(function(a){return a!=null}).length,ok=answers.filter(function(a,i){return a===QUIZ[i][2]}).length;
-  $("quiz-score").innerHTML=ok+' <span class="unit">correct of '+done+' answered ('+QUIZ.length+' questions)</span>';
-  try{localStorage.setItem("cpfs-quiz2",JSON.stringify(answers))}catch(e){}
+  $("quiz").innerHTML=QUIZ.map((q,i)=>{const a=answers[i];
+    return `<div class="q"><h3>${i+1}. ${q[0]}</h3><div class="opts">`+q[1].map((o,j)=>{
+      const cls=a==null?"":(j===q[2]?"right":(j===a?"wrong":""));
+      return `<button data-q="${i}" data-a="${j}" class="${cls}"${a!=null?" disabled":""}>${o}</button>`}).join("")+"</div>"+
+      (a!=null?`<p><b>${a===q[2]?"Correct.":"Not quite."}</b> ${q[3]}</p>`:"")+"</div>"}).join("");
+  const done=answers.filter(a=>a!=null).length,ok=answers.filter((a,i)=>a===QUIZ[i][2]).length;
+  $("quiz-score").innerHTML=ok+` <span class="unit">correct of ${done} answered (${QUIZ.length} questions)</span>`;
+  $("quiz-rank").textContent=done<QUIZ.length?"":ok>=11?"Master grower. You know how a crop works.":ok>=8?"Skilled grower. Revisit the lessons you missed.":"Seedling. Go through the lessons again and try once more.";
+  store.set("cpfs-quiz2",answers);return {done,ok};
 }
-$("quiz").addEventListener("click",function(e){var b=e.target.closest("button");if(!b||b.disabled)return;answers[+b.getAttribute("data-q")]=+b.getAttribute("data-a");drawQuiz();});
-$("quiz-reset").onclick=function(){answers=[];drawQuiz();};
+$("quiz").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;const qi=+b.getAttribute("data-q"),a=+b.getAttribute("data-a");answers[qi]=a;
+  const r=drawQuiz();if(a===QUIZ[qi][2]&&r.done===QUIZ.length&&r.ok>=11)confetti();});
+$("quiz-reset").onclick=()=>{answers=[];drawQuiz();};
 
-drawPlant();drawSort();drawPhoto();drawResp();drawOsm();drawVpd();drawTrans();drawBarrel();drawSym();drawHor();drawSal();drawQuiz();show();
+wireCites(document);
+drawPlant();drawSort();drawPhoto();drawResp();drawOsm();drawVpd();drawTrans();drawBarrel();drawSym();drawHor();drawSal();drawQuiz();paintMissions();show();
+ready=true;
 })();
 </script>
