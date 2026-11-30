@@ -5,19 +5,30 @@ const { chromium } = require("playwright");
 const path = require("path");
 const FILE = "file://" + path.resolve(process.argv[2] || "index.html");
 const LANGS = ["en", "zh", "ms"];
+/* a tiny web server for the checks that reload the page: over file://, Chromium can drop a save made just before an
+   instant reload, which never happens over http (how the app is really served) */
+const http = require("http"), fs = require("fs");
+const ROOT = path.dirname(path.resolve(process.argv[2] || "index.html"));
+const TYPES = { ".html": "text/html", ".js": "text/javascript", ".json": "application/json", ".png": "image/png", ".webmanifest": "application/manifest+json" };
+const srv = http.createServer((q, r) => { const u = decodeURIComponent(q.url.split("?")[0]); const f = path.join(ROOT, u === "/" ? "index.html" : u);
+  fs.readFile(f, (e, d) => { if (e) { r.writeHead(404); return r.end(); } r.writeHead(200, { "content-type": TYPES[path.extname(f)] || "application/octet-stream" }); r.end(d); }); }).listen(0);
+const HTTP = () => `http://localhost:${srv.address().port}/index.html`;
 const PACK = l => require(path.join(__dirname, "..", "src", "i18n", l + ".json"));
 let failed = 0;
 const check = (name, ok, extra) => { if (!ok) failed++; console.log((ok ? "PASS " : "FAIL ") + name + (ok || !extra ? "" : "  -> " + extra)); };
 
 async function page(b, lang, hash, opts = {}) {
-  const c = await b.newContext({ viewport: { width: 390, height: 850 }, permissions: ["clipboard-read", "clipboard-write"], ...opts });
+  const { http: _h, seed: _s, ...ctx } = opts;
+  const c = await b.newContext({ viewport: { width: 390, height: 850 }, permissions: ["clipboard-read", "clipboard-write"], serviceWorkers: "block", ...ctx });
   await c.addInitScript(([l, seed]) => {
-    if (sessionStorage.getItem("t")) return; sessionStorage.setItem("t", "1");
-    localStorage.clear(); localStorage.setItem("cpfs-lang", JSON.stringify(l));
-    for (const [k, v] of Object.entries(seed || {})) localStorage.setItem(k, JSON.stringify(v));
+    /* each test gets a fresh browser profile, so nothing needs clearing; only seed what is not there yet
+       (a reload must not wipe what the page saved) */
+    localStorage.setItem("cpfs-lang", JSON.stringify(l));
+    for (const [k, v] of Object.entries(seed || {})) if (localStorage.getItem(k) === null && !localStorage.getItem("seeded-" + k)) {
+      localStorage.setItem(k, JSON.stringify(v)); localStorage.setItem("seeded-" + k, "1"); }
   }, [lang, opts.seed]);
   const p = await c.newPage(); p.errs = []; p.on("pageerror", e => p.errs.push(String(e)));
-  await p.goto(FILE + "#" + hash); await p.waitForTimeout(300); return p;
+  await p.goto((opts.http ? HTTP() : FILE) + "#" + hash); await p.waitForTimeout(300); return p;
 }
 const views = p => p.evaluate(() => [...document.querySelectorAll("section.view")].map(s => s.id.slice(5)));
 
@@ -78,10 +89,10 @@ const views = p => p.evaluate(() => [...document.querySelectorAll("section.view"
     await p.context().close();
 
     /* investigations: predict, result, tried marker survives reload */
-    p = await page(b, L, "investigate");
+    p = await page(b, L, "investigate", { http: true });
     await p.click('#inv-potato [data-o="1"]');
     check(`${L} investigation shows result after prediction`, (await p.$("#inv-potato .readout")) !== null);
-    await p.click("#inv-bag [data-tried]");
+    await p.$eval("#inv-bag [data-tried]", b => b.click());   // a direct tap: smooth scrolling can make a coordinate tap miss
     await p.waitForFunction(() => (localStorage.getItem("cpfs-inv") || "").includes("bag"), null, { timeout: 3000 }).catch(() => {});
     await p.reload(); await p.waitForTimeout(300);
     check(`${L} 'I tried this' survives reload`, await p.evaluate(() => JSON.parse(localStorage.getItem("cpfs-inv") || "{}").bag === 1));
@@ -129,7 +140,7 @@ const views = p => p.evaluate(() => [...document.querySelectorAll("section.view"
   check("quiz: every question renders", qn === PACK("en").j.quiz.items.length, qn);
   await p.context().close();
 
-  await b.close();
+  await b.close(); srv.close();
   console.log(failed ? `\n${failed} check(s) failed` : "\nAll checks passed");
   process.exit(failed ? 1 : 0);
 })();
