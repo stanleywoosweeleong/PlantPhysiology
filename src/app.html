@@ -149,7 +149,9 @@ a.gw:hover,a.gw:focus-visible{background:var(--leaf-soft);border-radius:4px}
 #listenBtn .i-pause,#listenBtn .i-play{display:none}
 #listenBtn[data-state="playing"] .i-pause,#listenBtn[data-state="paused"] .i-play{display:inline}
 #listenBtn[data-state="playing"] .i-say,#listenBtn[data-state="paused"] .i-say{display:none}
-#listenBtn[data-state="playing"]{background:var(--leaf-soft);border-color:var(--leaf)}
+/* when read-aloud is offered it is the main (middle) button, as in a music player; Back and Next become plain */
+#listenBtn.primary{width:56px;height:56px;margin-block:-4px}
+#listenBtn.primary svg{width:26px;height:26px}
 .info dl{margin:6px 0 0;display:grid;gap:10px}
 .info dl>div{border-left:3px solid var(--leaf-soft);padding-left:10px}
 .info dt{font-weight:800}
@@ -1570,6 +1572,8 @@ function ttsNext(){
 }
 function paintListen(){
   const b=$("listenBtn"),on=TTS_VIEWS.includes(VIEWS[cur])&&!!ttsVoice();b.hidden=!on;
+  b.classList.toggle("primary",on);$("nextBtn").classList.toggle("primary",!on);
+  $("nextBtn").classList.toggle("play",cur===0&&!on);   // the big "begin" triangle only when it is the main button
   const st=tts.view===VIEWS[cur]?(tts.playing?"playing":"paused"):"idle";b.dataset.state=st;
   const l=st==="playing"?S.ui.listenPause:st==="paused"?S.ui.listenResume:S.ui.listenPlay;b.setAttribute("aria-label",l);b.title=l;
 }

@@ -783,6 +783,8 @@ function ttsNext(){
 }
 function paintListen(){
   const b=$("listenBtn"),on=TTS_VIEWS.includes(VIEWS[cur])&&!!ttsVoice();b.hidden=!on;
+  b.classList.toggle("primary",on);$("nextBtn").classList.toggle("primary",!on);
+  $("nextBtn").classList.toggle("play",cur===0&&!on);   // the big "begin" triangle only when it is the main button
   const st=tts.view===VIEWS[cur]?(tts.playing?"playing":"paused"):"idle";b.dataset.state=st;
   const l=st==="playing"?S.ui.listenPause:st==="paused"?S.ui.listenResume:S.ui.listenPlay;b.setAttribute("aria-label",l);b.title=l;
 }
