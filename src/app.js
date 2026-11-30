@@ -782,8 +782,14 @@ let tts={view:null,parts:[],i:0,playing:false},ttsTok=0;
 /* the right voice: Mandarin for Chinese (never Cantonese, which reads the same characters differently), Malaysian
    Malay before Indonesian, British or American English before other English voices */
 const VOICE_PREF={zh:["zh-cn","cmn-hans","cmn-cn","zh-sg","cmn","zh-tw","zh-hans"],ms:["ms-my","ms","id-id","id"],en:["en-gb","en-us","en-au","en-nz","en-ie","en-ca","en"]};
+/* within each language, prefer a female voice: phones do not say a voice's gender, so known names decide
+   (iPhone/Mac, Windows/Edge, Google); known male voices go last, unknown ones in between */
+const FEMALE=/female|woman|tingting|ting-ting|meijia|mei-jia|sinji|sin-ji|yu-?shu|lili|xiaoxiao|xiaoyi|xiaohan|xiaomo|xiaorui|xiaoxuan|huihui|yaoyao|hanhan|hsiaochen|hsiaoyu|yating|xiaochen|yasmin|amira|damayanti|gadis|samantha|karen|moira|tessa|serena|kate|martha|fiona|veena|victoria|allison|ava|susan|hazel|libby|sonia|maisie|jenny|aria|zira|natasha|clara|emma|olivia/i;
+const MALE=/\bmale\b|\bman\b|li-?mu|kangkang|yunyang|yunxi|yunjian|yunxia|yunhao|yunfeng|yunze|zhiwei|osman|ardi|daniel|arthur|aaron|fred|rishi|gordon|alex|tom|oliver|ryan|guy|david|mark|george|james|thomas|william|christopher|eric|roger|brian/i;
+const vScore=x=>{const n=x.name||"";return FEMALE.test(n)&&!/\bmale\b/i.test(n.replace(/female/ig,""))?2:MALE.test(n)?0:1;};
 const ttsVoice=()=>{if(!TTS)return null;const v=speechSynthesis.getVoices().map(x=>[x,x.lang.toLowerCase().replace(/_/g,"-")]);
-  for(const w of VOICE_PREF[lang]||[lang]){const f=v.find(([,l])=>l===w||l.startsWith(w+"-"));if(f)return f[0];}return null;};
+  for(const w of VOICE_PREF[lang]||[lang]){const f=v.filter(([,l])=>l===w||l.startsWith(w+"-")).map(([x])=>x);
+    if(f.length)return f.reduce((best,x)=>vScore(x)>vScore(best)?x:best,f[0]);}return null;};
 /* say symbols, units and formulas as words, so the voice does not spell them out or skip them */
 const SAY={
   en:[[/6CO₂ \+ 6H₂O → C₆H₁₂O₆ \+ 6O₂/g,"six carbon dioxide plus six water gives one glucose plus six oxygen"],[/CO₂/g,"carbon dioxide"],[/H₂O/g,"water"],[/C₆H₁₂O₆/g,"glucose"],[/O₂/g,"oxygen"],

@@ -201,6 +201,23 @@ const views = p => p.evaluate(() => [...document.querySelectorAll("section.view"
     await p.context().close();
   }
 
+  /* within the right language, a female voice is preferred when the phone names its voices */
+  for (const [L, voices, want] of [
+    ["zh", [["zh-CN", "Li-Mu"], ["zh-CN", "Tingting"], ["zh-HK", "Sinji"]], "Tingting"],
+    ["en", [["en-GB", "Microsoft Ryan Online (Natural)"], ["en-GB", "Microsoft Sonia Online (Natural)"], ["en-US", "Samantha"]], "Microsoft Sonia Online (Natural)"],
+    ["ms", [["ms-MY", "Microsoft Osman Online (Natural)"], ["ms-MY", "Microsoft Yasmin Online (Natural)"], ["id-ID", "Damayanti"]], "Microsoft Yasmin Online (Natural)"]]) {
+    const c = await b.newContext();
+    await c.addInitScript(([l, vs]) => {
+      localStorage.setItem("cpfs-lang", JSON.stringify(l)); window.__v = null; const V = vs.map(([lang, name]) => ({ lang, name }));
+      Object.defineProperty(window, "speechSynthesis", { value: { getVoices: () => V, speak(u) { window.__v = u.voice.name; }, cancel() {}, addEventListener() {} }, configurable: true });
+      window.SpeechSynthesisUtterance = function (t) { this.text = t; };
+    }, [L, voices]);
+    const p = await c.newPage(); await p.goto(FILE + "#water"); await p.waitForTimeout(250);
+    await p.click("#listenBtn"); await p.waitForTimeout(150);
+    check(`${L} read aloud prefers a female voice (${want})`, (await p.evaluate(() => __v)) === want, await p.evaluate(() => __v));
+    await c.close();
+  }
+
   /* a double tap on Next moves one lesson, not two, and the page cannot be double-tap zoomed */
   {
     const p = await page(b, "en", "water");
