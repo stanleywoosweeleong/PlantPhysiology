@@ -1,6 +1,6 @@
 # Bahasa Melayu translation review checklist
 
-For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 803 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 806 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *Ringkasan: senarai semak ini untuk penyemak bahasa. Setiap item menunjukkan teks Inggeris dan terjemahan Bahasa Melayu yang digunakan sekarang. Tandakan item yang betul; jika perlu dibetulkan, tulis ayat yang betul di bawahnya. Mulakan dengan istilah utama dan nasihat keselamatan.*
 
@@ -381,8 +381,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Salts and fertiliser in the soil water
   - BM: Garam dan baja dalam air tanah
 - [ ] `h.h71`
-  - EN: A teaching sketch of one cell. Plant water relations after Taiz et al.[taiz]; salt effects after Munns &amp; Tester.[munns]
-  - BM: Lakaran pengajaran bagi satu sel. Hubungan air tumbuhan mengikut Taiz et al.[taiz]; kesan garam mengikut Munns &amp; Tester.[munns]
+  - EN: A teaching sketch of one cell. It shows only the effect of dissolved substances; in a real cell, the pressure of the wall pressing back also decides when water stops moving.[openstax305] Salt effects after Munns &amp; Tester.[munns]
+  - BM: Lakaran pengajaran bagi satu sel. Ia hanya menunjukkan kesan bahan terlarut; dalam sel sebenar, tekanan dinding yang menolak balik juga menentukan bila air berhenti bergerak.[openstax305] Kesan garam mengikut Munns &amp; Tester.[munns]
 - [ ] `h.h72`
   - EN: Air drying-power meter <span class="tag">FAO-56 formula</span>
   - BM: Meter kuasa pengering udara <span class="tag">Formula FAO-56</span>
@@ -399,8 +399,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Calculated with the saturation vapour pressure equation in FAO Irrigation and Drainage Paper 56.[fao56] The coloured bands are our own rules of thumb for teaching, not measured limits. How strongly a plant reacts to dry air differs between species and even between varieties.[grossiord]
   - BM: Dikira dengan persamaan tekanan wap tepu dalam FAO Irrigation and Drainage Paper 56.[fao56] Jalur berwarna ialah petua kasar kami sendiri untuk pengajaran, bukan had yang diukur. Kuat atau lemahnya tindak balas tumbuhan terhadap udara kering berbeza antara spesies, malah antara varieti.[grossiord]
 - [ ] `h.h74`
-  - EN: Water moves through root cell membranes towards the side with more dissolved material. Root cells are normally richer in dissolved sugars and salts than the soil water, so water flows in and keeps the cells firm.[maurel][taiz] If the soil water is salty, roots find it harder to draw water in, and the plant's first response is to slow the growth of its young leaves.[munns]
-  - BM: Air bergerak merentasi membran sel akar ke arah bahagian yang mempunyai lebih banyak bahan terlarut. Sel akar biasanya lebih kaya dengan gula dan garam terlarut berbanding air tanah, jadi air mengalir masuk dan mengekalkan sel dalam keadaan segah.[maurel][taiz] Jika air tanah masin, akar lebih sukar menarik air masuk, dan tindak balas pertama pokok ialah memperlahankan pertumbuhan daun mudanya.[munns]
+  - EN: Water moves towards lower water potential. Two things set it: dissolved sugars and salts lower it, and pressure raises it. Root cells usually hold more dissolved material than the soil water, so water flows in. As the cell fills, its wall presses back, and that pressure stops more water entering before the inside and outside become equally concentrated.[openstax305][maurel] If the soil water is salty, roots find it harder to draw water in, and the plant's first response is to slow the growth of its young leaves.[munns]
+  - BM: Air bergerak ke arah keupayaan air yang lebih rendah. Dua perkara menentukannya: gula dan garam yang terlarut merendahkannya, dan tekanan meningkatkannya. Sel akar biasanya mengandungi lebih banyak bahan terlarut daripada air tanah, jadi air mengalir masuk. Apabila sel menjadi penuh, dindingnya menolak balik, dan tekanan itu menghentikan air daripada terus masuk sebelum kepekatan di dalam dan di luar menjadi sama.[openstax305][maurel] Jika air tanah masin, akar lebih sukar menyerap air, dan tindak balas pertama pokok ialah memperlahankan pertumbuhan daun mudanya.[munns]
 - [ ] `h.h75`
   - EN: Water leaves through tiny pores called <b>stomata</b>. The same pores let carbon dioxide in. So the plant faces a trade: open pores to feed, or closed pores to save water. It cannot do both.[buckley][taiz]
   - BM: Air keluar melalui liang halus yang dipanggil <b>stomata</b>. Liang yang sama membenarkan karbon dioksida masuk. Jadi pokok terpaksa memilih: buka liang untuk mendapat makanan, atau tutup liang untuk menjimatkan air. Ia tidak boleh membuat kedua-duanya.[buckley][taiz]
@@ -809,8 +809,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: minerals up
   - BM: mineral naik
 - [ ] `j.hero.sugar` · *label*
-  - EN: sugar down
-  - BM: gula turun
+  - EN: sugar to roots
+  - BM: gula ke akar
 
 ### Lesson 1 · Plant explorer, close-up labels and crop sorter
 
@@ -833,8 +833,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Stem (batang)
   - BM: Batang
 - [ ] `j.parts.1.2`
-  - EN: Holds the leaves up to the light and carries water up and sugar down. Some stems store food, as in sugarcane and the underground stems of ginger.
-  - BM: Mengangkat daun ke arah cahaya dan membawa air ke atas serta gula ke bawah. Sesetengah batang menyimpan makanan, seperti pada tebu dan batang bawah tanah halia.
+  - EN: Holds the leaves up to the light. It carries water up from the roots, and carries sugar from the leaves to wherever it is needed, up or down. Some stems store food, as in sugarcane and the underground stems of ginger.
+  - BM: Menegakkan daun ke arah cahaya. Ia membawa air naik dari akar, dan membawa gula dari daun ke mana-mana bahagian yang memerlukannya, sama ada ke atas atau ke bawah. Sesetengah batang menyimpan makanan, seperti tebu dan batang bawah tanah halia.
 - [ ] `j.parts.1.3`
   - EN: On the farm: borers, wounds and tight ties interrupt the pipes inside, so everything above the damage suffers.
   - BM: Di kebun: ulat pengorek, luka dan ikatan yang ketat mengganggu saluran di dalam batang, jadi semua bahagian di atas kerosakan itu terjejas.
@@ -1256,8 +1256,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: In CAM plants, acid builds up in the leaf cells during the night and is used up again during the day.[marshall07]
   - BM: Dalam tumbuhan CAM, asid terkumpul dalam sel daun pada waktu malam dan digunakan semula pada waktu siang.[marshall07]
 - [ ] `j.types.tell.4`
-  - EN: A laboratory test of carbon in dried leaves settles it: about −27 per mil for C3 and about −14 for C4. CAM plants give about −11, close to C4, so this test cannot separate those two.[marshall07]
-  - BM: Ujian makmal karbon dalam daun kering memberikan jawapan pasti: kira-kira −27 per mil bagi C3 dan kira-kira −14 bagi C4. Tumbuhan CAM memberi kira-kira −11, hampir sama dengan C4, jadi ujian ini tidak dapat membezakan kedua-duanya.[marshall07]
+  - EN: A laboratory test of carbon in dried leaves gives useful evidence: about −27 per mil for C3 and about −14 for C4. Typical CAM plants give values close to C4, but plants that do only a little CAM can look like C3, so doubtful cases need a check of night-time carbon dioxide uptake or of leaf acid building up overnight.[marshall07][winterholtum]
+  - BM: Ujian makmal karbon dalam daun kering memberikan bukti yang berguna: kira-kira −27 per mil bagi C3 dan kira-kira −14 bagi C4. Tumbuhan CAM yang biasa memberi nilai hampir dengan C4, tetapi tumbuhan yang hanya sedikit menggunakan CAM boleh kelihatan seperti C3, jadi kes yang meragukan perlu disemak dengan pengambilan karbon dioksida pada waktu malam atau asid daun yang bertambah semalaman.[marshall07][winterholtum]
 - [ ] `j.types.tell.5`
   - EN: Some plants switch on CAM during drought. Most of these are normally C3 plants, but purslane is a C4 plant that adds CAM when it is dry.[winter][moreno]
   - BM: Sesetengah tumbuhan menghidupkan CAM semasa kemarau. Kebanyakannya biasanya tumbuhan C3, tetapi gelang pasir ialah tumbuhan C4 yang menambah CAM apabila kering.[winter][moreno]
@@ -1343,11 +1343,11 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Shrunken cell, wilted plant
   - BM: Sel mengecut, pokok layu
 - [ ] `j.os.mFirm`
-  - EN: The soil water is more dilute than the cell, so water moves in. The cell swells against its wall and becomes firm. Firm cells hold leaves and soft stems upright.
-  - BM: Air tanah lebih cair daripada sel, jadi air bergerak masuk. Sel mengembang menekan dindingnya dan menjadi segah. Sel yang segah menegakkan daun dan batang lembut.
+  - EN: The soil water is more dilute than the cell, so water moves in. The cell swells against its wall and becomes firm; the wall pressing back is what finally stops more water coming in. Firm cells hold leaves and soft stems upright.
+  - BM: Air tanah lebih cair daripada sel, jadi air bergerak masuk. Sel mengembang menekan dindingnya dan menjadi segah; dinding yang menolak balik itulah yang akhirnya menghentikan air daripada terus masuk. Sel yang segah menegakkan daun dan batang lembut.
 - [ ] `j.os.mBal`
-  - EN: Soil water and cell are about equally concentrated. Water moves in and out at the same rate, so there is no net gain. The plant cannot take up the extra water it needs on a hot day.
-  - BM: Kepekatan air tanah dan sel lebih kurang sama. Air bergerak masuk dan keluar pada kadar yang sama, jadi tiada pertambahan bersih. Pokok tidak dapat menyerap air tambahan yang diperlukannya pada hari panas.
+  - EN: In this simple picture, soil water and cell are equally concentrated, so water moves in and out at the same rate. The plant cannot take up the extra water it needs on a hot day. (In a real cell, wall pressure also counts.)
+  - BM: Dalam gambar ringkas ini, air tanah dan sel sama pekat, jadi air bergerak masuk dan keluar pada kadar yang sama. Pokok tidak dapat menyerap air tambahan yang diperlukannya pada hari panas. (Dalam sel sebenar, tekanan dinding juga diambil kira.)
 - [ ] `j.os.mOut`
   - EN: The soil water is more concentrated than the cell, so water is pulled out. The cell contents shrink away from the wall and the plant wilts even though the soil is wet. This is what too much fertiliser or salty water does to roots.
   - BM: Air tanah lebih pekat daripada sel, jadi air ditarik keluar. Kandungan sel mengecut menjauhi dinding sel (plasmolisis) dan pokok layu walaupun tanah basah. Inilah kesan baja yang berlebihan atau air masin pada akar.
@@ -1549,6 +1549,9 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.sym.close`
   - EN: Close-up
   - BM: Dekat
+- [ ] `j.sym.whyB`
+  - EN: In most crops boron moves little once it is in a leaf, so the newest parts suffer first. In some crops it can move, so where the damage shows varies.[brownhu]
+  - BM: Dalam kebanyakan tanaman, boron kurang bergerak sebaik sahaja ia berada di dalam daun, jadi bahagian paling baharu terjejas dahulu. Dalam sesetengah tanaman ia boleh bergerak, jadi tempat kerosakan muncul berbeza-beza.[brownhu]
 
 ### Lesson 7 · Hormones
 
@@ -1613,11 +1616,11 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Gibberellin sprays lengthen the bunch and enlarge the berries of seedless grapes.[openstax]
   - BM: Semburan giberelin memanjangkan tangkai gugusan dan membesarkan buah anggur tanpa biji.[openstax]
 - [ ] `j.hor.prac.5.0`
-  - EN: Soaking hard-to-sprout seed
-  - BM: Merendam biji benih yang sukar bercambah
+  - EN: Treating hard-to-sprout seed with gibberellin
+  - BM: Merawat biji benih yang sukar bercambah dengan giberelin
 - [ ] `j.hor.prac.5.1`
-  - EN: Gibberellin wakes the seed from dormancy and starts it growing. ABA does the opposite and keeps it dormant.[openstax]
-  - BM: Giberelin membangunkan biji benih daripada dormansi dan memulakan pertumbuhannya. ABA berbuat sebaliknya dan mengekalkannya dorman.[openstax]
+  - EN: A gibberellin treatment can wake some dormant seeds and start them growing; ABA keeps seeds dormant.[openstax] Plain soaking in water is different: it only lets the seed take up water.
+  - BM: Rawatan giberelin boleh membangunkan sesetengah biji benih yang dorman dan memulakan pertumbuhannya; ABA mengekalkan biji benih dorman.[openstax] Merendam dalam air biasa berbeza: ia hanya membolehkan biji benih menyerap air.
 - [ ] `j.hor.prac.6.0`
   - EN: Healthy roots keep leaves green longer
   - BM: Akar sihat mengekalkan daun hijau lebih lama
@@ -1850,20 +1853,20 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: C4 crops concentrate carbon dioxide in the leaf, which suits heat and bright light.
   - BM: Tanaman C4 memekatkan karbon dioksida di dalam daun, sesuai untuk cuaca panas dan cahaya terang.
 - [ ] `j.quiz.items.3.0`
-  - EN: Two seasons have the same sunshine, but in one the nights are much warmer. What happens to yield?
-  - BM: Dua musim mendapat cahaya matahari yang sama, tetapi pada satu musim malamnya jauh lebih panas. Apa yang berlaku kepada hasil?
+  - EN: In the sugar-budget model in Lesson 3, the night gets warmer and everything else stays the same. What happens to the sugar kept for growth?
+  - BM: Dalam model belanjawan gula di Pelajaran 3, malam menjadi lebih panas dan perkara lain kekal sama. Apakah yang berlaku kepada gula yang disimpan untuk tumbesaran?
 - [ ] `j.quiz.items.3.1.0`
-  - EN: It rises, because warm is good
-  - BM: Naik, kerana panas itu baik
+  - EN: It goes down, because more is burned at night
+  - BM: Berkurang, kerana lebih banyak dibakar pada waktu malam
 - [ ] `j.quiz.items.3.1.1`
-  - EN: It falls, because more sugar is burned at night
-  - BM: Turun, kerana lebih banyak gula dibakar pada waktu malam
+  - EN: It goes up
+  - BM: Bertambah
 - [ ] `j.quiz.items.3.1.2`
-  - EN: No change
-  - BM: Tiada perubahan
+  - EN: It stays the same
+  - BM: Kekal sama
 - [ ] `j.quiz.items.3.2`
-  - EN: Respiration runs all night and speeds up with warmth, so less sugar is left for grain or fruit.
-  - BM: Respirasi berjalan sepanjang malam dan semakin laju apabila panas, jadi kurang gula yang tinggal untuk bijian atau buah.
+  - EN: In the model, respiration speeds up with warmth, so more sugar is burned overnight. In real fields other effects also play a part.
+  - BM: Dalam model ini, respirasi menjadi lebih cepat apabila panas, jadi lebih banyak gula dibakar pada waktu malam. Di ladang sebenar, kesan lain juga memainkan peranan.
 - [ ] `j.quiz.items.4.0`
   - EN: A farmer drops a handful of fertiliser right at the base of a seedling. Next day it has wilted. Why?
   - BM: Seorang petani meletakkan segenggam baja betul-betul di pangkal anak benih. Esoknya anak benih itu layu. Mengapa?
@@ -2111,11 +2114,11 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Oxygen moves through water about 10,000 times more slowly than through air, which is why roots in waterlogged soil run out so quickly. Without oxygen a root cell gets only 2 to 4 units of energy from each sugar instead of 30 to 36.[bailey]
   - BM: Oksigen bergerak melalui air kira-kira 10,000 kali lebih perlahan berbanding melalui udara. Sebab itu akar di dalam tanah bertakung air cepat kehabisan oksigen. Tanpa oksigen, sel akar hanya mendapat 2 hingga 4 unit tenaga daripada setiap gula, bukannya 30 hingga 36.[bailey]
 - [ ] `j.deeper.stress.3`
-  - EN: Flood-tolerant rice survives by stopping growth and saving its sugar until the water goes down. Ordinary rice stretches upward, uses up its reserves and dies if the flood is deep.[bailey]
-  - BM: Padi yang tahan banjir terus hidup dengan menghentikan pertumbuhan dan menyimpan gulanya sehingga air surut. Padi biasa memanjang ke atas, menghabiskan simpanannya dan mati jika banjir itu dalam.[bailey]
+  - EN: Rice has two ways of surviving floods. When a flood covers the plant completely, tolerant rice stops growing and saves its sugar until the water goes down. Deepwater rice does the opposite: where the water rises slowly, it stretches fast to keep its leaves above the surface. Stretching in a deep, sudden flood uses up the reserves and can kill the plant.[bailey]
+  - BM: Padi ada dua cara untuk bertahan semasa banjir. Apabila banjir menenggelamkan seluruh pokok, padi yang tahan berhenti tumbuh dan menyimpan gulanya sehingga air surut. Padi air dalam berbuat sebaliknya: apabila air naik perlahan-lahan, ia memanjang dengan cepat supaya daunnya kekal di atas permukaan air. Memanjang dalam banjir yang dalam dan mengejut menghabiskan simpanan dan boleh membunuh pokok.[bailey]
 - [ ] `j.deeper.stress.4`
-  - EN: In a mild dry spell, the fall in food-making comes mostly from closed pores and recovers after watering. Lasting damage inside the leaf begins only when it has lost about 30% of its water.[chaves]
-  - BM: Dalam musim kering yang ringan, penurunan pembuatan makanan kebanyakannya berpunca daripada liang yang tertutup dan pulih selepas disiram. Kerosakan berkekalan di dalam daun bermula hanya apabila daun telah kehilangan kira-kira 30% airnya.[chaves]
+  - EN: In a mild dry spell, the fall in food-making comes mostly from closed pores and recovers after watering. Severe or prolonged drought can also impair processes inside the leaf; when that starts, and how well the leaf recovers, depend on the crop, the temperature and how long the stress lasts.[chaves]
+  - BM: Dalam kemarau ringan, penurunan pembuatan makanan kebanyakannya berpunca daripada liang yang tertutup dan pulih selepas disiram. Kemarau yang teruk atau berpanjangan juga boleh menjejaskan proses di dalam daun; bila ia bermula, dan sejauh mana daun pulih, bergantung pada tanaman, suhu dan tempoh tekanan itu.[chaves]
 - [ ] `j.deeper.stress.5`
   - EN: After some seasons, soil ends up about 1.5 times as salty as the irrigation water if 15 to 20% extra water drains through. With only 5% drainage it becomes about 3.2 times as salty.[fao29]
   - BM: Selepas beberapa musim, tanah menjadi kira-kira 1.5 kali lebih masin daripada air pengairan jika 15 hingga 20% air tambahan tersalir keluar. Dengan saliran 5% sahaja, tanah menjadi kira-kira 3.2 kali lebih masin.[fao29]
@@ -2219,8 +2222,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Source to sink
   - BM: Sumber ke sinki
 - [ ] `j.pf.steps.0`
-  - EN: Load: the leaf pumps sugar into the phloem, using energy.[openstax305]
-  - BM: Muat: daun mengepam gula ke dalam floem dengan menggunakan tenaga.[openstax305]
+  - EN: Load: in this example the leaf pumps sugar into the phloem, using energy, as most herbs do. Many trees load passively instead, letting sugar diffuse in.[openstax305][fu2011]
+  - BM: Muat: dalam contoh ini daun mengepam gula ke dalam floem dengan menggunakan tenaga, seperti kebanyakan herba. Banyak pokok kayu pula memuat secara pasif, membiarkan gula meresap masuk.[openstax305][fu2011]
 - [ ] `j.pf.steps.1`
   - EN: Water follows: the sugary sap draws water in from the nearby xylem by osmosis, which builds pressure.[openstax305][knoblauch]
   - BM: Air menyusul: sap bergula menarik air dari xilem berdekatan secara osmosis, lalu tekanan meningkat.[openstax305][knoblauch]
@@ -2251,6 +2254,9 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.pf.lab.water`
   - EN: water
   - BM: air
+- [ ] `j.pf.intro`
+  - EN: Sugar travels from sources to sinks. The picture follows one plant that loads its sugar actively.
+  - BM: Gula bergerak dari sumber ke sinki. Gambar ini mengikut satu pokok yang memuat gulanya secara aktif.
 - [ ] `j.cells.meso`
   - EN: mesophyll cell
   - BM: sel mesofil
@@ -2369,8 +2375,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Boron
   - BM: Boron
 - [ ] `j.nut.rows.B.1`
-  - EN: Thought to help move and use sugar.
-  - BM: Dipercayai membantu menggerakkan dan menggunakan gula.
+  - EN: Helps build and hold cell walls together, which normal growth needs.
+  - BM: Membantu membina dan memegang dinding sel, yang diperlukan untuk tumbesaran biasa.
 - [ ] `j.nut.rows.Cl.0`
   - EN: Chlorine
   - BM: Klorin
@@ -2440,12 +2446,15 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.nut.mob.n`
   - EN: 
   - BM: 
+- [ ] `j.nut.mob.d`
+  - EN: depends on the crop
+  - BM: bergantung pada tanaman
 - [ ] `j.nut.inFinder`
   - EN: in the symptom finder
   - BM: ada dalam pencari simptom
 - [ ] `j.nut.note`
-  - EN: Moves to new leaves means the plant can strip it from old leaves, so a shortage shows on old leaves first. Stays put means new growth goes short first.[msu2] The symptom finder above covers 12 shortages. Carbon, hydrogen and oxygen come from air and water. For chlorine and nickel, use a plant tissue test rather than leaf signs.[msu9]
-  - BM: Bergerak ke daun baharu bermaksud pokok boleh mengambilnya dari daun tua, jadi kekurangan muncul pada daun tua dahulu. Kekal di tempatnya bermaksud pertumbuhan baharu yang kekurangan dahulu.[msu2] Pencari simptom di atas meliputi 12 kekurangan. Karbon, hidrogen dan oksigen datang dari udara dan air. Bagi klorin dan nikel, gunakan ujian tisu pokok dan bukan tanda pada daun.[msu9]
+  - EN: Moves to new leaves means the plant can take it from old leaves, so a shortage often shows on old leaves first. Stays put means new growth often goes short first.[msu2] Nickel can also move in the phloem,[neumann] and boron moves well in some crops but hardly at all in others,[brownhu] so treat where a symptom shows as a clue, not a rule. Boron's best-known job is linking parts of the cell wall together.[miwa] The symptom finder above covers 12 shortages. Carbon, hydrogen and oxygen come from air and water. For chlorine and nickel, use a plant tissue test rather than leaf signs.[msu9]
+  - BM: Bergerak ke daun baharu bermaksud pokok boleh mengambilnya dari daun tua, jadi kekurangan selalunya muncul pada daun tua dahulu. Kekal di tempatnya bermaksud pertumbuhan baharu selalunya kekurangan dahulu.[msu2] Nikel juga boleh bergerak melalui floem,[neumann] dan boron bergerak dengan baik dalam sesetengah tanaman tetapi hampir tidak bergerak dalam tanaman lain,[brownhu] jadi anggap tempat simptom muncul sebagai petunjuk, bukan peraturan. Peranan boron yang paling diketahui ialah menyambung bahagian-bahagian dinding sel.[miwa] Pencari simptom di atas meliputi 12 kekurangan. Karbon, hidrogen dan oksigen datang dari udara dan air. Bagi klorin dan nikel, gunakan ujian tisu pokok dan bukan tanda pada daun.[msu9]
 - [ ] `j.dx.title`
   - EN: Leaf trouble? Work it out step by step
   - BM: Daun bermasalah? Cari puncanya langkah demi langkah
@@ -2540,8 +2549,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: What to check next
   - BM: Apa yang perlu diperiksa seterusnya
 - [ ] `j.dx.noNut`
-  - EN: No single nutrient shortage fits this pattern well. Look closely at the other causes.
-  - BM: Tiada satu kekurangan nutrien yang benar-benar sepadan dengan corak ini. Teliti punca-punca lain.
+  - EN: This guide has no specific match for that combination. That does not rule out a nutrient shortage: check the symptom finder and confirm with a test.
+  - BM: Panduan ini tiada padanan khusus untuk gabungan itu. Ini tidak menolak kemungkinan kekurangan nutrien: semak pencari simptom dan sahkan dengan ujian.
 - [ ] `j.dx.pick`
   - EN: Choose where the problem started and what it looks like to see possible nutrient causes.
   - BM: Pilih di mana masalah bermula dan bagaimana rupanya untuk melihat kemungkinan punca nutrien.

@@ -70,10 +70,10 @@
   "h68": "Air: menyerapnya, dan melepaskannya",
   "h69": "Akar menyerap air melalui osmosis. Hampir semua air itu kemudian terus melalui pokok dan tersejat dari daun. Inilah transpirasi. Aliran air itu menyejukkan daun dan membawa nutrien naik dari akar.",
   "h70": "Sel akar dalam air tanah <span class=\"tag\">Osmosis</span>",
-  "h71": "Lakaran pengajaran bagi satu sel. Hubungan air tumbuhan mengikut Taiz et al.[[taiz]]; kesan garam mengikut Munns &amp; Tester.[[munns]]",
+  "h71": "Lakaran pengajaran bagi satu sel. Ia hanya menunjukkan kesan bahan terlarut; dalam sel sebenar, tekanan dinding yang menolak balik juga menentukan bila air berhenti bergerak.[[openstax305]] Kesan garam mengikut Munns &amp; Tester.[[munns]]",
   "h72": "Meter kuasa pengering udara <span class=\"tag\">Formula FAO-56</span>",
   "h73": "Dikira dengan persamaan tekanan wap tepu dalam FAO Irrigation and Drainage Paper 56.[[fao56]] Jalur berwarna ialah petua kasar kami sendiri untuk pengajaran, bukan had yang diukur. Kuat atau lemahnya tindak balas tumbuhan terhadap udara kering berbeza antara spesies, malah antara varieti.[[grossiord]]",
-  "h74": "Air bergerak merentasi membran sel akar ke arah bahagian yang mempunyai lebih banyak bahan terlarut. Sel akar biasanya lebih kaya dengan gula dan garam terlarut berbanding air tanah, jadi air mengalir masuk dan mengekalkan sel dalam keadaan segah.[[maurel]][[taiz]] Jika air tanah masin, akar lebih sukar menarik air masuk, dan tindak balas pertama pokok ialah memperlahankan pertumbuhan daun mudanya.[[munns]]",
+  "h74": "Air bergerak ke arah keupayaan air yang lebih rendah. Dua perkara menentukannya: gula dan garam yang terlarut merendahkannya, dan tekanan meningkatkannya. Sel akar biasanya mengandungi lebih banyak bahan terlarut daripada air tanah, jadi air mengalir masuk. Apabila sel menjadi penuh, dindingnya menolak balik, dan tekanan itu menghentikan air daripada terus masuk sebelum kepekatan di dalam dan di luar menjadi sama.[[openstax305]][[maurel]] Jika air tanah masin, akar lebih sukar menyerap air, dan tindak balas pertama pokok ialah memperlahankan pertumbuhan daun mudanya.[[munns]]",
   "h75": "Air keluar melalui liang halus yang dipanggil <b>stomata</b>. Liang yang sama membenarkan karbon dioksida masuk. Jadi pokok terpaksa memilih: buka liang untuk mendapat makanan, atau tutup liang untuk menjimatkan air. Ia tidak boleh membuat kedua-duanya.[[buckley]][[taiz]]",
   "h76": "Penyejatan dari daun menarik air naik dari akar dalam bentuk turus air yang tidak terputus di dalam batang. Pam tidak diperlukan. Jika tanah terlalu kering, turus air itu terputus dan daun layu.[[tyree]]",
   "h77": "Kuat atau lemahnya tarikan udara bergantung pada <b>kuasa pengeringnya</b> (defisit tekanan wap, VPD): udara panas dan kering menarik dengan kuat; udara sejuk dan lembap hampir tidak menarik. Angin dan cahaya terik menguatkan lagi tarikan itu.[[fao56]] Apabila tarikan kuat, pokok mengecilkan liangnya untuk menjimatkan air. Ini juga mengurangkan karbon dioksida yang masuk, jadi pembuatan gula dan pertumbuhan menjadi perlahan, walaupun tanah lembap.[[grossiord]]",
@@ -254,7 +254,7 @@
    "o2": "O₂ keluar",
    "water1": "air dan",
    "water2": "mineral naik",
-   "sugar": "gula turun"
+   "sugar": "gula ke akar"
   },
   "parts": [
    [
@@ -266,7 +266,7 @@
    [
     "Batang",
     "Batang",
-    "Mengangkat daun ke arah cahaya dan membawa air ke atas serta gula ke bawah. Sesetengah batang menyimpan makanan, seperti pada tebu dan batang bawah tanah halia.",
+    "Menegakkan daun ke arah cahaya. Ia membawa air naik dari akar, dan membawa gula dari daun ke mana-mana bahagian yang memerlukannya, sama ada ke atas atau ke bawah. Sesetengah batang menyimpan makanan, seperti tebu dan batang bawah tanah halia.",
     "Di kebun: ulat pengorek, luka dan ikatan yang ketat mengganggu saluran di dalam batang, jadi semua bahagian di atas kerosakan itu terjejas."
    ],
    [
@@ -438,8 +438,8 @@
    "sBal": "Seimbang, pokok menjadi lembik",
    "sLimp": "Sel lembik, pokok terkulai",
    "sShrunk": "Sel mengecut, pokok layu",
-   "mFirm": "Air tanah lebih cair daripada sel, jadi air bergerak masuk. Sel mengembang menekan dindingnya dan menjadi segah. Sel yang segah menegakkan daun dan batang lembut.",
-   "mBal": "Kepekatan air tanah dan sel lebih kurang sama. Air bergerak masuk dan keluar pada kadar yang sama, jadi tiada pertambahan bersih. Pokok tidak dapat menyerap air tambahan yang diperlukannya pada hari panas.",
+   "mFirm": "Air tanah lebih cair daripada sel, jadi air bergerak masuk. Sel mengembang menekan dindingnya dan menjadi segah; dinding yang menolak balik itulah yang akhirnya menghentikan air daripada terus masuk. Sel yang segah menegakkan daun dan batang lembut.",
+   "mBal": "Dalam gambar ringkas ini, air tanah dan sel sama pekat, jadi air bergerak masuk dan keluar pada kadar yang sama. Pokok tidak dapat menyerap air tambahan yang diperlukannya pada hari panas. (Dalam sel sebenar, tekanan dinding juga diambil kira.)",
    "mOut": "Air tanah lebih pekat daripada sel, jadi air ditarik keluar. Kandungan sel mengecut menjauhi dinding sel (plasmolisis) dan pokok layu walaupun tanah basah. Inilah kesan baja yang berlebihan atau air masin pada akar."
   },
   "vp": {
@@ -546,7 +546,8 @@
     "Warna hijau sekata dan segar. Bandingkan dengannya sebelum memutuskan daun itu sakit."
    ],
    "where": "Tempat ia muncul",
-   "close": "Dekat"
+   "close": "Dekat",
+   "whyB": "Dalam kebanyakan tanaman, boron kurang bergerak sebaik sahaja ia berada di dalam daun, jadi bahagian paling baharu terjejas dahulu. Dalam sesetengah tanaman ia boleh bergerak, jadi tempat kerosakan muncul berbeza-beza.[[brownhu]]"
   },
   "hor": {
    "hormones": [
@@ -593,8 +594,8 @@
      "Semburan giberelin memanjangkan tangkai gugusan dan membesarkan buah anggur tanpa biji.[[openstax]]"
     ],
     [
-     "Merendam biji benih yang sukar bercambah",
-     "Giberelin membangunkan biji benih daripada dormansi dan memulakan pertumbuhannya. ABA berbuat sebaliknya dan mengekalkannya dorman.[[openstax]]"
+     "Merawat biji benih yang sukar bercambah dengan giberelin",
+     "Rawatan giberelin boleh membangunkan sesetengah biji benih yang dorman dan memulakan pertumbuhannya; ABA mengekalkan biji benih dorman.[[openstax]] Merendam dalam air biasa berbeza: ia hanya membolehkan biji benih menyerap air."
     ],
     [
      "Akar sihat mengekalkan daun hijau lebih lama",
@@ -710,13 +711,13 @@
      "Tanaman C4 memekatkan karbon dioksida di dalam daun, sesuai untuk cuaca panas dan cahaya terang."
     ],
     [
-     "Dua musim mendapat cahaya matahari yang sama, tetapi pada satu musim malamnya jauh lebih panas. Apa yang berlaku kepada hasil?",
+     "Dalam model belanjawan gula di Pelajaran 3, malam menjadi lebih panas dan perkara lain kekal sama. Apakah yang berlaku kepada gula yang disimpan untuk tumbesaran?",
      [
-      "Naik, kerana panas itu baik",
-      "Turun, kerana lebih banyak gula dibakar pada waktu malam",
-      "Tiada perubahan"
+      "Berkurang, kerana lebih banyak dibakar pada waktu malam",
+      "Bertambah",
+      "Kekal sama"
      ],
-     "Respirasi berjalan sepanjang malam dan semakin laju apabila panas, jadi kurang gula yang tinggal untuk bijian atau buah."
+     "Dalam model ini, respirasi menjadi lebih cepat apabila panas, jadi lebih banyak gula dibakar pada waktu malam. Di ladang sebenar, kesan lain juga memainkan peranan."
     ],
     [
      "Seorang petani meletakkan segenggam baja betul-betul di pangkal anak benih. Esoknya anak benih itu layu. Mengapa?",
@@ -860,8 +861,8 @@
     "Masa berbunga ialah masa panas paling memudaratkan. Debunga jagung mula hilang daya hidupnya di atas kira-kira 35 °C. Pada padi, daya hidup debunga menurun apabila suhu maksimum siang melebihi kira-kira 33 °C dan menjadi sifar hampir 40 °C.[[hatfield]]",
     "Pokok tomato yang tertekan oleh panas boleh kelihatan sihat tetapi tetap tidak berbuah. Daunnya terus bekerja tetapi debunganya sudah mati.[[hatfield]]",
     "Oksigen bergerak melalui air kira-kira 10,000 kali lebih perlahan berbanding melalui udara. Sebab itu akar di dalam tanah bertakung air cepat kehabisan oksigen. Tanpa oksigen, sel akar hanya mendapat 2 hingga 4 unit tenaga daripada setiap gula, bukannya 30 hingga 36.[[bailey]]",
-    "Padi yang tahan banjir terus hidup dengan menghentikan pertumbuhan dan menyimpan gulanya sehingga air surut. Padi biasa memanjang ke atas, menghabiskan simpanannya dan mati jika banjir itu dalam.[[bailey]]",
-    "Dalam musim kering yang ringan, penurunan pembuatan makanan kebanyakannya berpunca daripada liang yang tertutup dan pulih selepas disiram. Kerosakan berkekalan di dalam daun bermula hanya apabila daun telah kehilangan kira-kira 30% airnya.[[chaves]]",
+    "Padi ada dua cara untuk bertahan semasa banjir. Apabila banjir menenggelamkan seluruh pokok, padi yang tahan berhenti tumbuh dan menyimpan gulanya sehingga air surut. Padi air dalam berbuat sebaliknya: apabila air naik perlahan-lahan, ia memanjang dengan cepat supaya daunnya kekal di atas permukaan air. Memanjang dalam banjir yang dalam dan mengejut menghabiskan simpanan dan boleh membunuh pokok.[[bailey]]",
+    "Dalam kemarau ringan, penurunan pembuatan makanan kebanyakannya berpunca daripada liang yang tertutup dan pulih selepas disiram. Kemarau yang teruk atau berpanjangan juga boleh menjejaskan proses di dalam daun; bila ia bermula, dan sejauh mana daun pulih, bergantung pada tanaman, suhu dan tempoh tekanan itu.[[chaves]]",
     "Selepas beberapa musim, tanah menjadi kira-kira 1.5 kali lebih masin daripada air pengairan jika 15 hingga 20% air tambahan tersalir keluar. Dengan saliran 5% sahaja, tanah menjadi kira-kira 3.2 kali lebih masin.[[fao29]]",
     "Biji benih dan anak benih sering lebih sensitif terhadap garam berbanding tanaman yang sudah teguh. Kemasinan tanah permukaan melebihi kira-kira 4 dS/m boleh melambatkan atau menghentikan percambahan.[[fao29]]"
    ]
@@ -932,7 +933,7 @@
     "Petunjuk C4: kebanyakan tumbuhan C4 ialah rumput dan rumput sendayan yang tumbuh subur di kawasan panas.[[sage_sultmanis]]",
     "Di bawah mikroskop, keratan rentas daun C4 menunjukkan gelang sel seperti kalungan di sekeliling setiap urat daun, dipanggil anatomi Kranz.[[langdale]]",
     "Dalam tumbuhan CAM, asid terkumpul dalam sel daun pada waktu malam dan digunakan semula pada waktu siang.[[marshall07]]",
-    "Ujian makmal karbon dalam daun kering memberikan jawapan pasti: kira-kira −27 per mil bagi C3 dan kira-kira −14 bagi C4. Tumbuhan CAM memberi kira-kira −11, hampir sama dengan C4, jadi ujian ini tidak dapat membezakan kedua-duanya.[[marshall07]]",
+    "Ujian makmal karbon dalam daun kering memberikan bukti yang berguna: kira-kira −27 per mil bagi C3 dan kira-kira −14 bagi C4. Tumbuhan CAM yang biasa memberi nilai hampir dengan C4, tetapi tumbuhan yang hanya sedikit menggunakan CAM boleh kelihatan seperti C3, jadi kes yang meragukan perlu disemak dengan pengambilan karbon dioksida pada waktu malam atau asid daun yang bertambah semalaman.[[marshall07]][[winterholtum]]",
     "Sesetengah tumbuhan menghidupkan CAM semasa kemarau. Kebanyakannya biasanya tumbuhan C3, tetapi gelang pasir ialah tumbuhan C4 yang menambah CAM apabila kering.[[winter]][[moreno]]"
    ]
   },
@@ -977,7 +978,7 @@
    "title": "Bagaimana gula bergerak: aliran tekanan",
    "tag": "Sumber ke sinki",
    "steps": [
-    "Muat: daun mengepam gula ke dalam floem dengan menggunakan tenaga.[[openstax305]]",
+    "Muat: dalam contoh ini daun mengepam gula ke dalam floem dengan menggunakan tenaga, seperti kebanyakan herba. Banyak pokok kayu pula memuat secara pasif, membiarkan gula meresap masuk.[[openstax305]][[fu2011]]",
     "Air menyusul: sap bergula menarik air dari xilem berdekatan secara osmosis, lalu tekanan meningkat.[[openstax305]][[knoblauch]]",
     "Aliran: tekanan menolak sap ke tempat yang menggunakan gula. Daun atas memberi makan pucuk yang sedang tumbuh; daun bawah memberi makan akar; buah dan biji mengambil daripada kedua-duanya.[[openstax305]]",
     "Punggah: di sinki, gula digunakan untuk tumbesaran atau disimpan sebagai kanji. Air keluar dari floem dan kembali ke xilem.[[openstax305]]"
@@ -990,7 +991,8 @@
     "xylem": "xilem",
     "phloem": "floem",
     "water": "air"
-   }
+   },
+   "intro": "Gula bergerak dari sumber ke sinki. Gambar ini mengikut satu pokok yang memuat gulanya secara aktif."
   },
   "cells": {
    "meso": "sel mesofil",
@@ -1058,7 +1060,7 @@
     ],
     "B": [
      "Boron",
-     "Dipercayai membantu menggerakkan dan menggunakan gula."
+     "Membantu membina dan memegang dinding sel, yang diperlukan untuk tumbesaran biasa."
     ],
     "Cl": [
      "Klorin",
@@ -1100,10 +1102,11 @@
     "m": "bergerak ke daun baharu",
     "i": "kekal di tempatnya",
     "s": "bergerak sebahagian",
-    "n": ""
+    "n": "",
+    "d": "bergantung pada tanaman"
    },
    "inFinder": "ada dalam pencari simptom",
-   "note": "Bergerak ke daun baharu bermaksud pokok boleh mengambilnya dari daun tua, jadi kekurangan muncul pada daun tua dahulu. Kekal di tempatnya bermaksud pertumbuhan baharu yang kekurangan dahulu.[[msu2]] Pencari simptom di atas meliputi 12 kekurangan. Karbon, hidrogen dan oksigen datang dari udara dan air. Bagi klorin dan nikel, gunakan ujian tisu pokok dan bukan tanda pada daun.[[msu9]]"
+   "note": "Bergerak ke daun baharu bermaksud pokok boleh mengambilnya dari daun tua, jadi kekurangan selalunya muncul pada daun tua dahulu. Kekal di tempatnya bermaksud pertumbuhan baharu selalunya kekurangan dahulu.[[msu2]] Nikel juga boleh bergerak melalui floem,[[neumann]] dan boron bergerak dengan baik dalam sesetengah tanaman tetapi hampir tidak bergerak dalam tanaman lain,[[brownhu]] jadi anggap tempat simptom muncul sebagai petunjuk, bukan peraturan. Peranan boron yang paling diketahui ialah menyambung bahagian-bahagian dinding sel.[[miwa]] Pencari simptom di atas meliputi 12 kekurangan. Karbon, hidrogen dan oksigen datang dari udara dan air. Bagi klorin dan nikel, gunakan ujian tisu pokok dan bukan tanda pada daun.[[msu9]]"
   },
   "dx": {
    "title": "Daun bermasalah? Cari puncanya langkah demi langkah",
@@ -1149,7 +1152,7 @@
    "rNut": "Kekurangan nutrien yang sepadan",
    "rOther": "Punca lain yang perlu disingkirkan",
    "rCheck": "Apa yang perlu diperiksa seterusnya",
-   "noNut": "Tiada satu kekurangan nutrien yang benar-benar sepadan dengan corak ini. Teliti punca-punca lain.",
+   "noNut": "Panduan ini tiada padanan khusus untuk gabungan itu. Ini tidak menolak kemungkinan kekurangan nutrien: semak pencari simptom dan sahkan dengan ujian.",
    "pick": "Pilih di mana masalah bermula dan bagaimana rupanya untuk melihat kemungkinan punca nutrien.",
    "other": {
     "dry": "Kemarau: kekurangan air sahaja boleh menghasilkan tanda yang kelihatan seperti kekurangan nutrien.[[msu9]]",

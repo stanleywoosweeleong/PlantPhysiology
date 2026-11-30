@@ -103,11 +103,16 @@ const REFS=[
  ["mg040","Balerdi C, Crane J. <i>Banana Growing in the Florida Home Landscape</i>. EDIS publication HS10/MG040. University of Florida IFAS Extension.","","https://edis.ifas.ufl.edu/publication/MG040"],
  ["moreno","Moreno-Villena JJ, Zhou H, Gilman IS, Tausta SL, Cheung CYM, Edwards EJ (2022). Spatial resolution of an integrated C4+CAM photosynthetic metabolism. <i>Science Advances</i> 8: eabn2349.","10.1126/sciadv.abn2349"],
  ["udcalcium","Johnson G (2022). <i>Calcium disorders in vegetables and fruits</i>. Weekly Crop Update, University of Delaware Cooperative Extension.","","https://sites.udel.edu/weeklycropupdate/?p=20474"],
+ ["neumann","Neumann PM, Chamel A (1986). Comparative phloem mobility of nickel in nonsenescent plants. <i>Plant Physiology</i> 81: 689–691.","10.1104/pp.81.2.689"],
+ ["brownhu","Brown PH, Hu H (1996). Phloem mobility of boron is species dependent: evidence for phloem mobility in sorbitol-rich species. <i>Annals of Botany</i> 77: 497–506.","10.1006/anbo.1996.0060"],
+ ["miwa","Miwa K, Wakuta S, Takada S, Ide K, Takano J, Naito S, et al. (2013). Roles of BOR2, a boron exporter, in cross linking of rhamnogalacturonan II and root elongation under boron limitation in Arabidopsis. <i>Plant Physiology</i> 163: 1699–1709.","10.1104/pp.113.225995"],
+ ["winterholtum","Winter K, Holtum JAM (2002). How closely do the δ13C values of crassulacean acid metabolism plants reflect the proportion of CO2 fixed during day and night? <i>Plant Physiology</i> 129: 1843–1851.","10.1104/pp.002915"],
+ ["fu2011","Fu Q, Cheng L, Guo Y, Turgeon R (2011). Phloem loading strategies and water relations in trees and herbaceous plants. <i>Plant Physiology</i> 157: 1518–1527.","10.1104/pp.111.184820"],
  ["autio","Autio WR, Bramlage WJ. <i>Foliar Calcium Sprays for Apples</i>. Fact sheet F-119R. University of Massachusetts Extension.","","https://www.uvm.edu/~orchard/fruit/treefruit/tf_horticulture/AppleHortBasics/Readings/AutioFoliarCa.pdf"]
 ];
 /* how far the lesson claims citing each source were compared with it (from the citation check) */
-const CHECKED={full:"apg ainsworth ehleringer zhu peng buckley grossiord white fao56 knoblauch lemoine smith fao29 chaves hatfield bailey okco2 umncorn umdwilt ugadisease msu2 umnseeds openstax propg broschat_palm umn_graft chau_durian rossouw lopez_girdle osugi promusa openstax305 openstax303 openstax322 mg040 moreno udcalcium autio",
- partial:"amthor maas manik faopostharvest msu9 fatima kitinoja langdale ming marshall07 openstax8",abstract:"hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid postma yang2015 borland winter sage_sultmanis"};
+const CHECKED={full:"apg ainsworth ehleringer zhu peng buckley grossiord white fao56 knoblauch lemoine smith fao29 chaves hatfield bailey okco2 umncorn umdwilt ugadisease msu2 umnseeds openstax propg broschat_palm umn_graft chau_durian rossouw lopez_girdle osugi promusa openstax305 openstax303 openstax322 mg040 moreno udcalcium autio neumann winterholtum fu2011",
+ partial:"amthor maas manik faopostharvest msu9 fatima kitinoja langdale ming marshall07 openstax8",abstract:"hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid postma yang2015 borland winter sage_sultmanis brownhu miwa"};
 const chkOf=k=>Object.keys(CHECKED).find(c=>CHECKED[c].split(" ").includes(k))||"none";
 const refNo={};let pendingRef=null,returnTo=null,pendingScroll=null;
 $("refs").innerHTML=REFS.map((r,i)=>{refNo[r[0]]=i+1;
@@ -619,7 +624,7 @@ function drawWJ(){
 /* ---------- pressure flow in the phloem ---------- */
 function drawPF(){
   const F=S.pf,L=F.lab,svg=$("pf-svg");svg.textContent="";
-  $("pf-title").textContent=F.title;$("pf-tag").textContent=F.tag;$("pf-intro").textContent="";
+  $("pf-title").textContent=F.title;$("pf-tag").textContent=F.tag;$("pf-intro").textContent=F.intro;
   $("pf-steps").innerHTML=F.steps.map(t=>`<li>${cites(t)}</li>`).join("");
   add(svg,"rect",{width:480,height:290,fill:"var(--sunk)"});add(svg,"rect",{y:262,width:480,height:28,fill:"var(--soil)"});
   add(svg,"rect",{x:204,y:30,width:12,height:236,rx:5,fill:"var(--water)",opacity:.85});
@@ -810,16 +815,17 @@ function symPic(i){
 }
 function drawSym(){
   $("sym-seg").innerHTML=SYMF.map((f,i)=>`<button data-f="${f}" aria-pressed="${f===symF}">${S.sym.filters[i]}</button>`).join("");
-  $("sym-grid").innerHTML=`<div class="card healthy">${symPic(-1)}<h3>${S.sym.healthy[0]}</h3><p>${S.sym.healthy[1]}</p></div>`+SYM.map((s,i)=>symF==="all"||s[1]===symF?`<div class="card">${symPic(i)}<div class="row"><span class="sym">${s[0]}</span><h3>${S.sym.items[i][0]}</h3></div><p>${cites(S.sym.items[i][1])}</p><p class="small">${cites(S.sym.why[s[1]])}</p></div>`:"").join("");wireCites();
+  $("sym-grid").innerHTML=`<div class="card healthy">${symPic(-1)}<h3>${S.sym.healthy[0]}</h3><p>${S.sym.healthy[1]}</p></div>`+SYM.map((s,i)=>symF==="all"||s[1]===symF?`<div class="card">${symPic(i)}<div class="row"><span class="sym">${s[0]}</span><h3>${S.sym.items[i][0]}</h3></div><p>${cites(S.sym.items[i][1])}</p><p class="small">${cites(s[0]==="B"?S.sym.whyB:S.sym.why[s[1]])}</p></div>`:"").join("");wireCites();
 }
 $("sym-seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){symF=b.getAttribute("data-f");drawSym();}});
 
 /* ---------- all 17 essential elements (roles, source and mobility from MSU Extension Module 2) ---------- */
-/* [symbol, group, source, mobility in the plant: m moves, i stays put, s partly, n not applicable, index in the symptom finder or -1] */
+/* [symbol, group, source, mobility in the plant: m moves, i stays put, s partly, d depends on the crop, n not applicable, index in the symptom finder or -1]
+   Mobility follows MSU Module 2 Table 3, except nickel (phloem-mobile: Neumann & Chamel 1986) and boron (species-dependent: Brown & Hu 1996). */
 const NUT17=[["C",0,"air","n",-1],["H",0,"water","n",-1],["O",0,"airwater","n",-1],
  ["N",1,"airsoil","m",0],["P",1,"soil","m",1],["K",1,"soil","m",2],
  ["Ca",2,"soil","i",9],["Mg",2,"soil","m",3],["S",2,"soil","s",4],
- ["B",3,"soil","i",10],["Cl",3,"soil","m",-1],["Cu",3,"soil","i",8],["Fe",3,"soil","i",5],["Mn",3,"soil","i",6],["Mo",3,"soil","m",11],["Ni",3,"soil","i",-1],["Zn",3,"soil","i",7]];
+ ["B",3,"soil","d",10],["Cl",3,"soil","m",-1],["Cu",3,"soil","i",8],["Fe",3,"soil","i",5],["Mn",3,"soil","i",6],["Mo",3,"soil","m",11],["Ni",3,"soil","m",-1],["Zn",3,"soil","i",7]];
 function drawNut(){
   const N=S.nut;$("nut-title").textContent=N.title;$("nut-tag").textContent=N.tag;$("nut-intro").innerHTML=cites(N.intro);$("nut-note").innerHTML=cites(N.note);
   $("nut-list").innerHTML=N.groups.map((g,gi)=>`<h4 class="ngroup">${g}</h4>`+NUT17.filter(r=>r[1]===gi).map(([sym,,src,mob,fi])=>{const row=N.rows[sym];
@@ -828,7 +834,7 @@ function drawNut(){
 
 /* ---------- diagnosis guide: a list of things to check, never a verdict ---------- */
 /* nutrient candidates (indices into the symptom finder) for where the problem started and what it looks like */
-const DXMAP={"old|yellow":[0,11],"old|inter":[3],"old|edges":[2],"old|purple":[1],"young|yellow":[4],"young|inter":[5,6],"young|small":[7],"young|dead":[8],"tips|dead":[9,10],"tips|small":[7],"whole|yellow":[0,4]};
+const DXMAP={"old|yellow":[0,11],"old|inter":[3],"old|edges":[2],"old|purple":[1],"young|yellow":[4],"young|inter":[5,6],"young|small":[7],"young|dead":[8,9,10],"young|edges":[9],"tips|dead":[9,10],"tips|small":[7],"tips|edges":[9],"whole|yellow":[0,4],"whole|purple":[1],"whole|small":[7]};
 let dx={where:null,look:null,soil:null,roots:null,hist:{}};
 function drawDx(){
   const D=S.dx;$("dx-title").textContent=D.title;$("dx-tag").textContent=D.tag;$("dx-intro").innerHTML=cites(D.intro);$("dx-reset").textContent=D.reset;
@@ -941,7 +947,7 @@ function drawSal(){
 $("sal-crop").onchange=$("sal-ec").oninput=drawSal;
 
 /* ---------- quiz: index of the right option for each question ---------- */
-const QKEY=[0,1,2,1,0,0,1,0,1,1,0,1,0,0,0];
+const QKEY=[0,1,2,0,0,0,1,0,1,1,0,1,0,0,0];
 let answers=store.get("cpfs-quiz2",[])||[];
 function drawQuiz(){
   const Q=S.quiz;

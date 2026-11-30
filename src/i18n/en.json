@@ -70,10 +70,10 @@
   "h68": "Water: getting it in, and letting it go",
   "h69": "Roots take water in by osmosis (penyerapan). Almost all of it then passes straight through the plant and evaporates from the leaves (transpirasi). That stream cools the leaf and carries nutrients up from the roots.",
   "h70": "Root cell in soil water <span class=\"tag\">Osmosis</span>",
-  "h71": "A teaching sketch of one cell. Plant water relations after Taiz et al.[[taiz]]; salt effects after Munns &amp; Tester.[[munns]]",
+  "h71": "A teaching sketch of one cell. It shows only the effect of dissolved substances; in a real cell, the pressure of the wall pressing back also decides when water stops moving.[[openstax305]] Salt effects after Munns &amp; Tester.[[munns]]",
   "h72": "Air drying-power meter <span class=\"tag\">FAO-56 formula</span>",
   "h73": "Calculated with the saturation vapour pressure equation in FAO Irrigation and Drainage Paper 56.[[fao56]] The coloured bands are our own rules of thumb for teaching, not measured limits. How strongly a plant reacts to dry air differs between species and even between varieties.[[grossiord]]",
-  "h74": "Water moves through root cell membranes towards the side with more dissolved material. Root cells are normally richer in dissolved sugars and salts than the soil water, so water flows in and keeps the cells firm.[[maurel]][[taiz]] If the soil water is salty, roots find it harder to draw water in, and the plant's first response is to slow the growth of its young leaves.[[munns]]",
+  "h74": "Water moves towards lower water potential. Two things set it: dissolved sugars and salts lower it, and pressure raises it. Root cells usually hold more dissolved material than the soil water, so water flows in. As the cell fills, its wall presses back, and that pressure stops more water entering before the inside and outside become equally concentrated.[[openstax305]][[maurel]] If the soil water is salty, roots find it harder to draw water in, and the plant's first response is to slow the growth of its young leaves.[[munns]]",
   "h75": "Water leaves through tiny pores called <b>stomata</b>. The same pores let carbon dioxide in. So the plant faces a trade: open pores to feed, or closed pores to save water. It cannot do both.[[buckley]][[taiz]]",
   "h76": "Evaporation from the leaf pulls water up from the roots in unbroken threads inside the stem. No pump is needed. If the soil is too dry, the threads break and the leaf wilts.[[tyree]]",
   "h77": "How hard the air pulls depends on its <b>drying power</b> (vapour pressure deficit, VPD): hot, dry air pulls hard; cool, humid air barely pulls. Wind and bright sun increase the pull further.[[fao56]] When the pull is strong the plant narrows its pores to save water. That also cuts the carbon dioxide coming in, so sugar-making and growth slow down, even when the soil is moist.[[grossiord]]",
@@ -254,7 +254,7 @@
    "o2": "O₂ out",
    "water1": "water and",
    "water2": "minerals up",
-   "sugar": "sugar down"
+   "sugar": "sugar to roots"
   },
   "parts": [
    [
@@ -266,7 +266,7 @@
    [
     "Stem",
     "Stem (batang)",
-    "Holds the leaves up to the light and carries water up and sugar down. Some stems store food, as in sugarcane and the underground stems of ginger.",
+    "Holds the leaves up to the light. It carries water up from the roots, and carries sugar from the leaves to wherever it is needed, up or down. Some stems store food, as in sugarcane and the underground stems of ginger.",
     "On the farm: borers, wounds and tight ties interrupt the pipes inside, so everything above the damage suffers."
    ],
    [
@@ -438,8 +438,8 @@
    "sBal": "Balanced, plant goes limp",
    "sLimp": "Limp cell, drooping plant",
    "sShrunk": "Shrunken cell, wilted plant",
-   "mFirm": "The soil water is more dilute than the cell, so water moves in. The cell swells against its wall and becomes firm. Firm cells hold leaves and soft stems upright.",
-   "mBal": "Soil water and cell are about equally concentrated. Water moves in and out at the same rate, so there is no net gain. The plant cannot take up the extra water it needs on a hot day.",
+   "mFirm": "The soil water is more dilute than the cell, so water moves in. The cell swells against its wall and becomes firm; the wall pressing back is what finally stops more water coming in. Firm cells hold leaves and soft stems upright.",
+   "mBal": "In this simple picture, soil water and cell are equally concentrated, so water moves in and out at the same rate. The plant cannot take up the extra water it needs on a hot day. (In a real cell, wall pressure also counts.)",
    "mOut": "The soil water is more concentrated than the cell, so water is pulled out. The cell contents shrink away from the wall and the plant wilts even though the soil is wet. This is what too much fertiliser or salty water does to roots."
   },
   "vp": {
@@ -546,7 +546,8 @@
     "Even green colour and firm. Compare with it before deciding a leaf is sick."
    ],
    "where": "Where it shows",
-   "close": "Close-up"
+   "close": "Close-up",
+   "whyB": "In most crops boron moves little once it is in a leaf, so the newest parts suffer first. In some crops it can move, so where the damage shows varies.[[brownhu]]"
   },
   "hor": {
    "hormones": [
@@ -593,8 +594,8 @@
      "Gibberellin sprays lengthen the bunch and enlarge the berries of seedless grapes.[[openstax]]"
     ],
     [
-     "Soaking hard-to-sprout seed",
-     "Gibberellin wakes the seed from dormancy and starts it growing. ABA does the opposite and keeps it dormant.[[openstax]]"
+     "Treating hard-to-sprout seed with gibberellin",
+     "A gibberellin treatment can wake some dormant seeds and start them growing; ABA keeps seeds dormant.[[openstax]] Plain soaking in water is different: it only lets the seed take up water."
     ],
     [
      "Healthy roots keep leaves green longer",
@@ -710,13 +711,13 @@
      "C4 crops concentrate carbon dioxide in the leaf, which suits heat and bright light."
     ],
     [
-     "Two seasons have the same sunshine, but in one the nights are much warmer. What happens to yield?",
+     "In the sugar-budget model in Lesson 3, the night gets warmer and everything else stays the same. What happens to the sugar kept for growth?",
      [
-      "It rises, because warm is good",
-      "It falls, because more sugar is burned at night",
-      "No change"
+      "It goes down, because more is burned at night",
+      "It goes up",
+      "It stays the same"
      ],
-     "Respiration runs all night and speeds up with warmth, so less sugar is left for grain or fruit."
+     "In the model, respiration speeds up with warmth, so more sugar is burned overnight. In real fields other effects also play a part."
     ],
     [
      "A farmer drops a handful of fertiliser right at the base of a seedling. Next day it has wilted. Why?",
@@ -860,8 +861,8 @@
     "Flowering is when heat does the most harm. Maize pollen starts to lose viability above about 35 °C. In rice, pollen viability falls once the day's maximum passes about 33 °C and reaches zero near 40 °C.[[hatfield]]",
     "A heat-stressed tomato plant can look healthy and still give no fruit. The leaves keep working but the pollen is dead.[[hatfield]]",
     "Oxygen moves through water about 10,000 times more slowly than through air, which is why roots in waterlogged soil run out so quickly. Without oxygen a root cell gets only 2 to 4 units of energy from each sugar instead of 30 to 36.[[bailey]]",
-    "Flood-tolerant rice survives by stopping growth and saving its sugar until the water goes down. Ordinary rice stretches upward, uses up its reserves and dies if the flood is deep.[[bailey]]",
-    "In a mild dry spell, the fall in food-making comes mostly from closed pores and recovers after watering. Lasting damage inside the leaf begins only when it has lost about 30% of its water.[[chaves]]",
+    "Rice has two ways of surviving floods. When a flood covers the plant completely, tolerant rice stops growing and saves its sugar until the water goes down. Deepwater rice does the opposite: where the water rises slowly, it stretches fast to keep its leaves above the surface. Stretching in a deep, sudden flood uses up the reserves and can kill the plant.[[bailey]]",
+    "In a mild dry spell, the fall in food-making comes mostly from closed pores and recovers after watering. Severe or prolonged drought can also impair processes inside the leaf; when that starts, and how well the leaf recovers, depend on the crop, the temperature and how long the stress lasts.[[chaves]]",
     "After some seasons, soil ends up about 1.5 times as salty as the irrigation water if 15 to 20% extra water drains through. With only 5% drainage it becomes about 3.2 times as salty.[[fao29]]",
     "Seeds and seedlings are often more sensitive to salt than the established crop. Surface-soil salinity above about 4 dS/m can slow or stop germination.[[fao29]]"
    ]
@@ -932,7 +933,7 @@
     "A clue for C4: most C4 plants are grasses and sedges that thrive in hot places.[[sage_sultmanis]]",
     "Under a microscope, a C4 leaf cut across shows a wreath of cells around each vein, called Kranz anatomy.[[langdale]]",
     "In CAM plants, acid builds up in the leaf cells during the night and is used up again during the day.[[marshall07]]",
-    "A laboratory test of carbon in dried leaves settles it: about −27 per mil for C3 and about −14 for C4. CAM plants give about −11, close to C4, so this test cannot separate those two.[[marshall07]]",
+    "A laboratory test of carbon in dried leaves gives useful evidence: about −27 per mil for C3 and about −14 for C4. Typical CAM plants give values close to C4, but plants that do only a little CAM can look like C3, so doubtful cases need a check of night-time carbon dioxide uptake or of leaf acid building up overnight.[[marshall07]][[winterholtum]]",
     "Some plants switch on CAM during drought. Most of these are normally C3 plants, but purslane is a C4 plant that adds CAM when it is dry.[[winter]][[moreno]]"
    ]
   },
@@ -977,7 +978,7 @@
    "title": "How sugar travels: the pressure flow",
    "tag": "Source to sink",
    "steps": [
-    "Load: the leaf pumps sugar into the phloem, using energy.[[openstax305]]",
+    "Load: in this example the leaf pumps sugar into the phloem, using energy, as most herbs do. Many trees load passively instead, letting sugar diffuse in.[[openstax305]][[fu2011]]",
     "Water follows: the sugary sap draws water in from the nearby xylem by osmosis, which builds pressure.[[openstax305]][[knoblauch]]",
     "Flow: the pressure pushes the sap to places that use sugar. Upper leaves feed the growing shoot tip; lower leaves feed the roots; fruit and seeds draw from both.[[openstax305]]",
     "Unload: at the sink, sugar is used for growth or stored as starch. Water leaves the phloem and goes back to the xylem.[[openstax305]]"
@@ -990,7 +991,8 @@
     "xylem": "xylem",
     "phloem": "phloem",
     "water": "water"
-   }
+   },
+   "intro": "Sugar travels from sources to sinks. The picture follows one plant that loads its sugar actively."
   },
   "cells": {
    "meso": "mesophyll cell",
@@ -1058,7 +1060,7 @@
     ],
     "B": [
      "Boron",
-     "Thought to help move and use sugar."
+     "Helps build and hold cell walls together, which normal growth needs."
     ],
     "Cl": [
      "Chlorine",
@@ -1100,10 +1102,11 @@
     "m": "moves to new leaves",
     "i": "stays put",
     "s": "moves partly",
-    "n": ""
+    "n": "",
+    "d": "depends on the crop"
    },
    "inFinder": "in the symptom finder",
-   "note": "Moves to new leaves means the plant can strip it from old leaves, so a shortage shows on old leaves first. Stays put means new growth goes short first.[[msu2]] The symptom finder above covers 12 shortages. Carbon, hydrogen and oxygen come from air and water. For chlorine and nickel, use a plant tissue test rather than leaf signs.[[msu9]]"
+   "note": "Moves to new leaves means the plant can take it from old leaves, so a shortage often shows on old leaves first. Stays put means new growth often goes short first.[[msu2]] Nickel can also move in the phloem,[[neumann]] and boron moves well in some crops but hardly at all in others,[[brownhu]] so treat where a symptom shows as a clue, not a rule. Boron's best-known job is linking parts of the cell wall together.[[miwa]] The symptom finder above covers 12 shortages. Carbon, hydrogen and oxygen come from air and water. For chlorine and nickel, use a plant tissue test rather than leaf signs.[[msu9]]"
   },
   "dx": {
    "title": "Leaf trouble? Work it out step by step",
@@ -1149,7 +1152,7 @@
    "rNut": "Nutrient shortages that fit",
    "rOther": "Other causes to rule out",
    "rCheck": "What to check next",
-   "noNut": "No single nutrient shortage fits this pattern well. Look closely at the other causes.",
+   "noNut": "This guide has no specific match for that combination. That does not rule out a nutrient shortage: check the symptom finder and confirm with a test.",
    "pick": "Choose where the problem started and what it looks like to see possible nutrient causes.",
    "other": {
     "dry": "Drought: a shortage of water alone can produce signs that look like a nutrient shortage.[[msu9]]",
