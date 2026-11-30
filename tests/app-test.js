@@ -150,6 +150,26 @@ const views = p => p.evaluate(() => [...document.querySelectorAll("section.view"
     await p.context().close();
   }
 
+  /* read aloud picks the right voice and says numbers, units and formulas properly */
+  for (const [L, want, formula] of [["zh", "zh-CN", "葡萄糖"], ["en", "en-GB", "glucose"], ["ms", "ms-MY", "glukosa"]]) {
+    const c = await b.newContext({ viewport: { width: 390, height: 850 } });
+    await c.addInitScript(l => {
+      localStorage.setItem("cpfs-lang", JSON.stringify(l)); window.__said = [];
+      const vs = ["zh-HK", "zh-TW", "zh-CN", "en-IN", "en-GB", "id-ID", "ms-MY"].map(x => ({ lang: x, name: x }));
+      Object.defineProperty(window, "speechSynthesis", { value: { getVoices: () => vs, cancel() {}, addEventListener() {},
+        speak(u) { window.__said.push([u.voice.lang, u.text]); setTimeout(() => u.onend && u.onend(), 1); } }, configurable: true });
+      window.SpeechSynthesisUtterance = function (t) { this.text = t; };
+    }, L);
+    const p = await c.newPage(); await p.goto(FILE + "#light"); await p.waitForTimeout(300);
+    await p.click("#listenBtn"); await p.waitForTimeout(2500);
+    const said = await p.evaluate(() => __said);
+    check(`${L} read aloud uses the ${want} voice`, said.length > 20 && said.every(([v]) => v === want), said[0] && said[0][0]);
+    check(`${L} read aloud keeps decimals whole and says formulas and units in words`,
+      said.some(([, t]) => t.includes("0.04")) && !said.some(([, t]) => /^0\.$|^04/.test(t.trim())) &&
+      said.some(([, t]) => t.includes(formula)) && !said.some(([, t]) => /[₀-₉°→µ²]/.test(t)));
+    await c.close();
+  }
+
   /* a double tap on Next moves one lesson, not two, and the page cannot be double-tap zoomed */
   {
     const p = await page(b, "en", "water");

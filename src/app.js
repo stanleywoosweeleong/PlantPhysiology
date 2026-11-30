@@ -765,8 +765,20 @@ $("gpop-go").addEventListener("click",e=>{e.preventDefault();$("gpop").hidden=tr
 const TTS="speechSynthesis" in window;
 const TTS_VIEWS=["start",...MKEYS,"investigate","quiz"];   // pages that can be read aloud (not the glossary or source lists)
 let tts={view:null,parts:[],i:0,playing:false},ttsTok=0;
-const ttsVoice=()=>{if(!TTS)return null;const want={en:["en"],zh:["zh","cmn"],ms:["ms","id"]}[lang]||[lang];
-  const v=speechSynthesis.getVoices();for(const w of want){const f=v.find(x=>x.lang.toLowerCase().replace("_","-").startsWith(w));if(f)return f;}return null;};
+/* the right voice: Mandarin for Chinese (never Cantonese, which reads the same characters differently), Malaysian
+   Malay before Indonesian, British or American English before other English voices */
+const VOICE_PREF={zh:["zh-cn","cmn-hans","cmn-cn","zh-sg","cmn","zh-tw","zh-hans"],ms:["ms-my","ms","id-id","id"],en:["en-gb","en-us","en-au","en-nz","en-ie","en-ca","en"]};
+const ttsVoice=()=>{if(!TTS)return null;const v=speechSynthesis.getVoices().map(x=>[x,x.lang.toLowerCase().replace(/_/g,"-")]);
+  for(const w of VOICE_PREF[lang]||[lang]){const f=v.find(([,l])=>l===w||l.startsWith(w+"-"));if(f)return f[0];}return null;};
+/* say symbols, units and formulas as words, so the voice does not spell them out or skip them */
+const SAY={
+  en:[[/6CO₂ \+ 6H₂O → C₆H₁₂O₆ \+ 6O₂/g,"six carbon dioxide plus six water gives one glucose plus six oxygen"],[/CO₂/g,"carbon dioxide"],[/H₂O/g,"water"],[/C₆H₁₂O₆/g,"glucose"],[/O₂/g,"oxygen"],
+    [/\b1\s*°C/g,"1 degree Celsius"],[/\s*°C/g," degrees Celsius"],[/dS\/m/g,"decisiemens per metre"],[/µmol/g,"micromoles"],[/\bkPa\b/g,"kilopascals"],[/\bMPa\b/g,"megapascals"],[/m²/g,"square metre"],[/\s*→\s*/g," gives "],[/\s\+\s/g," plus "],[/\s×\s/g," times "],[/\s÷\s/g," divided by "],[/(\d)\s*[–-]\s*(\d)/g,"$1 to $2"]],
+  zh:[[/6CO₂ \+ 6H₂O → C₆H₁₂O₆ \+ 6O₂/g,"六个二氧化碳加六个水，变成一个葡萄糖加六个氧气"],[/CO₂/g,"二氧化碳"],[/H₂O/g,"水"],[/C₆H₁₂O₆/g,"葡萄糖"],[/O₂/g,"氧气"],
+    [/\s*°C/g,"摄氏度"],[/dS\/m/g,"分西门子每米"],[/µmol/g,"微摩尔"],[/\bkPa\b/g,"千帕"],[/\bMPa\b/g,"兆帕"],[/m²/g,"平方米"],[/\s*→\s*/g,"，变成"],[/\s\+\s/g,"加"],[/\s×\s/g,"乘"],[/\s÷\s/g,"除以"],[/(\d)\s*[–-]\s*(\d)/g,"$1到$2"]],
+  ms:[[/6CO₂ \+ 6H₂O → C₆H₁₂O₆ \+ 6O₂/g,"enam karbon dioksida tambah enam air menjadi satu glukosa tambah enam oksigen"],[/CO₂/g,"karbon dioksida"],[/H₂O/g,"air"],[/C₆H₁₂O₆/g,"glukosa"],[/O₂/g,"oksigen"],
+    [/\s*°C/g," darjah Celsius"],[/dS\/m/g,"desisiemens per meter"],[/µmol/g,"mikromol"],[/\bkPa\b/g,"kilopascal"],[/\bMPa\b/g,"megapascal"],[/m²/g,"meter persegi"],[/\s*→\s*/g," menjadi "],[/\s\+\s/g," tambah "],[/\s×\s/g," darab "],[/\s÷\s/g," bahagi "],[/(\d)\s*[–-]\s*(\d)/g,"$1 hingga $2"]]};
+const sayable=t=>(SAY[lang]||[]).reduce((a,[re,w])=>a.replace(re,w),t).replace(/[₀-₉]/g,d=>"0123456789"["₀₁₂₃₄₅₆₇₈₉".indexOf(d)]);
 function ttsMark(el){document.querySelectorAll(".reading").forEach(e=>e.classList.remove("reading"));if(!el)return;el.classList.add("reading");
   const r=el.getBoundingClientRect(),dock=document.querySelector(".dock").offsetHeight;
   if(r.top<90||r.bottom>innerHeight-dock-16)window.scrollTo({top:scrollY+r.top-innerHeight*.28,behavior:calm?"auto":"smooth"});}
@@ -775,7 +787,8 @@ function ttsBuild(v){
   const els=[...$("view-"+v).querySelectorAll(".head h2, .head .lede, p[data-t], li[data-t], .info h3, .info > p, .info dt, .info dd, "+
     "#lessonCards h3, #lessonCards a > span:not(.star), .shtext h3, .shtext > p.small, .inv h3, .inv > p, .inv li, .inv .readout p, #quiz .q h3, #quiz .opts button, #quiz .q > p")].filter(e=>!e.closest(".eyebrow")&&!e.closest("details:not([open])")&&e.offsetParent!==null);
   const parts=[];els.forEach(e=>{const c=e.cloneNode(true);c.querySelectorAll(".cite").forEach(x=>x.remove());const t=c.textContent.trim().replace(/^(\d+)\.\s*/,"$1 ");if(!t)return;   // "1. The plant" is read as one phrase
-    (t.match(/[^.!?。！？]+[.!?。！？]*/g)||[t]).map(x=>x.trim()).filter(Boolean).forEach(x=>parts.push({el:e,text:x}));});
+    /* sentences end at 。！？ or at . ! ? followed by a space: "0.04" and "2.5" are not sentence ends */
+    t.split(/(?<=[。！？])\s*|(?<=[.!?])\s+/).map(x=>x.trim()).filter(Boolean).forEach(x=>parts.push({el:e,text:sayable(x)}));});
   return parts;
 }
 function ttsNext(){
@@ -783,9 +796,13 @@ function ttsNext(){
   if(tts.i>=tts.parts.length){ttsStop();return;}
   const voice=ttsVoice();if(!voice){ttsStop();return;}
   const p=tts.parts[tts.i],tok=++ttsTok,u=new SpeechSynthesisUtterance(p.text);u.voice=voice;u.lang=voice.lang;u.rate=.95;
+  tts.u=u;   // keep a reference: Chrome can discard an unreferenced utterance and never report its end
   ttsMark(p.el);
-  u.onend=()=>{if(tok!==ttsTok||!tts.playing)return;tts.i++;ttsNext();};
-  speechSynthesis.speak(u);
+  u.onend=u.onerror=()=>{if(tok!==ttsTok||!tts.playing)return;tts.i++;ttsNext();};
+  /* right after a cancel some browsers drop the next sentence, so wait a moment; otherwise speak at once,
+     inside the tap, which iPhones require for the first sentence */
+  if(speechSynthesis.speaking||speechSynthesis.pending)setTimeout(()=>{if(tok===ttsTok&&tts.playing)speechSynthesis.speak(u);},120);
+  else speechSynthesis.speak(u);
 }
 function paintListen(){
   const b=$("listenBtn"),on=TTS_VIEWS.includes(VIEWS[cur])&&!!ttsVoice();b.hidden=!on;
@@ -801,7 +818,9 @@ $("listenBtn").onclick=()=>{
   else tts.playing=true;                                                          // carry on from the same sentence
   paintListen();if(tts.playing)ttsNext();
 };
-if(TTS)speechSynthesis.addEventListener?.("voiceschanged",paintListen);
+/* voices arrive late on many phones, and some (older iPhones) only report them through onvoiceschanged */
+if(TTS){speechSynthesis.addEventListener?.("voiceschanged",paintListen);if("onvoiceschanged" in speechSynthesis&&!speechSynthesis.onvoiceschanged)speechSynthesis.onvoiceschanged=paintListen;
+  setTimeout(paintListen,1000);setTimeout(paintListen,3000);}
 
 /* ---------- syllabus cards: short titled lists filled from the language pack ---------- */
 function drawInfo(){
