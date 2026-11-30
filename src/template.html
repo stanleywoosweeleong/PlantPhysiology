@@ -20,6 +20,34 @@
   --water:#76c8f0; --soil:#70482b; --warn:#f4937a; --on-leaf:#0e1f0a; color-scheme:dark }
 
 *{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+
+/* ---- Chinese: CJK fonts first for Chinese glyphs (iPhone, Mac, Android, Windows), roomier lines,
+   no letter-spacing or capitals on labels, and no label smaller than about 14px ---- */
+:root:lang(zh){
+  --display:"Fredoka","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Source Han Sans SC","Noto Sans SC","Microsoft YaHei",sans-serif;
+  --body:"Source Sans 3","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Source Han Sans SC","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;
+}
+:lang(zh) body{line-height:1.75;line-break:strict;word-break:normal;font-kerning:none}
+:lang(zh) :is(h1,h2,h3,h4,.herotitle,.brandname,.deeper summary,.ngroup){font-weight:700;line-height:1.35;letter-spacing:.02em}
+:lang(zh) .lede{line-height:1.8}
+:lang(zh) :is(.eyebrow,.tag,.ba figcaption,.ty-dl dt){letter-spacing:0;text-transform:none}
+:lang(zh) .eyebrow{font-size:.92rem}
+:lang(zh) .tag{font-size:.85rem}
+:lang(zh) :is(.small,.unit,.glalt,.gml,.inv .meta,.lessons a span,.legend){font-size:.94rem;line-height:1.7}
+:lang(zh) :is(.chk,.ntag,.ba figcaption,.ty-dl dt,.lessons a .star){font-size:.88rem}
+:lang(zh) :is(.seg button,.btn,nav a,.mission){letter-spacing:.02em}
+:lang(zh) .cite{font-size:.68em}
+:lang(zh) svg text{letter-spacing:0}
+/* drawings shrink to fit a phone, so their small Chinese labels are drawn a little larger */
+:lang(zh) svg text{font-size:15.5px}
+:lang(zh) svg text[style*="font-size:12px"]{font-size:13.5px!important}
+:lang(zh) svg text[style*="font-size:13px"]{font-size:14.5px!important}
+@media (max-width:480px){
+  :lang(zh) h1,:lang(zh) .herotitle{font-size:clamp(1.6rem,6.8vw,2.2rem)}
+  :lang(zh) h2{font-size:1.4rem}
+  :lang(zh) body{font-size:17px}
+}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.5}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
 h1,h2,h3{font-family:var(--display);line-height:1.15;text-wrap:balance;margin:0;font-weight:600}
@@ -59,7 +87,7 @@ section.view{display:flex;flex-direction:column;gap:18px}
 .farm h3 svg{width:22px;height:22px;flex:none}
 .tool{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:14px;min-width:0}
 .tool>h3{display:flex;justify-content:space-between;gap:6px 10px;align-items:baseline;flex-wrap:wrap}
-.tag{font-family:var(--body);font-size:.72rem;font-weight:700;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.tag{font-family:var(--body);font-size:.76rem;font-weight:700;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
 .mission{display:flex;gap:10px;align-items:center;border:2px dashed var(--sun);border-radius:12px;padding:8px 12px;font-weight:600;font-size:.95rem}
 .mission svg{width:26px;height:26px;flex:none}
 .mission.done{border-style:solid;border-color:var(--leaf);background:var(--leaf-soft)}

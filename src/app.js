@@ -273,7 +273,7 @@ function axes(svg,o){
   o.yt.forEach(t=>{add(svg,"line",{x1:L,x2:W-R,y1:sy(t),y2:sy(t),stroke:"var(--line)","stroke-width":1});add(svg,"text",{x:L-6,y:sy(t)+4,"text-anchor":"end"},t);});
   o.xt.forEach(t=>add(svg,"text",{x:sx(t),y:H-B+16,"text-anchor":"middle"},t));
   add(svg,"text",{x:(L+W-R)/2,y:H-6,"text-anchor":"middle"},o.xl);
-  add(svg,"text",{x:12,y:(T+H-B)/2,"text-anchor":"middle",transform:`rotate(-90 12 ${(T+H-B)/2})`},o.yl);
+  add(svg,"text",{x:14,y:(T+H-B)/2,"text-anchor":"middle","dominant-baseline":"central",transform:`rotate(-90 14 ${(T+H-B)/2})`},o.yl);
   return {sx,sy};
 }
 function path(svg,pts,s,color,width,dash){
