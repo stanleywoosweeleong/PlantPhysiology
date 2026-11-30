@@ -2,7 +2,7 @@
  "h": {
   "h1": "Plant science for farmers",
   "h2": "A crop is a living factory. Come and run one.",
-  "h3": "Eight short lessons that follow the plant science chapter of the Form 5 agriculture syllabus (Sains Tumbuhan). Play with a living picture, read what it means on your farm, and finish a mission to earn a star.",
+  "h3": "Nine short lessons that follow the plant science chapter of the Form 5 agriculture syllabus (Sains Tumbuhan). Play with a living picture, read what it means on your farm, and finish a mission to earn a star.",
   "h4": "The tools use simplified models with typical values. They teach the principle. They do not replace local advice, soil tests or leaf tests for your own crop. Statements marked with a number link to a published source, and the Sources page shows how far each source has been checked. Practical tips without a number are general farming guidance.",
   "h5": "Lesson 1",
   "h6": "Know your plant: parts and plumbing",
@@ -118,14 +118,14 @@
   "h116": "Many things farmers have always done, such as pruning, pinching and ripening rooms, work by changing hormone balance.[[openstax]]",
   "h117": "Keep ripe or damaged fruit away from produce you want to store. The ripening gas ethylene spreads through the air.[[barry]]",
   "h118": "Commercial growth regulators contain hormones or man-made chemicals that act like them, and work at very small doses. Follow the label rate and timing exactly.[[openstax]][[propg]]",
-  "h119": "Lesson 8",
+  "h119": "Lesson 9",
   "h120": "Stress: when the factory slows down",
   "h121": "Drought, heat, flooding, salt and deep shade all cut yield, often before you can see anything wrong. Knowing what the plant is doing helps you act early.",
   "h122": "Salt and yield calculator <span class=\"tag\">Maas–Hoffman model</span>",
   "h123": "Salinity is the electrical conductivity of a saturated soil extract. Each crop tolerates salt up to a threshold, then loses a fixed share of yield for every extra unit. The thresholds are tabulated in FAO Irrigation and Drainage Paper 29[[fao29]], and the slopes are the Maas &amp; Hoffman values that reproduce that table.[[maas]] Real losses also depend on climate, soil and variety.",
   "h124": "Check yourself",
   "h125": "Field quiz",
-  "h126": "Questions from all eight lessons. Tap an answer to see whether it is right and why.",
+  "h126": "Questions from all nine lessons. Tap an answer to see whether it is right and why.",
   "h127": "Where the facts come from",
   "h128": "Sources",
   "h129": "Numbers in the lessons point to this list of published research and reference works.",
@@ -160,15 +160,24 @@
   "note": "<b>How this material was prepared.</b> The choice and order of topics follow chapter 1 (Sains Tumbuhan) of the Malaysian KSSM Pertanian Tingkatan 5 syllabus. Scientific facts and equations are not owned by anyone, but the credit for discovering them is, so sources are cited wherever a lesson draws on them. The pictures and charts are drawn by this app from simple equations. Where a value comes from a publication it is cited; the rest are teaching assumptions and are labelled as illustrative.",
   "cropLbl": "Crop",
   "mono": "Monocot",
-  "di": "Dicot"
+  "di": "Dicot",
+  "h156": "Lesson 8",
+  "h157": "Germination: waking a seed",
+  "h158": "A seed is a resting baby plant packed with its own food. When it gets water and warmth it wakes, pushes a root down and a shoot up, and lives on that stored food until its first leaves can make their own.[[openstax322]]",
+  "h159": "Choose a seed and the conditions, then press Sow and watch what happens.",
+  "h160": "Test your seed before you sow",
+  "h161": "Sow at about twice the seed's width, or as the packet says. Small seeds go near the surface.[[umnseeds]][[openstax322]]",
+  "h162": "Keep the seedbed moist but drained. Water that fills the soil pores pushes out the oxygen seeds and seedlings need.[[wiebold]]",
+  "h163": "Seeds come up sooner and healthier in warm soil. Cool, wet soil favours damping-off, a disease that kills young seedlings at the soil surface.[[umnseeds]]",
+  "h164": "Seed lives longer the cooler and drier it is kept.[[faogene]] Store it in an airtight container in a cool place, and buy only what you will use in two or three years.[[umnseeds]]"
  },
  "j": {
   "ui": {
    "back": "Back",
    "next": "Next",
    "begin": "Begin",
-   "lessonOf": "Lesson {n} of 8",
-   "progress": "{n} of 8 missions complete",
+   "lessonOf": "Lesson {n} of 9",
+   "progress": "{n} of 9 missions complete",
    "mission": "Mission: ",
    "missionDone": "Mission complete. ",
    "cardDone": "★ Mission complete",
@@ -228,6 +237,10 @@
     "The messages behind pruning and ripening"
    ],
    [
+    "Germination",
+    "How a seed wakes up and comes up"
+   ],
+   [
     "Stress",
     "Drought, heat, flood, salt and shade"
    ],
@@ -246,7 +259,8 @@
    "transport": "Grow at least 12 fruits, all at full size.",
    "nutrients": "Fill the barrel to the brim.",
    "hormones": "Pick the right hormone for 3 farm practices in a row.",
-   "stress": "Find the salinity where rice loses half its yield."
+   "stress": "Find the salinity where rice loses half its yield.",
+   "germination": "Bring up a healthy seedling from all four seeds."
   },
   "hero": {
    "light": "light",
@@ -817,6 +831,33 @@
       "Ethylene builds up in the stem"
      ],
      "The shoot tip makes auxin that keeps side buds asleep. Removing it lets them grow."
+    ],
+    [
+     "You sow tiny sawi seeds 5 cm deep. Few come up. Why?",
+     [
+      "Small seeds run out of stored food before the shoot reaches the surface",
+      "Sawi needs cold soil to sprout",
+      "The soil is too warm at that depth"
+     ],
+     "Small seeds carry little food, so sow them near the surface."
+    ],
+    [
+     "Maize seed sits in a waterlogged field for a week and rots. Why?",
+     [
+      "The seeds were too big",
+      "Water filled the soil pores and pushed out the oxygen the seeds need",
+      "The soil was too warm"
+     ],
+     "Most seeds cannot germinate without oxygen. Rice is the main exception."
+    ],
+    [
+     "Only 35 of 50 seeds sprouted in your paper-towel test. What should you do?",
+     [
+      "Sow at the normal rate",
+      "Throw all the seed away",
+      "Sow more: divide the normal rate by 0.70"
+     ],
+     "35 of 50 is 70%. Below 85%, divide the normal seeding rate by the germination rate."
     ]
    ]
   },
@@ -865,6 +906,13 @@
     "In a mild dry spell, the fall in food-making comes mostly from closed pores and recovers after watering. Severe or prolonged drought can also impair processes inside the leaf; when that starts, and how well the leaf recovers, depend on the crop, the temperature and how long the stress lasts.[[chaves]]",
     "After some seasons, soil ends up about 1.5 times as salty as the irrigation water if 15 to 20% extra water drains through. With only 5% drainage it becomes about 3.2 times as salty.[[fao29]]",
     "Seeds and seedlings are often more sensitive to salt than the established crop. Surface-soil salinity above about 4 dS/m can slow or stop germination.[[fao29]]"
+   ],
+   "germination": [
+    "In maize and rice the first root comes out wrapped in a sheath (the coleorhiza), then the shoot comes up inside its coleoptile. In the light the coleoptile stops growing and the leaves unfold. The first root soon dies, and roots from the stem base form the fibrous root system.[[openstax322]]",
+    "In beans the shoot is pulled up as a hook, which shields the delicate tip as it pushes through the soil. In the light the hook straightens.[[openstax322]]",
+    "A maize grain's food store is its endosperm. When it germinates, the outer aleurone cells release enzymes that break the store down, and the scutellum passes the food to the embryo.[[openstax322]]",
+    "Some seeds stay dormant even when moist. A hard seed coat may need nicking or a hot-water soak; other seeds need a cold spell, light or even fire before they grow.[[openstax322]]",
+    "For wet direct seeding, rice is usually soaked for about 24 hours and then kept moist for about 24 hours, until the root is 1 to 3 mm long. For drum seeders the second step is cut to about 12 hours to limit root growth.[[kumarladha]]"
    ]
   },
   "plx": {
@@ -1223,6 +1271,91 @@
     "seed": "seed",
     "fruit": "fruit",
     "noseed": "no seeds"
+   }
+  },
+  "germ": {
+   "title": "Seed sowing simulator",
+   "tag": "Tap to try",
+   "sow": "▶ Sow",
+   "stop": "■ Stop",
+   "aria": "Cross-section of soil showing a seed and, as it germinates, its root and shoot",
+   "labels": {
+    "s": "Seed",
+    "w": "Soil water",
+    "t": "Soil warmth",
+    "d": "Sowing depth"
+   },
+   "seeds": {
+    "maize": "Maize",
+    "bean": "Bean",
+    "rice": "Rice",
+    "sawi": "Sawi"
+   },
+   "water": [
+    "Dry",
+    "Moist",
+    "Flooded"
+   ],
+   "temp": [
+    "Cold",
+    "Warm"
+   ],
+   "depth": [
+    "About 2× its width",
+    "Far too deep"
+   ],
+   "stages": [
+    "Sown",
+    "Takes up water",
+    "Root comes out",
+    "Shoot pushes up",
+    "Seedling in the light"
+   ],
+   "stageText": [
+    "Choose a seed and the conditions, then press Sow.",
+    "The seed takes up water. The resting embryo inside starts to grow again.[[openstax322]]",
+    "The first root breaks out of the seed and grows down.[[openstax322]]",
+    "The shoot grows up through the soil, fed by the seed's stored food. In maize and rice a sheath (the coleoptile) protects it. In beans the stem bends into a hook that shields the shoot tip.[[openstax322]]",
+    "The shoot reaches the light. The leaves open and start making food.[[openstax322]]"
+   ],
+   "end": {
+    "ok": [
+     "Success: a healthy seedling",
+     "Water and warmth woke the seed. It lived on its stored food until its first leaves reached the light.[[openstax322]][[umnseeds]]"
+    ],
+    "deepBig": [
+     "Success: a big seed copes",
+     "Big seeds hold enough stored food to push a shoot up from deeper soil.[[openstax322]] Even so, sowing too deep can delay emergence and weaken seedlings, so sow at the recommended depth.[[ncsudeep]]"
+    ],
+    "dry": [
+     "Nothing happens",
+     "Without water the seed stays resting. It is still alive and can wait for rain.[[openstax322]]"
+    ],
+    "flood": [
+     "The seed rots",
+     "Most seeds cannot germinate without oxygen.[[magneschi]] Water filling the soil pores pushes the air out,[[wiebold]] so the seed sits in airless soil and rots.[[ucdrag]]"
+    ],
+    "riceFlood": [
+     "Rice starts under water",
+     "Rice is the exception. Without oxygen its seed still germinates: the hollow coleoptile grows long, like a snorkel reaching up towards air, while the root and first leaf wait.[[magneschi]]"
+    ],
+    "cold": [
+     "Slow, and at risk",
+     "In cold soil the seed is slow to grow, and slow seedlings are more likely to be killed by damping-off.[[umnseeds]]"
+    ],
+    "deepSmall": [
+     "The shoot runs out of food",
+     "A small seed carries little stored food. Buried this deep, the shoot uses it all up before it reaches the surface. Sow small seeds shallow.[[openstax322]][[ncsudeep]]"
+    ]
+   },
+   "test": {
+    "intro": "Count 50 or 100 seeds onto a damp paper towel, roll it up and keep it moist (not soaking) in a plastic bag at room temperature. After 3 to 7 days, depending on the crop, count the seeds that sprouted.[[uaexgerm]][[ucdrag]]",
+    "n": "Seeds tested",
+    "k": "Seeds that sprouted",
+    "pct": "Germination",
+    "good": "{p}% is good seed. To raise 100 plants, sow about {s} seeds.[[uaexgerm]]",
+    "low": "Only {p}%. Below 85%, divide your normal seeding rate by the germination rate: to raise 100 plants, sow about {s} seeds. Or buy fresher seed.[[uaexgerm]][[umnseeds]]",
+    "none": "None sprouted. This seed is probably dead. Do not sow it."
    }
   }
  }

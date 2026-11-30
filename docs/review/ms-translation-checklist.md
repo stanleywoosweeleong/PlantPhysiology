@@ -1,6 +1,6 @@
 # Bahasa Melayu translation review checklist
 
-For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 840 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 923 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *Ringkasan: senarai semak ini untuk penyemak bahasa. Setiap item menunjukkan teks Inggeris dan terjemahan Bahasa Melayu yang digunakan sekarang. Tandakan item yang betul; jika perlu dibetulkan, tulis ayat yang betul di bawahnya. Mulakan dengan istilah utama dan nasihat keselamatan.*
 
@@ -32,7 +32,7 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 |---|---|---|---|---|
 | ☐ | `j.plx.petal` | petal | kelopak | Petal. Some texts use “kelopak” for the sepal (the green outer part) instead. Which does the KSSM textbook use? |
 | ☐ | `j.plx.sepal` | sepal | sepal | Sepal (green outer part of the flower). |
-| ☐ | `j.views.8.0` | Stress | Tekanan | Lesson 8 title, “Stress” (crop stress from drought, heat, flood, salt). Alternatives: “Tegasan”, “Stres”. |
+| ☐ | `j.views.8.0` | Germination | Percambahan | Lesson 8 title, “Stress” (crop stress from drought, heat, flood, salt). Alternatives: “Tegasan”, “Stres”. |
 | ☐ | `h.h144` | Healthy leaves (sources) | Daun sihat (sumber) | “Sources” and “sinks” in sugar transport (sumber / sinki). Note “Sumber” is also the name of the references page. |
 | ☐ | `j.vp.surface` | leaf surface, magnified | permukaan daun, dibesarkan | Picture label, must stay short. |
 | ☐ | `h.h77` | How hard the air pulls depends on its <b>drying power</b> (vapour pressure deficit, VPD): hot, dry air pulls hard; cool, humid air barely pulls. Wind and bright sun increase the pull further.[fao56] When the pull is strong the plant narrows its pores to save water. That also cuts the carbon dioxide coming in, so sugar-making and growth slow down, even when the soil is moist.[grossiord] | Kuat atau lemahnya tarikan udara bergantung pada <b>kuasa pengeringnya</b> (defisit tekanan wap, VPD): udara panas dan kering menarik dengan kuat; udara sejuk dan lembap hampir tidak menarik. Angin dan cahaya terik menguatkan lagi tarikan itu.[fao56] Apabila tarikan kuat, pokok mengecilkan liangnya untuk menjimatkan air. Ini juga mengurangkan karbon dioksida yang masuk, jadi pembuatan gula dan pertumbuhan menjadi perlahan, walaupun tanah lembap.[grossiord] | “Drying power of the air” (kuasa pengering udara), the app’s plain name for VPD. |
@@ -111,8 +111,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: A crop is a living factory. Come and run one.
   - BM: Tanaman ialah kilang yang hidup. Mari cuba kendalikannya.
 - [ ] `h.h3`
-  - EN: Eight short lessons that follow the plant science chapter of the Form 5 agriculture syllabus (Sains Tumbuhan). Play with a living picture, read what it means on your farm, and finish a mission to earn a star.
-  - BM: Lapan pelajaran ringkas yang mengikut bab Sains Tumbuhan dalam sukatan pelajaran pertanian Tingkatan 5. Cuba gambar hidup, baca maksudnya untuk kebun anda, dan selesaikan misi untuk mendapat bintang.
+  - EN: Nine short lessons that follow the plant science chapter of the Form 5 agriculture syllabus (Sains Tumbuhan). Play with a living picture, read what it means on your farm, and finish a mission to earn a star.
+  - BM: Sembilan pelajaran ringkas yang mengikut bab Sains Tumbuhan dalam sukatan pelajaran pertanian Tingkatan 5. Cuba gambar hidup, baca maksudnya untuk kebun anda, dan selesaikan misi untuk mendapat bintang.
 - [ ] `h.startBtn`
   - EN: Start lesson 1
   - BM: Mula pelajaran 1
@@ -558,8 +558,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 ### Lesson 8 · Stress
 
 - [ ] `h.h119`
-  - EN: Lesson 8
-  - BM: Pelajaran 8
+  - EN: Lesson 9
+  - BM: Pelajaran 9
 - [ ] `h.h120`
   - EN: Stress: when the factory slows down
   - BM: Tekanan: apabila kilang menjadi perlahan
@@ -591,8 +591,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Field quiz
   - BM: Kuiz kebun
 - [ ] `h.h126`
-  - EN: Questions from all eight lessons. Tap an answer to see whether it is right and why.
-  - BM: Soalan daripada kesemua lapan pelajaran. Ketik satu jawapan untuk melihat sama ada ia betul dan sebabnya.
+  - EN: Questions from all nine lessons. Tap an answer to see whether it is right and why.
+  - BM: Soalan daripada kesemua sembilan pelajaran. Ketik satu jawapan untuk melihat sama ada ia betul dan sebabnya.
 - [ ] `h.h155`
   - EN: Your score
   - BM: Markah anda
@@ -620,6 +620,33 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `h.brand`
   - EN: Crop Physiology
   - BM: Fisiologi Tanaman
+- [ ] `h.h156`
+  - EN: Lesson 8
+  - BM: Pelajaran 8
+- [ ] `h.h157`
+  - EN: Germination: waking a seed
+  - BM: Percambahan: membangunkan biji benih
+- [ ] `h.h158`
+  - EN: A seed is a resting baby plant packed with its own food. When it gets water and warmth it wakes, pushes a root down and a shoot up, and lives on that stored food until its first leaves can make their own.[openstax322]
+  - BM: Biji benih ialah anak pokok yang sedang berehat, lengkap dengan bekalan makanannya sendiri. Apabila mendapat air dan kehangatan, ia bangun, menghantar akar ke bawah dan pucuk ke atas, dan hidup daripada makanan simpanan itu sehingga daun pertamanya boleh membuat makanan sendiri.[openstax322]
+- [ ] `h.h159`
+  - EN: Choose a seed and the conditions, then press Sow and watch what happens.
+  - BM: Pilih biji benih dan keadaannya, kemudian tekan Semai dan lihat apa yang berlaku.
+- [ ] `h.h160`
+  - EN: Test your seed before you sow
+  - BM: Uji biji benih sebelum menyemai
+- [ ] `h.h161`
+  - EN: Sow at about twice the seed's width, or as the packet says. Small seeds go near the surface.[umnseeds][openstax322]
+  - BM: Semai pada kedalaman kira-kira dua kali lebar biji, atau ikut arahan pada paket. Biji kecil disemai dekat permukaan.[umnseeds][openstax322]
+- [ ] `h.h162`
+  - EN: Keep the seedbed moist but drained. Water that fills the soil pores pushes out the oxygen seeds and seedlings need.[wiebold]
+  - BM: Pastikan batas semaian lembap tetapi bersaliran baik. Air yang memenuhi liang tanah menolak keluar oksigen yang diperlukan oleh biji dan anak benih.[wiebold]
+- [ ] `h.h163`
+  - EN: Seeds come up sooner and healthier in warm soil. Cool, wet soil favours damping-off, a disease that kills young seedlings at the soil surface.[umnseeds]
+  - BM: Biji bercambah lebih cepat dan lebih sihat dalam tanah yang hangat. Tanah yang sejuk dan basah menggalakkan reput rebah, penyakit yang membunuh anak benih di permukaan tanah.[umnseeds]
+- [ ] `h.h164`
+  - EN: Seed lives longer the cooler and drier it is kept.[faogene] Store it in an airtight container in a cool place, and buy only what you will use in two or three years.[umnseeds]
+  - BM: Biji benih tahan lebih lama jika disimpan di tempat yang lebih sejuk dan kering.[faogene] Simpan dalam bekas kedap udara di tempat sejuk, dan beli hanya jumlah yang akan digunakan dalam dua atau tiga tahun.[umnseeds]
 
 ## 4. Tool text, quiz and research findings
 
@@ -635,11 +662,11 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Begin
   - BM: Mula
 - [ ] `j.ui.lessonOf`
-  - EN: Lesson {n} of 8
-  - BM: Pelajaran {n} daripada 8
+  - EN: Lesson {n} of 9
+  - BM: Pelajaran {n} daripada 9
 - [ ] `j.ui.progress`
-  - EN: {n} of 8 missions complete
-  - BM: {n} daripada 8 misi selesai
+  - EN: {n} of 9 missions complete
+  - BM: {n} daripada 9 misi selesai
 - [ ] `j.ui.mission`
   - EN: Mission: 
   - BM: Misi: 
@@ -755,15 +782,21 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: The messages behind pruning and ripening
   - BM: Pesanan di sebalik pemangkasan dan pemasakan buah
 - [ ] `j.views.8.0` · *label*
+  - EN: Germination
+  - BM: Percambahan
+- [ ] `j.views.8.1`
+  - EN: How a seed wakes up and comes up
+  - BM: Bagaimana biji bangun dan muncul
+- [ ] `j.views.9.0` · *label*
   - EN: Stress
   - BM: Tekanan
-- [ ] `j.views.8.1`
+- [ ] `j.views.9.1`
   - EN: Drought, heat, flood, salt and shade
   - BM: Kemarau, panas, banjir, garam dan teduhan
-- [ ] `j.views.9.0` · *label*
+- [ ] `j.views.10.0` · *label*
   - EN: Quiz
   - BM: Kuiz
-- [ ] `j.views.10.0` · *label*
+- [ ] `j.views.11.0` · *label*
   - EN: Sources
   - BM: Sumber
 - [ ] `j.missions.plant`
@@ -790,6 +823,9 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.missions.stress`
   - EN: Find the salinity where rice loses half its yield.
   - BM: Cari tahap kemasinan yang menyebabkan padi kehilangan separuh hasilnya.
+- [ ] `j.missions.germination`
+  - EN: Bring up a healthy seedling from all four seeds.
+  - BM: Tumbuhkan anak benih yang sihat daripada keempat-empat biji.
 
 ### Start page picture
 
@@ -2032,6 +2068,51 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.quiz.items.14.2`
   - EN: The shoot tip makes auxin that keeps side buds asleep. Removing it lets them grow.
   - BM: Pucuk menghasilkan auksin yang memastikan tunas sisi terus tidur. Membuangnya membolehkan tunas sisi tumbuh.
+- [ ] `j.quiz.items.15.0`
+  - EN: You sow tiny sawi seeds 5 cm deep. Few come up. Why?
+  - BM: Anda menyemai biji sawi yang halus sedalam 5 cm. Sedikit sahaja yang tumbuh. Mengapa?
+- [ ] `j.quiz.items.15.1.0`
+  - EN: Small seeds run out of stored food before the shoot reaches the surface
+  - BM: Biji kecil kehabisan makanan simpanan sebelum pucuk sampai ke permukaan
+- [ ] `j.quiz.items.15.1.1`
+  - EN: Sawi needs cold soil to sprout
+  - BM: Sawi memerlukan tanah sejuk untuk bercambah
+- [ ] `j.quiz.items.15.1.2`
+  - EN: The soil is too warm at that depth
+  - BM: Tanah terlalu hangat pada kedalaman itu
+- [ ] `j.quiz.items.15.2`
+  - EN: Small seeds carry little food, so sow them near the surface.
+  - BM: Biji kecil membawa sedikit makanan, jadi semai dekat permukaan.
+- [ ] `j.quiz.items.16.0`
+  - EN: Maize seed sits in a waterlogged field for a week and rots. Why?
+  - BM: Biji jagung terendam di ladang bertakung air selama seminggu dan reput. Mengapa?
+- [ ] `j.quiz.items.16.1.0`
+  - EN: The seeds were too big
+  - BM: Biji terlalu besar
+- [ ] `j.quiz.items.16.1.1`
+  - EN: Water filled the soil pores and pushed out the oxygen the seeds need
+  - BM: Air memenuhi liang tanah dan menolak keluar oksigen yang diperlukan biji
+- [ ] `j.quiz.items.16.1.2`
+  - EN: The soil was too warm
+  - BM: Tanah terlalu hangat
+- [ ] `j.quiz.items.16.2`
+  - EN: Most seeds cannot germinate without oxygen. Rice is the main exception.
+  - BM: Kebanyakan biji tidak boleh bercambah tanpa oksigen. Padi ialah pengecualian utama.
+- [ ] `j.quiz.items.17.0`
+  - EN: Only 35 of 50 seeds sprouted in your paper-towel test. What should you do?
+  - BM: Hanya 35 daripada 50 biji bercambah dalam ujian tuala kertas anda. Apa yang patut dibuat?
+- [ ] `j.quiz.items.17.1.0`
+  - EN: Sow at the normal rate
+  - BM: Semai pada kadar biasa
+- [ ] `j.quiz.items.17.1.1`
+  - EN: Throw all the seed away
+  - BM: Buang semua biji
+- [ ] `j.quiz.items.17.1.2`
+  - EN: Sow more: divide the normal rate by 0.70
+  - BM: Semai lebih: bahagikan kadar biasa dengan 0.70
+- [ ] `j.quiz.items.17.2`
+  - EN: 35 of 50 is 70%. Below 85%, divide the normal seeding rate by the germination rate.
+  - BM: 35 daripada 50 ialah 70%. Jika kurang daripada 85%, bahagikan kadar semaian biasa dengan kadar percambahan.
 
 ### Go deeper panels (findings from the research)
 
@@ -2125,6 +2206,21 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.deeper.stress.6`
   - EN: Seeds and seedlings are often more sensitive to salt than the established crop. Surface-soil salinity above about 4 dS/m can slow or stop germination.[fao29]
   - BM: Biji benih dan anak benih sering lebih sensitif terhadap garam berbanding tanaman yang sudah teguh. Kemasinan tanah permukaan melebihi kira-kira 4 dS/m boleh melambatkan atau menghentikan percambahan.[fao29]
+- [ ] `j.deeper.germination.0`
+  - EN: In maize and rice the first root comes out wrapped in a sheath (the coleorhiza), then the shoot comes up inside its coleoptile. In the light the coleoptile stops growing and the leaves unfold. The first root soon dies, and roots from the stem base form the fibrous root system.[openstax322]
+  - BM: Pada jagung dan padi, akar pertama keluar dibalut sarung (koleoriza), kemudian pucuk naik di dalam koleoptilnya. Dalam cahaya, koleoptil berhenti memanjang dan daun terbuka. Akar pertama mati tidak lama kemudian, dan akar dari pangkal batang membentuk sistem akar serabut.[openstax322]
+- [ ] `j.deeper.germination.1`
+  - EN: In beans the shoot is pulled up as a hook, which shields the delicate tip as it pushes through the soil. In the light the hook straightens.[openstax322]
+  - BM: Pada kacang, pucuk ditarik naik sebagai cangkuk, yang melindungi hujung yang lembut semasa menembusi tanah. Dalam cahaya, cangkuk itu menjadi lurus.[openstax322]
+- [ ] `j.deeper.germination.2`
+  - EN: A maize grain's food store is its endosperm. When it germinates, the outer aleurone cells release enzymes that break the store down, and the scutellum passes the food to the embryo.[openstax322]
+  - BM: Simpanan makanan bijirin jagung ialah endospermanya. Semasa bercambah, sel aleuron di lapisan luar membebaskan enzim yang memecahkan simpanan itu, dan skutelum menyalurkan makanan kepada embrio.[openstax322]
+- [ ] `j.deeper.germination.3`
+  - EN: Some seeds stay dormant even when moist. A hard seed coat may need nicking or a hot-water soak; other seeds need a cold spell, light or even fire before they grow.[openstax322]
+  - BM: Sesetengah biji kekal dorman walaupun lembap. Kulit biji yang keras mungkin perlu ditoreh atau direndam dalam air panas; biji lain memerlukan tempoh sejuk, cahaya atau api sebelum tumbuh.[openstax322]
+- [ ] `j.deeper.germination.4`
+  - EN: For wet direct seeding, rice is usually soaked for about 24 hours and then kept moist for about 24 hours, until the root is 1 to 3 mm long. For drum seeders the second step is cut to about 12 hours to limit root growth.[kumarladha]
+  - BM: Untuk tabur terus basah, padi biasanya direndam kira-kira 24 jam dan kemudian disimpan lembap kira-kira 24 jam, sehingga akarnya 1 hingga 3 mm panjang. Untuk penabur dram, langkah kedua dipendekkan kepada kira-kira 12 jam untuk mengehadkan pertumbuhan akar.[kumarladha]
 
 ### Other
 
@@ -2698,6 +2794,159 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.ff.lab.noseed`
   - EN: no seeds
   - BM: tiada biji
+- [ ] `j.germ.title`
+  - EN: Seed sowing simulator
+  - BM: Simulasi menyemai biji
+- [ ] `j.germ.tag`
+  - EN: Tap to try
+  - BM: Ketik untuk cuba
+- [ ] `j.germ.sow`
+  - EN: ▶ Sow
+  - BM: ▶ Semai
+- [ ] `j.germ.stop`
+  - EN: ■ Stop
+  - BM: ■ Henti
+- [ ] `j.germ.aria`
+  - EN: Cross-section of soil showing a seed and, as it germinates, its root and shoot
+  - BM: Keratan rentas tanah yang menunjukkan biji benih serta akar dan pucuknya semasa bercambah
+- [ ] `j.germ.labels.s`
+  - EN: Seed
+  - BM: Biji
+- [ ] `j.germ.labels.w`
+  - EN: Soil water
+  - BM: Air tanah
+- [ ] `j.germ.labels.t`
+  - EN: Soil warmth
+  - BM: Kehangatan tanah
+- [ ] `j.germ.labels.d`
+  - EN: Sowing depth
+  - BM: Kedalaman semaian
+- [ ] `j.germ.seeds.maize`
+  - EN: Maize
+  - BM: Jagung
+- [ ] `j.germ.seeds.bean`
+  - EN: Bean
+  - BM: Kacang
+- [ ] `j.germ.seeds.rice`
+  - EN: Rice
+  - BM: Padi
+- [ ] `j.germ.seeds.sawi`
+  - EN: Sawi
+  - BM: Sawi
+- [ ] `j.germ.water.0`
+  - EN: Dry
+  - BM: Kering
+- [ ] `j.germ.water.1`
+  - EN: Moist
+  - BM: Lembap
+- [ ] `j.germ.water.2`
+  - EN: Flooded
+  - BM: Banjir
+- [ ] `j.germ.temp.0`
+  - EN: Cold
+  - BM: Sejuk
+- [ ] `j.germ.temp.1`
+  - EN: Warm
+  - BM: Hangat
+- [ ] `j.germ.depth.0`
+  - EN: About 2× its width
+  - BM: Kira-kira 2× lebarnya
+- [ ] `j.germ.depth.1`
+  - EN: Far too deep
+  - BM: Terlalu dalam
+- [ ] `j.germ.stages.0`
+  - EN: Sown
+  - BM: Disemai
+- [ ] `j.germ.stages.1`
+  - EN: Takes up water
+  - BM: Menyerap air
+- [ ] `j.germ.stages.2`
+  - EN: Root comes out
+  - BM: Akar keluar
+- [ ] `j.germ.stages.3`
+  - EN: Shoot pushes up
+  - BM: Pucuk menolak ke atas
+- [ ] `j.germ.stages.4`
+  - EN: Seedling in the light
+  - BM: Anak benih mendapat cahaya
+- [ ] `j.germ.stageText.0`
+  - EN: Choose a seed and the conditions, then press Sow.
+  - BM: Pilih biji dan keadaannya, kemudian tekan Semai.
+- [ ] `j.germ.stageText.1`
+  - EN: The seed takes up water. The resting embryo inside starts to grow again.[openstax322]
+  - BM: Biji menyerap air. Embrio yang berehat di dalamnya mula tumbuh semula.[openstax322]
+- [ ] `j.germ.stageText.2`
+  - EN: The first root breaks out of the seed and grows down.[openstax322]
+  - BM: Akar pertama keluar dari biji dan tumbuh ke bawah.[openstax322]
+- [ ] `j.germ.stageText.3`
+  - EN: The shoot grows up through the soil, fed by the seed's stored food. In maize and rice a sheath (the coleoptile) protects it. In beans the stem bends into a hook that shields the shoot tip.[openstax322]
+  - BM: Pucuk tumbuh ke atas melalui tanah, menggunakan makanan simpanan biji. Pada jagung dan padi, satu sarung (koleoptil) melindunginya. Pada kacang, batang melengkung seperti cangkuk yang melindungi hujung pucuk.[openstax322]
+- [ ] `j.germ.stageText.4`
+  - EN: The shoot reaches the light. The leaves open and start making food.[openstax322]
+  - BM: Pucuk sampai ke cahaya. Daun terbuka dan mula membuat makanan.[openstax322]
+- [ ] `j.germ.end.ok.0`
+  - EN: Success: a healthy seedling
+  - BM: Berjaya: anak benih yang sihat
+- [ ] `j.germ.end.ok.1`
+  - EN: Water and warmth woke the seed. It lived on its stored food until its first leaves reached the light.[openstax322][umnseeds]
+  - BM: Air dan kehangatan membangunkan biji. Ia hidup daripada makanan simpanannya sehingga daun pertamanya mendapat cahaya.[openstax322][umnseeds]
+- [ ] `j.germ.end.deepBig.0`
+  - EN: Success: a big seed copes
+  - BM: Berjaya: biji besar mampu
+- [ ] `j.germ.end.deepBig.1`
+  - EN: Big seeds hold enough stored food to push a shoot up from deeper soil.[openstax322] Even so, sowing too deep can delay emergence and weaken seedlings, so sow at the recommended depth.[ncsudeep]
+  - BM: Biji besar menyimpan cukup makanan untuk menolak pucuk naik dari tanah yang lebih dalam.[openstax322] Namun, semaian terlalu dalam boleh melambatkan kemunculan dan melemahkan anak benih, jadi semai pada kedalaman yang disyorkan.[ncsudeep]
+- [ ] `j.germ.end.dry.0`
+  - EN: Nothing happens
+  - BM: Tiada apa-apa berlaku
+- [ ] `j.germ.end.dry.1`
+  - EN: Without water the seed stays resting. It is still alive and can wait for rain.[openstax322]
+  - BM: Tanpa air, biji terus berehat. Ia masih hidup dan boleh menunggu hujan.[openstax322]
+- [ ] `j.germ.end.flood.0`
+  - EN: The seed rots
+  - BM: Biji reput
+- [ ] `j.germ.end.flood.1`
+  - EN: Most seeds cannot germinate without oxygen.[magneschi] Water filling the soil pores pushes the air out,[wiebold] so the seed sits in airless soil and rots.[ucdrag]
+  - BM: Kebanyakan biji tidak boleh bercambah tanpa oksigen.[magneschi] Air yang memenuhi liang tanah menolak keluar udara,[wiebold] jadi biji terbiar dalam tanah tanpa udara dan reput.[ucdrag]
+- [ ] `j.germ.end.riceFlood.0`
+  - EN: Rice starts under water
+  - BM: Padi bermula di bawah air
+- [ ] `j.germ.end.riceFlood.1`
+  - EN: Rice is the exception. Without oxygen its seed still germinates: the hollow coleoptile grows long, like a snorkel reaching up towards air, while the root and first leaf wait.[magneschi]
+  - BM: Padi ialah pengecualian. Tanpa oksigen, bijinya tetap bercambah: koleoptil yang berongga memanjang seperti snorkel yang menjangkau ke arah udara, manakala akar dan daun pertama menunggu.[magneschi]
+- [ ] `j.germ.end.cold.0`
+  - EN: Slow, and at risk
+  - BM: Lambat dan berisiko
+- [ ] `j.germ.end.cold.1`
+  - EN: In cold soil the seed is slow to grow, and slow seedlings are more likely to be killed by damping-off.[umnseeds]
+  - BM: Dalam tanah sejuk, biji lambat tumbuh, dan anak benih yang lambat lebih mudah dibunuh oleh reput rebah.[umnseeds]
+- [ ] `j.germ.end.deepSmall.0`
+  - EN: The shoot runs out of food
+  - BM: Pucuk kehabisan makanan
+- [ ] `j.germ.end.deepSmall.1`
+  - EN: A small seed carries little stored food. Buried this deep, the shoot uses it all up before it reaches the surface. Sow small seeds shallow.[openstax322][ncsudeep]
+  - BM: Biji kecil membawa sedikit makanan simpanan. Jika ditanam sedalam ini, pucuk menghabiskannya sebelum sampai ke permukaan. Semai biji kecil secara cetek.[openstax322][ncsudeep]
+- [ ] `j.germ.test.intro`
+  - EN: Count 50 or 100 seeds onto a damp paper towel, roll it up and keep it moist (not soaking) in a plastic bag at room temperature. After 3 to 7 days, depending on the crop, count the seeds that sprouted.[uaexgerm][ucdrag]
+  - BM: Kira 50 atau 100 biji di atas tuala kertas yang lembap, gulung, dan simpan lembap (bukan basah kuyup) dalam beg plastik pada suhu bilik. Selepas 3 hingga 7 hari, bergantung pada tanaman, kira biji yang bercambah.[uaexgerm][ucdrag]
+- [ ] `j.germ.test.n`
+  - EN: Seeds tested
+  - BM: Biji yang diuji
+- [ ] `j.germ.test.k`
+  - EN: Seeds that sprouted
+  - BM: Biji yang bercambah
+- [ ] `j.germ.test.pct`
+  - EN: Germination
+  - BM: Percambahan
+- [ ] `j.germ.test.good`
+  - EN: {p}% is good seed. To raise 100 plants, sow about {s} seeds.[uaexgerm]
+  - BM: {p}% ialah biji yang baik. Untuk mendapat 100 pokok, semai kira-kira {s} biji.[uaexgerm]
+- [ ] `j.germ.test.low`
+  - EN: Only {p}%. Below 85%, divide your normal seeding rate by the germination rate: to raise 100 plants, sow about {s} seeds. Or buy fresher seed.[uaexgerm][umnseeds]
+  - BM: Hanya {p}%. Jika kurang daripada 85%, bahagikan kadar semaian biasa dengan kadar percambahan: untuk mendapat 100 pokok, semai kira-kira {s} biji. Atau beli biji yang lebih baharu.[uaexgerm][umnseeds]
+- [ ] `j.germ.test.none`
+  - EN: None sprouted. This seed is probably dead. Do not sow it.
+  - BM: Tiada yang bercambah. Biji ini mungkin sudah mati. Jangan semai.
 
 ## Sending corrections
 

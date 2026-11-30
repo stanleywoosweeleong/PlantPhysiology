@@ -2,7 +2,7 @@
  "h": {
   "h1": "Sains tumbuhan untuk petani",
   "h2": "Tanaman ialah kilang yang hidup. Mari cuba kendalikannya.",
-  "h3": "Lapan pelajaran ringkas yang mengikut bab Sains Tumbuhan dalam sukatan pelajaran pertanian Tingkatan 5. Cuba gambar hidup, baca maksudnya untuk kebun anda, dan selesaikan misi untuk mendapat bintang.",
+  "h3": "Sembilan pelajaran ringkas yang mengikut bab Sains Tumbuhan dalam sukatan pelajaran pertanian Tingkatan 5. Cuba gambar hidup, baca maksudnya untuk kebun anda, dan selesaikan misi untuk mendapat bintang.",
   "h4": "Alat di sini menggunakan model ringkas dengan nilai biasa. Tujuannya untuk mengajar prinsip. Ia tidak menggantikan nasihat tempatan, ujian tanah atau ujian daun untuk tanaman anda sendiri. Kenyataan yang bernombor dipautkan kepada sumber yang telah diterbitkan, dan halaman Sumber menunjukkan sejauh mana setiap sumber telah disemak. Petua amali tanpa nombor ialah panduan pertanian umum.",
   "h5": "Pelajaran 1",
   "h6": "Kenali pokok anda: bahagian dan saluran paipnya",
@@ -118,14 +118,14 @@
   "h116": "Banyak perkara yang sudah lama diamalkan petani, seperti memangkas, mencantas pucuk dan bilik pemeraman, berkesan kerana mengubah imbangan hormon.[[openstax]]",
   "h117": "Jauhkan buah yang masak atau rosak daripada hasil yang hendak disimpan. Gas pemasak buah, etilena, merebak melalui udara.[[barry]]",
   "h118": "Pengawal atur tumbesaran komersial mengandungi hormon atau bahan kimia buatan yang bertindak seperti hormon, dan berkesan pada dos yang sangat kecil. Ikut kadar dan masa pada label dengan tepat.[[openstax]][[propg]]",
-  "h119": "Pelajaran 8",
+  "h119": "Pelajaran 9",
   "h120": "Tekanan: apabila kilang menjadi perlahan",
   "h121": "Kemarau, panas, banjir, garam dan teduhan yang teruk semuanya mengurangkan hasil, selalunya sebelum anda nampak apa-apa yang tidak kena. Apabila anda tahu apa yang sedang berlaku dalam pokok, anda boleh bertindak awal.",
   "h122": "Kalkulator garam dan hasil <span class=\"tag\">Model Maas–Hoffman</span>",
   "h123": "Kemasinan ialah kekonduksian elektrik bagi ekstrak tanah tepu. Setiap tanaman tahan garam hingga satu had, kemudian kehilangan bahagian hasil yang tetap bagi setiap unit tambahan. Nilai had dijadualkan dalam FAO Irrigation and Drainage Paper 29[[fao29]], dan kecerunan ialah nilai Maas &amp; Hoffman yang menghasilkan semula jadual itu.[[maas]] Kerugian sebenar juga bergantung pada iklim, tanah dan varieti.",
   "h124": "Uji diri anda",
   "h125": "Kuiz kebun",
-  "h126": "Soalan daripada kesemua lapan pelajaran. Ketik satu jawapan untuk melihat sama ada ia betul dan sebabnya.",
+  "h126": "Soalan daripada kesemua sembilan pelajaran. Ketik satu jawapan untuk melihat sama ada ia betul dan sebabnya.",
   "h127": "Dari mana fakta ini datang",
   "h128": "Sumber",
   "h129": "Nombor dalam pelajaran merujuk kepada senarai kajian terbitan dan karya rujukan ini.",
@@ -160,15 +160,24 @@
   "note": "<b>Cara bahan ini disediakan.</b> Pilihan dan susunan topik mengikut bab 1 (Sains Tumbuhan) dalam sukatan pelajaran KSSM Pertanian Tingkatan 5 Malaysia. Fakta dan persamaan sains bukan milik sesiapa, tetapi penghargaan kerana menemuinya ada pemiliknya, jadi sumber dipetik di mana-mana pelajaran menggunakannya. Gambar dan carta dilukis oleh aplikasi ini daripada persamaan mudah. Nilai yang datang daripada terbitan disertakan rujukan; yang lain ialah andaian untuk mengajar dan dilabel sebagai ilustrasi.",
   "cropLbl": "Tanaman",
   "mono": "Monokot",
-  "di": "Dikot"
+  "di": "Dikot",
+  "h156": "Pelajaran 8",
+  "h157": "Percambahan: membangunkan biji benih",
+  "h158": "Biji benih ialah anak pokok yang sedang berehat, lengkap dengan bekalan makanannya sendiri. Apabila mendapat air dan kehangatan, ia bangun, menghantar akar ke bawah dan pucuk ke atas, dan hidup daripada makanan simpanan itu sehingga daun pertamanya boleh membuat makanan sendiri.[[openstax322]]",
+  "h159": "Pilih biji benih dan keadaannya, kemudian tekan Semai dan lihat apa yang berlaku.",
+  "h160": "Uji biji benih sebelum menyemai",
+  "h161": "Semai pada kedalaman kira-kira dua kali lebar biji, atau ikut arahan pada paket. Biji kecil disemai dekat permukaan.[[umnseeds]][[openstax322]]",
+  "h162": "Pastikan batas semaian lembap tetapi bersaliran baik. Air yang memenuhi liang tanah menolak keluar oksigen yang diperlukan oleh biji dan anak benih.[[wiebold]]",
+  "h163": "Biji bercambah lebih cepat dan lebih sihat dalam tanah yang hangat. Tanah yang sejuk dan basah menggalakkan reput rebah, penyakit yang membunuh anak benih di permukaan tanah.[[umnseeds]]",
+  "h164": "Biji benih tahan lebih lama jika disimpan di tempat yang lebih sejuk dan kering.[[faogene]] Simpan dalam bekas kedap udara di tempat sejuk, dan beli hanya jumlah yang akan digunakan dalam dua atau tiga tahun.[[umnseeds]]"
  },
  "j": {
   "ui": {
    "back": "Kembali",
    "next": "Seterusnya",
    "begin": "Mula",
-   "lessonOf": "Pelajaran {n} daripada 8",
-   "progress": "{n} daripada 8 misi selesai",
+   "lessonOf": "Pelajaran {n} daripada 9",
+   "progress": "{n} daripada 9 misi selesai",
    "mission": "Misi: ",
    "missionDone": "Misi selesai. ",
    "cardDone": "★ Misi selesai",
@@ -228,6 +237,10 @@
     "Pesanan di sebalik pemangkasan dan pemasakan buah"
    ],
    [
+    "Percambahan",
+    "Bagaimana biji bangun dan muncul"
+   ],
+   [
     "Tekanan",
     "Kemarau, panas, banjir, garam dan teduhan"
    ],
@@ -246,7 +259,8 @@
    "transport": "Hasilkan sekurang-kurangnya 12 biji buah, semuanya bersaiz penuh.",
    "nutrients": "Isi tong sampai penuh ke bibir.",
    "hormones": "Pilih hormon yang betul untuk 3 amalan kebun berturut-turut.",
-   "stress": "Cari tahap kemasinan yang menyebabkan padi kehilangan separuh hasilnya."
+   "stress": "Cari tahap kemasinan yang menyebabkan padi kehilangan separuh hasilnya.",
+   "germination": "Tumbuhkan anak benih yang sihat daripada keempat-empat biji."
   },
   "hero": {
    "light": "cahaya",
@@ -817,6 +831,33 @@
       "Etilena terkumpul di dalam batang"
      ],
      "Pucuk menghasilkan auksin yang memastikan tunas sisi terus tidur. Membuangnya membolehkan tunas sisi tumbuh."
+    ],
+    [
+     "Anda menyemai biji sawi yang halus sedalam 5 cm. Sedikit sahaja yang tumbuh. Mengapa?",
+     [
+      "Biji kecil kehabisan makanan simpanan sebelum pucuk sampai ke permukaan",
+      "Sawi memerlukan tanah sejuk untuk bercambah",
+      "Tanah terlalu hangat pada kedalaman itu"
+     ],
+     "Biji kecil membawa sedikit makanan, jadi semai dekat permukaan."
+    ],
+    [
+     "Biji jagung terendam di ladang bertakung air selama seminggu dan reput. Mengapa?",
+     [
+      "Biji terlalu besar",
+      "Air memenuhi liang tanah dan menolak keluar oksigen yang diperlukan biji",
+      "Tanah terlalu hangat"
+     ],
+     "Kebanyakan biji tidak boleh bercambah tanpa oksigen. Padi ialah pengecualian utama."
+    ],
+    [
+     "Hanya 35 daripada 50 biji bercambah dalam ujian tuala kertas anda. Apa yang patut dibuat?",
+     [
+      "Semai pada kadar biasa",
+      "Buang semua biji",
+      "Semai lebih: bahagikan kadar biasa dengan 0.70"
+     ],
+     "35 daripada 50 ialah 70%. Jika kurang daripada 85%, bahagikan kadar semaian biasa dengan kadar percambahan."
     ]
    ]
   },
@@ -865,6 +906,13 @@
     "Dalam kemarau ringan, penurunan pembuatan makanan kebanyakannya berpunca daripada liang yang tertutup dan pulih selepas disiram. Kemarau yang teruk atau berpanjangan juga boleh menjejaskan proses di dalam daun; bila ia bermula, dan sejauh mana daun pulih, bergantung pada tanaman, suhu dan tempoh tekanan itu.[[chaves]]",
     "Selepas beberapa musim, tanah menjadi kira-kira 1.5 kali lebih masin daripada air pengairan jika 15 hingga 20% air tambahan tersalir keluar. Dengan saliran 5% sahaja, tanah menjadi kira-kira 3.2 kali lebih masin.[[fao29]]",
     "Biji benih dan anak benih sering lebih sensitif terhadap garam berbanding tanaman yang sudah teguh. Kemasinan tanah permukaan melebihi kira-kira 4 dS/m boleh melambatkan atau menghentikan percambahan.[[fao29]]"
+   ],
+   "germination": [
+    "Pada jagung dan padi, akar pertama keluar dibalut sarung (koleoriza), kemudian pucuk naik di dalam koleoptilnya. Dalam cahaya, koleoptil berhenti memanjang dan daun terbuka. Akar pertama mati tidak lama kemudian, dan akar dari pangkal batang membentuk sistem akar serabut.[[openstax322]]",
+    "Pada kacang, pucuk ditarik naik sebagai cangkuk, yang melindungi hujung yang lembut semasa menembusi tanah. Dalam cahaya, cangkuk itu menjadi lurus.[[openstax322]]",
+    "Simpanan makanan bijirin jagung ialah endospermanya. Semasa bercambah, sel aleuron di lapisan luar membebaskan enzim yang memecahkan simpanan itu, dan skutelum menyalurkan makanan kepada embrio.[[openstax322]]",
+    "Sesetengah biji kekal dorman walaupun lembap. Kulit biji yang keras mungkin perlu ditoreh atau direndam dalam air panas; biji lain memerlukan tempoh sejuk, cahaya atau api sebelum tumbuh.[[openstax322]]",
+    "Untuk tabur terus basah, padi biasanya direndam kira-kira 24 jam dan kemudian disimpan lembap kira-kira 24 jam, sehingga akarnya 1 hingga 3 mm panjang. Untuk penabur dram, langkah kedua dipendekkan kepada kira-kira 12 jam untuk mengehadkan pertumbuhan akar.[[kumarladha]]"
    ]
   },
   "plx": {
@@ -1223,6 +1271,91 @@
     "seed": "biji",
     "fruit": "buah",
     "noseed": "tiada biji"
+   }
+  },
+  "germ": {
+   "title": "Simulasi menyemai biji",
+   "tag": "Ketik untuk cuba",
+   "sow": "▶ Semai",
+   "stop": "■ Henti",
+   "aria": "Keratan rentas tanah yang menunjukkan biji benih serta akar dan pucuknya semasa bercambah",
+   "labels": {
+    "s": "Biji",
+    "w": "Air tanah",
+    "t": "Kehangatan tanah",
+    "d": "Kedalaman semaian"
+   },
+   "seeds": {
+    "maize": "Jagung",
+    "bean": "Kacang",
+    "rice": "Padi",
+    "sawi": "Sawi"
+   },
+   "water": [
+    "Kering",
+    "Lembap",
+    "Banjir"
+   ],
+   "temp": [
+    "Sejuk",
+    "Hangat"
+   ],
+   "depth": [
+    "Kira-kira 2× lebarnya",
+    "Terlalu dalam"
+   ],
+   "stages": [
+    "Disemai",
+    "Menyerap air",
+    "Akar keluar",
+    "Pucuk menolak ke atas",
+    "Anak benih mendapat cahaya"
+   ],
+   "stageText": [
+    "Pilih biji dan keadaannya, kemudian tekan Semai.",
+    "Biji menyerap air. Embrio yang berehat di dalamnya mula tumbuh semula.[[openstax322]]",
+    "Akar pertama keluar dari biji dan tumbuh ke bawah.[[openstax322]]",
+    "Pucuk tumbuh ke atas melalui tanah, menggunakan makanan simpanan biji. Pada jagung dan padi, satu sarung (koleoptil) melindunginya. Pada kacang, batang melengkung seperti cangkuk yang melindungi hujung pucuk.[[openstax322]]",
+    "Pucuk sampai ke cahaya. Daun terbuka dan mula membuat makanan.[[openstax322]]"
+   ],
+   "end": {
+    "ok": [
+     "Berjaya: anak benih yang sihat",
+     "Air dan kehangatan membangunkan biji. Ia hidup daripada makanan simpanannya sehingga daun pertamanya mendapat cahaya.[[openstax322]][[umnseeds]]"
+    ],
+    "deepBig": [
+     "Berjaya: biji besar mampu",
+     "Biji besar menyimpan cukup makanan untuk menolak pucuk naik dari tanah yang lebih dalam.[[openstax322]] Namun, semaian terlalu dalam boleh melambatkan kemunculan dan melemahkan anak benih, jadi semai pada kedalaman yang disyorkan.[[ncsudeep]]"
+    ],
+    "dry": [
+     "Tiada apa-apa berlaku",
+     "Tanpa air, biji terus berehat. Ia masih hidup dan boleh menunggu hujan.[[openstax322]]"
+    ],
+    "flood": [
+     "Biji reput",
+     "Kebanyakan biji tidak boleh bercambah tanpa oksigen.[[magneschi]] Air yang memenuhi liang tanah menolak keluar udara,[[wiebold]] jadi biji terbiar dalam tanah tanpa udara dan reput.[[ucdrag]]"
+    ],
+    "riceFlood": [
+     "Padi bermula di bawah air",
+     "Padi ialah pengecualian. Tanpa oksigen, bijinya tetap bercambah: koleoptil yang berongga memanjang seperti snorkel yang menjangkau ke arah udara, manakala akar dan daun pertama menunggu.[[magneschi]]"
+    ],
+    "cold": [
+     "Lambat dan berisiko",
+     "Dalam tanah sejuk, biji lambat tumbuh, dan anak benih yang lambat lebih mudah dibunuh oleh reput rebah.[[umnseeds]]"
+    ],
+    "deepSmall": [
+     "Pucuk kehabisan makanan",
+     "Biji kecil membawa sedikit makanan simpanan. Jika ditanam sedalam ini, pucuk menghabiskannya sebelum sampai ke permukaan. Semai biji kecil secara cetek.[[openstax322]][[ncsudeep]]"
+    ]
+   },
+   "test": {
+    "intro": "Kira 50 atau 100 biji di atas tuala kertas yang lembap, gulung, dan simpan lembap (bukan basah kuyup) dalam beg plastik pada suhu bilik. Selepas 3 hingga 7 hari, bergantung pada tanaman, kira biji yang bercambah.[[uaexgerm]][[ucdrag]]",
+    "n": "Biji yang diuji",
+    "k": "Biji yang bercambah",
+    "pct": "Percambahan",
+    "good": "{p}% ialah biji yang baik. Untuk mendapat 100 pokok, semai kira-kira {s} biji.[[uaexgerm]]",
+    "low": "Hanya {p}%. Jika kurang daripada 85%, bahagikan kadar semaian biasa dengan kadar percambahan: untuk mendapat 100 pokok, semai kira-kira {s} biji. Atau beli biji yang lebih baharu.[[uaexgerm]][[umnseeds]]",
+    "none": "Tiada yang bercambah. Biji ini mungkin sudah mati. Jangan semai."
    }
   }
  }

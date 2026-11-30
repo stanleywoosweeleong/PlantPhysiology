@@ -82,8 +82,10 @@ svg{display:block;width:100%;height:auto}
 svg text{font-family:var(--body);fill:var(--muted);font-size:14px}
 .scene{border-radius:14px;overflow:hidden}
 .fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.gm-ctl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:8px 14px}
+.gml{margin:0 0 4px;font-weight:700;font-size:.85rem;color:var(--muted)}
 .fields label{display:flex;flex-direction:column;gap:3px;font-weight:600;font-size:.92rem}
-select{font:inherit;padding:10px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+select,input[type=number]{font:inherit;padding:10px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
 .cite{font-size:.72em;vertical-align:super;line-height:0;text-decoration:none;font-weight:700;padding:0 1px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:12px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:6px}
@@ -570,9 +572,40 @@ body.picking{overflow:hidden}
       <div class="deeper" id="dp-hormones"></div></div>
 </section>
 
+<!-- GERMINATION -->
+<section class="view" id="view-germination" hidden>
+  <div class="head"><p class="eyebrow" data-t="h156">Lesson 8</p><h2 data-t="h157">Germination: waking a seed</h2>
+  <p class="lede" data-t="h158"></p></div>
+  <div class="tool" id="gm-tool">
+    <h3><span id="gm-title"></span> <span class="tag" id="gm-tag"></span></h3>
+    <p class="small" data-t="h159"></p>
+    <div class="mission" id="ms-germination"></div>
+    <div class="gm-ctl">
+      <div><p class="gml" id="gm-ls"></p><div class="seg" id="gm-seed" role="group"></div></div>
+      <div><p class="gml" id="gm-lw"></p><div class="seg" id="gm-water" role="group"></div></div>
+      <div><p class="gml" id="gm-lt"></p><div class="seg" id="gm-temp" role="group"></div></div>
+      <div><p class="gml" id="gm-ld"></p><div class="seg" id="gm-depth" role="group"></div></div>
+    </div>
+    <svg id="gm-svg" class="scene" viewBox="0 0 480 270" role="img"></svg>
+    <div class="readout" role="status" aria-live="polite"><h3 id="gm-name"></h3><p id="gm-text"></p></div>
+    <div class="row"><button type="button" class="btn primary" id="gm-play"></button></div>
+  </div>
+  <div class="tool">
+    <h3 data-t="h160">Test your seed before you sow</h3>
+    <p class="small" id="gt-intro"></p>
+    <div class="fields"><label for="gt-n"><span id="gt-ln"></span><input type="number" id="gt-n" min="1" max="1000" value="50" inputmode="numeric"></label>
+      <label for="gt-k"><span id="gt-lk"></span><input type="number" id="gt-k" min="0" max="1000" value="42" inputmode="numeric"></label></div>
+    <div class="readout" role="status" aria-live="polite"><span class="unit" id="gt-lp"></span><span class="big" id="gt-pct"></span><span id="gt-msg"></span></div>
+  </div>
+  <div class="notes"><div class="farm"><h3 data-t="h115">On the farm</h3><ul>
+    <li data-t="h161"></li><li data-t="h162"></li><li data-t="h163"></li><li data-t="h164"></li>
+  </ul></div>
+      <div class="deeper" id="dp-germination"></div></div>
+</section>
+
 <!-- STRESS -->
 <section class="view" id="view-stress" hidden>
-  <div class="head"><p class="eyebrow" data-t="h119">Lesson 8</p><h2 data-t="h120">Stress: when the factory slows down</h2>
+  <div class="head"><p class="eyebrow" data-t="h119">Lesson 9</p><h2 data-t="h120">Stress: when the factory slows down</h2>
   <p class="lede" data-t="h121">Drought, heat, flooding, salt and deep shade all cut yield, often before you can see anything wrong. Knowing what the plant is doing helps you act early.</p></div>
   <div class="grid" id="stress-grid"></div>
   <div class="deeper" id="dp-stress" style="max-width:62ch"></div>

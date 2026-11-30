@@ -48,6 +48,13 @@ const REFS=[
  ["buckley","Buckley TN (2005). The control of stomata by water balance. <i>New Phytologist</i> 168: 275–292.","10.1111/j.1469-8137.2005.01543.x"],
  ["scoffoni","Scoffoni C, Albuquerque C, Brodersen CR, Townes SV, John GP, Bartlett MK, Buckley TN, McElrone AJ, Sack L (2017). Outside-xylem vulnerability, not xylem embolism, controls leaf hydraulic decline during dehydration. <i>Plant Physiology</i> 173: 1197–1210.","10.1104/pp.16.01643"],
  ["gealy","Gealy DR (2005). Dynamics of pollen dispersal and confinement in U.S. rice. <i>APHIS Gene Confinement Workshop</i> (meeting abstract). USDA Agricultural Research Service.","","https://www.ars.usda.gov/research/publications/publication/?seqNo115=175279"],
+ ["magneschi","Magneschi L, Perata P (2009). Rice germination and seedling growth in the absence of oxygen. <i>Annals of Botany</i> 103: 181–196.","10.1093/aob/mcn121"],
+ ["kumarladha","Kumar V, Ladha JK (2011). Direct seeding of rice: recent developments and future research needs. <i>Advances in Agronomy</i> 111: 297–413.","10.1016/B978-0-12-387689-8.00001-1"],
+ ["uaexgerm","Jennings J (2020). <i>How to Conduct a Seed Germination Test at Home</i>. FSA3149. University of Arkansas System Division of Agriculture, Cooperative Extension Service.","","https://www.uaex.uada.edu/publications/pdf/FSA-3149.pdf"],
+ ["ucdrag","Bell M, Schweiger J, Madden N (2015). <i>Fact sheet: Seed germination testing (ragdoll)</i>. UC Davis International Programs Office.","","https://epakag.ucdavis.edu/vocational_training/factsheets/fs-seed-germination-test-ragdoll.pdf"],
+ ["ncsudeep","Vann R, Stokes D (2020). <i>Soybean deep planting</i>. NC State Extension.","","https://content.ces.ncsu.edu/soybean-deep-planting"],
+ ["wiebold","Wiebold WJ (2013). <i>Heavy rains exclude oxygen needed for seedling health from soils</i>. Integrated Pest &amp; Crop Management News, University of Missouri.","","https://ipm.missouri.edu/cropPest/2013/5/Heavy-Rains-Exclude-Oxygen-Needed-for-Seedling-Health-from-Soils"],
+ ["faogene","FAO (2014). <i>Genebank Standards for Plant Genetic Resources for Food and Agriculture</i>, revised edition. FAO, Rome.","","https://www.fao.org/3/i3704e/i3704e.pdf"],
  ["tyree","Tyree MT (1997). The cohesion–tension theory of sap ascent: current controversies. <i>Journal of Experimental Botany</i> 48: 1753–1765.","10.1093/jxb/48.10.1753"],
  ["grossiord","Grossiord C, Buckley TN, Cernusak LA, Novick KA, Poulter B, Siegwolf RTW, Sperry JS, McDowell NG (2020). Plant responses to rising vapor pressure deficit. <i>New Phytologist</i> 226: 1550–1566.","10.1111/nph.16485"],
  ["white","White PJ, Broadley MR (2003). Calcium in plants. <i>Annals of Botany</i> 92: 487–511.","10.1093/aob/mcg164"],
@@ -113,8 +120,8 @@ const REFS=[
  ["autio","Autio WR, Bramlage WJ. <i>Foliar Calcium Sprays for Apples</i>. Fact sheet F-119R. University of Massachusetts Extension.","","https://www.uvm.edu/~orchard/fruit/treefruit/tf_horticulture/AppleHortBasics/Readings/AutioFoliarCa.pdf"]
 ];
 /* how far the lesson claims citing each source were compared with it (from the citation check) */
-const CHECKED={full:"apg ainsworth ehleringer zhu peng buckley grossiord white fao56 knoblauch lemoine smith fao29 chaves hatfield bailey okco2 umncorn umdwilt ugadisease msu2 umnseeds openstax propg broschat_palm umn_graft chau_durian rossouw lopez_girdle osugi promusa openstax305 openstax303 openstax322 mg040 moreno udcalcium autio neumann winterholtum fu2011",
- partial:"scoffoni amthor maas manik faopostharvest msu9 fatima kitinoja langdale ming marshall07 openstax8",abstract:"gealy hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid postma yang2015 borland winter sage_sultmanis brownhu miwa"};
+const CHECKED={full:"uaexgerm ucdrag apg ainsworth ehleringer zhu peng buckley grossiord white fao56 knoblauch lemoine smith fao29 chaves hatfield bailey okco2 umncorn umdwilt ugadisease msu2 umnseeds openstax propg broschat_palm umn_graft chau_durian rossouw lopez_girdle osugi promusa openstax305 openstax303 openstax322 mg040 moreno udcalcium autio neumann winterholtum fu2011",
+ partial:"magneschi kumarladha ncsudeep wiebold faogene scoffoni amthor maas manik faopostharvest msu9 fatima kitinoja langdale ming marshall07 openstax8",abstract:"gealy hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid postma yang2015 borland winter sage_sultmanis brownhu miwa"};
 const chkOf=k=>Object.keys(CHECKED).find(c=>CHECKED[c].split(" ").includes(k))||"none";
 const refNo={};let pendingRef=null,returnTo=null,pendingScroll=null;
 $("refs").innerHTML=REFS.map((r,i)=>{refNo[r[0]]=i+1;
@@ -133,6 +140,7 @@ const IC={
  water:'<path d="M20 3C11 16 7 21 7 27a13 13 0 0 0 26 0c0-6-4-11-13-24z" fill="var(--water)"/><path d="M13 27a7 7 0 0 0 6 7" stroke="var(--surface)" stroke-width="2.500" fill="none" stroke-linecap="round"/>',
  transport:'<path d="M13 35V9M13 5l-6 8h12z" stroke="var(--water)" stroke-width="3" fill="var(--water)" stroke-linejoin="round"/><path d="M27 5v26M27 35l-6-8h12z" stroke="var(--sunny)" stroke-width="3" fill="var(--sunny)" stroke-linejoin="round"/>',
  nutrients:'<rect x="5" y="12" width="7" height="24" rx="2" fill="var(--soil)"/><rect x="14" y="5" width="7" height="31" rx="2" fill="var(--soil)"/><rect x="23" y="18" width="7" height="18" rx="2" fill="var(--warn)"/><rect x="32" y="9" width="5" height="27" rx="2" fill="var(--soil)"/><rect x="5" y="24" width="32" height="12" fill="var(--water)" opacity=".55"/>',
+ germination:'<ellipse cx="20" cy="30" rx="9" ry="6" fill="var(--sunny)"/><path d="M20 25V12" stroke="var(--leaf)" stroke-width="2.500" fill="none" stroke-linecap="round"/><path d="M20 16c-6 0-9-3-10-8 5 0 9 3 10 8zM20 13c5-1 8-4 8-9-5 1-8 4-8 9z" fill="var(--leaf)"/>',
  hormones:'<circle cx="20" cy="20" r="4" fill="var(--leaf)"/><g fill="none" stroke="var(--leaf)" stroke-width="2.500" stroke-linecap="round"><path d="M12 12a11 11 0 0 0 0 16M28 12a11 11 0 0 1 0 16"/><path d="M6.500 7a18 18 0 0 0 0 26M33.500 7a18 18 0 0 1 0 26" opacity=".5"/></g>',
  stress:'<rect x="16" y="4" width="8" height="24" rx="4" fill="none" stroke="var(--ink)" stroke-width="2"/><circle cx="20" cy="31" r="6" fill="var(--warn)"/><rect x="18" y="12" width="4" height="18" fill="var(--warn)"/>',
  target:'<circle cx="20" cy="20" r="16" fill="none" stroke="var(--sun)" stroke-width="3"/><circle cx="20" cy="20" r="9" fill="none" stroke="var(--sun)" stroke-width="3"/><circle cx="20" cy="20" r="3" fill="var(--sun)"/>',
@@ -142,14 +150,15 @@ const IC={
 const icon=(k,vb)=>`<svg viewBox="0 0 ${vb||"40 40"}" aria-hidden="true">${IC[k]}</svg>`;
 
 /* ---------- missions and stars ---------- */
-const MKEYS=["plant","light","respiration","water","transport","nutrients","hormones","stress"];
+const MKEYS=["plant","light","respiration","water","transport","nutrients","hormones","germination","stress"];
+const NL=MKEYS.length;   // lessons are views 1..NL
 let stars=store.get("cpfs-stars",{})||{};
 function paintMissions(){
   const n=MKEYS.filter(k=>stars[k]).length;
   MKEYS.forEach(k=>{const m=$("ms-"+k),d=!!stars[k];m.className="mission"+(d?" done":"");
     m.innerHTML=icon(d?"star":"target")+`<span>${d?S.ui.missionDone:S.ui.mission}${S.missions[k]}</span>`+(d?`<button type="button" class="mbtn" data-replay="${k}">${S.ui.replay}</button>`:"");});
   $("resetAll").textContent=S.ui.resetAll;$("resetAll").hidden=!(n||answers.some(a=>a!=null));
-  $("starCount").textContent=n+"/8";
+  $("starCount").textContent=n+"/"+NL;
   $("startProgress").textContent=n?fill(S.ui.progress,{n}):"";
   document.querySelectorAll("#sheetList a").forEach(a=>{a.querySelector(".st").textContent=stars[a.getAttribute("href").slice(1)]?"★":"";});
   document.querySelectorAll("#lessonCards a").forEach(a=>{const k=a.getAttribute("href").slice(1);a.classList.toggle("done",!!stars[k]);a.querySelector(".star").textContent=stars[k]?S.ui.cardDone:"";});
@@ -162,12 +171,12 @@ function confetti(){if(calm)return;const cols=["var(--sunny)","var(--leaf)","var
   for(let i=0;i<28;i++){const c=document.createElement("i");c.className="confetti";c.style.left=(Math.random()*96)+"%";c.style.background=cols[i%4];c.style.animationDelay=(Math.random()*0.3)+"s";document.body.appendChild(c);setTimeout(()=>c.remove(),1800);}}
 
 /* ---------- navigation ---------- */
-const VIEWS=["start","plant","light","respiration","water","transport","nutrients","hormones","stress","quiz","sources"];
+const VIEWS=["start","plant","light","respiration","water","transport","nutrients","hormones","germination","stress","quiz","sources"];
 let cur=0;
 function paintNav(){
   $("nav").innerHTML=VIEWS.map((v,i)=>`<a href="#${v}">${S.views[i][0]}</a>`).join("");
   $("sheetTitle").textContent=S.ui.menu;$("sheetClose").setAttribute("aria-label",S.ui.close);
-  $("sheetList").innerHTML=VIEWS.map((v,i)=>(i===1||i===9?"<hr>":"")+`<a href="#${v}"><span class="num">${i>=1&&i<=8?i:""}</span><span>${S.views[i][0]}</span><span class="st"></span></a>`).join("");
+  $("sheetList").innerHTML=VIEWS.map((v,i)=>(i===1||i===NL+1?"<hr>":"")+`<a href="#${v}"><span class="num">${i>=1&&i<=NL?i:""}</span><span>${S.views[i][0]}</span><span class="st"></span></a>`).join("");
   $("lessonCards").innerHTML=VIEWS.map((v,i)=>S.views[i][1]?`<a href="#${v}">${icon(v)}<h3>${i}. ${S.views[i][0]}</h3><span>${S.views[i][1]}</span><span class="star"></span></a>`:"").join("");
 }
 function paintDock(){
@@ -176,12 +185,13 @@ function paintDock(){
   $("prevBtn").disabled=cur===0;$("nextBtn").disabled=cur===VIEWS.length-1;
   $("prevBtn").setAttribute("aria-label",S.ui.back);$("prevBtn").title=S.ui.back;
   const nl=cur===0?S.ui.begin:S.ui.next;$("nextBtn").setAttribute("aria-label",nl);$("nextBtn").title=nl;$("nextBtn").classList.toggle("play",cur===0);
-  $("whereLbl").textContent=(cur>=1&&cur<=8?cur+". ":"")+S.views[cur][0];
-  $("whereBtn").setAttribute("aria-label",S.ui.menu+": "+(cur>=1&&cur<=8?fill(S.ui.lessonOf,{n:cur})+", ":"")+S.views[cur][0]);
+  $("whereLbl").textContent=(cur>=1&&cur<=NL?cur+". ":"")+S.views[cur][0];
+  $("whereBtn").setAttribute("aria-label",S.ui.menu+": "+(cur>=1&&cur<=NL?fill(S.ui.lessonOf,{n:cur})+", ":"")+S.views[cur][0]);
 }
 function route(){
   const h=(location.hash||"#start").slice(1);cur=Math.max(0,VIEWS.indexOf(h));
-  if(VIEWS[cur]!=="plant"&&ffTimer){ffStop();drawFF();}   // pause, keeping the current step, when the learner leaves the lesson
+  if(VIEWS[cur]!=="plant"&&ffTimer){ffStop();drawFF();}
+  if(VIEWS[cur]!=="germination"&&gTimer){gStop();drawGerm();}   // pause, keeping the current step, when the learner leaves the lesson
   VIEWS.forEach((v,i)=>{$("view-"+v).hidden=i!==cur});
   paintDock();
   if(!$("sheet").hidden){const c=$("sheetList").querySelector('[aria-current="page"]');if(c)c.scrollIntoView({block:"nearest"});}
@@ -195,7 +205,7 @@ function route(){
 }
 window.addEventListener("hashchange",route);
 function paintBack(){const b=$("backBtn"),on=!!returnTo&&VIEWS[cur]==="sources";b.hidden=!on;
-  if(on){const i=VIEWS.indexOf(returnTo.view);b.textContent=fill(S.ui.backTo,{name:(i>=1&&i<=8?i+". ":"")+S.views[i][0]});}}
+  if(on){const i=VIEWS.indexOf(returnTo.view);b.textContent=fill(S.ui.backTo,{name:(i>=1&&i<=NL?i+". ":"")+S.views[i][0]});}}
 $("backBtn").onclick=()=>{if(!returnTo)return;pendingScroll=returnTo.y;const v=returnTo.view;returnTo=null;location.hash=v;};
 /* lesson menu, like a music player: the bottom bar shows the current lesson (tap it for the full list), a play button on the start page, and previous / next buttons that keep working while the list is open */
 function sheet(open){
@@ -517,6 +527,82 @@ function ffStop(){if(ffTimer){clearInterval(ffTimer);ffTimer=null;}}
 $("ff-seg").addEventListener("click",e=>{const b=e.target.closest("button[data-ff]");if(!b)return;ffStop();ffStep=+b.getAttribute("data-ff");drawFF();});
 $("ff-play").onclick=()=>{if(ffTimer){ffStop();drawFF();return;}
   if(ffStep>=5)ffStep=0;ffTimer=setInterval(()=>{if(ffStep>=5){ffStop();drawFF();return;}ffStep++;drawFF();},3500);drawFF();};
+
+/* ---------- germination: sow a seed under chosen conditions ---------- */
+const GSEEDS=[{k:"maize",mono:1,big:1},{k:"bean",mono:0,big:1},{k:"rice",mono:1,big:0},{k:"sawi",mono:0,big:0}];
+let gSeed=0,gW=1,gT=1,gD=0,gStage=0,gTimer=null,gWon=store.get("cpfs-germ",{})||{};
+function gOutcome(){const s=GSEEDS[gSeed];
+  if(gW===0)return{end:0,why:"dry"};
+  if(gW===2)return s.k==="rice"?{end:3,why:"riceFlood",shootOnly:1}:{end:1,why:"flood",rot:1};
+  if(gT===0)return{end:2,why:"cold",slow:1};
+  if(gD===1&&!s.big)return{end:3,why:"deepSmall",stall:1};
+  return{end:4,why:gD===1?"deepBig":"ok"};}
+function gStop(){if(gTimer){clearInterval(gTimer);gTimer=null;}}
+function drawGerm(){
+  const G=S.germ,svg=$("gm-svg"),s=GSEEDS[gSeed],o=gOutcome(),st=Math.min(gStage,o.end),SY=112,x=300,y=gD===1?236:150;svg.textContent="";
+  $("gm-title").textContent=G.title;$("gm-tag").textContent=G.tag;
+  const segs=(id,arr,v,attr)=>{$(id).innerHTML=arr.map((t,i)=>`<button type="button" data-${attr}="${i}" aria-pressed="${i===v}">${t}</button>`).join("");$(id).setAttribute("aria-label",G.labels[attr]);};
+  segs("gm-seed",GSEEDS.map(q=>G.seeds[q.k]+(gWon[q.k]?" ★":"")),gSeed,"s");segs("gm-water",G.water,gW,"w");segs("gm-temp",G.temp,gT,"t");segs("gm-depth",G.depth,gD,"d");
+  ["s","w","t","d"].forEach(a=>$("gm-l"+a).textContent=G.labels[a]);
+  $("gm-play").textContent=gTimer?G.stop:G.sow;
+  /* sky, weather, soil */
+  add(svg,"rect",{width:480,height:SY,fill:"var(--sunk)"});
+  if(gT===1)add(svg,"circle",{cx:446,cy:30,r:15,fill:"var(--sunny)"});
+  else add(svg,"path",{d:"M404 44a12 12 0 0 1 6-22a16 16 0 0 1 30 4a10 10 0 0 1 2 18z",fill:"#9fb3c4"});
+  const soil=gW===0?"#c9a979":gW===2?"#5a4634":"#7b5a3d";
+  add(svg,"rect",{y:SY,width:480,height:270-SY,fill:soil});
+  if(gW===0)[[60,150,90,170],[330,140,360,175],[150,220,175,250],[400,210,430,245]].forEach(([a,b,c,d])=>add(svg,"path",{d:`M${a} ${b}L${(a+c)/2+6} ${(b+d)/2}L${c} ${d}`,fill:"none",stroke:"#8f744f","stroke-width":2}));
+  if(gW===2)add(svg,"rect",{y:SY-22,width:480,height:22,fill:"var(--water)",opacity:.45});
+  if(gW===1)for(let i=0;i<14;i++)add(svg,"circle",{cx:20+i*34,cy:SY+30+(i*37%120),r:2.2,fill:"var(--water)",opacity:.8});
+  add(svg,"line",{x1:0,x2:480,y1:SY,y2:SY,stroke:"#4b3826","stroke-width":2});
+  /* roots */
+  const rootC="#f3ead2",line=(d,w)=>add(svg,"path",{d,fill:"none",stroke:rootC,"stroke-width":w||3,"stroke-linecap":"round"});
+  const big=st>=1?1.25:1,sz={maize:[12,9],bean:[14,9],rice:[11,4.5],sawi:[5,5]}[s.k],rx=sz[0]*big,ry=sz[1]*big;
+  if(st>=2&&!o.shootOnly){const L=o.slow?18:st>=4?52:34;line(`M${x} ${y+ry}Q${x-3} ${y+ry+L/2} ${x-2} ${y+ry+L}`,s.big?3.5:2.5);
+    if(st>=4){if(s.mono){line(`M${x-4} ${y}q-22 14 -34 40`,2.5);line(`M${x+4} ${y}q22 14 32 44`,2.5);}
+      else{const b=y+ry;[[14,-16],[26,18],[38,-14]].forEach(([d,w])=>line(`M${x-2} ${b+d}l${w} ${Math.abs(w)*.6}`,1.8));}}}
+  /* shoot */
+  const top=o.stall?y-46:st>=4?SY-58:o.shootOnly?SY-14:(y+SY)/2;
+  if(st>=3){
+    if(s.mono){const pale=o.stall?"#e2d58a":"#cfe3a0";
+      add(svg,"path",{d:`M${x} ${y-ry}L${x} ${Math.max(top,SY-14)}`,stroke:pale,"stroke-width":s.big?6:4,"stroke-linecap":"round",fill:"none"});
+      if(st>=4){const leaf=(bx,by,tx,ty,w)=>{const mx=(bx+tx)/2,my=(by+ty)/2,dx=tx-bx,dy=ty-by,L=Math.hypot(dx,dy),px=-dy/L*w,py=dx/L*w;
+          add(svg,"path",{d:`M${bx} ${by}Q${mx+px} ${my+py} ${tx} ${ty}Q${mx-px} ${my-py} ${bx} ${by}z`,fill:"var(--leaf)"});};
+        const k=s.big?1:.75;leaf(x,SY-10,x-44*k,SY-74*k,9*k);leaf(x,SY-14,x+34*k,SY-90*k,8*k);}}
+    else if(st>=4){add(svg,"path",{d:`M${x} ${y-ry}L${x} ${SY-56}`,stroke:"var(--leaf)","stroke-width":s.big?5:3,fill:"none"});
+      const c=s.big?1:.6;add(svg,"ellipse",{cx:x-14*c,cy:SY-46,rx:12*c,ry:7*c,fill:"#b7c96a"});add(svg,"ellipse",{cx:x+14*c,cy:SY-46,rx:12*c,ry:7*c,fill:"#b7c96a"});
+      add(svg,"ellipse",{cx:x-14*c,cy:SY-70,rx:16*c,ry:8*c,transform:`rotate(-30 ${x-14*c} ${SY-70})`,fill:"var(--leaf)"});add(svg,"ellipse",{cx:x+14*c,cy:SY-70,rx:16*c,ry:8*c,transform:`rotate(30 ${x+14*c} ${SY-70})`,fill:"var(--leaf)"});}
+    else{const t=top,col=o.stall?"#e2d58a":"#cfe3a0";
+      add(svg,"path",{d:`M${x} ${y-ry}L${x} ${t+14}Q${x} ${t} ${x+12} ${t}Q${x+22} ${t} ${x+22} ${t+14}`,stroke:col,"stroke-width":s.big?5:3,fill:"none","stroke-linecap":"round"});}
+  }
+  /* seed */
+  const sc={maize:"#e9b949",bean:"#b5523b",rice:"#d9c07a",sawi:"#6b3b2a"}[s.k];
+  if(o.rot&&st>=1)add(svg,"circle",{cx:x,cy:y,r:rx+12,fill:"#2f2a1d",opacity:.55});
+  add(svg,"ellipse",{cx:x,cy:y,rx,ry,fill:o.rot&&st>=1?"#6d5a3a":sc,stroke:"#3a2a1a","stroke-width":1.2});
+  /* labels */
+  lbl(svg,14,26,`${st+1}. ${G.stages[st]}`,"start");
+  if(gStage>=o.end&&!gTimer){const m=G.end[o.why];lbl(svg,14,50,m[0],"start",o.end===4?"var(--leaf)":"var(--warn)");}
+  /* readout */
+  const done=gStage>=o.end&&!gTimer;
+  $("gm-name").textContent=done?G.end[o.why][0]:G.stages[st];
+  $("gm-text").innerHTML=done?cites(G.end[o.why][1]):cites(G.stageText[st]);
+  wireCites();
+  if(done&&o.end===4&&!gWon[s.k]){gWon[s.k]=1;store.set("cpfs-germ",gWon);drawGerm();}
+  mission("germination",GSEEDS.every(q=>gWon[q.k]));
+}
+function gReset(){gStop();gStage=0;drawGerm();}
+["gm-seed","gm-water","gm-temp","gm-depth"].forEach(id=>$(id).addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+  const d=b.dataset;if(d.s!=null)gSeed=+d.s;if(d.w!=null)gW=+d.w;if(d.t!=null)gT=+d.t;if(d.d!=null)gD=+d.d;gReset();}));
+$("gm-play").onclick=()=>{if(gTimer){gStop();drawGerm();return;}
+  const end=gOutcome().end;gStage=0;
+  if(end===0){drawGerm();return;}
+  gTimer=setInterval(()=>{gStage++;if(gStage>=end)gStop();drawGerm();},calm?400:1100);drawGerm();};
+
+/* ---------- germination test calculator ---------- */
+function drawGt(){const G=S.germ.test,n=Math.max(0,+$("gt-n").value||0),k=Math.min(n,Math.max(0,+$("gt-k").value||0));
+  const p=n?k/n*100:0;$("gt-pct").textContent=n?Math.round(p)+"%":"–";
+  $("gt-msg").innerHTML=!n?"":p===0?G.none:cites(fill(p>=85?G.good:G.low,{p:Math.round(p),s:Math.ceil(100/(p/100))}));wireCites();}
+$("gt-n").oninput=$("gt-k").oninput=drawGt;
 
 const SORT_TYPE="mdmdmdmdmdmdmdmd";
 let soI=0,soOK=0,soN=0,soDone=false,soStreak=0,soLast=null;
@@ -1021,9 +1107,9 @@ function drawSal(){
 $("sal-crop").onchange=$("sal-ec").oninput=drawSal;
 
 /* ---------- quiz: index of the right option for each question ---------- */
-const QKEY=[0,1,2,0,0,0,1,0,1,1,0,1,0,0,0];
+const QKEY=[0,1,2,0,0,0,1,0,1,1,0,1,0,0,0,0,1,2];
 /* answers are saved by question id; give a question a new id whenever its options are reordered */
-const QID=["q1","q2","q3","q4b","q5","q6","q7","q8","q9","q10","q11","q12","q13","q14","q15"];
+const QID=["q1","q2","q3","q4b","q5","q6","q7","q8","q9","q10","q11","q12","q13","q14","q15","q16","q17","q18"];
 let answers=(()=>{let o=store.get("cpfs-quiz3",null);
   if(!o){o={};const old=store.get("cpfs-quiz2",null);   // older saves: question 4's options were reordered, so drop that answer
     if(Array.isArray(old))old.forEach((a,i)=>{if(a!=null&&i!==3&&QID[i])o[QID[i]]=a;});
@@ -1056,6 +1142,7 @@ function resetTool(k){
   if(k==="transport"){back(["tr-l","tr-f"]);drawTrans();}
   if(k==="nutrients"){back(STAVE_START.map((v,i)=>"bar-"+i));drawBarrel();}
   if(k==="hormones"){horSel=0;horDone=false;horMsg=null;horStreak=0;horWrong=-1;horSet={};drawHor();}
+  if(k==="germination"){gWon={};store.set("cpfs-germ",gWon);gSeed=0;gW=1;gT=1;gD=0;gReset();}
   if(k==="stress"){$("sal-crop").value=RICE;back(["sal-ec"]);drawSal();}
 }
 function replay(k){delete stars[k];store.set("cpfs-stars",stars);resetTool(k);paintMissions();}
@@ -1083,7 +1170,7 @@ function applyLang(){
   document.querySelectorAll(".farm h3").forEach(h=>h.insertAdjacentHTML("afterbegin",icon("tractor","24 24")));
   paintNav();paintCrops();drawStress();drawDeeper();
   const A=S.aria;[["hero","hero"],["md-svg","md"],["ps-scene","psScene"],["ps-chart","psChart"],["ty-svg","ty"],["rs-scene","rs"],["os-svg","os"],["vp-scene","vp"],["tr-svg","tr"],["barrel","barrel"],["sal-chart","sal"]].forEach(([id,k])=>{const e=$(id);if(e)e.setAttribute("aria-label",A[k]);});
-  drawWJ();drawPF();drawNut();drawDx();drawFF();wireCites();
+  drawWJ();drawPF();drawNut();drawDx();drawFF();drawGerm();$("gt-intro").innerHTML=cites(S.germ.test.intro);["n","k"].forEach(x=>$("gt-l"+x).textContent=S.germ.test[x]);$("gt-lp").textContent=S.germ.test.pct;$("gm-svg").setAttribute("aria-label",S.germ.aria);drawGt();wireCites();
   $("chkIntro").textContent=S.ui.chkIntro;document.querySelectorAll("#refs .chk").forEach(e=>{e.textContent=S.ui.chk[e.className.split("chk-")[1]];});
   drawHero();drawPlant();drawSort();drawPhoto();drawTypes();drawResp();drawOsm();drawVpd();drawTrans();drawBarrel();drawSym();drawHor();drawSal();drawQuiz();
   $("uptoastmsg").textContent=S.ui.update;$("uptoastgo").textContent=S.ui.refresh;
