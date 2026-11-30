@@ -116,13 +116,18 @@ table.cmp th{font-family:var(--display);font-weight:600}
 .legend b{font-variant-numeric:tabular-nums}
 
 /* dock */
-.dock{position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--surface);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:26;background:var(--surface);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
 .dock .wrap{display:flex;align-items:center;gap:10px;padding-block:8px}
 .dock .where{flex:1;min-width:0;min-height:44px;display:flex;align-items:center;justify-content:center;gap:8px;padding:0 10px;border:1px solid var(--line);border-radius:12px;background:var(--surface);font-weight:700;font-size:.95rem}
 .dock .where svg{width:20px;height:20px;flex:none}
+.dock .where .i-down,.dock .where[aria-expanded="true"] .i-list{display:none}
+.dock .where[aria-expanded="true"] .i-down{display:inline}
+.dock .where[aria-expanded="true"]{background:var(--sunk)}
+.prog{height:4px;background:var(--line)}
+.prog i{display:block;height:100%;background:var(--leaf);border-radius:0 2px 2px 0}
 .dock .where span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sheet-back{position:fixed;inset:0;background:#000;opacity:.5;z-index:24}
-.sheet{position:fixed;left:50%;bottom:0;transform:translateX(-50%);width:min(100%,520px);max-height:82%;overflow-y:auto;z-index:25;background:var(--surface);border-radius:22px 22px 0 0;padding:10px max(14px,env(safe-area-inset-right,0px)) calc(14px + env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px));box-shadow:0 -6px 30px rgba(0,0,0,.25)}
+.sheet{position:fixed;left:50%;bottom:calc(65px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(100%,520px);max-height:calc(100% - 150px - env(safe-area-inset-bottom,0px));overflow-y:auto;z-index:25;background:var(--surface);border-radius:22px 22px 0 0;padding:10px max(14px,env(safe-area-inset-right,0px)) 12px max(14px,env(safe-area-inset-left,0px));box-shadow:0 -6px 30px rgba(0,0,0,.25)}
 .sheet-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:4px 4px 8px 8px;position:sticky;top:-10px;background:var(--surface)}
 #sheetList{display:flex;flex-direction:column;gap:4px}
 #sheetList a{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:center;min-height:50px;padding:6px 12px 6px 8px;border-radius:14px;text-decoration:none;color:var(--ink);font-weight:600}
@@ -140,6 +145,7 @@ table.cmp th{font-family:var(--display);font-weight:600}
 .dim{opacity:.22}
 .fin,.fout,.rise{opacity:.9}
 @media (prefers-reduced-motion:no-preference){
+  .prog i{transition:width .25s}
   .card,.seg button,nav a,.mission{transition:background-color .15s,border-color .15s}
   .spin{animation:spin 30s linear infinite;transform-box:fill-box;transform-origin:center}
   .ray{animation:dash 1.2s linear infinite}
@@ -479,9 +485,9 @@ table.cmp th{font-family:var(--display);font-weight:600}
 </section>
 </main>
 
-<div class="dock"><div class="wrap">
+<div class="dock"><div class="prog" aria-hidden="true"><i id="progBar"></i></div><div class="wrap">
   <button class="btn" id="prevBtn">Back</button>
-  <button class="where" id="whereBtn" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2.500" stroke-linecap="round"/></svg><span id="whereLbl"></span></button>
+  <button class="where" id="whereBtn" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-list" d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2.500" stroke-linecap="round"/><path class="i-down" d="M5 9l7 7 7-7" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><span id="whereLbl"></span></button>
   <button class="btn primary" id="nextBtn">Next</button>
 </div></div>
 

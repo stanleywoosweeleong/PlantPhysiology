@@ -119,6 +119,7 @@ function paintNav(){
 }
 function paintDock(){
   [...$("nav").children,...$("sheetList").querySelectorAll("a")].forEach(a=>{if(a.getAttribute("href")==="#"+VIEWS[cur])a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
+  $("progBar").style.width=(cur/(VIEWS.length-1)*100)+"%";
   $("prevBtn").disabled=cur===0;$("nextBtn").disabled=cur===VIEWS.length-1;
   $("prevBtn").textContent=S.ui.back;$("nextBtn").textContent=cur===0?S.ui.begin:S.ui.next;
   $("whereLbl").textContent=(cur>=1&&cur<=8?cur+". ":"")+S.views[cur][0];
@@ -127,18 +128,19 @@ function paintDock(){
 function route(){
   const h=(location.hash||"#start").slice(1);cur=Math.max(0,VIEWS.indexOf(h));
   VIEWS.forEach((v,i)=>{$("view-"+v).hidden=i!==cur});
-  paintDock();sheet(false);
+  paintDock();
+  if(!$("sheet").hidden){const c=$("sheetList").querySelector('[aria-current="page"]');if(c)c.scrollIntoView({block:"nearest"});}
   const a=$("nav").children[cur];if(a&&a.scrollIntoView)a.scrollIntoView({block:"nearest",inline:"center"});
   document.querySelectorAll("li.hit").forEach(l=>l.classList.remove("hit"));
   if(VIEWS[cur]==="sources"&&pendingRef){const li=$("ref-"+pendingRef);li.classList.add("hit");li.scrollIntoView({block:"center"});pendingRef=null;}
   else window.scrollTo(0,0);
 }
 window.addEventListener("hashchange",route);
-/* lesson menu: a sheet that slides over the page from the bottom bar */
+/* lesson menu, like a music player's queue: the list opens above the bottom bar, and Back and Next keep working while it is open */
 function sheet(open){
   const was=!$("sheet").hidden;if(open===was)return;
   $("sheet").hidden=$("sheetBack").hidden=!open;$("whereBtn").setAttribute("aria-expanded",open);
-  if(open){const a=$("sheetList").querySelector('[aria-current="page"]');if(a){a.focus();a.scrollIntoView({block:"nearest"});}}
+  if(open){const a=$("sheetList").querySelector('[aria-current="page"]');if(a)a.scrollIntoView({block:"nearest"});}
   else if(document.activeElement&&$("sheet").contains(document.activeElement))$("whereBtn").focus();
 }
 $("whereBtn").onclick=()=>sheet($("sheet").hidden);
