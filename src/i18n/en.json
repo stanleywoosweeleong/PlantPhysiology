@@ -1,0 +1,754 @@
+{
+ "h": {
+  "h1": "Plant science for farmers",
+  "h2": "A crop is a living factory. Come and run one.",
+  "h3": "Eight short lessons that follow the plant science chapter of the Form 5 agriculture syllabus (Sains Tumbuhan). Play with a living picture, read what it means on your farm, and finish a mission to earn a star.",
+  "h4": "The tools use simplified models with typical values. They teach the principle. They do not replace local advice, soil tests or leaf tests for your own crop. Every fact is linked to the published research it comes from.",
+  "h5": "Lesson 1",
+  "h6": "Know your plant: parts and plumbing",
+  "h7": "Every crop is built from the same few parts. Knowing what each part does, and which of two big groups your crop belongs to, explains a lot of everyday farm practice.",
+  "h8": "Plant explorer <span class=\"tag\">Tap a part</span>",
+  "h9": "Structure and function summarised from Esau's Plant Anatomy[[esau]], Taiz et al.[[taiz]] and Hetherington &amp; Woodward on stomata.[[hetherington]]",
+  "h10": "Monocot or dicot? <span class=\"tag\">Quick sorter</span>",
+  "h11": "Flowering crops fall into two groups. <b>Monocots</b> (monokotiledon) sprout with one seed leaf. <b>Dicots</b> (dikotiledon) sprout with two. The difference runs through the whole plant.[[esau]]",
+  "h12": "Monocot",
+  "h13": "Dicot",
+  "h14": "<b>Seed leaves</b>",
+  "h15": "One",
+  "h16": "Two",
+  "h17": "<b>Roots</b>",
+  "h18": "Many thin fibrous roots",
+  "h19": "One main taproot with branches",
+  "h20": "<b>Leaf veins</b>",
+  "h21": "Parallel",
+  "h22": "Branching net",
+  "h23": "<b>Flower parts</b>",
+  "h24": "In threes",
+  "h25": "In fours or fives",
+  "h26": "<b>Stem</b>",
+  "h27": "Pipes scattered, no cambium, does not thicken as wood",
+  "h28": "Pipes in a ring with cambium, can thicken every year",
+  "h29": "<b>Crops</b>",
+  "h30": "Rice, maize, sugarcane, oil palm, coconut, banana, ginger",
+  "h31": "Chilli, eggplant, beans, rubber, durian, papaya, cassava",
+  "h32": "Botanists now split the old dicot group further, but the two-group rule still works well for crops.[[apg]]",
+  "h33": "On the farm",
+  "h34": "<b>Grafting and budding</b> need cambium, so they work on dicot trees such as durian, mango and rubber, and not on palms.",
+  "h35": "<b>Palms have one growing point.</b> If the crown bud of an oil palm or coconut dies, the whole palm dies.",
+  "h36": "<b>Some weedkillers are selective.</b> Auxin-type products such as 2,4-D hit broadleaf (dicot) weeds much harder than grasses, which is why they can be used in rice and maize.[[grossmann]]",
+  "h37": "<b>Fibrous roots feed near the surface,</b> so monocot crops respond quickly to top-dressing and suffer quickly when the topsoil dries.",
+  "h38": "Lesson 2",
+  "h39": "Photosynthesis: how a leaf makes food",
+  "h40": "In photosynthesis (fotosintesis), leaves use sunlight to turn carbon dioxide from the air and water from the soil into sugar, and give off oxygen. Sugar is what builds grain, fruit, roots and tubers.",
+  "h41": "Leaf food-making simulator <span class=\"tag\">Illustrative model</span>",
+  "h42": "Curve shape after Marshall &amp; Biscoe[[marshall]]; light-use efficiency and temperature behaviour after Ehleringer &amp; Björkman[[ehleringer]] and Sage &amp; Kubien.[[sage]] Response to carbon dioxide after Ainsworth &amp; Long.[[ainsworth]] Full midday sun is about 2000 units (µmol of light per m² per second).",
+  "h43": "More light gives more sugar, but only up to a point. A single leaf fills up at well below full sun. After that, something else is holding it back: temperature, water, or nutrients such as nitrogen, which the leaf needs to build its sugar-making machinery.[[farquhar]][[evans]]",
+  "h44": "The green pigment chlorophyll catches the light. A leaf needs nitrogen and magnesium to build chlorophyll and iron to make it, so a pale leaf is a weak factory.[[marschner]] Carbon dioxide is the raw material. Air holds only about 0.04% of it, and in bright light that small supply is often what holds a leaf back.[[ainsworth]]",
+  "h45": "Crops come in two main types. <b>C3 crops</b> (rice, soybean, chilli, tomato, oil palm) do best in mild to warm weather. <b>C4 crops</b> (maize, sugarcane, sorghum, millet) have an extra pump that concentrates carbon dioxide inside the leaf, so they keep working in strong sun and heat.[[sage]][[ehleringer]]",
+  "h46": "Even a healthy crop turns only a few percent of the sunlight it receives into plant material, so every lost leaf-day counts.[[zhu]]",
+  "h47": "On the farm",
+  "h48": "Plant at a spacing that lets the canopy close quickly but does not leave lower leaves in deep shade.",
+  "h49": "Protect leaves from pests and disease. Damaged leaf area is lost factory floor.",
+  "h50": "Pale leaves short of nitrogen cannot use the light they receive.",
+  "h51": "In open, hot, sunny fields C4 crops such as maize and sugarcane make the most of the light.",
+  "h52": "In a closed greenhouse, still air can run short of carbon dioxide by midday. Ventilate.",
+  "h53": "Lesson 3",
+  "h54": "Respiration: how the plant spends its sugar",
+  "h55": "Making sugar is only half the story. Every living cell burns sugar with oxygen to get energy for growth and upkeep. This is respiration (respirasi), and it runs day and night.",
+  "h56": "One day's sugar budget <span class=\"tag\">Illustrative model</span>",
+  "h57": "A 12-hour day and 12-hour night for a C3 crop such as rice. Whole-plant respiration is scaled so that it falls in the range reported by Amthor[[amthor]], with the temperature response from Atkin &amp; Tjoelker.[[atkin]] Units are relative.",
+  "h58": "Only green parts in the light make sugar. Roots, stems, flowers, fruit and seeds all spend it. Over a season a crop uses a large share of the sugar it makes, often a third to a half, just to stay alive and build new tissue.[[amthor]]",
+  "h59": "A plant grows only when it makes more than it spends. The light level where the two are equal is the <b>break-even point</b> (titik keseimbangan). You can see it on the chart in Lesson 2, where the curve crosses zero.",
+  "h60": "Respiration speeds up with warmth, roughly doubling for every 10 °C over the normal range.[[atkin]] Photosynthesis stops at sunset but respiration does not, so warm nights are costly. In a long-running rice trial, grain yield fell about 10% for each 1 °C rise in night temperature.[[peng]]",
+  "h61": "Roots respire too, and they need oxygen from air spaces in the soil. In waterlogged or compacted soil they run short of energy and stop taking up water and nutrients.[[bailey]]",
+  "h62": "On the farm",
+  "h63": "Keep soil open and drained so roots can breathe. Raised beds help in wet seasons.",
+  "h64": "Avoid heavy shade and crowding. Leaves below the break-even light cost the plant more than they earn.",
+  "h65": "Harvested fruit, vegetables and grain are still alive and still burning sugar. Cool, shaded storage slows the loss.[[taiz]]",
+  "h66": "Expect lower yields in seasons with hot nights, and choose varieties bred for them where available.",
+  "h67": "Lesson 4",
+  "h68": "Water: getting it in, and letting it go",
+  "h69": "Roots take water in by osmosis (penyerapan). Almost all of it then passes straight through the plant and evaporates from the leaves (transpirasi). That stream cools the leaf and carries nutrients up from the roots.",
+  "h70": "Root cell in soil water <span class=\"tag\">Osmosis</span>",
+  "h71": "A teaching sketch of one cell. Plant water relations after Taiz et al.[[taiz]]; salt effects after Munns &amp; Tester.[[munns]]",
+  "h72": "Air drying-power meter <span class=\"tag\">FAO-56 formula</span>",
+  "h73": "Calculated with the saturation vapour pressure equation in FAO Irrigation and Drainage Paper 56.[[fao56]] The coloured bands are rules of thumb for teaching. The comfortable range differs between crops.[[grossiord]]",
+  "h74": "Water moves through root cell membranes towards the side with more dissolved material. Root cells are normally richer in dissolved sugars and salts than the soil water, so water flows in and keeps the cells firm.[[maurel]][[taiz]] If the soil water becomes saltier than the root, the flow stops or reverses and the plant wilts in wet soil.[[munns]]",
+  "h75": "Water leaves through tiny pores called <b>stomata</b>. The same pores let carbon dioxide in. So the plant faces a trade: open pores to feed, or closed pores to save water. It cannot do both.[[buckley]][[taiz]]",
+  "h76": "Evaporation from the leaf pulls water up from the roots in unbroken threads inside the stem. No pump is needed. If the soil is too dry, the threads break and the leaf wilts.[[tyree]]",
+  "h77": "How hard the air pulls depends on its <b>drying power</b> (vapour pressure deficit, VPD): hot, dry air pulls hard; cool, humid air barely pulls. Wind and bright sun increase the pull further. When the pull is too strong the plant closes its pores and stops growing, even in wet soil.[[grossiord]]",
+  "h78": "On the farm",
+  "h79": "Never pile fertiliser against the stem or roots, and water it in. A strong fertiliser solution pulls water out of root cells. This is fertiliser burn.",
+  "h80": "Irrigate before the hottest part of the day, so the plant enters the afternoon with a full supply.",
+  "h81": "Midday leaf rolling or wilting in moist soil is the air, not the soil. Shade nets, windbreaks and mulch help.",
+  "h82": "In still, humid weather, calcium delivery to fruit slows down because calcium only travels with the water stream. This is one cause of blossom-end rot and tip burn.[[white]]",
+  "h83": "Very humid air keeps leaves wet and favours fungal disease. Open the canopy for airflow.",
+  "h84": "Lesson 5",
+  "h85": "Transport: moving sugar to where it is needed",
+  "h86": "A plant has two sets of pipes. One carries water up. The other carries sugar from the leaves to every part that cannot feed itself. Moving sugar is called translocation (translokasi).",
+  "h87": "Leaves and fruit: who gets the sugar? <span class=\"tag\">Illustrative model</span>",
+  "h88": "Assumes each leaf supplies one unit of sugar, roots and shoots take 30%, and a fruit needs two units to reach full size. Real figures differ for every crop. The principle follows Lemoine et al.[[lemoine]] and Smith et al.[[smith]]",
+  "h89": "<b>Xylem</b> carries water and minerals one way, from roots to leaves, pulled by evaporation. <b>Phloem</b> carries sugar, mostly as sucrose, in whichever direction it is needed.[[taiz]]",
+  "h90": "Mature leaves are the <b>sources</b>. Roots, shoot tips, flowers, fruit, seeds and tubers are the <b>sinks</b>. Leaves load sugar into the phloem, water follows by osmosis, and the pressure pushes the sugary sap towards the sinks, where it is unloaded.[[knoblauch]]",
+  "h91": "Sinks compete. Yield depends on both how much sugar the leaves make and how it is shared out among the parts you harvest.[[lemoine]][[smith]]",
+  "h92": "On the farm",
+  "h93": "<b>Thin fruit</b> when a tree sets more than its leaves can feed. You get fewer, larger fruits.",
+  "h94": "<b>Protect the leaves nearest the fruit</b> during filling. They supply most of its sugar.",
+  "h95": "<b>Marcotting (air layering)</b> works because removing a ring of bark cuts the phloem. Sugar and hormones collect above the cut and new roots form there.",
+  "h96": "<b>Ring damage to the bark</b> from tools, wire or animals starves the roots and can kill a tree, even though water still moves up.",
+  "h97": "<b>Remove suckers and water shoots</b> you do not want. They are sinks that take sugar from the crop.",
+  "h98": "Lesson 6",
+  "h99": "Nutrients: what the plant eats",
+  "h100": "Plants need 17 elements. Three come from air and water. The other fourteen come from the soil, and a shortage of any single one limits the whole crop.",
+  "h101": "The barrel: what is holding your yield back? <span class=\"tag\">Law of the minimum</span>",
+  "h102": "An element is called essential when the plant cannot complete its life without it and no other element can take its place.[[arnon]] Nickel was the last to join the list.[[brown]]",
+  "h103": "The old <b>law of the minimum</b> says yield is set by the nutrient in shortest supply, like a barrel that can only fill to its shortest stave.[[ploeg]] It is a simplification, because nutrients also affect one another, but it is a good first rule.",
+  "h104": "Soil pH changes how much of each nutrient the roots can reach. The popular chart of nutrient availability against pH is a rough guide only, so a soil test is worth more than the chart.[[hartemink]]",
+  "h105": "On the farm",
+  "h106": "Find the shortest stave before buying fertiliser. Extra nitrogen will not fix a potassium shortage.",
+  "h107": "Look at <b>where</b> symptoms appear. Some nutrients can move inside the plant, so the plant strips old leaves to feed new ones. Others cannot move, so young leaves suffer first.[[marschner]]",
+  "h108": "Symptoms can look like disease, herbicide damage or waterlogging. Confirm with a soil or leaf test.",
+  "h109": "Symptom finder <span class=\"tag\">Where does it show first?</span>",
+  "h110": "Typical symptoms summarised from Marschner's Mineral Nutrition of Higher Plants[[marschner]] and Taiz et al.[[taiz]] The leaf drawings are simplified. Appearance varies with crop and variety.",
+  "h111": "Lesson 7",
+  "h112": "Hormones: the plant's internal messages",
+  "h113": "Plants have no nerves. They send chemical messages instead. Five classic hormones decide when to grow, branch, ripen, rest or shut down.[[santner]][[davies]]",
+  "h114": "Pick a farm practice. See which message you are sending. <span class=\"tag\">Tap to try</span>",
+  "h115": "On the farm",
+  "h116": "Many things farmers have always done, such as pruning, pinching and ripening rooms, work by changing hormone balance.",
+  "h117": "Keep ripe or damaged fruit away from produce you want to store. The ripening gas ethylene spreads through the air.[[barry]]",
+  "h118": "Commercial growth regulators are concentrated hormones. Follow the label rate and timing exactly.",
+  "h119": "Lesson 8",
+  "h120": "Stress: when the factory slows down",
+  "h121": "Drought, heat, flooding, salt and deep shade all cut yield, often before you can see anything wrong. Knowing what the plant is doing helps you act early.",
+  "h122": "Salt and yield calculator <span class=\"tag\">Maas–Hoffman model</span>",
+  "h123": "Salinity is the electrical conductivity of a saturated soil extract. Each crop tolerates salt up to a threshold, then loses a fixed share of yield for every extra unit. Thresholds and slopes are from Maas &amp; Hoffman[[maas]] as tabulated in FAO Irrigation and Drainage Paper 29.[[fao29]] Real losses also depend on climate, soil and variety.",
+  "h124": "Check yourself",
+  "h125": "Field quiz",
+  "h126": "Questions from all eight lessons. Tap an answer to see whether it is right and why.",
+  "h127": "Where the facts come from",
+  "h128": "Sources",
+  "h129": "Numbers in the lessons point to this list of published research and reference works.",
+  "h130": "Monocot",
+  "h131": "Dicot",
+  "h132": "Next crop",
+  "h133": "C3 crop (rice, chilli)",
+  "h134": "C4 crop (maize, sugarcane)",
+  "h135": "Sunlight on the leaf",
+  "h136": "Leaf temperature",
+  "h137": "Carbon dioxide in the air",
+  "h138": "Average daylight on the leaf",
+  "h139": "Day temperature",
+  "h140": "Night temperature",
+  "h141": "Salts and fertiliser in the soil water",
+  "h142": "Air temperature",
+  "h143": "Relative humidity",
+  "h144": "Healthy leaves (sources)",
+  "h145": "Fruits on the plant (sinks)",
+  "h146": "Soil salinity",
+  "h147": "Start again",
+  "h148": "Which group does this crop belong to?",
+  "h149": "Sugar-making rate",
+  "h150": "Sugar kept for growth and yield",
+  "h151": "Drying power of the air (VPD)",
+  "h152": "Size each fruit can reach",
+  "h153": "Yield the crop can reach",
+  "h154": "Expected yield compared with non-salty soil",
+  "h155": "Your score",
+  "brand": "Crop Physiology Field School",
+  "startBtn": "Start lesson 1",
+  "note": "<b>How this material was prepared.</b> The choice and order of topics follow chapter 1 (Sains Tumbuhan) of the Malaysian KSSM Pertanian Tingkatan 5 syllabus. Scientific facts and equations are not owned by anyone, but the credit for discovering them is, so each one is cited. The pictures and charts are drawn by this app from simple equations and published parameter values, and are labelled as illustrative where they simplify.",
+  "cropLbl": "Crop",
+  "mono": "Monocot",
+  "di": "Dicot"
+ },
+ "j": {
+  "ui": {
+   "back": "Back",
+   "next": "Next",
+   "begin": "Begin",
+   "lessonOf": "Lesson {n} of 8",
+   "progress": "{n} of 8 missions complete",
+   "mission": "Mission: ",
+   "missionDone": "Mission complete. ",
+   "cardDone": "★ Mission complete",
+   "toast": "Mission complete! You earned a star.",
+   "seeSource": "See source {n}"
+  },
+  "views": [
+   [
+    "Start"
+   ],
+   [
+    "The plant",
+    "Parts, plumbing, monocots and dicots"
+   ],
+   [
+    "Photosynthesis",
+    "How a leaf makes food"
+   ],
+   [
+    "Respiration",
+    "How the plant spends its sugar"
+   ],
+   [
+    "Water",
+    "Getting it in and letting it go"
+   ],
+   [
+    "Transport",
+    "Moving sugar to fruit and roots"
+   ],
+   [
+    "Nutrients",
+    "What the plant eats, and hunger signs"
+   ],
+   [
+    "Hormones",
+    "The messages behind pruning and ripening"
+   ],
+   [
+    "Stress",
+    "Drought, heat, flood, salt and shade"
+   ],
+   [
+    "Quiz"
+   ],
+   [
+    "Sources"
+   ]
+  ],
+  "missions": {
+   "plant": "Sort 5 crops in a row without a mistake.",
+   "light": "Push a C3 leaf above 30. Light alone will not get you there.",
+   "respiration": "Keep at least 75% of the day's sugar.",
+   "water": "It is a hot day. Set 34 °C or more and still get the needle into the green band.",
+   "transport": "Grow at least 12 fruits, all at full size.",
+   "nutrients": "Fill the barrel to the brim.",
+   "hormones": "Try all seven farm practices.",
+   "stress": "Find the salinity where rice loses half its yield."
+  },
+  "hero": {
+   "light": "light",
+   "co2": "CO₂ in",
+   "o2": "O₂ out",
+   "water1": "water and",
+   "water2": "minerals up",
+   "sugar": "sugar down"
+  },
+  "parts": [
+   [
+    "Root",
+    "Root (akar)",
+    "Anchors the plant and takes up water and dissolved minerals, mostly through fine root hairs just behind the growing tips. Some roots store food, as in cassava and sweet potato.",
+    "On the farm: the young fine roots do most of the feeding, so avoid cutting them when weeding or tilling. Hard, compacted or waterlogged soil stops them growing."
+   ],
+   [
+    "Stem",
+    "Stem (batang)",
+    "Holds the leaves up to the light and carries water up and sugar down. Some stems store food, as in sugarcane and the underground stems of ginger.",
+    "On the farm: borers, wounds and tight ties interrupt the pipes inside, so everything above the damage suffers."
+   ],
+   [
+    "Leaf",
+    "Leaf (daun)",
+    "The food factory. Green chlorophyll catches light to make sugar. Leaves also breathe and lose water.",
+    "On the farm: yield follows healthy leaf area. Old yellow leaves have lost their chlorophyll and contribute little."
+   ],
+   [
+    "Flower",
+    "Flower and fruit (bunga)",
+    "The reproductive organ. Pollen from the male part (anther) must reach the female part (stigma) before fruit and seed can form.",
+    "On the farm: no pollination, no fruit. Protect pollinating insects and avoid spraying insecticide on open flowers."
+   ],
+   [
+    "Stomata",
+    "Stomata",
+    "Tiny pores, mostly on the underside of leaves. Each has two guard cells that swell to open the pore and go limp to close it. Carbon dioxide enters and water vapour leaves through them.",
+    "On the farm: pores close in drought and darkness. Many leaf sprays work better when they reach the underside."
+   ],
+   [
+    "Xylem",
+    "Xylem",
+    "Hollow tubes of dead cells that carry water and minerals one way, from roots to leaves. Their thick walls also give stems and wood their strength.",
+    "On the farm: wilt diseases block these tubes, which is why a plant can wilt in wet soil."
+   ],
+   [
+    "Phloem",
+    "Phloem",
+    "Living tubes that carry sugar from the leaves to roots, shoots, flowers and fruit. In trees they lie just under the bark.",
+    "On the farm: cutting a ring of bark cuts the phloem. This is used on purpose in marcotting, and by accident it can kill a tree."
+   ],
+   [
+    "Cambium",
+    "Cambium",
+    "A thin layer of dividing cells between xylem and phloem. It adds new pipes each year and makes dicot stems thicker. Monocots lack it.",
+    "On the farm: a graft takes only when the cambium of scion and rootstock touch. Line them up carefully."
+   ],
+   [
+    "Epidermis",
+    "Epidermis",
+    "The plant's skin, a single layer of cells covered with a waxy coat that keeps water in and germs out.",
+    "On the farm: wounds are open doors for disease. The waxy coat makes spray bead up, so a wetting agent helps it spread."
+   ]
+  ],
+  "sort": {
+   "choose": "Choose a group.",
+   "correct": "Correct.",
+   "notQuite": "Not quite.",
+   "isM": "It is a monocot.",
+   "isD": "It is a dicot.",
+   "score": "{ok} right out of {n}. Current streak: {s}.",
+   "crops": [
+    [
+     "Rice (padi)",
+     "A grass: fibrous roots and narrow leaves with parallel veins."
+    ],
+    [
+     "Chilli (cili)",
+     "Net-veined leaves, a taproot and flower parts in fives."
+    ],
+    [
+     "Oil palm (kelapa sawit)",
+     "Palms have a single growing point, fibrous roots and no cambium."
+    ],
+    [
+     "Rubber (getah)",
+     "A woody trunk that thickens every year thanks to its cambium."
+    ],
+    [
+     "Banana (pisang)",
+     "Its trunk is really a roll of leaf bases. The true stem is underground."
+    ],
+    [
+     "Durian",
+     "A woody, branching tree that can be grafted."
+    ],
+    [
+     "Maize (jagung)",
+     "A grass, like rice and sugarcane."
+    ],
+    [
+     "Groundnut (kacang tanah)",
+     "A legume. The seed splits into two halves, the two seed leaves."
+    ],
+    [
+     "Ginger (halia)",
+     "Parallel-veined leaves rising from an underground stem."
+    ],
+    [
+     "Papaya (betik)",
+     "Broad, net-veined, hand-shaped leaves."
+    ],
+    [
+     "Pineapple (nanas)",
+     "Long, parallel-veined leaves in a rosette."
+    ],
+    [
+     "Eggplant (terung)",
+     "Same family as chilli and tomato."
+    ],
+    [
+     "Coconut (kelapa)",
+     "A palm, like oil palm."
+    ],
+    [
+     "Cassava (ubi kayu)",
+     "A woody shrub with net-veined, hand-shaped leaves."
+    ],
+    [
+     "Lemongrass (serai)",
+     "A grass."
+    ],
+    [
+     "Long bean (kacang panjang)",
+     "A legume, like groundnut and soybean."
+    ]
+   ]
+  },
+  "ps": {
+   "fullSun": "{p}% of full sun",
+   "todayAir": " (today's air)",
+   "axisX": "Sunlight on the leaf (µmol m⁻² s⁻¹)",
+   "axisY": "Sugar-making rate",
+   "c3": "C3 crop",
+   "c4": "C4 crop",
+   "breakEven": "break-even",
+   "unit": "µmol CO₂ per m² per second",
+   "sugar": "sugar",
+   "noSugar": "no spare sugar",
+   "mNeg": "The leaf is using more sugar than it makes. It is below its break-even point: too dark, or too hot, to grow.",
+   "mLight": "Light is the limit here. More light would give more food. This is what shaded lower leaves experience.",
+   "mFilling": "The leaf is starting to fill up. Extra light now gives a smaller and smaller gain.",
+   "mFull": "The leaf is full. More light will not help. Carbon dioxide, temperature, water or nutrients now set the pace.",
+   "be": "Break-even light for this leaf is about {x} units.",
+   "far": "The temperature is far from this crop type's comfort zone, which pulls the whole curve down.",
+   "co2c3": "Extra carbon dioxide lifts a C3 leaf a lot.",
+   "co2c4": "Extra carbon dioxide does little for a C4 leaf, which already concentrates its own.",
+   "betterC4": "A C4 crop would do better in these conditions.",
+   "betterC3": "A C3 crop would do better in these conditions."
+  },
+  "rs": {
+   "day": "Day",
+   "night": "Night",
+   "kept": "Kept",
+   "burnDay": "Burned by day",
+   "burnNight": "Burned at night",
+   "made": "Made",
+   "unit": "units ({p}% of what was made)",
+   "mNeg": "The plant spent more than it made today. It is living off its reserves and cannot grow.",
+   "mMain": "Each cube is a share of the day's sugar. Respiration burned {p}% of it.",
+   "warm": "The warm night is expensive. Lower the night temperature and watch the red cubes disappear.",
+   "dull": "In dull light the leaf makes little, so the fixed running costs take a bigger share.",
+   "hot": "At this day temperature the leaf makes less and spends more."
+  },
+  "os": {
+   "levels": [
+    "Very little",
+    "Low",
+    "Same as the cell",
+    "High",
+    "Very high"
+   ],
+   "rootCell": "root cell",
+   "store": "water store",
+   "in": "water in",
+   "out": "water out",
+   "sFirm": "Firm cell, upright plant",
+   "sBal": "Balanced, plant goes limp",
+   "sLimp": "Limp cell, drooping plant",
+   "sShrunk": "Shrunken cell, wilted plant",
+   "mFirm": "The soil water is more dilute than the cell, so water moves in. The cell swells against its wall and becomes firm. Firm cells hold leaves and soft stems upright.",
+   "mBal": "Soil water and cell are about equally concentrated. Water moves in and out at the same rate, so there is no net gain. The plant cannot take up the extra water it needs on a hot day.",
+   "mOut": "The soil water is more concentrated than the cell, so water is pulled out. The cell contents shrink away from the wall and the plant wilts even though the soil is wet. This is what too much fertiliser or salty water does to roots."
+  },
+  "vp": {
+   "mWeak": "Weak pull. The water stream through the plant is slow, leaves stay damp, and calcium delivery to fruit and young leaves drops. Watch for fungal disease.",
+   "mOk": "Comfortable. Pores can stay open, so the plant feeds and cools itself well, provided the soil has water.",
+   "mStrong": "Strong pull. The crop uses water fast. Many crops begin to close their pores around midday, which slows growth.",
+   "mVery": "Very strong pull. Most crops close their pores to survive. Food-making stops and leaves heat up, even if the soil is wet.",
+   "open": "Pore open",
+   "closing": "Pore closing",
+   "shut": "Pore shut",
+   "rush": "water rushing out",
+   "vapour": "water vapour out",
+   "none": "no water out, no CO₂ in",
+   "hardly": "hardly any water out",
+   "surface": "leaf surface, magnified"
+  },
+  "tr": {
+   "unit": "% of full size",
+   "total": "Total harvest is worth about {x} full-size fruits.",
+   "mMany": "There are too many fruits for the leaf area, so all of them stay small. Thinning some would give larger fruit for nearly the same total weight.",
+   "mNear": "The leaves cannot quite fill every fruit. A little thinning, or healthier leaves, would bring them to full size.",
+   "mSurplus": "The leaves make far more sugar than these fruits can take. The surplus goes to roots, shoots and storage, and the plant could carry more fruit.",
+   "mBal": "Leaves and fruit are in balance. Ripe red fruit all round."
+  },
+  "barrel": {
+   "staves": [
+    "Nitrogen",
+    "Phosphorus",
+    "Potassium",
+    "Water",
+    "Sunlight"
+   ],
+   "ofNeed": "{v}% of need",
+   "unit": "% of potential",
+   "full": "Nothing is short. The barrel is full and the crop can reach its full potential.",
+   "several": "Several staves are equally short.",
+   "shortest": "{name} is the shortest stave, so the yield leaks out there.",
+   "rest": "Adding more of anything else will not raise yield until this is fixed."
+  },
+  "sym": {
+   "filters": [
+    "Show all",
+    "Older, lower leaves first",
+    "Young, upper leaves first",
+    "Growing tips and fruit"
+   ],
+   "why": {
+    "old": "This nutrient can move inside the plant, so old leaves are stripped to feed new growth.",
+    "young": "This nutrient cannot move much once it is in a leaf, so new growth goes short first.",
+    "tip": "This nutrient travels only with the water stream and cannot be re-used, so the newest, fastest-growing parts suffer."
+   },
+   "items": [
+    [
+     "Nitrogen",
+     "Whole leaf turns pale green then yellow, starting with the oldest leaves. Plants are small and thin."
+    ],
+    [
+     "Phosphorus",
+     "Stunted plants with dark, dull green leaves. Older leaves may turn purple or bronze. Maturity is delayed."
+    ],
+    [
+     "Potassium",
+     "Edges and tips of older leaves turn yellow, then brown and scorched. Weak stems, more lodging."
+    ],
+    [
+     "Magnesium",
+     "Older leaves yellow between the veins while the veins stay green."
+    ],
+    [
+     "Sulfur",
+     "Even pale yellowing like nitrogen shortage, but it shows on the young leaves first."
+    ],
+    [
+     "Iron",
+     "Young leaves turn yellow to almost white between sharply green veins. Common on high-pH soils."
+    ],
+    [
+     "Manganese",
+     "Yellowing between veins on younger leaves, often with small dead spots."
+    ],
+    [
+     "Zinc",
+     "Small, narrow leaves and short internodes, so shoots look bunched like a rosette."
+    ],
+    [
+     "Copper",
+     "Young leaf tips wilt, twist or die back. Poor grain set in cereals."
+    ],
+    [
+     "Calcium",
+     "Growing points and young leaf edges die. Blossom-end rot in tomato and pepper, tip burn in leafy vegetables."
+    ],
+    [
+     "Boron",
+     "Growing tips die, stems and fruit crack or go hollow, flowers drop and fruit set is poor."
+    ],
+    [
+     "Molybdenum",
+     "Looks like nitrogen shortage, especially in legumes. Narrow, strap-like leaves (whiptail) in cauliflower."
+    ]
+   ]
+  },
+  "hor": {
+   "hormones": [
+    [
+     "Auxin",
+     "Made in shoot tips and young leaves. Tells cells to lengthen, starts new roots, and keeps side buds asleep."
+    ],
+    [
+     "Cytokinin",
+     "Made mostly in roots. Drives cell division, wakes side buds and keeps leaves green for longer."
+    ],
+    [
+     "Gibberellin",
+     "Makes stems stretch, wakes seeds from dormancy and can enlarge fruit."
+    ],
+    [
+     "Abscisic acid (ABA)",
+     "The stress signal. Closes leaf pores when water is short and keeps seeds and buds dormant."
+    ],
+    [
+     "Ethylene",
+     "A gas. Triggers ripening in fruit such as banana, mango and tomato, and speeds leaf and fruit drop."
+    ]
+   ],
+   "prac": [
+    [
+     "Pinching out the shoot tip",
+     "Removing the tip removes the main source of auxin. Side buds are released and the plant becomes bushier, helped by cytokinin from the roots."
+    ],
+    [
+     "Dipping cuttings in rooting powder",
+     "Rooting powders contain a form of auxin, which tells the cut stem to start new roots."
+    ],
+    [
+     "Ripening bananas next to ripe fruit",
+     "Ripe fruit gives off ethylene gas, which switches on ripening in the fruit beside it."
+    ],
+    [
+     "Crop wilts and closes up in a dry spell",
+     "Drying roots and leaves make ABA, which closes the leaf pores to save water."
+    ],
+    [
+     "Spraying grapes to get larger berries",
+     "Gibberellin sprays lengthen the bunch and enlarge the berries of seedless grapes."
+    ],
+    [
+     "Soaking hard-to-sprout seed",
+     "Gibberellin tells the seed to break down its stored food and start growing. ABA does the opposite."
+    ],
+    [
+     "Healthy roots keep leaves green longer",
+     "Roots send cytokinin up to the leaves, which delays yellowing. Damaged roots mean early leaf ageing."
+    ]
+   ]
+  },
+  "stress": {
+   "act": "Act:",
+   "items": [
+    [
+     "Drought",
+     "The first response is closing the leaf pores. That saves water but stops food-making, so growth slows long before leaves wilt.",
+     "mulch, irrigate at flowering and grain or fruit fill first, control weeds that compete for water."
+    ],
+    [
+     "Heat",
+     "High temperature damages the food-making machinery and makes the plant burn sugar faster than it earns it. Pollen is the weakest link.",
+     "adjust planting date, keep the crop well watered so it can cool itself, use tolerant varieties."
+    ],
+    [
+     "Flooding",
+     "Roots need oxygen. In waterlogged soil they suffocate within days, and then they cannot take up water or nutrients, so a flooded crop can look droughted and hungry.",
+     "drainage, raised beds, and nitrogen top-up after the water has gone."
+    ],
+    [
+     "Salt",
+     "Salt in the soil holds on to water, so roots struggle to drink. Later, salt builds up in the leaves and poisons them from the edges inward.",
+     "test irrigation water, leach salts with good water where drainage allows, choose tolerant crops."
+    ],
+    [
+     "Too little light",
+     "Seedlings kept in the dark or deep shade grow tall, thin and pale as they stretch to find light. They are weak and fall over easily. This is etiolation.",
+     "give nursery seedlings enough light, thin them early, and harden them in stronger light before transplanting."
+    ]
+   ]
+  },
+  "sal": {
+   "crops": [
+    "Bean",
+    "Onion",
+    "Lettuce",
+    "Maize",
+    "Potato",
+    "Sugarcane",
+    "Cabbage",
+    "Tomato",
+    "Rice (paddy)",
+    "Groundnut",
+    "Soybean",
+    "Wheat",
+    "Cotton",
+    "Barley"
+   ],
+   "axisX": "Soil salinity (dS/m)",
+   "axisY": "Yield (%)",
+   "mOk": "{crop} tolerates salt up to about {t} dS/m. No loss is expected yet.",
+   "mLoss": "Above {t} dS/m, {cropl} loses about {s}% of yield for each extra dS/m.",
+   "mNone": "At this salinity the model predicts no harvest for {cropl}.",
+   "zero": "Predicted yield reaches zero near {z} dS/m."
+  },
+  "quiz": {
+   "correct": "Correct.",
+   "notQuite": "Not quite.",
+   "score": "correct of {d} answered ({n} questions)",
+   "ranks": [
+    "Master grower. You know how a crop works.",
+    "Skilled grower. Revisit the lessons you missed.",
+    "Seedling. Go through the lessons again and try once more."
+   ],
+   "items": [
+    [
+     "Why can a durian tree be grafted but an oil palm cannot?",
+     [
+      "Durian has cambium and the palm does not",
+      "Palms have no leaves",
+      "Durian has fibrous roots"
+     ],
+     "A graft joins where the cambium of the two pieces meets. Monocots such as palms have no cambium."
+    ],
+    [
+     "A leaf in full midday sun is already 'full' of light. What is most likely to raise its food-making now?",
+     [
+      "Even more light",
+      "Fixing a water, nutrient or carbon dioxide shortage",
+      "Removing neighbouring plants"
+     ],
+     "Once light is no longer the limit, another factor sets the pace."
+    ],
+    [
+     "Which crop keeps working best in strong sun and heat?",
+     [
+      "Rice (C3)",
+      "Chilli (C3)",
+      "Maize (C4)"
+     ],
+     "C4 crops concentrate carbon dioxide in the leaf, which suits heat and bright light."
+    ],
+    [
+     "Two seasons have the same sunshine, but in one the nights are much warmer. What happens to yield?",
+     [
+      "It rises, because warm is good",
+      "It falls, because more sugar is burned at night",
+      "No change"
+     ],
+     "Respiration runs all night and speeds up with warmth, so less sugar is left for grain or fruit."
+    ],
+    [
+     "A farmer drops a handful of fertiliser right at the base of a seedling. Next day it has wilted. Why?",
+     [
+      "The strong solution pulled water out of the roots",
+      "The fertiliser blocked the sunlight",
+      "The seedling grew too fast"
+     ],
+     "Water moves towards the more concentrated side. A very strong fertiliser solution draws water out of root cells."
+    ],
+    [
+     "The soil is moist, but at 2 pm on a hot, dry, windy day the crop wilts. Why?",
+     [
+      "The air is pulling water out faster than roots can supply it",
+      "The roots have died",
+      "The crop needs nitrogen"
+     ],
+     "Hot, dry, moving air has high drying power. The plant closes its pores and may still wilt for a few hours."
+    ],
+    [
+     "In marcotting, a ring of bark is removed from a branch. Why do roots form above the cut?",
+     [
+      "Water collects there",
+      "Sugar moving down the phloem collects there",
+      "The xylem is cut"
+     ],
+     "The bark holds the phloem. Sugar and hormones coming down from the leaves pile up above the ring."
+    ],
+    [
+     "A tree is carrying far more fruit than its leaves can feed. What is the result?",
+     [
+      "Many small fruits",
+      "A few giant fruits",
+      "More leaves"
+     ],
+     "Fruits are sinks that compete for the same sugar supply. Thinning gives fewer, larger fruits."
+    ],
+    [
+     "The oldest leaves are yellowing first while the top stays green. Which shortage fits best?",
+     [
+      "Iron",
+      "Nitrogen",
+      "Calcium"
+     ],
+     "Nitrogen can move, so the plant takes it from old leaves to feed new ones."
+    ],
+    [
+     "You apply plenty of nitrogen but potassium is very low. What happens to yield?",
+     [
+      "It rises in step with nitrogen",
+      "It stays held back by potassium",
+      "It doubles"
+     ],
+     "The law of the minimum: the shortest stave sets the level."
+    ],
+    [
+     "Why does one ripe mango speed up the ripening of the others in the box?",
+     [
+      "It releases ethylene gas",
+      "It warms the box",
+      "It uses up the oxygen"
+     ],
+     "Ethylene is a gas hormone that switches on ripening."
+    ],
+    [
+     "Seedlings raised in a dark corner are tall, thin and pale. What went wrong?",
+     [
+      "Too much water",
+      "Too little light",
+      "Too much fertiliser"
+     ],
+     "Without enough light, seedlings stretch and make little chlorophyll. This is etiolation."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,489 @@
+/* Crop Physiology Field School: app logic. PACKS (language packs) is injected above this file by build.py. */
+(function(){
+"use strict";
+const $=id=>document.getElementById(id);
+const NS="http://www.w3.org/2000/svg";
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const calm=!!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches);
+const root=document.documentElement;
+const fill=(s,o)=>s.replace(/\{(\w+)\}/g,(m,k)=>o[k]!=null?o[k]:m);
+
+/* ---------- language ---------- */
+let lang=(function(){const s=store.get("cpfs-lang",null);if(PACKS[s])return s;
+  const n=((navigator.languages&&navigator.languages[0])||navigator.language||"en").toLowerCase();
+  return n.startsWith("zh")?"zh":(n.startsWith("ms")||n.startsWith("id"))?"ms":"en";})();
+let S=PACKS[lang].j,H=PACKS[lang].h;
+
+/* ---------- theme ---------- */
+const SUN='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="var(--sunny)"/><g stroke="var(--sunny)" stroke-width="2" stroke-linecap="round"><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></g></svg>';
+const MOON='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z" fill="var(--ink)"/></svg>';
+function isDark(){const t=root.getAttribute("data-theme");return t?t==="dark":!!(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches);}
+function paintTheme(){$("themeBtn").innerHTML=isDark()?SUN:MOON;}
+(function(){const t=store.get("cpfs-theme",null);if(t==="dark"||t==="light")root.setAttribute("data-theme",t);paintTheme();})();
+$("themeBtn").onclick=()=>{const t=isDark()?"light":"dark";root.setAttribute("data-theme",t);store.set("cpfs-theme",t);paintTheme();};
+
+/* ---------- references (kept in their original language) ---------- */
+const REFS=[
+ ["esau","Evert RF (2006). <i>Esau's Plant Anatomy: Meristems, Cells, and Tissues of the Plant Body</i>, 3rd edition. Wiley, Hoboken, NJ.","10.1002/0470047380"],
+ ["taiz","Taiz L, Zeiger E, Møller IM, Murphy A (2015). <i>Plant Physiology and Development</i>, 6th edition. Sinauer Associates, Sunderland, MA.",""],
+ ["hetherington","Hetherington AM, Woodward FI (2003). The role of stomata in sensing and driving environmental change. <i>Nature</i> 424: 901–908.","10.1038/nature01843"],
+ ["apg","The Angiosperm Phylogeny Group (2016). An update of the Angiosperm Phylogeny Group classification for the orders and families of flowering plants: APG IV. <i>Botanical Journal of the Linnean Society</i> 181: 1–20.","10.1111/boj.12385"],
+ ["grossmann","Grossmann K (2010). Auxin herbicides: current status of mechanism and mode of action. <i>Pest Management Science</i> 66: 113–120.","10.1002/ps.1860"],
+ ["farquhar","Farquhar GD, von Caemmerer S, Berry JA (1980). A biochemical model of photosynthetic CO₂ assimilation in leaves of C₃ species. <i>Planta</i> 149: 78–90.","10.1007/BF00386231"],
+ ["evans","Evans JR (1989). Photosynthesis and nitrogen relationships in leaves of C₃ plants. <i>Oecologia</i> 78: 9–19.","10.1007/BF00377192"],
+ ["marschner","Marschner P, editor (2012). <i>Marschner's Mineral Nutrition of Higher Plants</i>, 3rd edition. Academic Press, London.","10.1016/C2009-0-63043-9"],
+ ["ainsworth","Ainsworth EA, Long SP (2005). What have we learned from 15 years of free-air CO₂ enrichment (FACE)? A meta-analytic review of the responses of photosynthesis, canopy properties and plant production to rising CO₂. <i>New Phytologist</i> 165: 351–372.","10.1111/j.1469-8137.2004.01224.x"],
+ ["sage","Sage RF, Kubien DS (2007). The temperature response of C₃ and C₄ photosynthesis. <i>Plant, Cell &amp; Environment</i> 30: 1086–1106.","10.1111/j.1365-3040.2007.01682.x"],
+ ["ehleringer","Ehleringer J, Björkman O (1977). Quantum yields for CO₂ uptake in C₃ and C₄ plants. <i>Plant Physiology</i> 59: 86–90.","10.1104/pp.59.1.86"],
+ ["zhu","Zhu X-G, Long SP, Ort DR (2010). Improving photosynthetic efficiency for greater yield. <i>Annual Review of Plant Biology</i> 61: 235–261.","10.1146/annurev-arplant-042809-112206"],
+ ["marshall","Marshall B, Biscoe PV (1980). A model for C₃ leaves describing the dependence of net photosynthesis on irradiance. <i>Journal of Experimental Botany</i> 31: 29–39.","10.1093/jxb/31.1.29"],
+ ["amthor","Amthor JS (2000). The McCree–de Wit–Penning de Vries–Thornley respiration paradigms: 30 years later. <i>Annals of Botany</i> 86: 1–20.","10.1006/anbo.2000.1175"],
+ ["atkin","Atkin OK, Tjoelker MG (2003). Thermal acclimation and the dynamic response of plant respiration to temperature. <i>Trends in Plant Science</i> 8: 343–351.","10.1016/S1360-1385(03)00136-5"],
+ ["peng","Peng S, Huang J, Sheehy JE, Laza RC, Visperas RM, Zhong X, Centeno GS, Khush GS, Cassman KG (2004). Rice yields decline with higher night temperature from global warming. <i>Proceedings of the National Academy of Sciences</i> 101: 9971–9975.","10.1073/pnas.0403720101"],
+ ["bailey","Bailey-Serres J, Voesenek LACJ (2008). Flooding stress: acclimations and genetic diversity. <i>Annual Review of Plant Biology</i> 59: 313–339.","10.1146/annurev.arplant.59.032607.092752"],
+ ["maurel","Maurel C, Verdoucq L, Luu D-T, Santoni V (2008). Plant aquaporins: membrane channels with multiple integrated functions. <i>Annual Review of Plant Biology</i> 59: 595–624.","10.1146/annurev.arplant.59.032607.092734"],
+ ["munns","Munns R, Tester M (2008). Mechanisms of salinity tolerance. <i>Annual Review of Plant Biology</i> 59: 651–681.","10.1146/annurev.arplant.59.032607.092911"],
+ ["buckley","Buckley TN (2005). The control of stomata by water balance. <i>New Phytologist</i> 168: 275–292.","10.1111/j.1469-8137.2005.01543.x"],
+ ["tyree","Tyree MT (1997). The cohesion–tension theory of sap ascent: current controversies. <i>Journal of Experimental Botany</i> 48: 1753–1765.","10.1093/jxb/48.10.1753"],
+ ["grossiord","Grossiord C, Buckley TN, Cernusak LA, Novick KA, Poulter B, Siegwolf RTW, Sperry JS, McDowell NG (2020). Plant responses to rising vapor pressure deficit. <i>New Phytologist</i> 226: 1550–1566.","10.1111/nph.16485"],
+ ["white","White PJ, Broadley MR (2003). Calcium in plants. <i>Annals of Botany</i> 92: 487–511.","10.1093/aob/mcg164"],
+ ["fao56","Allen RG, Pereira LS, Raes D, Smith M (1998). <i>Crop evapotranspiration: guidelines for computing crop water requirements</i>. FAO Irrigation and Drainage Paper 56. FAO, Rome.","","https://www.fao.org/4/x0490e/x0490e00.htm"],
+ ["knoblauch","Knoblauch M, Knoblauch J, Mullendore DL, Savage JA, Babst BA, Beecher SD, Dodgen AC, Jensen KH, Holbrook NM (2016). Testing the Münch hypothesis of long distance phloem transport in plants. <i>eLife</i> 5: e15341.","10.7554/eLife.15341"],
+ ["lemoine","Lemoine R, La Camera S, Atanassova R, et al. (2013). Source-to-sink transport of sugar and regulation by environmental factors. <i>Frontiers in Plant Science</i> 4: 272.","10.3389/fpls.2013.00272"],
+ ["smith","Smith MR, Rao IM, Merchant A (2018). Source-sink relationships in crop plants and their influence on yield development and nutritional quality. <i>Frontiers in Plant Science</i> 9: 1889.","10.3389/fpls.2018.01889"],
+ ["arnon","Arnon DI, Stout PR (1939). The essentiality of certain elements in minute quantity for plants with special reference to copper. <i>Plant Physiology</i> 14: 371–375.","10.1104/pp.14.2.371"],
+ ["brown","Brown PH, Welch RM, Cary EE (1987). Nickel: a micronutrient essential for higher plants. <i>Plant Physiology</i> 85: 801–803.","10.1104/pp.85.3.801"],
+ ["ploeg","van der Ploeg RR, Böhm W, Kirkham MB (1999). On the origin of the theory of mineral nutrition of plants and the law of the minimum. <i>Soil Science Society of America Journal</i> 63: 1055–1062.","10.2136/sssaj1999.6351055x"],
+ ["hartemink","Hartemink AE, Barrow NJ (2023). Soil pH – nutrient relationships: the diagram. <i>Plant and Soil</i> 486: 209–215.","10.1007/s11104-022-05861-z"],
+ ["santner","Santner A, Estelle M (2009). Recent advances and emerging trends in plant hormone signalling. <i>Nature</i> 459: 1071–1078.","10.1038/nature08122"],
+ ["davies","Davies PJ, editor (2010). <i>Plant Hormones: Biosynthesis, Signal Transduction, Action!</i> 3rd edition. Springer, Dordrecht.","10.1007/978-1-4020-2686-7"],
+ ["barry","Barry CS, Giovannoni JJ (2007). Ethylene and fruit ripening. <i>Journal of Plant Growth Regulation</i> 26: 143–159.","10.1007/s00344-007-9002-y"],
+ ["chaves","Chaves MM, Maroco JP, Pereira JS (2003). Understanding plant responses to drought — from genes to the whole plant. <i>Functional Plant Biology</i> 30: 239–264.","10.1071/FP02076"],
+ ["wahid","Wahid A, Gelani S, Ashraf M, Foolad MR (2007). Heat tolerance in plants: an overview. <i>Environmental and Experimental Botany</i> 61: 199–223.","10.1016/j.envexpbot.2007.05.011"],
+ ["hatfield","Hatfield JL, Prueger JH (2015). Temperature extremes: effect on plant growth and development. <i>Weather and Climate Extremes</i> 10: 4–10.","10.1016/j.wace.2015.08.001"],
+ ["maas","Maas EV, Hoffman GJ (1977). Crop salt tolerance — current assessment. <i>Journal of the Irrigation and Drainage Division, ASCE</i> 103: 115–134.","10.1061/JRCEA4.0001137"],
+ ["fao29","Ayers RS, Westcot DW (1985). <i>Water quality for agriculture</i>. FAO Irrigation and Drainage Paper 29, Rev. 1. FAO, Rome.","","https://www.fao.org/4/t0234e/t0234e00.htm"]
+];
+const refNo={};let pendingRef=null;
+$("refs").innerHTML=REFS.map((r,i)=>{refNo[r[0]]=i+1;
+  const link=r[2]?` <a href="https://doi.org/${r[2]}" target="_blank" rel="noopener">doi:${r[2]}</a>`:(r[3]?` <a href="${r[3]}" target="_blank" rel="noopener">fao.org</a>`:"");
+  return `<li id="ref-${r[0]}" lang="en">${r[1]}${link}</li>`;}).join("");
+const cites=s=>s.replace(/\[\[(\w+)\]\]/g,(m,k)=>`<a class="cite" data-ref="${k}"></a>`);
+function wireCites(){document.querySelectorAll("a.cite:not([href])").forEach(a=>{
+  const k=a.getAttribute("data-ref");a.textContent="["+refNo[k]+"]";a.href="#sources";a.title=fill(S.ui.seeSource,{n:refNo[k]});
+  a.addEventListener("click",e=>{e.preventDefault();pendingRef=k;if(location.hash==="#sources")route();else location.hash="sources";});});}
+
+/* ---------- icons ---------- */
+const IC={
+ plant:'<path d="M20 37V17" stroke="var(--leaf)" stroke-width="3" stroke-linecap="round"/><path d="M20 23C8 23 5 12 5 6c11 0 15 7 15 17z" fill="var(--leaf)"/><path d="M20 28c11 0 14-8 14-14-10 0-14 6-14 14z" fill="var(--leaf)" opacity=".65"/>',
+ light:'<circle cx="20" cy="20" r="8" fill="var(--sunny)"/><g stroke="var(--sunny)" stroke-width="3" stroke-linecap="round"><path d="M20 3v5M20 32v5M3 20h5M32 20h5M8 8l3.500 3.500M28.500 28.500L32 32M32 8l-3.500 3.500M11.500 28.500L8 32"/></g>',
+ respiration:'<path d="M20 3c7 9 11 13 11 21a11 11 0 0 1-22 0c0-5 3-9 5-12 1 4 3 6 5 6 1-5 0-10 1-15z" fill="var(--sunny)"/><path d="M20 22c3 3 5 5 5 8a5 5 0 0 1-10 0c0-3 2-5 5-8z" fill="var(--warn)"/>',
+ water:'<path d="M20 3C11 16 7 21 7 27a13 13 0 0 0 26 0c0-6-4-11-13-24z" fill="var(--water)"/><path d="M13 27a7 7 0 0 0 6 7" stroke="var(--surface)" stroke-width="2.500" fill="none" stroke-linecap="round"/>',
+ transport:'<path d="M13 35V9M13 5l-6 8h12z" stroke="var(--water)" stroke-width="3" fill="var(--water)" stroke-linejoin="round"/><path d="M27 5v26M27 35l-6-8h12z" stroke="var(--sunny)" stroke-width="3" fill="var(--sunny)" stroke-linejoin="round"/>',
+ nutrients:'<rect x="5" y="12" width="7" height="24" rx="2" fill="var(--soil)"/><rect x="14" y="5" width="7" height="31" rx="2" fill="var(--soil)"/><rect x="23" y="18" width="7" height="18" rx="2" fill="var(--warn)"/><rect x="32" y="9" width="5" height="27" rx="2" fill="var(--soil)"/><rect x="5" y="24" width="32" height="12" fill="var(--water)" opacity=".55"/>',
+ hormones:'<circle cx="20" cy="20" r="4" fill="var(--leaf)"/><g fill="none" stroke="var(--leaf)" stroke-width="2.500" stroke-linecap="round"><path d="M12 12a11 11 0 0 0 0 16M28 12a11 11 0 0 1 0 16"/><path d="M6.500 7a18 18 0 0 0 0 26M33.500 7a18 18 0 0 1 0 26" opacity=".5"/></g>',
+ stress:'<rect x="16" y="4" width="8" height="24" rx="4" fill="none" stroke="var(--ink)" stroke-width="2"/><circle cx="20" cy="31" r="6" fill="var(--warn)"/><rect x="18" y="12" width="4" height="18" fill="var(--warn)"/>',
+ target:'<circle cx="20" cy="20" r="16" fill="none" stroke="var(--sun)" stroke-width="3"/><circle cx="20" cy="20" r="9" fill="none" stroke="var(--sun)" stroke-width="3"/><circle cx="20" cy="20" r="3" fill="var(--sun)"/>',
+ star:'<path d="M20 3l5 11 12 1.300-9 8 2.600 11.700L20 29l-10.600 6 2.600-11.700-9-8L15 14z" fill="var(--sunny)" stroke="var(--leaf)" stroke-width="1.500" stroke-linejoin="round"/>',
+ tractor:'<circle cx="8" cy="17" r="5" fill="none" stroke="var(--sun)" stroke-width="2.500"/><circle cx="19" cy="18.500" r="3" fill="none" stroke="var(--sun)" stroke-width="2.500"/><path d="M5 11V5h7l2 6h6v5" fill="none" stroke="var(--sun)" stroke-width="2.500" stroke-linejoin="round"/>'
+};
+const icon=(k,vb)=>`<svg viewBox="0 0 ${vb||"40 40"}" aria-hidden="true">${IC[k]}</svg>`;
+
+/* ---------- missions and stars ---------- */
+const MKEYS=["plant","light","respiration","water","transport","nutrients","hormones","stress"];
+let stars=store.get("cpfs-stars",{})||{};
+function paintMissions(){
+  MKEYS.forEach(k=>{const m=$("ms-"+k),d=!!stars[k];m.className="mission"+(d?" done":"");
+    m.innerHTML=icon(d?"star":"target")+`<span>${d?S.ui.missionDone:S.ui.mission}${S.missions[k]}</span>`;});
+  const n=MKEYS.filter(k=>stars[k]).length;
+  $("starCount").textContent=n+"/8";
+  $("startProgress").textContent=n?fill(S.ui.progress,{n}):"";
+  document.querySelectorAll("#lessonCards a").forEach(a=>{const k=a.getAttribute("href").slice(1);a.classList.toggle("done",!!stars[k]);a.querySelector(".star").textContent=stars[k]?S.ui.cardDone:"";});
+}
+let ready=false,toastT;
+function mission(k,ok){if(!ready||!ok||stars[k])return;stars[k]=true;store.set("cpfs-stars",stars);paintMissions();toast(S.ui.toast);confetti();}
+function toast(msg){let t=document.querySelector(".toast");if(!t){t=document.createElement("div");t.className="toast";t.setAttribute("role","status");document.body.appendChild(t);}
+  t.textContent=msg;t.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>{t.hidden=true},2600);}
+function confetti(){if(calm)return;const cols=["var(--sunny)","var(--leaf)","var(--water)","var(--warn)"];
+  for(let i=0;i<28;i++){const c=document.createElement("i");c.className="confetti";c.style.left=(Math.random()*96)+"%";c.style.background=cols[i%4];c.style.animationDelay=(Math.random()*0.3)+"s";document.body.appendChild(c);setTimeout(()=>c.remove(),1800);}}
+
+/* ---------- navigation ---------- */
+const VIEWS=["start","plant","light","respiration","water","transport","nutrients","hormones","stress","quiz","sources"];
+let cur=0;
+function paintNav(){
+  $("nav").innerHTML=VIEWS.map((v,i)=>`<a href="#${v}">${S.views[i][0]}</a>`).join("");
+  $("lessonCards").innerHTML=VIEWS.map((v,i)=>S.views[i][1]?`<a href="#${v}">${icon(v)}<h3>${i}. ${S.views[i][0]}</h3><span>${S.views[i][1]}</span><span class="star"></span></a>`:"").join("");
+}
+function paintDock(){
+  [...$("nav").children].forEach((a,i)=>{if(i===cur)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
+  $("prevBtn").disabled=cur===0;$("nextBtn").disabled=cur===VIEWS.length-1;
+  $("prevBtn").textContent=S.ui.back;$("nextBtn").textContent=cur===0?S.ui.begin:S.ui.next;
+  $("whereLbl").textContent=cur>=1&&cur<=8?fill(S.ui.lessonOf,{n:cur}):S.views[cur][0];
+}
+function route(){
+  const h=(location.hash||"#start").slice(1);cur=Math.max(0,VIEWS.indexOf(h));
+  VIEWS.forEach((v,i)=>{$("view-"+v).hidden=i!==cur});
+  paintDock();
+  const a=$("nav").children[cur];if(a&&a.scrollIntoView)a.scrollIntoView({block:"nearest",inline:"center"});
+  document.querySelectorAll("li.hit").forEach(l=>l.classList.remove("hit"));
+  if(VIEWS[cur]==="sources"&&pendingRef){const li=$("ref-"+pendingRef);li.classList.add("hit");li.scrollIntoView({block:"center"});pendingRef=null;}
+  else window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",route);
+$("prevBtn").onclick=()=>{if(cur>0)location.hash=VIEWS[cur-1]};
+$("nextBtn").onclick=()=>{if(cur<VIEWS.length-1)location.hash=VIEWS[cur+1]};
+
+/* ---------- svg helpers ---------- */
+function el(tag,attrs,text){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(text!=null)e.textContent=text;return e;}
+function add(svg,tag,attrs,text){const e=el(tag,attrs,text);svg.appendChild(e);return e;}
+function axes(svg,o){
+  svg.textContent="";const L=46,R=22,T=12,B=40,W=o.W,H=o.H;
+  const sx=x=>L+(x-o.x0)/(o.x1-o.x0)*(W-L-R),sy=y=>H-B-(y-o.y0)/(o.y1-o.y0)*(H-T-B);
+  o.yt.forEach(t=>{add(svg,"line",{x1:L,x2:W-R,y1:sy(t),y2:sy(t),stroke:"var(--line)","stroke-width":1});add(svg,"text",{x:L-6,y:sy(t)+4,"text-anchor":"end"},t);});
+  o.xt.forEach(t=>add(svg,"text",{x:sx(t),y:H-B+16,"text-anchor":"middle"},t));
+  add(svg,"text",{x:(L+W-R)/2,y:H-6,"text-anchor":"middle"},o.xl);
+  add(svg,"text",{x:12,y:(T+H-B)/2,"text-anchor":"middle",transform:`rotate(-90 12 ${(T+H-B)/2})`},o.yl);
+  return {sx,sy};
+}
+function path(svg,pts,s,color,width,dash){
+  const a={d:pts.map((p,i)=>(i?"L":"M")+s.sx(p[0]).toFixed(1)+" "+s.sy(p[1]).toFixed(1)).join(""),fill:"none",stroke:color,"stroke-width":width,"stroke-linejoin":"round"};
+  if(dash)a["stroke-dasharray"]=dash;add(svg,"path",a);
+}
+/* a small plant in a 300 x 250 box, ground at y=170. hl = part to keep bright (others dim), or null */
+function plantGroup(hl){
+  const g=el("g",{}),c=k=>(hl&&hl!==k?"dim":"");
+  [[150,170,150,240,5],[150,180,105,228,3],[150,180,195,228,3],[150,195,78,214,3],[150,195,222,214,3]].forEach(r=>add(g,"line",{x1:r[0],y1:r[1],x2:r[2],y2:r[3],stroke:"#f0dfbe","stroke-width":r[4],"stroke-linecap":"round","class":c("root")}));
+  const top=el("g",{"class":hl?"":"sway"});g.appendChild(top);
+  add(top,"line",{x1:150,y1:172,x2:150,y2:54,stroke:"var(--leaf)","stroke-width":7,"stroke-linecap":"round","class":c("stem")});
+  [[100,125,-25],[200,105,25],[105,82,-25]].forEach(l=>add(top,"ellipse",{cx:l[0],cy:l[1],rx:46,ry:15,transform:`rotate(${l[2]} ${l[0]} ${l[1]})`,fill:"var(--leaf)","class":c("leaf")}));
+  add(top,"path",{d:"M182 118q10 4 8 16",stroke:"var(--leaf)","stroke-width":2.5,fill:"none","class":c("flower")});
+  add(top,"circle",{cx:190,cy:144,r:11,fill:"var(--warn)","class":c("flower")});
+  for(let k=0;k<6;k++){const an=k*Math.PI/3;add(top,"circle",{cx:150+16*Math.cos(an),cy:38+16*Math.sin(an),r:10,fill:"#f6c9dd","class":c("flower")});}
+  add(top,"circle",{cx:150,cy:38,r:9,fill:"var(--sunny)","class":c("flower")});
+  return g;
+}
+function backdrop(svg,w,h,gy){add(svg,"rect",{width:w,height:h,fill:"var(--sky)"});add(svg,"rect",{y:gy,width:w,height:h-gy,fill:"var(--soil)"});}
+function sunAt(svg,x,y,r,op){const g=add(svg,"g",{opacity:op==null?1:op});const rays=add(g,"g",{"class":"spin"});
+  for(let k=0;k<8;k++){const an=k*Math.PI/4;add(rays,"line",{x1:x+(r+5)*Math.cos(an),y1:y+(r+5)*Math.sin(an),x2:x+(r+13)*Math.cos(an),y2:y+(r+13)*Math.sin(an),stroke:"var(--sunny)","stroke-width":4,"stroke-linecap":"round"});}
+  add(g,"circle",{cx:x,cy:y,r:r,fill:"var(--sunny)"});return g;}
+const lbl=(svg,x,y,t,anchor,fl)=>add(svg,"text",{x,y,"text-anchor":anchor||"start",style:`font-weight:700;font-size:16px;fill:${fl||"var(--ink)"}`},t);
+
+/* ---------- hero ---------- */
+function drawHero(){const svg=$("hero"),h=S.hero;svg.textContent="";backdrop(svg,360,250,170);sunAt(svg,306,42,20);
+  const p=plantGroup(null);p.setAttribute("transform","translate(30,0)");svg.appendChild(p);
+  const arrow=(d,col)=>add(svg,"path",{d,fill:"none",stroke:col,"stroke-width":3,"stroke-dasharray":"6 6","stroke-linecap":"round","class":"ray"});
+  arrow("M286 60L240 96","var(--sunny)");lbl(svg,250,70,h.light,"end");
+  arrow("M340 128H268","var(--muted)");lbl(svg,350,150,h.co2,"end");
+  arrow("M112 76L62 46","var(--water)");lbl(svg,12,36,h.o2);
+  arrow("M96 238L160 208","#bfe3f7");lbl(svg,10,200,h.water1,"start","#fff");lbl(svg,10,218,h.water2,"start","#fff");
+  arrow("M198 176V226","var(--sunny)");lbl(svg,210,206,h.sugar,"start","#fff");
+}
+
+/* ---------- plant explorer ---------- */
+const PART_ORGAN=["root","stem","leaf","flower","leaf","stem","stem","stem","leaf"];
+let plSel=2;
+function drawPlant(){
+  $("pl-seg").innerHTML=S.parts.map((p,i)=>`<button data-i="${i}" aria-pressed="${i===plSel}">${p[0]}</button>`).join("");
+  const p=S.parts[plSel],svg=$("pl-svg");svg.textContent="";backdrop(svg,300,250,170);svg.appendChild(plantGroup(PART_ORGAN[plSel]));
+  $("pl-name").textContent=p[1];$("pl-what").textContent=p[2];$("pl-farm").textContent=p[3];
+}
+$("pl-seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){plSel=+b.getAttribute("data-i");drawPlant();}});
+
+const SORT_TYPE="mdmdmdmdmdmdmdmd";
+let soI=0,soOK=0,soN=0,soDone=false,soStreak=0,soLast=null;
+function drawSort(){
+  const c=S.sort.crops[soI];$("so-crop").textContent=c[0];
+  $("so-msg").textContent=soDone?(soLast?S.sort.correct:S.sort.notQuite)+" "+(SORT_TYPE[soI]==="m"?S.sort.isM:S.sort.isD)+" "+c[1]:S.sort.choose;
+  $("so-m").disabled=$("so-d").disabled=soDone;
+  $("so-score").textContent=soN?fill(S.sort.score,{ok:soOK,n:soN,s:soStreak}):"";
+}
+function sortAns(a){if(soDone)return;soLast=a===SORT_TYPE[soI];soN++;if(soLast){soOK++;soStreak++;}else soStreak=0;soDone=true;drawSort();mission("plant",soStreak>=5);}
+$("so-m").onclick=()=>sortAns("m");$("so-d").onclick=()=>sortAns("d");
+$("so-next").onclick=()=>{soI=(soI+1)%SORT_TYPE.length;soDone=false;drawSort();};
+
+/* ---------- photosynthesis ---------- */
+let psType="c3";
+const rdark=T=>1.2*Math.pow(2,(T-25)/10);
+function photo(type,I,T,C){
+  const c4=type==="c4",opt=c4?34:25,wd=c4?12:13,K=c4?50:700;
+  const tf=Math.exp(-Math.pow((T-opt)/wd,2)),cf=(C/(C+K))/(420/(420+K));
+  const amax=(c4?42:28)*tf*cf, phi=c4?0.054:Math.max(0.02,0.078-0.00087*T), th=c4?0.85:0.7, s=phi*I+amax;
+  return (s-Math.sqrt(Math.max(0,s*s-4*th*phi*I*amax)))/(2*th)-rdark(T);
+}
+function drawPsScene(I,T,C,a){
+  const svg=$("ps-scene"),f=I/2000;svg.textContent="";
+  add(svg,"rect",{width:480,height:150,fill:"var(--sky)"});add(svg,"rect",{width:480,height:150,fill:"var(--night)",opacity:((1-f)*0.75).toFixed(2)});
+  sunAt(svg,58,46,10+f*14,(0.25+0.75*f).toFixed(2));
+  for(let k=0;k<3;k++)add(svg,"line",{x1:86,y1:54+k*8,x2:180,y2:74+k*10,stroke:"var(--sunny)","stroke-width":3,"stroke-dasharray":"6 6","stroke-linecap":"round",opacity:f.toFixed(2),"class":"ray"});
+  add(svg,"path",{d:"M150 96Q240 18 356 84Q262 152 150 96Z",fill:"var(--leaf)",opacity:a>0?1:.6});
+  add(svg,"path",{d:"M150 96Q250 78 356 84",stroke:"var(--on-leaf)","stroke-width":2,fill:"none",opacity:.6});
+  const nc=2+Math.round(C/250),d=a>0?Math.max(1.4,5-a/9):6;
+  for(let k=0;k<nc;k++)add(svg,"circle",{cx:340,cy:86,r:5,fill:"var(--ink)","class":"fin",style:`--d:${d}s;animation-delay:${(-k*d/nc).toFixed(2)}s`,transform:calm?`translate(${30+k*14},${-20-k*5})`:""});
+  lbl(svg,420,36,"CO₂","middle");
+  const no=a>0?Math.min(6,1+Math.round(a/7)):0;
+  for(let k=0;k<no;k++)add(svg,"circle",{cx:210,cy:70,r:5,fill:"var(--water)","class":"fout",style:`--d:${d}s;animation-delay:${(-k*d/no).toFixed(2)}s`,transform:calm?`translate(${-20-k*10},${-16-k*8})`:""});
+  if(no)lbl(svg,138,22,"O₂","middle");
+  const ns=Math.max(0,Math.round(a/5));
+  for(let k=0;k<ns;k++)add(svg,"rect",{x:186+(k%7)*20,y:80+Math.floor(k/7)*15-(k%2)*6,width:11,height:11,rx:2.5,fill:"var(--sunny)",stroke:"var(--soil)","stroke-width":1.5});
+  lbl(svg,254,142,ns?S.ps.sugar:S.ps.noSugar,"middle");
+  const hot=T>36,cold=T<16,h=(T-8)/37*84,tc=hot?"var(--warn)":cold?"var(--water)":"var(--sunny)";
+  add(svg,"rect",{x:448,y:20,width:14,height:92,rx:7,fill:"var(--surface)",stroke:"var(--ink)","stroke-width":2});
+  add(svg,"rect",{x:451,y:108-h,width:8,height:h,rx:4,fill:tc});
+  add(svg,"circle",{cx:455,cy:118,r:11,fill:tc,stroke:"var(--ink)","stroke-width":2});
+}
+function drawPhoto(){
+  const I=+$("ps-light").value,T=+$("ps-temp").value,C=+$("ps-co2").value,P=S.ps;
+  $("ps-light-o").textContent=fill(P.fullSun,{p:Math.round(I/20)});$("ps-temp-o").textContent=T+" °C";
+  $("ps-co2-o").textContent=(C/10000).toFixed(3)+"%"+(C===420?P.todayAir:"");
+  const svg=$("ps-chart"),s=axes(svg,{W:480,H:270,x0:0,x1:2000,y0:-5,y1:60,xt:[0,500,1000,1500,2000],yt:[0,10,20,30,40,50,60],xl:P.axisX,yl:P.axisY});
+  const ends={};
+  ["c3","c4"].forEach(t=>{const pts=[];for(let x=0;x<=2000;x+=25)pts.push([x,photo(t,x,T,C)]);
+    const on=t===psType;path(svg,pts,s,t==="c3"?"var(--leaf)":"var(--sun)",on?3.5:2,on?null:"5 4");ends[t]=pts[pts.length-1][1];});
+  ["c3","c4"].forEach(t=>{const hi=ends[t]>=ends[t==="c3"?"c4":"c3"];
+    add(svg,"text",{x:s.sx(2000)-4,y:s.sy(ends[t])+(hi?-8:16),"text-anchor":"end",style:"font-weight:700;fill:"+(t==="c3"?"var(--leaf)":"var(--sun)")},P[t]);});
+  const a=photo(psType,I,T,C);let be=null;
+  for(let x=0;x<=2000;x+=5){if(photo(psType,x,T,C)>=0){be=x;break;}}
+  if(be!==null&&be>0){add(svg,"circle",{cx:s.sx(be),cy:s.sy(0),r:4,fill:"var(--warn)"});add(svg,"text",{x:s.sx(be)+8,y:s.sy(0)+15,style:"fill:var(--warn);font-weight:700"},P.breakEven);}
+  add(svg,"line",{x1:s.sx(I),x2:s.sx(I),y1:s.sy(-5),y2:s.sy(a),stroke:"var(--muted)","stroke-width":1,"stroke-dasharray":"3 3"});
+  add(svg,"circle",{cx:s.sx(I),cy:s.sy(a),r:7,fill:"var(--surface)",stroke:"var(--ink)","stroke-width":3});
+  $("ps-rate").innerHTML=a.toFixed(1)+` <span class="unit">${P.unit}</span>`;
+  const full=photo(psType,2000,T,C),other=photo(psType==="c3"?"c4":"c3",I,T,C);
+  const m=[a<=0?P.mNeg:a<0.6*full?P.mLight:a<0.9*full?P.mFilling:P.mFull];
+  if(be!==null&&a>0)m.push(fill(P.be,{x:be}));
+  if(Math.abs(T-(psType==="c4"?34:25))>9)m.push(P.far);
+  if(C>=600)m.push(psType==="c3"?P.co2c3:P.co2c4);
+  if(other>a+2)m.push(psType==="c3"?P.betterC4:P.betterC3);
+  $("ps-msg").textContent=m.join(" ");drawPsScene(I,T,C,a);mission("light",psType==="c3"&&a>=30);
+}
+function setPs(t){psType=t;$("ps-c3").setAttribute("aria-pressed",t==="c3");$("ps-c4").setAttribute("aria-pressed",t==="c4");drawPhoto();}
+$("ps-c3").onclick=()=>setPs("c3");$("ps-c4").onclick=()=>setPs("c4");
+$("ps-light").oninput=$("ps-temp").oninput=$("ps-co2").oninput=drawPhoto;
+
+/* ---------- respiration budget ---------- */
+function drawResp(){
+  const I=+$("rs-light").value,Td=+$("rs-day").value,Tn=+$("rs-night").value,R=S.rs;
+  $("rs-light-o").textContent=fill(S.ps.fullSun,{p:Math.round(I/20)});$("rs-day-o").textContent=Td+" °C";$("rs-night-o").textContent=Tn+" °C";
+  const made=(photo("c3",I,Td,420)+rdark(Td))*12,day=2.5*rdark(Td)*12,night=2.5*rdark(Tn)*12,kept=made-day-night;
+  const svg=$("rs-scene");svg.textContent="";
+  add(svg,"rect",{width:240,height:70,fill:"var(--sky)"});add(svg,"rect",{x:240,width:240,height:70,fill:"var(--night)"});
+  sunAt(svg,44,35,8+I/1800*10);lbl(svg,84,31,R.day,"start");lbl(svg,84,52,Td+" °C","start");
+  add(svg,"circle",{cx:284,cy:35,r:15,fill:"#f4ecc2"});add(svg,"circle",{cx:292,cy:29,r:13,fill:"var(--night)"});
+  [[400,18],[440,40],[372,50],[458,16]].forEach(p=>add(svg,"circle",{cx:p[0],cy:p[1],r:2,fill:"#f4ecc2"}));
+  lbl(svg,320,31,R.night,"start","#fff");lbl(svg,320,52,Tn+" °C","start","#fff");
+  add(svg,"rect",{y:70,width:480,height:120,fill:"var(--sunk)"});
+  const U=8,n=Math.max(1,Math.round(made/U)),nd=Math.min(n,Math.round(day/U)),nn=Math.min(n-nd,Math.round(night/U)),nk=Math.max(0,n-nd-nn);
+  for(let k=0;k<n;k++){const col=k<nk?"var(--leaf)":k<nk+nd?"var(--sunny)":"var(--warn)",spent=k>=nk;
+    const x=16+(k%20)*22.6,y=84+Math.floor(k/20)*24;
+    add(svg,"rect",{x,y,width:18,height:18,rx:4,fill:col,opacity:spent?.55:1});
+    if(spent)add(svg,"path",{d:`M${x+4} ${y+4}l10 10M${x+14} ${y+4}l-10 10`,stroke:"var(--ink)","stroke-width":1.5,opacity:.6});}
+  $("rs-legend").innerHTML=[["var(--leaf)",R.kept,Math.max(0,kept)],["var(--sunny)",R.burnDay,day],["var(--warn)",R.burnNight,night]].map(r=>`<span><i style="background:${r[0]}"></i>${r[1]} <b>${Math.round(r[2])}</b></span>`).join("")+`<span>${R.made} <b>${Math.round(made)}</b></span>`;
+  const share=Math.round((day+night)/made*100);
+  $("rs-val").innerHTML=Math.round(kept)+` <span class="unit">${fill(R.unit,{p:Math.max(0,100-share)})}</span>`;
+  const m=[kept<=0?R.mNeg:fill(R.mMain,{p:share})];
+  if(Tn>=27&&kept>0)m.push(R.warm);
+  if(I<300)m.push(R.dull);
+  if(Td>=36)m.push(R.hot);
+  $("rs-msg").textContent=m.join(" ");mission("respiration",kept/made>=0.75);
+}
+$("rs-light").oninput=$("rs-day").oninput=$("rs-night").oninput=drawResp;
+
+/* ---------- osmosis ---------- */
+function drawOsm(){
+  const v=+$("os-c").value,d=v-35,svg=$("os-svg"),O=S.os;svg.textContent="";
+  $("os-c-o").textContent=O.levels[v<10?0:v<30?1:v<45?2:v<70?3:4];
+  const sh=d>8?Math.min(1,(d-8)/50):0,sc=1-0.4*sh,W=170,H=140,cx=170,cy=98;
+  add(svg,"rect",{width:480,height:190,fill:"var(--sunk)"});
+  add(svg,"rect",{x:cx-W/2,y:cy-H/2,width:W,height:H,rx:12,fill:"var(--surface)",stroke:"var(--ink)","stroke-width":4});
+  const w=(W-10)*sc,h=(H-10)*sc;
+  add(svg,"rect",{x:cx-w/2,y:cy-h/2,width:w,height:h,rx:10,fill:"var(--leaf-soft)",stroke:"var(--leaf)","stroke-width":2.5});
+  add(svg,"rect",{x:cx-w*0.36,y:cy-h*0.34,width:w*0.72,height:h*0.68,rx:10,fill:"var(--water)",opacity:.5});
+  add(svg,"text",{x:cx,y:cy+4,"text-anchor":"middle",style:"fill:var(--ink);font-weight:700"},O.store);
+  add(svg,"text",{x:cx,y:cy-H/2-7,"text-anchor":"middle"},O.rootCell);
+  let st,m,aL="",aR="";
+  if(d<-8){st=O.sFirm;aL="→ →";aR="← ←";m=O.mFirm;}
+  else if(d<=8){st=O.sBal;m=O.mBal;}
+  else{st=sh>0.5?O.sShrunk:O.sLimp;aL="← ←";aR="→ →";m=O.mOut;}
+  const as="font-size:22px;fill:var(--water);font-weight:700";
+  add(svg,"text",{x:cx-W/2-8,y:cy+7,"text-anchor":"end",style:as},aL);add(svg,"text",{x:cx+W/2+8,y:cy+7,style:as},aR);
+  if(aL)add(svg,"text",{x:cx-W/2-8,y:cy+28,"text-anchor":"end"},d<0?O.in:O.out);
+  /* the whole plant bends over as its cells lose water */
+  const b=d<-8?0:d<=8?0.35:0.5+0.5*sh,px=380,tipx=px+b*62,tipy=40+b*72,col=b>0.7?"#b9a04a":"var(--leaf)";
+  add(svg,"rect",{x:320,y:160,width:160,height:30,fill:"var(--soil)"});
+  add(svg,"path",{d:`M${px} 162Q${px} 90 ${tipx} ${tipy}`,fill:"none",stroke:col,"stroke-width":6,"stroke-linecap":"round"});
+  const lf=(x,y,rot)=>add(svg,"ellipse",{cx:x,cy:y,rx:28,ry:10,transform:`rotate(${rot} ${x} ${y})`,fill:col});
+  lf(px-22+b*14,112+b*10,-28+b*70);lf(px+24+b*24,96+b*22,24+b*50);lf(tipx+18,tipy+b*14,10+b*70);
+  $("os-state").textContent=st;$("os-msg").textContent=m;
+}
+$("os-c").oninput=drawOsm;
+
+/* ---------- VPD ---------- */
+const vpdCalc=(T,RH)=>0.6108*Math.exp(17.27*T/(T+237.3))*(1-RH/100);
+function drawVpd(){
+  const T=+$("vp-t").value,RH=+$("vp-rh").value,v=vpdCalc(T,RH),V=S.vp;
+  $("vp-t-o").textContent=T+" °C";$("vp-rh-o").textContent=RH+" %";
+  $("vp-val").innerHTML=v.toFixed(2)+' <span class="unit">kPa</span>';
+  $("vp-needle").style.left=Math.min(100,v/5*100)+"%";
+  $("vp-msg").textContent=v<0.4?V.mWeak:v<1.6?V.mOk:v<2.5?V.mStrong:V.mVery;
+  const svg=$("vp-scene");svg.textContent="";
+  const gap=v<0.4?16:v<1.6?18:v<2.5?8:1,cx=150,cy=84;
+  add(svg,"rect",{width:480,height:130,fill:"var(--sky)"});add(svg,"rect",{y:52,width:480,height:78,fill:"var(--leaf)"});
+  add(svg,"text",{x:470,y:120,"text-anchor":"end",style:"fill:var(--on-leaf);font-weight:700"},V.surface);
+  add(svg,"ellipse",{cx,cy,rx:gap/2+1,ry:20,fill:"var(--night)"});
+  [-1,1].forEach(sg=>add(svg,"ellipse",{cx:cx+sg*(gap/2+11),cy,rx:12,ry:28,fill:"var(--leaf-soft)",stroke:"var(--ink)","stroke-width":2}));
+  const flow=Math.min(7,Math.round(gap*v/4)),dur=Math.max(1.2,3.2-v/2);
+  for(let k=0;k<flow;k++)add(svg,"circle",{cx:cx-10+(k%3)*10,cy:54-(calm?k*6:0),r:4,fill:"var(--water)","class":"rise",style:`--d:${dur}s;animation-delay:${(-k*dur/flow).toFixed(2)}s`});
+  lbl(svg,cx+60,24,gap>=16?V.open:gap>1?V.closing:V.shut,"start");
+  lbl(svg,cx+60,44,flow?(flow>4?V.rush:V.vapour):(gap<=1?V.none:V.hardly),"start","var(--muted)");
+  mission("water",T>=34&&v>=0.4&&v<1.6);
+}
+$("vp-t").oninput=$("vp-rh").oninput=drawVpd;
+
+/* ---------- source and sink ---------- */
+function drawTrans(){
+  const L=+$("tr-l").value,F=+$("tr-f").value,svg=$("tr-svg"),X=S.tr;svg.textContent="";
+  $("tr-l-o").textContent=L;$("tr-f-o").textContent=F;
+  const supply=0.7*L,size=Math.min(1,supply/(2*F));
+  backdrop(svg,480,230,208);
+  add(svg,"path",{d:"M228 208Q236 150 232 96H248Q244 150 252 208Z",fill:"var(--soil)"});
+  add(svg,"ellipse",{cx:240,cy:58,rx:220,ry:54,fill:"var(--leaf)",opacity:.25});
+  for(let i=0;i<L;i++){const lx=40+(i%20)*21,ly=36+Math.floor(i/20)*30+((i%2)*10);add(svg,"ellipse",{cx:lx,cy:ly,rx:11,ry:6.5,fill:"var(--leaf)",transform:`rotate(-22 ${lx} ${ly})`});}
+  add(svg,"line",{x1:240,y1:100,x2:240,y2:204,stroke:"var(--sunny)","stroke-width":5,"stroke-dasharray":"2 10","stroke-linecap":"round","class":"ray"});
+  const xs=[];for(let k=0;k<15;k++)xs.push(k<7?30+k*28:282+(k-7)*24);
+  for(let i=0;i<F;i++){const fx=xs[i%15],fy=128+Math.floor(i/15)*40,r=4+9*Math.sqrt(size);
+    add(svg,"line",{x1:fx,y1:fy-r-9,x2:fx,y2:fy-r,stroke:"var(--soil)","stroke-width":2});
+    add(svg,"circle",{cx:fx,cy:fy,r:r.toFixed(1),fill:size>=1?"var(--warn)":"var(--sunny)",stroke:"var(--soil)","stroke-width":1.5});}
+  $("tr-val").innerHTML=Math.round(size*100)+`<span class="unit">${X.unit}</span>`;
+  $("tr-msg").textContent=fill(X.total,{x:(F*size).toFixed(1)})+" "+(size<0.6?X.mMany:size<1?X.mNear:supply>3*F?X.mSurplus:X.mBal);
+  mission("transport",F>=12&&size>=1);
+}
+$("tr-l").oninput=$("tr-f").oninput=drawTrans;
+
+/* ---------- barrel ---------- */
+const STAVE_START=[85,70,45,90,95];
+$("barrel-ctl").innerHTML=STAVE_START.map((v,i)=>`<div class="ctl"><label for="bar-${i}" id="bar-l-${i}"></label><output id="bar-o-${i}"></output><input type="range" id="bar-${i}" min="5" max="100" step="5" value="${v}"></div>`).join("");
+function drawBarrel(){
+  const svg=$("barrel"),B=S.barrel;svg.textContent="";
+  const vals=STAVE_START.map((s,i)=>{const v=+$("bar-"+i).value;$("bar-l-"+i).textContent=B.staves[i];$("bar-o-"+i).textContent=fill(B.ofNeed,{v});return v});
+  const mn=Math.min(...vals),idx=vals.indexOf(mn),n=vals.length,w=76,gap=4,tw=n*w+(n-1)*gap,x0=(480-tw)/2,base=190,H=160;
+  add(svg,"rect",{width:480,height:220,fill:"var(--sunk)"});
+  vals.forEach((v,i)=>{const x=x0+i*(w+gap),h=v/100*H,low=v===mn;
+    add(svg,"rect",{x,y:base-h,width:w,height:h,rx:5,fill:"var(--soil)",stroke:low?"var(--warn)":"none","stroke-width":4});
+    add(svg,"text",{x:x+w/2,y:base-h-6,"text-anchor":"middle",style:"font-weight:700;fill:"+(low?"var(--warn)":"var(--muted)")},v+"%");});
+  add(svg,"rect",{x:x0,y:base-mn/100*H,width:tw,height:mn/100*H,fill:"var(--water)",opacity:.65});
+  add(svg,"rect",{x:x0-4,y:base-7,width:tw+8,height:7,rx:3,fill:"var(--ink)",opacity:.6});
+  vals.forEach((v,i)=>add(svg,"text",{x:x0+i*(w+gap)+w/2,y:base+18,"text-anchor":"middle",style:"font-weight:700;fill:"+(v===mn?"var(--warn)":"var(--ink)")},B.staves[i]));
+  $("barrel-val").innerHTML=mn+`<span class="unit">${B.unit}</span>`;
+  const ties=vals.filter(v=>v===mn).length;
+  $("barrel-msg").textContent=mn===100?B.full:(ties>1?B.several:fill(B.shortest,{name:B.staves[idx]}))+" "+B.rest;
+  mission("nutrients",mn===100);
+}
+STAVE_START.forEach((s,i)=>{$("bar-"+i).oninput=drawBarrel});
+
+/* ---------- symptoms ---------- */
+function leafPic(kind,i){
+  const P="M8 40Q55-4 112 40Q55 84 8 40Z",G="#4c9a3a",Y="#e6d552",B="#8a5a2b";
+  const veins=(c,w)=>`<path d="M8 40H112M35 40l14-16M35 40l14 16M58 40l14-18M58 40l14 18M80 40l12-13M80 40l12 13" stroke="${c}" stroke-width="${w}" fill="none" stroke-linecap="round"/>`;
+  const clip=`<clipPath id="lc${i}"><path d="${P}"/></clipPath>`;let b;
+  if(kind==="pale")b=`<path d="${P}" fill="#cfdc6c"/>`+veins("#a9bd4e",2);
+  else if(kind==="purple")b=`<path d="${P}" fill="#2f6e3a"/><path d="${P}" fill="#8a3f95" opacity=".55"/>`+veins("#33243f",2);
+  else if(kind==="margin")b=clip+`<path d="${P}" fill="${G}"/><g clip-path="url(#lc${i})"><path d="${P}" fill="none" stroke="${Y}" stroke-width="28"/><path d="${P}" fill="none" stroke="${B}" stroke-width="13"/></g>`+veins("#2f6e2a",2);
+  else if(kind==="inter")b=`<path d="${P}" fill="${Y}"/>`+veins(G,6);
+  else if(kind==="white")b=`<path d="${P}" fill="#f4f1cc"/>`+veins(G,3);
+  else if(kind==="spots")b=`<path d="${P}" fill="${Y}"/>`+veins(G,5)+`<g fill="${B}"><circle cx="46" cy="30" r="3"/><circle cx="68" cy="52" r="3"/><circle cx="72" cy="28" r="2.500"/><circle cx="44" cy="52" r="2.500"/><circle cx="92" cy="46" r="2.500"/></g>`;
+  else if(kind==="small")return `<svg class="leafpic" viewBox="0 0 120 80" aria-hidden="true">${[-40,-14,14,40].map(r=>`<path d="M60 76Q53 46 60 22Q67 46 60 76Z" fill="#9cc257" stroke="#5f8a2c" transform="rotate(${r} 60 76)"/>`).join("")}</svg>`;
+  else{b=clip+`<path d="${P}" fill="${G}"/><g clip-path="url(#lc${i})"><rect x="78" width="10" height="80" fill="${Y}"/><rect x="86" width="40" height="80" fill="${B}"/></g>`+veins("#2f6e2a",2);
+    if(kind==="crack")b+=`<path d="M40 22l8 10-6 8 9 9-5 9" stroke="#3a2a1a" stroke-width="2.500" fill="none"/>`;}
+  return `<svg class="leafpic" viewBox="0 0 120 80" aria-hidden="true">${b}<path d="${P}" fill="none" stroke="#33501f" stroke-opacity=".5"/></svg>`;
+}
+/* symbol, where it shows first, leaf picture */
+const SYM=[["N","old","pale"],["P","old","purple"],["K","old","margin"],["Mg","old","inter"],["S","young","pale"],["Fe","young","white"],["Mn","young","spots"],["Zn","young","small"],["Cu","young","tip"],["Ca","tip","tip"],["B","tip","crack"],["Mo","old","pale"]];
+const SYMF=["all","old","young","tip"];let symF="all";
+function drawSym(){
+  $("sym-seg").innerHTML=SYMF.map((f,i)=>`<button data-f="${f}" aria-pressed="${f===symF}">${S.sym.filters[i]}</button>`).join("");
+  $("sym-grid").innerHTML=SYM.map((s,i)=>symF==="all"||s[1]===symF?`<div class="card">${leafPic(s[2],i)}<div class="row"><span class="sym">${s[0]}</span><h3>${S.sym.items[i][0]}</h3></div><p>${S.sym.items[i][1]}</p><p class="small">${S.sym.why[s[1]]}</p></div>`:"").join("");
+}
+$("sym-seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){symF=b.getAttribute("data-f");drawSym();}});
+
+/* ---------- hormones ---------- */
+const HPIC=[
+ '<path d="M32 6v34" stroke="var(--leaf)" stroke-width="5" stroke-linecap="round"/><ellipse cx="20" cy="18" rx="12" ry="5" transform="rotate(-25 20 18)" fill="var(--leaf)"/><ellipse cx="44" cy="14" rx="12" ry="5" transform="rotate(25 44 14)" fill="var(--leaf)"/><g stroke="var(--soil)" stroke-width="3" stroke-linecap="round"><path d="M32 40v18M32 42l-14 12M32 42l14 12M32 46l-8 14M32 46l8 14"/></g>',
+ '<path d="M32 60V34M32 34L16 16M32 34l16-18M32 44L20 34M32 44l12-10" stroke="var(--leaf)" stroke-width="4" stroke-linecap="round" fill="none"/><g fill="var(--leaf)"><circle cx="16" cy="14" r="6"/><circle cx="48" cy="14" r="6"/><circle cx="18" cy="32" r="5"/><circle cx="46" cy="32" r="5"/><circle cx="32" cy="24" r="5"/></g>',
+ '<path d="M24 60V10" stroke="var(--leaf)" stroke-width="5" stroke-linecap="round"/><g fill="var(--leaf)"><ellipse cx="14" cy="46" rx="9" ry="4"/><ellipse cx="34" cy="30" rx="9" ry="4"/><ellipse cx="14" cy="16" rx="9" ry="4"/></g><path d="M50 56V14M50 8l-7 10h14z" stroke="var(--sun)" stroke-width="3" fill="var(--sun)" stroke-linejoin="round"/>',
+ '<rect x="4" y="10" width="56" height="44" rx="8" fill="var(--leaf)"/><ellipse cx="25" cy="32" rx="8" ry="17" fill="var(--leaf-soft)" stroke="var(--ink)" stroke-width="2"/><ellipse cx="39" cy="32" rx="8" ry="17" fill="var(--leaf-soft)" stroke="var(--ink)" stroke-width="2"/>',
+ '<circle cx="24" cy="40" r="18" fill="var(--sunny)"/><path d="M24 22q2-10 10-12" stroke="var(--soil)" stroke-width="3" fill="none" stroke-linecap="round"/><g stroke="var(--muted)" stroke-width="3" fill="none" stroke-linecap="round"><path d="M46 30q5-5 0-10q-5-5 0-10M56 36q5-5 0-10q-5-5 0-10"/></g>'];
+/* which hormone (index into S.hor.hormones) each practice works through */
+const PRAC_H=[0,0,4,3,2,2,1];
+let horSel=0;const horSeen={0:1};
+function drawHor(){
+  $("hor-seg").innerHTML=S.hor.prac.map((p,i)=>`<button data-i="${i}" aria-pressed="${i===horSel}">${p[0]}</button>`).join("");
+  const hi=PRAC_H[horSel];$("hor-msg").innerHTML="<b>"+S.hor.hormones[hi][0]+".</b> "+S.hor.prac[horSel][1];
+  $("hor-grid").innerHTML=S.hor.hormones.map((h,i)=>`<div class="card${i===hi?" on":""}"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true">${HPIC[i]}</svg><h3>${h[0]}</h3><p>${h[1]}</p></div>`).join("");
+  mission("hormones",Object.keys(horSeen).length>=PRAC_H.length);
+}
+$("hor-seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){horSel=+b.getAttribute("data-i");horSeen[horSel]=1;drawHor();}});
+
+/* ---------- stress cards ---------- */
+const SPIC=[
+ '<circle cx="46" cy="16" r="9" fill="var(--sunny)"/><rect x="4" y="40" width="56" height="18" rx="3" fill="var(--soil)"/><path d="M14 40l6 8-4 10M32 40l-4 7 6 11M48 40l4 9-5 9" stroke="var(--ink)" stroke-width="2" fill="none"/><path d="M22 40q-2-12 8-18" stroke="#b9a04a" stroke-width="4" fill="none" stroke-linecap="round"/>',
+ '<rect x="26" y="6" width="12" height="36" rx="6" fill="var(--surface)" stroke="var(--ink)" stroke-width="2.500"/><circle cx="32" cy="48" r="10" fill="var(--warn)" stroke="var(--ink)" stroke-width="2.500"/><rect x="29" y="14" width="6" height="32" rx="3" fill="var(--warn)"/>',
+ '<path d="M32 44V16" stroke="var(--leaf)" stroke-width="4" stroke-linecap="round"/><ellipse cx="22" cy="20" rx="11" ry="5" transform="rotate(-20 22 20)" fill="var(--leaf)"/><ellipse cx="43" cy="16" rx="11" ry="5" transform="rotate(20 43 16)" fill="var(--leaf)"/><path d="M2 38q7-7 15 0t15 0 15 0 15 0V60H2z" fill="var(--water)" opacity=".8"/>',
+ '<rect x="4" y="38" width="56" height="20" rx="3" fill="var(--soil)"/><g fill="var(--surface)" stroke="var(--ink)" stroke-width="1.500"><rect x="10" y="30" width="9" height="9" transform="rotate(12 14 34)"/><rect x="27" y="27" width="11" height="11" transform="rotate(-8 32 32)"/><rect x="45" y="31" width="8" height="8" transform="rotate(20 49 35)"/></g><path d="M32 26q-2-10 6-18" stroke="#b9a04a" stroke-width="4" fill="none" stroke-linecap="round"/>',
+ '<path d="M12 26a10 10 0 0 1 10-12 13 13 0 0 1 25 2 9 9 0 0 1 3 18H14a8 8 0 0 1-2-8z" fill="var(--muted)"/><path d="M32 60V36" stroke="#b9c96a" stroke-width="3" stroke-linecap="round"/><ellipse cx="26" cy="42" rx="6" ry="3" fill="#b9c96a"/><ellipse cx="38" cy="48" rx="6" ry="3" fill="#b9c96a"/>'];
+const STRESS_REF=[["chaves"],["wahid","hatfield"],["bailey"],["munns"],["taiz"]];
+function drawStress(){
+  $("stress-grid").innerHTML=S.stress.items.map((s,i)=>`<div class="card"><div class="row"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true">${SPIC[i]}</svg><h3>${s[0]}</h3></div><p>${s[1]}${STRESS_REF[i].map(r=>`<a class="cite" data-ref="${r}"></a>`).join("")}</p><p class="small"><b>${S.stress.act}</b> ${s[2]}</p></div>`).join("");
+}
+
+/* ---------- salinity: threshold (dS/m) and % yield lost per dS/m above it ---------- */
+const SAL=[[1.0,19],[1.2,16],[1.3,13],[1.7,12],[1.7,12],[1.7,5.9],[1.8,9.7],[2.5,9.9],[3.0,12],[3.2,29],[5.0,20],[6.0,7.1],[7.7,5.2],[8.0,5.0]];
+const RICE=8;
+function paintCrops(){const sel=$("sal-crop"),v=sel.options.length?+sel.value:RICE;sel.innerHTML=S.sal.crops.map((c,i)=>`<option value="${i}">${c}</option>`).join("");sel.value=v;}
+const salY=(c,ec)=>Math.max(0,Math.min(100,100-c[1]*(ec-c[0])));
+function drawSal(){
+  const ci=+$("sal-crop").value,c=SAL[ci],ec=+$("sal-ec").value,y=salY(c,ec),A=S.sal,name=A.crops[ci];
+  $("sal-ec-o").textContent=ec.toFixed(1)+" dS/m";
+  $("sal-val").innerHTML=Math.round(y)+'<span class="unit">%</span>';
+  const zero=c[0]+100/c[1],o={crop:name,cropl:name.toLowerCase(),t:c[0],s:c[1],z:zero.toFixed(0)};
+  $("sal-msg").textContent=fill(ec<=c[0]?A.mOk:y>0?A.mLoss:A.mNone,o)+" "+fill(A.zero,o);
+  const svg=$("sal-chart"),s=axes(svg,{W:480,H:250,x0:0,x1:30,y0:0,y1:100,xt:[0,5,10,15,20,25,30],yt:[0,25,50,75,100],xl:A.axisX,yl:A.axisY});
+  path(svg,[[0,100],[c[0],100],[Math.min(30,zero),salY(c,Math.min(30,zero))],[30,salY(c,30)]],s,"var(--leaf)",3.5);
+  add(svg,"line",{x1:s.sx(ec),x2:s.sx(ec),y1:s.sy(0),y2:s.sy(y),stroke:"var(--muted)","stroke-width":1,"stroke-dasharray":"3 3"});
+  add(svg,"circle",{cx:s.sx(ec),cy:s.sy(y),r:7,fill:"var(--surface)",stroke:"var(--ink)","stroke-width":3});
+  mission("stress",ci===RICE&&y>=45&&y<=55);
+}
+$("sal-crop").onchange=$("sal-ec").oninput=drawSal;
+
+/* ---------- quiz: index of the right option for each question ---------- */
+const QKEY=[0,1,2,1,0,0,1,0,1,1,0,1];
+let answers=store.get("cpfs-quiz2",[])||[];
+function drawQuiz(){
+  const Q=S.quiz;
+  $("quiz").innerHTML=Q.items.map((q,i)=>{const a=answers[i];
+    return `<div class="q"><h3>${i+1}. ${q[0]}</h3><div class="opts">`+q[1].map((o,j)=>{
+      const cls=a==null?"":(j===QKEY[i]?"right":(j===a?"wrong":""));
+      return `<button data-q="${i}" data-a="${j}" class="${cls}"${a!=null?" disabled":""}>${o}</button>`}).join("")+"</div>"+
+      (a!=null?`<p><b>${a===QKEY[i]?Q.correct:Q.notQuite}</b> ${q[2]}</p>`:"")+"</div>"}).join("");
+  const done=answers.filter(a=>a!=null).length,ok=answers.filter((a,i)=>a===QKEY[i]).length,n=QKEY.length;
+  $("quiz-score").innerHTML=ok+` <span class="unit">${fill(Q.score,{d:done,n})}</span>`;
+  $("quiz-rank").textContent=done<n?"":Q.ranks[ok>=11?0:ok>=8?1:2];
+  store.set("cpfs-quiz2",answers);return {done,ok,n};
+}
+$("quiz").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;const qi=+b.getAttribute("data-q"),a=+b.getAttribute("data-a");answers[qi]=a;
+  const r=drawQuiz();if(a===QKEY[qi]&&r.done===r.n&&r.ok>=11)confetti();});
+$("quiz-reset").onclick=()=>{answers=[];drawQuiz();};
+
+/* ---------- apply a language to the whole page ---------- */
+function applyLang(){
+  S=PACKS[lang].j;H=PACKS[lang].h;
+  root.setAttribute("lang",lang==="zh"?"zh-Hans":lang);$("langSel").value=lang;
+  document.querySelectorAll("[data-t]").forEach(e=>{const v=H[e.getAttribute("data-t")];if(v!=null)e.innerHTML=cites(v);});
+  document.querySelectorAll(".farm h3").forEach(h=>h.insertAdjacentHTML("afterbegin",icon("tractor","24 24")));
+  paintNav();paintCrops();drawStress();wireCites();
+  drawHero();drawPlant();drawSort();drawPhoto();drawResp();drawOsm();drawVpd();drawTrans();drawBarrel();drawSym();drawHor();drawSal();drawQuiz();
+  paintMissions();paintDock();
+}
+$("langSel").onchange=e=>{lang=e.target.value;store.set("cpfs-lang",lang);applyLang();};
+
+applyLang();route();
+ready=true;
+})();
