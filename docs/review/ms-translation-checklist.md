@@ -279,8 +279,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: More light gives more sugar, but only up to a point. A single leaf starts to fill up at about a quarter of full sun.[zhu] After that, something else is holding it back: temperature, water, or nutrients such as nitrogen, which the leaf needs to build its sugar-making machinery.[farquhar][evans]
   - BM: Lebih banyak cahaya memberi lebih banyak gula, tetapi hanya sampai satu tahap. Sehelai daun mula penuh pada kira-kira satu perempat daripada cahaya matahari penuh.[zhu] Selepas itu, ada perkara lain yang menahannya: suhu, air, atau nutrien seperti nitrogen, yang diperlukan daun untuk membina jentera pembuat gulanya.[farquhar][evans]
 - [ ] `h.h44`
-  - EN: The green pigment chlorophyll catches the light. A leaf needs nitrogen and magnesium to build chlorophyll and iron to make it, so a pale leaf is a weak factory.[marschner] Carbon dioxide is the raw material. Air holds only about 0.04% of it, and in bright light that small supply is often what holds a C3 leaf back. In open-field trials, raising it by about half lifted bright-light photosynthesis by about a third in C3 plants, but by only about a tenth in C4 plants.[ainsworth]
-  - BM: Klorofil, iaitu pigmen hijau, menangkap cahaya. Daun memerlukan nitrogen dan magnesium untuk membina klorofil, dan ferum untuk menghasilkannya. Jadi daun yang pucat ialah kilang yang lemah.[marschner] Karbon dioksida ialah bahan mentahnya. Udara hanya mengandungi kira-kira 0.04% karbon dioksida, dan dalam cahaya terang bekalan yang sedikit inilah yang sering menahan daun C3. Dalam ujian di ladang terbuka, menambah karbon dioksida kira-kira separuh lagi menaikkan fotosintesis dalam cahaya terang kira-kira satu pertiga pada tumbuhan C3, tetapi hanya kira-kira satu persepuluh pada tumbuhan C4.[ainsworth]
+  - EN: The green pigment chlorophyll catches the light. A leaf needs nitrogen and magnesium to build chlorophyll and iron to make it, so a pale leaf is a weak factory.[marschner][msu2] Carbon dioxide is the raw material. Air holds only about 0.04% of it, and in bright light that small supply is often what holds a C3 leaf back. In open-field trials, raising it by about half lifted bright-light photosynthesis by about a third in C3 plants, but by only about a tenth in C4 plants.[ainsworth]
+  - BM: Klorofil, iaitu pigmen hijau, menangkap cahaya. Daun memerlukan nitrogen dan magnesium untuk membina klorofil, dan ferum untuk menghasilkannya. Jadi daun yang pucat ialah kilang yang lemah.[marschner][msu2] Karbon dioksida ialah bahan mentahnya. Udara hanya mengandungi kira-kira 0.04% karbon dioksida, dan dalam cahaya terang bekalan yang sedikit inilah yang sering menahan daun C3. Dalam ujian di ladang terbuka, menambah karbon dioksida kira-kira separuh lagi menaikkan fotosintesis dalam cahaya terang kira-kira satu pertiga pada tumbuhan C3, tetapi hanya kira-kira satu persepuluh pada tumbuhan C4.[ainsworth]
 - [ ] `h.h45`
   - EN: Crops make sugar in one of three ways. Most are <b>C3 crops</b> (rice, wheat, soybean), which do best in mild to warm weather. <b>C4 crops</b> (maize, sugarcane, sorghum) have an extra pump that concentrates carbon dioxide inside the leaf, so they keep working in strong sun and heat.[zhu][sage][ehleringer] A few, such as pineapple, use a third way called <b>CAM</b> and take in carbon dioxide at night. The comparison below shows all three.[ming]
   - BM: Tanaman membuat gula dengan salah satu daripada tiga cara. Kebanyakannya <b>tanaman C3</b> (padi, gandum, kacang soya), yang paling sesuai dengan cuaca sederhana hingga panas. <b>Tanaman C4</b> (jagung, tebu, sorgum) mempunyai pam tambahan yang memekatkan karbon dioksida di dalam daun, jadi ia terus bekerja dalam cahaya terik dan cuaca panas.[zhu][sage][ehleringer] Sebilangan kecil, seperti nanas, menggunakan cara ketiga yang dipanggil <b>CAM</b> dan mengambil karbon dioksida pada waktu malam. Perbandingan di bawah menunjukkan ketiga-tiganya.[ming]
@@ -2558,8 +2558,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Too little light
   - BM: Terlalu sedikit cahaya
 - [ ] `j.stress.items.4.1`
-  - EN: Seedlings kept in the dark or deep shade grow tall, thin and pale as they stretch to find light. They are weak and fall over easily. This is etiolation.[taiz]
-  - BM: Anak benih yang disimpan dalam gelap atau teduhan teruk tumbuh tinggi, kurus dan pucat kerana memanjang mencari cahaya. Ia lemah dan mudah tumbang. Inilah etiolasi.[taiz]
+  - EN: Seedlings kept in the dark or deep shade grow tall, thin and pale as they stretch to find light. They are weak and fall over easily. This is etiolation.[taiz][libreetiol]
+  - BM: Anak benih yang disimpan dalam gelap atau teduhan teruk tumbuh tinggi, kurus dan pucat kerana memanjang mencari cahaya. Ia lemah dan mudah tumbang. Inilah etiolasi.[taiz][libreetiol]
 - [ ] `j.stress.items.4.2`
   - EN: give nursery seedlings enough light, thin them early, and harden them in stronger light before transplanting.[umnseeds]
   - BM: beri anak benih di tapak semaian cahaya yang cukup, jarangkan awal, dan lasakkan dalam cahaya yang lebih kuat sebelum diubah ke ladang.[umnseeds]
@@ -3431,8 +3431,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Chlorophyll
   - BM: Klorofil
 - [ ] `j.gloss.items.chlorophyll.1`
-  - EN: The green pigment in leaves that captures light. The plant needs nitrogen and magnesium to build it.[marschner][openstax81]
-  - BM: Pigmen hijau dalam daun yang menangkap cahaya. Tumbuhan memerlukan nitrogen dan magnesium untuk membinanya.[marschner][openstax81]
+  - EN: The green pigment in leaves that captures light. The plant needs nitrogen and magnesium to build it.[marschner][msu2][openstax81]
+  - BM: Pigmen hijau dalam daun yang menangkap cahaya. Tumbuhan memerlukan nitrogen dan magnesium untuk membinanya.[marschner][msu2][openstax81]
 - [ ] `j.gloss.items.c3.0`
   - EN: C3 crop
   - BM: Tanaman C3
@@ -3455,8 +3455,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Respiration
   - BM: Respirasi
 - [ ] `j.gloss.items.respiration.1`
-  - EN: The process by which every living cell uses oxygen to break down sugar for energy, day and night.[taiz]
-  - BM: Proses setiap sel hidup menggunakan oksigen untuk memecahkan gula bagi mendapatkan tenaga, siang dan malam.[taiz]
+  - EN: The process by which every living cell uses oxygen to break down sugar for energy, day and night.[taiz][openstax74]
+  - BM: Proses setiap sel hidup menggunakan oksigen untuk memecahkan gula bagi mendapatkan tenaga, siang dan malam.[taiz][openstax74]
 - [ ] `j.gloss.items.breakeven.0`
   - EN: Break-even point
   - BM: Titik keseimbangan

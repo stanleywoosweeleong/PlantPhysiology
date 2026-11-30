@@ -267,8 +267,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: More light gives more sugar, but only up to a point. A single leaf starts to fill up at about a quarter of full sun.[zhu] After that, something else is holding it back: temperature, water, or nutrients such as nitrogen, which the leaf needs to build its sugar-making machinery.[farquhar][evans]
   - 中文: 光越多，糖越多，但只到一定程度。单片叶子在大约四分之一的全日照下就开始“吃饱”了。[zhu] 再往后，拖住它的是别的因素：温度、水，或者氮这类养分，叶片要靠它来建造制糖的机器。[farquhar][evans]
 - [ ] `h.h44`
-  - EN: The green pigment chlorophyll catches the light. A leaf needs nitrogen and magnesium to build chlorophyll and iron to make it, so a pale leaf is a weak factory.[marschner] Carbon dioxide is the raw material. Air holds only about 0.04% of it, and in bright light that small supply is often what holds a C3 leaf back. In open-field trials, raising it by about half lifted bright-light photosynthesis by about a third in C3 plants, but by only about a tenth in C4 plants.[ainsworth]
-  - 中文: 绿色的色素叶绿素负责捕捉光。叶片需要氮和镁来构成叶绿素，还需要铁来合成它，所以叶色发淡就是工厂乏力。[marschner] 二氧化碳是原料。空气中只含大约 0.04%，在强光下，拖住 C3 叶片的往往就是这一点点供应。在露天田间试验中，把二氧化碳提高大约一半，C3 植物在强光下的光合作用提高了大约三分之一，C4 植物却只提高了大约十分之一。[ainsworth]
+  - EN: The green pigment chlorophyll catches the light. A leaf needs nitrogen and magnesium to build chlorophyll and iron to make it, so a pale leaf is a weak factory.[marschner][msu2] Carbon dioxide is the raw material. Air holds only about 0.04% of it, and in bright light that small supply is often what holds a C3 leaf back. In open-field trials, raising it by about half lifted bright-light photosynthesis by about a third in C3 plants, but by only about a tenth in C4 plants.[ainsworth]
+  - 中文: 绿色的色素叶绿素负责捕捉光。叶片需要氮和镁来构成叶绿素，还需要铁来合成它，所以叶色发淡就是工厂乏力。[marschner][msu2] 二氧化碳是原料。空气中只含大约 0.04%，在强光下，拖住 C3 叶片的往往就是这一点点供应。在露天田间试验中，把二氧化碳提高大约一半，C3 植物在强光下的光合作用提高了大约三分之一，C4 植物却只提高了大约十分之一。[ainsworth]
 - [ ] `h.h45`
   - EN: Crops make sugar in one of three ways. Most are <b>C3 crops</b> (rice, wheat, soybean), which do best in mild to warm weather. <b>C4 crops</b> (maize, sugarcane, sorghum) have an extra pump that concentrates carbon dioxide inside the leaf, so they keep working in strong sun and heat.[zhu][sage][ehleringer] A few, such as pineapple, use a third way called <b>CAM</b> and take in carbon dioxide at night. The comparison below shows all three.[ming]
   - 中文: 作物制造糖的方式有三种。大多数是<b>C3作物</b>（稻、小麦、大豆），在温和到温暖的天气里长得最好。<b>C4作物</b>（玉米、甘蔗、高粱）多了一个泵，能把二氧化碳浓缩在叶片里，所以在烈日和高温下还能照常工作。[zhu][sage][ehleringer] 还有少数作物，例如黄梨，用第三种方式 <b>CAM</b>，在夜里吸收二氧化碳。下面的比较把三种都列了出来。[ming]
@@ -2546,8 +2546,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: Too little light
   - 中文: 光照不足
 - [ ] `j.stress.items.4.1`
-  - EN: Seedlings kept in the dark or deep shade grow tall, thin and pale as they stretch to find light. They are weak and fall over easily. This is etiolation.[taiz]
-  - 中文: 放在黑暗或浓荫里的幼苗为了找光拼命伸长，长得又高又细又淡。它们很弱，容易倒下。这就是黄化。[taiz]
+  - EN: Seedlings kept in the dark or deep shade grow tall, thin and pale as they stretch to find light. They are weak and fall over easily. This is etiolation.[taiz][libreetiol]
+  - 中文: 放在黑暗或浓荫里的幼苗为了找光拼命伸长，长得又高又细又淡。它们很弱，容易倒下。这就是黄化。[taiz][libreetiol]
 - [ ] `j.stress.items.4.2`
   - EN: give nursery seedlings enough light, thin them early, and harden them in stronger light before transplanting.[umnseeds]
   - 中文: 给苗圃里的幼苗足够的光，及早间苗，移栽前先放在较强的光下炼苗。[umnseeds]
@@ -3419,8 +3419,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: Chlorophyll
   - 中文: 叶绿素
 - [ ] `j.gloss.items.chlorophyll.1`
-  - EN: The green pigment in leaves that captures light. The plant needs nitrogen and magnesium to build it.[marschner][openstax81]
-  - 中文: 叶片里捕捉光的绿色色素。植物需要氮和镁来构成它。[marschner][openstax81]
+  - EN: The green pigment in leaves that captures light. The plant needs nitrogen and magnesium to build it.[marschner][msu2][openstax81]
+  - 中文: 叶片里捕捉光的绿色色素。植物需要氮和镁来构成它。[marschner][msu2][openstax81]
 - [ ] `j.gloss.items.c3.0`
   - EN: C3 crop
   - 中文: C3作物
@@ -3443,8 +3443,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: Respiration
   - 中文: 呼吸作用
 - [ ] `j.gloss.items.respiration.1`
-  - EN: The process by which every living cell uses oxygen to break down sugar for energy, day and night.[taiz]
-  - 中文: 每个活细胞日夜不停地用氧气分解糖来取得能量的过程。[taiz]
+  - EN: The process by which every living cell uses oxygen to break down sugar for energy, day and night.[taiz][openstax74]
+  - 中文: 每个活细胞日夜不停地用氧气分解糖来取得能量的过程。[taiz][openstax74]
 - [ ] `j.gloss.items.breakeven.0`
   - EN: Break-even point
   - 中文: 光补偿点

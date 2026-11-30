@@ -43,7 +43,7 @@
   "h41": "Simulator daun membuat makanan <span class=\"tag\">Model ilustrasi</span>",
   "h42": "Bentuk lengkung mengikut Marshall &amp; Biscoe[[marshall]]; kecekapan penggunaan cahaya dan kesan suhu mengikut Ehleringer &amp; Björkman[[ehleringer]] dan Sage &amp; Kubien.[[sage]] Tindak balas terhadap karbon dioksida mengikut Ainsworth &amp; Long.[[ainsworth]] Kadar puncak, suhu terbaik, lenturan lengkung dan pemalar karbon dioksida dalam model ini ialah nilai bulat pilihan kami sendiri untuk tujuan mengajar, dipilih supaya lengkung menunjukkan pola yang telah diterbitkan ini. Ia bukan ukuran mana-mana tanaman. Cahaya matahari penuh waktu tengah hari ialah kira-kira 2000 unit (µmol cahaya bagi setiap m² sesaat).",
   "h43": "Lebih banyak cahaya memberi lebih banyak gula, tetapi hanya sampai satu tahap. Sehelai daun mula penuh pada kira-kira satu perempat daripada cahaya matahari penuh.[[zhu]] Selepas itu, ada perkara lain yang menahannya: suhu, air, atau nutrien seperti nitrogen, yang diperlukan daun untuk membina jentera pembuat gulanya.[[farquhar]][[evans]]",
-  "h44": "Klorofil, iaitu pigmen hijau, menangkap cahaya. Daun memerlukan nitrogen dan magnesium untuk membina klorofil, dan ferum untuk menghasilkannya. Jadi daun yang pucat ialah kilang yang lemah.[[marschner]] Karbon dioksida ialah bahan mentahnya. Udara hanya mengandungi kira-kira 0.04% karbon dioksida, dan dalam cahaya terang bekalan yang sedikit inilah yang sering menahan daun C3. Dalam ujian di ladang terbuka, menambah karbon dioksida kira-kira separuh lagi menaikkan fotosintesis dalam cahaya terang kira-kira satu pertiga pada tumbuhan C3, tetapi hanya kira-kira satu persepuluh pada tumbuhan C4.[[ainsworth]]",
+  "h44": "Klorofil, iaitu pigmen hijau, menangkap cahaya. Daun memerlukan nitrogen dan magnesium untuk membina klorofil, dan ferum untuk menghasilkannya. Jadi daun yang pucat ialah kilang yang lemah.[[marschner]][[msu2]] Karbon dioksida ialah bahan mentahnya. Udara hanya mengandungi kira-kira 0.04% karbon dioksida, dan dalam cahaya terang bekalan yang sedikit inilah yang sering menahan daun C3. Dalam ujian di ladang terbuka, menambah karbon dioksida kira-kira separuh lagi menaikkan fotosintesis dalam cahaya terang kira-kira satu pertiga pada tumbuhan C3, tetapi hanya kira-kira satu persepuluh pada tumbuhan C4.[[ainsworth]]",
   "h45": "Tanaman membuat gula dengan salah satu daripada tiga cara. Kebanyakannya <b>tanaman C3</b> (padi, gandum, kacang soya), yang paling sesuai dengan cuaca sederhana hingga panas. <b>Tanaman C4</b> (jagung, tebu, sorgum) mempunyai pam tambahan yang memekatkan karbon dioksida di dalam daun, jadi ia terus bekerja dalam cahaya terik dan cuaca panas.[[zhu]][[sage]][[ehleringer]] Sebilangan kecil, seperti nanas, menggunakan cara ketiga yang dipanggil <b>CAM</b> dan mengambil karbon dioksida pada waktu malam. Perbandingan di bawah menunjukkan ketiga-tiganya.[[ming]]",
   "h46": "Tanaman yang sihat pun hanya menukar beberapa peratus cahaya matahari yang diterimanya menjadi bahan tumbuhan. Jadi setiap hari daun yang hilang adalah kerugian.[[zhu]]",
   "h47": "Di kebun",
@@ -688,7 +688,7 @@
     ],
     [
      "Terlalu sedikit cahaya",
-     "Anak benih yang disimpan dalam gelap atau teduhan teruk tumbuh tinggi, kurus dan pucat kerana memanjang mencari cahaya. Ia lemah dan mudah tumbang. Inilah etiolasi.[[taiz]]",
+     "Anak benih yang disimpan dalam gelap atau teduhan teruk tumbuh tinggi, kurus dan pucat kerana memanjang mencari cahaya. Ia lemah dan mudah tumbang. Inilah etiolasi.[[taiz]][[libreetiol]]",
      "beri anak benih di tapak semaian cahaya yang cukup, jarangkan awal, dan lasakkan dalam cahaya yang lebih kuat sebelum diubah ke ladang.[[umnseeds]]"
     ]
    ]
@@ -1543,7 +1543,7 @@
     ],
     "chlorophyll": [
      "Klorofil",
-     "Pigmen hijau dalam daun yang menangkap cahaya. Tumbuhan memerlukan nitrogen dan magnesium untuk membinanya.[[marschner]][[openstax81]]"
+     "Pigmen hijau dalam daun yang menangkap cahaya. Tumbuhan memerlukan nitrogen dan magnesium untuk membinanya.[[marschner]][[msu2]][[openstax81]]"
     ],
     "c3": [
      "Tanaman C3",
@@ -1559,7 +1559,7 @@
     ],
     "respiration": [
      "Respirasi",
-     "Proses setiap sel hidup menggunakan oksigen untuk memecahkan gula bagi mendapatkan tenaga, siang dan malam.[[taiz]]"
+     "Proses setiap sel hidup menggunakan oksigen untuk memecahkan gula bagi mendapatkan tenaga, siang dan malam.[[taiz]][[openstax74]]"
     ],
     "breakeven": [
      "Titik keseimbangan",
