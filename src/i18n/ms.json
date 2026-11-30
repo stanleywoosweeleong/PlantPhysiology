@@ -1000,6 +1000,167 @@
     "C4: dipisahkan mengikut tempat. Sel luar menangkap karbon dioksida sebagai asid; sel dalam di sekeliling urat daun membebaskannya dan membuat gula.[[langdale]]",
     "CAM: dipisahkan mengikut masa. Pada waktu malam sel menyimpan karbon dioksida sebagai asid malik; pada waktu siang ia membuat gula dengan liang tertutup.[[openstax8]]"
    ]
+  },
+  "nut": {
+   "title": "Kesemua 17 unsur perlu",
+   "tag": "Rujukan",
+   "intro": "Setiap tanaman memerlukan kesemua 17 unsur. Tiga datang dari udara dan air; empat belas lagi datang dari tanah. Nitrogen, fosforus dan kalium ialah nutrien baja yang utama; kalsium, magnesium dan sulfur diperlukan dalam jumlah sederhana; mikronutrien hanya diperlukan dalam jumlah yang sangat kecil tetapi sama pentingnya.[[msu2]]",
+   "groups": [
+    "Dari udara dan air",
+    "Nutrien utama (primer)",
+    "Nutrien sekunder",
+    "Mikronutrien (diperlukan dalam jumlah sangat kecil)"
+   ],
+   "rows": {
+    "C": [
+     "Karbon",
+     "Bahan asas gula; diambil semasa fotosintesis."
+    ],
+    "H": [
+     "Hidrogen",
+     "Sebahagian daripada gula; mengekalkan imbangan air dalam sel."
+    ],
+    "O": [
+     "Oksigen",
+     "Sebahagian daripada gula; diperlukan untuk respirasi."
+    ],
+    "N": [
+     "Nitrogen",
+     "Sebahagian daripada protein, klorofil dan DNA."
+    ],
+    "P": [
+     "Fosforus",
+     "Sebahagian daripada DNA dan banyak protein; penting untuk penggunaan tenaga pokok."
+    ],
+    "K": [
+     "Kalium",
+     "Membantu fotosintesis, menggerakkan gula, membina protein."
+    ],
+    "Ca": [
+     "Kalsium",
+     "Sebahagian daripada dinding sel; memastikan membran sel berfungsi."
+    ],
+    "Mg": [
+     "Magnesium",
+     "Pusat molekul klorofil; menghidupkan enzim."
+    ],
+    "S": [
+     "Sulfur",
+     "Sebahagian daripada protein."
+    ],
+    "B": [
+     "Boron",
+     "Dipercayai membantu menggerakkan dan menggunakan gula."
+    ],
+    "Cl": [
+     "Klorin",
+     "Membantu membebaskan oksigen dalam fotosintesis."
+    ],
+    "Cu": [
+     "Kuprum",
+     "Membantu respirasi; sebahagian daripada beberapa enzim."
+    ],
+    "Fe": [
+     "Ferum",
+     "Diperlukan untuk membuat klorofil; sebahagian daripada enzim."
+    ],
+    "Mn": [
+     "Mangan",
+     "Terlibat dalam fotosintesis dan tindak balas enzim."
+    ],
+    "Mo": [
+     "Molibdenum",
+     "Diperlukan untuk pengikatan nitrogen dan penggunaan nitrat."
+    ],
+    "Ni": [
+     "Nikel",
+     "Diperlukan oleh enzim urease dan untuk percambahan biji benih."
+    ],
+    "Zn": [
+     "Zink",
+     "Sebahagian daripada enzim yang mengawal tumbesaran."
+    ]
+   },
+   "src": {
+    "air": "dari udara",
+    "water": "dari air",
+    "airwater": "dari udara dan air",
+    "airsoil": "dari udara dan tanah",
+    "soil": "dari tanah"
+   },
+   "mob": {
+    "m": "bergerak ke daun baharu",
+    "i": "kekal di tempatnya",
+    "s": "bergerak sebahagian",
+    "n": ""
+   },
+   "inFinder": "ada dalam pencari simptom",
+   "note": "Bergerak ke daun baharu bermaksud pokok boleh mengambilnya dari daun tua, jadi kekurangan muncul pada daun tua dahulu. Kekal di tempatnya bermaksud pertumbuhan baharu yang kekurangan dahulu.[[msu2]] Pencari simptom di atas meliputi 12 kekurangan. Karbon, hidrogen dan oksigen datang dari udara dan air. Bagi klorin dan nikel, gunakan ujian tisu pokok dan bukan tanda pada daun.[[msu9]]"
+  },
+  "dx": {
+   "title": "Daun bermasalah? Cari puncanya langkah demi langkah",
+   "tag": "Panduan diagnosis",
+   "intro": "Jawab yang anda tahu. Panduan ini menyenaraikan kemungkinan punca dan perkara yang perlu diperiksa seterusnya. Warna daun sahaja tidak dapat membuktikan punca: kemarau, tanah bertakung air, penyakit, serangga, racun rumpai dan tanah yang padat semuanya boleh kelihatan seperti kekurangan nutrien.[[msu9]]",
+   "q": [
+    "Di mana ia bermula?",
+    "Bagaimana rupanya?",
+    "Selembap mana tanah kebelakangan ini?",
+    "Bagaimana rupa akarnya?",
+    "Ada apa-apa lagi kebelakangan ini? (tekan semua yang berkaitan)"
+   ],
+   "where": {
+    "old": "Daun tua di bawah",
+    "young": "Daun muda di atas",
+    "tips": "Hujung pucuk atau buah",
+    "whole": "Seluruh pokok, atau tompok di ladang"
+   },
+   "look": {
+    "yellow": "Kuning seluruhnya",
+    "inter": "Kuning di antara urat yang hijau",
+    "edges": "Tepi perang seperti hangus",
+    "purple": "Gelap atau keunguan",
+    "small": "Daun kecil, sempit atau berkelompok",
+    "dead": "Hujung mati, merekah atau hujung buah reput"
+   },
+   "soil": {
+    "normal": "Biasa",
+    "dry": "Sangat kering",
+    "wet": "Bertakung air atau banjir"
+   },
+   "roots": {
+    "ok": "Putih dan sihat",
+    "bad": "Perang, sedikit atau reput",
+    "unk": "Belum diperiksa"
+   },
+   "hist": {
+    "herb": "Racun rumpai disembur berdekatan",
+    "fert": "Baja atau semburan baru diberi",
+    "pests": "Ada serangga",
+    "hard": "Tanah keras dan padat"
+   },
+   "rNut": "Kekurangan nutrien yang sepadan",
+   "rOther": "Punca lain yang perlu disingkirkan",
+   "rCheck": "Apa yang perlu diperiksa seterusnya",
+   "noNut": "Tiada satu kekurangan nutrien yang benar-benar sepadan dengan corak ini. Teliti punca-punca lain.",
+   "pick": "Pilih di mana masalah bermula dan bagaimana rupanya untuk melihat kemungkinan punca nutrien.",
+   "other": {
+    "dry": "Kemarau: kekurangan air sahaja boleh menghasilkan tanda yang kelihatan seperti kekurangan nutrien.[[msu9]]",
+    "wet": "Tanah bertakung air: akar kekurangan oksigen,[[bailey]] dan air yang terlalu banyak boleh menghasilkan tanda yang kelihatan seperti kekurangan nutrien.[[msu9]]",
+    "bad": "Penyakit atau kerosakan akar: penyakit boleh menghasilkan tanda yang kelihatan seperti kekurangan nutrien, jadi periksa akarnya.[[msu9]]",
+    "herb": "Kecederaan racun rumpai: hanyutan atau baki racun boleh menghasilkan tanda yang kelihatan seperti kekurangan nutrien.[[msu9]]",
+    "fert": "Terbakar baja atau semburan: dos pekat dekat pokok boleh menghanguskan akar dan daun.[[fao29]][[msu9]]",
+    "pests": "Serangga: kerosakan yang dibuatnya boleh kelihatan seperti tanda kelaparan.[[msu9]]",
+    "hard": "Tanah padat: ia juga boleh menghasilkan tanda yang kelihatan seperti kekurangan nutrien.[[msu9]]",
+    "whole": "Tompok: catat di mana ia berlaku. Kawasan rendah, cerun dan perubahan jenis tanah boleh menunjukkan masalah air atau tanah dan bukan satu nutrien.[[msu9]]",
+    "always": "Penyakit tumbuhan sentiasa perlu disingkirkan, dan lebih daripada satu kekurangan boleh berlaku serentak.[[msu9]]"
+   },
+   "checks": [
+    "Bandingkan pokok yang terjejas dengan pokok sihat daripada tanaman yang sama berdekatan. Catat tanaman, peringkat pertumbuhannya, lokasi masalah di ladang, dan bila ia bermula.[[msu9]]",
+    "Cabut satu pokok yang terjejas dan satu pokok yang sihat, kemudian bandingkan akarnya.",
+    "Sahkan dengan ujian tanah dan ujian tisu pokok. Untuk ujian tisu, daun matang yang paling muda biasanya diambil daripada 20 hingga 30 pokok.[[msu9]]",
+    "Ingat bahawa tanaman boleh kekurangan nutrien sebelum ada tanda, jadi ujian berkala dapat mengesan masalah lebih awal.[[msu9]]"
+   ],
+   "reset": "Mula semula"
   }
  }
 }

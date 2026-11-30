@@ -1,6 +1,6 @@
 # Bahasa Melayu translation review checklist
 
-For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 698 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 797 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *Ringkasan: senarai semak ini untuk penyemak bahasa. Setiap item menunjukkan teks Inggeris dan terjemahan Bahasa Melayu yang digunakan sekarang. Tandakan item yang betul; jika perlu dibetulkan, tulis ayat yang betul di bawahnya. Mulakan dengan istilah utama dan nasihat keselamatan.*
 
@@ -2272,6 +2272,303 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.cells.cap.2`
   - EN: CAM: split in time. At night the cell stores carbon dioxide as malic acid; by day it makes sugar with the pores closed.[openstax8]
   - BM: CAM: dipisahkan mengikut masa. Pada waktu malam sel menyimpan karbon dioksida sebagai asid malik; pada waktu siang ia membuat gula dengan liang tertutup.[openstax8]
+- [ ] `j.nut.title`
+  - EN: All 17 essential elements
+  - BM: Kesemua 17 unsur perlu
+- [ ] `j.nut.tag`
+  - EN: Reference
+  - BM: Rujukan
+- [ ] `j.nut.intro`
+  - EN: Every crop needs all 17. Three come from air and water; the other fourteen come from the soil. Nitrogen, phosphorus and potassium are the main fertiliser nutrients; calcium, magnesium and sulfur are needed in moderate amounts; the micronutrients are needed only in tiny amounts but are just as essential.[msu2]
+  - BM: Setiap tanaman memerlukan kesemua 17 unsur. Tiga datang dari udara dan air; empat belas lagi datang dari tanah. Nitrogen, fosforus dan kalium ialah nutrien baja yang utama; kalsium, magnesium dan sulfur diperlukan dalam jumlah sederhana; mikronutrien hanya diperlukan dalam jumlah yang sangat kecil tetapi sama pentingnya.[msu2]
+- [ ] `j.nut.groups.0`
+  - EN: From air and water
+  - BM: Dari udara dan air
+- [ ] `j.nut.groups.1`
+  - EN: Main nutrients (primary)
+  - BM: Nutrien utama (primer)
+- [ ] `j.nut.groups.2`
+  - EN: Secondary nutrients
+  - BM: Nutrien sekunder
+- [ ] `j.nut.groups.3`
+  - EN: Micronutrients (needed in tiny amounts)
+  - BM: Mikronutrien (diperlukan dalam jumlah sangat kecil)
+- [ ] `j.nut.rows.C.0`
+  - EN: Carbon
+  - BM: Karbon
+- [ ] `j.nut.rows.C.1`
+  - EN: Building block of sugars; taken in for photosynthesis.
+  - BM: Bahan asas gula; diambil semasa fotosintesis.
+- [ ] `j.nut.rows.H.0`
+  - EN: Hydrogen
+  - BM: Hidrogen
+- [ ] `j.nut.rows.H.1`
+  - EN: Part of sugars; keeps the water balance in cells.
+  - BM: Sebahagian daripada gula; mengekalkan imbangan air dalam sel.
+- [ ] `j.nut.rows.O.0`
+  - EN: Oxygen
+  - BM: Oksigen
+- [ ] `j.nut.rows.O.1`
+  - EN: Part of sugars; needed for respiration.
+  - BM: Sebahagian daripada gula; diperlukan untuk respirasi.
+- [ ] `j.nut.rows.N.0`
+  - EN: Nitrogen
+  - BM: Nitrogen
+- [ ] `j.nut.rows.N.1`
+  - EN: Part of proteins, chlorophyll and DNA.
+  - BM: Sebahagian daripada protein, klorofil dan DNA.
+- [ ] `j.nut.rows.P.0`
+  - EN: Phosphorus
+  - BM: Fosforus
+- [ ] `j.nut.rows.P.1`
+  - EN: Part of DNA and many proteins; key to the plant's energy use.
+  - BM: Sebahagian daripada DNA dan banyak protein; penting untuk penggunaan tenaga pokok.
+- [ ] `j.nut.rows.K.0`
+  - EN: Potassium
+  - BM: Kalium
+- [ ] `j.nut.rows.K.1`
+  - EN: Helps photosynthesis, moves sugar, builds proteins.
+  - BM: Membantu fotosintesis, menggerakkan gula, membina protein.
+- [ ] `j.nut.rows.Ca.0`
+  - EN: Calcium
+  - BM: Kalsium
+- [ ] `j.nut.rows.Ca.1`
+  - EN: Part of cell walls; keeps cell membranes working.
+  - BM: Sebahagian daripada dinding sel; memastikan membran sel berfungsi.
+- [ ] `j.nut.rows.Mg.0`
+  - EN: Magnesium
+  - BM: Magnesium
+- [ ] `j.nut.rows.Mg.1`
+  - EN: Centre of the chlorophyll molecule; switches on enzymes.
+  - BM: Pusat molekul klorofil; menghidupkan enzim.
+- [ ] `j.nut.rows.S.0`
+  - EN: Sulfur
+  - BM: Sulfur
+- [ ] `j.nut.rows.S.1`
+  - EN: Part of proteins.
+  - BM: Sebahagian daripada protein.
+- [ ] `j.nut.rows.B.0`
+  - EN: Boron
+  - BM: Boron
+- [ ] `j.nut.rows.B.1`
+  - EN: Thought to help move and use sugar.
+  - BM: Dipercayai membantu menggerakkan dan menggunakan gula.
+- [ ] `j.nut.rows.Cl.0`
+  - EN: Chlorine
+  - BM: Klorin
+- [ ] `j.nut.rows.Cl.1`
+  - EN: Helps release oxygen in photosynthesis.
+  - BM: Membantu membebaskan oksigen dalam fotosintesis.
+- [ ] `j.nut.rows.Cu.0`
+  - EN: Copper
+  - BM: Kuprum
+- [ ] `j.nut.rows.Cu.1`
+  - EN: Helps respiration; part of several enzymes.
+  - BM: Membantu respirasi; sebahagian daripada beberapa enzim.
+- [ ] `j.nut.rows.Fe.0`
+  - EN: Iron
+  - BM: Ferum
+- [ ] `j.nut.rows.Fe.1`
+  - EN: Needed to make chlorophyll; part of enzymes.
+  - BM: Diperlukan untuk membuat klorofil; sebahagian daripada enzim.
+- [ ] `j.nut.rows.Mn.0`
+  - EN: Manganese
+  - BM: Mangan
+- [ ] `j.nut.rows.Mn.1`
+  - EN: Takes part in photosynthesis and enzyme reactions.
+  - BM: Terlibat dalam fotosintesis dan tindak balas enzim.
+- [ ] `j.nut.rows.Mo.0`
+  - EN: Molybdenum
+  - BM: Molibdenum
+- [ ] `j.nut.rows.Mo.1`
+  - EN: Needed for nitrogen fixation and for using nitrate.
+  - BM: Diperlukan untuk pengikatan nitrogen dan penggunaan nitrat.
+- [ ] `j.nut.rows.Ni.0`
+  - EN: Nickel
+  - BM: Nikel
+- [ ] `j.nut.rows.Ni.1`
+  - EN: Needed by the urease enzyme and for seed germination.
+  - BM: Diperlukan oleh enzim urease dan untuk percambahan biji benih.
+- [ ] `j.nut.rows.Zn.0`
+  - EN: Zinc
+  - BM: Zink
+- [ ] `j.nut.rows.Zn.1`
+  - EN: Part of enzymes that control growth.
+  - BM: Sebahagian daripada enzim yang mengawal tumbesaran.
+- [ ] `j.nut.src.air`
+  - EN: from air
+  - BM: dari udara
+- [ ] `j.nut.src.water`
+  - EN: from water
+  - BM: dari air
+- [ ] `j.nut.src.airwater`
+  - EN: from air and water
+  - BM: dari udara dan air
+- [ ] `j.nut.src.airsoil`
+  - EN: from air and soil
+  - BM: dari udara dan tanah
+- [ ] `j.nut.src.soil`
+  - EN: from soil
+  - BM: dari tanah
+- [ ] `j.nut.mob.m`
+  - EN: moves to new leaves
+  - BM: bergerak ke daun baharu
+- [ ] `j.nut.mob.i`
+  - EN: stays put
+  - BM: kekal di tempatnya
+- [ ] `j.nut.mob.s`
+  - EN: moves partly
+  - BM: bergerak sebahagian
+- [ ] `j.nut.mob.n`
+  - EN: 
+  - BM: 
+- [ ] `j.nut.inFinder`
+  - EN: in the symptom finder
+  - BM: ada dalam pencari simptom
+- [ ] `j.nut.note`
+  - EN: Moves to new leaves means the plant can strip it from old leaves, so a shortage shows on old leaves first. Stays put means new growth goes short first.[msu2] The symptom finder above covers 12 shortages. Carbon, hydrogen and oxygen come from air and water. For chlorine and nickel, use a plant tissue test rather than leaf signs.[msu9]
+  - BM: Bergerak ke daun baharu bermaksud pokok boleh mengambilnya dari daun tua, jadi kekurangan muncul pada daun tua dahulu. Kekal di tempatnya bermaksud pertumbuhan baharu yang kekurangan dahulu.[msu2] Pencari simptom di atas meliputi 12 kekurangan. Karbon, hidrogen dan oksigen datang dari udara dan air. Bagi klorin dan nikel, gunakan ujian tisu pokok dan bukan tanda pada daun.[msu9]
+- [ ] `j.dx.title`
+  - EN: Leaf trouble? Work it out step by step
+  - BM: Daun bermasalah? Cari puncanya langkah demi langkah
+- [ ] `j.dx.tag`
+  - EN: Diagnosis guide
+  - BM: Panduan diagnosis
+- [ ] `j.dx.intro`
+  - EN: Answer what you can. The guide lists what could be causing the problem and what to check next. Leaf colour alone cannot prove a cause: drought, waterlogging, disease, insects, herbicide and hard soil can all look like a nutrient shortage.[msu9]
+  - BM: Jawab yang anda tahu. Panduan ini menyenaraikan kemungkinan punca dan perkara yang perlu diperiksa seterusnya. Warna daun sahaja tidak dapat membuktikan punca: kemarau, tanah bertakung air, penyakit, serangga, racun rumpai dan tanah yang padat semuanya boleh kelihatan seperti kekurangan nutrien.[msu9]
+- [ ] `j.dx.q.0`
+  - EN: Where did it start?
+  - BM: Di mana ia bermula?
+- [ ] `j.dx.q.1`
+  - EN: What does it look like?
+  - BM: Bagaimana rupanya?
+- [ ] `j.dx.q.2`
+  - EN: How wet has the soil been?
+  - BM: Selembap mana tanah kebelakangan ini?
+- [ ] `j.dx.q.3`
+  - EN: What do the roots look like?
+  - BM: Bagaimana rupa akarnya?
+- [ ] `j.dx.q.4`
+  - EN: Anything else recently? (tap all that apply)
+  - BM: Ada apa-apa lagi kebelakangan ini? (tekan semua yang berkaitan)
+- [ ] `j.dx.where.old`
+  - EN: Older, lower leaves
+  - BM: Daun tua di bawah
+- [ ] `j.dx.where.young`
+  - EN: Young, upper leaves
+  - BM: Daun muda di atas
+- [ ] `j.dx.where.tips`
+  - EN: Growing tips or fruit
+  - BM: Hujung pucuk atau buah
+- [ ] `j.dx.where.whole`
+  - EN: Whole plant, or patches in the field
+  - BM: Seluruh pokok, atau tompok di ladang
+- [ ] `j.dx.look.yellow`
+  - EN: Yellow all over
+  - BM: Kuning seluruhnya
+- [ ] `j.dx.look.inter`
+  - EN: Yellow between green veins
+  - BM: Kuning di antara urat yang hijau
+- [ ] `j.dx.look.edges`
+  - EN: Brown, scorched edges
+  - BM: Tepi perang seperti hangus
+- [ ] `j.dx.look.purple`
+  - EN: Dark or purple
+  - BM: Gelap atau keunguan
+- [ ] `j.dx.look.small`
+  - EN: Small, narrow or bunched leaves
+  - BM: Daun kecil, sempit atau berkelompok
+- [ ] `j.dx.look.dead`
+  - EN: Dead tips, cracks or rotting fruit ends
+  - BM: Hujung mati, merekah atau hujung buah reput
+- [ ] `j.dx.soil.normal`
+  - EN: Normal
+  - BM: Biasa
+- [ ] `j.dx.soil.dry`
+  - EN: Very dry
+  - BM: Sangat kering
+- [ ] `j.dx.soil.wet`
+  - EN: Waterlogged or flooded
+  - BM: Bertakung air atau banjir
+- [ ] `j.dx.roots.ok`
+  - EN: White and healthy
+  - BM: Putih dan sihat
+- [ ] `j.dx.roots.bad`
+  - EN: Brown, few or rotten
+  - BM: Perang, sedikit atau reput
+- [ ] `j.dx.roots.unk`
+  - EN: Not checked yet
+  - BM: Belum diperiksa
+- [ ] `j.dx.hist.herb`
+  - EN: Herbicide sprayed nearby
+  - BM: Racun rumpai disembur berdekatan
+- [ ] `j.dx.hist.fert`
+  - EN: Fertiliser or spray just applied
+  - BM: Baja atau semburan baru diberi
+- [ ] `j.dx.hist.pests`
+  - EN: Insects seen
+  - BM: Ada serangga
+- [ ] `j.dx.hist.hard`
+  - EN: Hard, compacted soil
+  - BM: Tanah keras dan padat
+- [ ] `j.dx.rNut`
+  - EN: Nutrient shortages that fit
+  - BM: Kekurangan nutrien yang sepadan
+- [ ] `j.dx.rOther`
+  - EN: Other causes to rule out
+  - BM: Punca lain yang perlu disingkirkan
+- [ ] `j.dx.rCheck`
+  - EN: What to check next
+  - BM: Apa yang perlu diperiksa seterusnya
+- [ ] `j.dx.noNut`
+  - EN: No single nutrient shortage fits this pattern well. Look closely at the other causes.
+  - BM: Tiada satu kekurangan nutrien yang benar-benar sepadan dengan corak ini. Teliti punca-punca lain.
+- [ ] `j.dx.pick`
+  - EN: Choose where the problem started and what it looks like to see possible nutrient causes.
+  - BM: Pilih di mana masalah bermula dan bagaimana rupanya untuk melihat kemungkinan punca nutrien.
+- [ ] `j.dx.other.dry`
+  - EN: Drought: a shortage of water alone can produce signs that look like a nutrient shortage.[msu9]
+  - BM: Kemarau: kekurangan air sahaja boleh menghasilkan tanda yang kelihatan seperti kekurangan nutrien.[msu9]
+- [ ] `j.dx.other.wet`
+  - EN: Waterlogging: roots run short of oxygen,[bailey] and too much water can produce signs that look like a nutrient shortage.[msu9]
+  - BM: Tanah bertakung air: akar kekurangan oksigen,[bailey] dan air yang terlalu banyak boleh menghasilkan tanda yang kelihatan seperti kekurangan nutrien.[msu9]
+- [ ] `j.dx.other.bad`
+  - EN: Root disease or root damage: disease can produce signs that look like a nutrient shortage, so check the roots.[msu9]
+  - BM: Penyakit atau kerosakan akar: penyakit boleh menghasilkan tanda yang kelihatan seperti kekurangan nutrien, jadi periksa akarnya.[msu9]
+- [ ] `j.dx.other.herb`
+  - EN: Herbicide injury: drift or residues can produce signs that look like a nutrient shortage.[msu9]
+  - BM: Kecederaan racun rumpai: hanyutan atau baki racun boleh menghasilkan tanda yang kelihatan seperti kekurangan nutrien.[msu9]
+- [ ] `j.dx.other.fert`
+  - EN: Fertiliser or spray burn: a strong dose close to the plant can scorch roots and leaves.[fao29][msu9]
+  - BM: Terbakar baja atau semburan: dos pekat dekat pokok boleh menghanguskan akar dan daun.[fao29][msu9]
+- [ ] `j.dx.other.pests`
+  - EN: Insects: their damage can look like hunger signs.[msu9]
+  - BM: Serangga: kerosakan yang dibuatnya boleh kelihatan seperti tanda kelaparan.[msu9]
+- [ ] `j.dx.other.hard`
+  - EN: Compacted soil: it can also produce signs that look like a nutrient shortage.[msu9]
+  - BM: Tanah padat: ia juga boleh menghasilkan tanda yang kelihatan seperti kekurangan nutrien.[msu9]
+- [ ] `j.dx.other.whole`
+  - EN: Patches: note where they are. Low spots, slopes and changes in soil can point to water or soil problems rather than one nutrient.[msu9]
+  - BM: Tompok: catat di mana ia berlaku. Kawasan rendah, cerun dan perubahan jenis tanah boleh menunjukkan masalah air atau tanah dan bukan satu nutrien.[msu9]
+- [ ] `j.dx.other.always`
+  - EN: Plant disease is always worth ruling out, and more than one shortage can happen at the same time.[msu9]
+  - BM: Penyakit tumbuhan sentiasa perlu disingkirkan, dan lebih daripada satu kekurangan boleh berlaku serentak.[msu9]
+- [ ] `j.dx.checks.0`
+  - EN: Compare affected plants with healthy ones of the same crop nearby. Write down the crop, its growth stage, where in the field the problem is, and when it started.[msu9]
+  - BM: Bandingkan pokok yang terjejas dengan pokok sihat daripada tanaman yang sama berdekatan. Catat tanaman, peringkat pertumbuhannya, lokasi masalah di ladang, dan bila ia bermula.[msu9]
+- [ ] `j.dx.checks.1`
+  - EN: Dig up one affected plant and one healthy plant and compare the roots.
+  - BM: Cabut satu pokok yang terjejas dan satu pokok yang sihat, kemudian bandingkan akarnya.
+- [ ] `j.dx.checks.2`
+  - EN: Confirm with a soil test and a plant tissue test. For a tissue test, the youngest mature leaf is usually sampled from 20 to 30 plants.[msu9]
+  - BM: Sahkan dengan ujian tanah dan ujian tisu pokok. Untuk ujian tisu, daun matang yang paling muda biasanya diambil daripada 20 hingga 30 pokok.[msu9]
+- [ ] `j.dx.checks.3`
+  - EN: Remember that a crop can be short of a nutrient before any sign shows, so regular testing catches problems earlier.[msu9]
+  - BM: Ingat bahawa tanaman boleh kekurangan nutrien sebelum ada tanda, jadi ujian berkala dapat mengesan masalah lebih awal.[msu9]
+- [ ] `j.dx.reset`
+  - EN: Start again
+  - BM: Mula semula
 
 ## Sending corrections
 

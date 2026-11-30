@@ -1000,6 +1000,167 @@
     "C4: split in space. Outer cells catch carbon dioxide as an acid; inner cells around the vein release it and make sugar.[[langdale]]",
     "CAM: split in time. At night the cell stores carbon dioxide as malic acid; by day it makes sugar with the pores closed.[[openstax8]]"
    ]
+  },
+  "nut": {
+   "title": "All 17 essential elements",
+   "tag": "Reference",
+   "intro": "Every crop needs all 17. Three come from air and water; the other fourteen come from the soil. Nitrogen, phosphorus and potassium are the main fertiliser nutrients; calcium, magnesium and sulfur are needed in moderate amounts; the micronutrients are needed only in tiny amounts but are just as essential.[[msu2]]",
+   "groups": [
+    "From air and water",
+    "Main nutrients (primary)",
+    "Secondary nutrients",
+    "Micronutrients (needed in tiny amounts)"
+   ],
+   "rows": {
+    "C": [
+     "Carbon",
+     "Building block of sugars; taken in for photosynthesis."
+    ],
+    "H": [
+     "Hydrogen",
+     "Part of sugars; keeps the water balance in cells."
+    ],
+    "O": [
+     "Oxygen",
+     "Part of sugars; needed for respiration."
+    ],
+    "N": [
+     "Nitrogen",
+     "Part of proteins, chlorophyll and DNA."
+    ],
+    "P": [
+     "Phosphorus",
+     "Part of DNA and many proteins; key to the plant's energy use."
+    ],
+    "K": [
+     "Potassium",
+     "Helps photosynthesis, moves sugar, builds proteins."
+    ],
+    "Ca": [
+     "Calcium",
+     "Part of cell walls; keeps cell membranes working."
+    ],
+    "Mg": [
+     "Magnesium",
+     "Centre of the chlorophyll molecule; switches on enzymes."
+    ],
+    "S": [
+     "Sulfur",
+     "Part of proteins."
+    ],
+    "B": [
+     "Boron",
+     "Thought to help move and use sugar."
+    ],
+    "Cl": [
+     "Chlorine",
+     "Helps release oxygen in photosynthesis."
+    ],
+    "Cu": [
+     "Copper",
+     "Helps respiration; part of several enzymes."
+    ],
+    "Fe": [
+     "Iron",
+     "Needed to make chlorophyll; part of enzymes."
+    ],
+    "Mn": [
+     "Manganese",
+     "Takes part in photosynthesis and enzyme reactions."
+    ],
+    "Mo": [
+     "Molybdenum",
+     "Needed for nitrogen fixation and for using nitrate."
+    ],
+    "Ni": [
+     "Nickel",
+     "Needed by the urease enzyme and for seed germination."
+    ],
+    "Zn": [
+     "Zinc",
+     "Part of enzymes that control growth."
+    ]
+   },
+   "src": {
+    "air": "from air",
+    "water": "from water",
+    "airwater": "from air and water",
+    "airsoil": "from air and soil",
+    "soil": "from soil"
+   },
+   "mob": {
+    "m": "moves to new leaves",
+    "i": "stays put",
+    "s": "moves partly",
+    "n": ""
+   },
+   "inFinder": "in the symptom finder",
+   "note": "Moves to new leaves means the plant can strip it from old leaves, so a shortage shows on old leaves first. Stays put means new growth goes short first.[[msu2]] The symptom finder above covers 12 shortages. Carbon, hydrogen and oxygen come from air and water. For chlorine and nickel, use a plant tissue test rather than leaf signs.[[msu9]]"
+  },
+  "dx": {
+   "title": "Leaf trouble? Work it out step by step",
+   "tag": "Diagnosis guide",
+   "intro": "Answer what you can. The guide lists what could be causing the problem and what to check next. Leaf colour alone cannot prove a cause: drought, waterlogging, disease, insects, herbicide and hard soil can all look like a nutrient shortage.[[msu9]]",
+   "q": [
+    "Where did it start?",
+    "What does it look like?",
+    "How wet has the soil been?",
+    "What do the roots look like?",
+    "Anything else recently? (tap all that apply)"
+   ],
+   "where": {
+    "old": "Older, lower leaves",
+    "young": "Young, upper leaves",
+    "tips": "Growing tips or fruit",
+    "whole": "Whole plant, or patches in the field"
+   },
+   "look": {
+    "yellow": "Yellow all over",
+    "inter": "Yellow between green veins",
+    "edges": "Brown, scorched edges",
+    "purple": "Dark or purple",
+    "small": "Small, narrow or bunched leaves",
+    "dead": "Dead tips, cracks or rotting fruit ends"
+   },
+   "soil": {
+    "normal": "Normal",
+    "dry": "Very dry",
+    "wet": "Waterlogged or flooded"
+   },
+   "roots": {
+    "ok": "White and healthy",
+    "bad": "Brown, few or rotten",
+    "unk": "Not checked yet"
+   },
+   "hist": {
+    "herb": "Herbicide sprayed nearby",
+    "fert": "Fertiliser or spray just applied",
+    "pests": "Insects seen",
+    "hard": "Hard, compacted soil"
+   },
+   "rNut": "Nutrient shortages that fit",
+   "rOther": "Other causes to rule out",
+   "rCheck": "What to check next",
+   "noNut": "No single nutrient shortage fits this pattern well. Look closely at the other causes.",
+   "pick": "Choose where the problem started and what it looks like to see possible nutrient causes.",
+   "other": {
+    "dry": "Drought: a shortage of water alone can produce signs that look like a nutrient shortage.[[msu9]]",
+    "wet": "Waterlogging: roots run short of oxygen,[[bailey]] and too much water can produce signs that look like a nutrient shortage.[[msu9]]",
+    "bad": "Root disease or root damage: disease can produce signs that look like a nutrient shortage, so check the roots.[[msu9]]",
+    "herb": "Herbicide injury: drift or residues can produce signs that look like a nutrient shortage.[[msu9]]",
+    "fert": "Fertiliser or spray burn: a strong dose close to the plant can scorch roots and leaves.[[fao29]][[msu9]]",
+    "pests": "Insects: their damage can look like hunger signs.[[msu9]]",
+    "hard": "Compacted soil: it can also produce signs that look like a nutrient shortage.[[msu9]]",
+    "whole": "Patches: note where they are. Low spots, slopes and changes in soil can point to water or soil problems rather than one nutrient.[[msu9]]",
+    "always": "Plant disease is always worth ruling out, and more than one shortage can happen at the same time.[[msu9]]"
+   },
+   "checks": [
+    "Compare affected plants with healthy ones of the same crop nearby. Write down the crop, its growth stage, where in the field the problem is, and when it started.[[msu9]]",
+    "Dig up one affected plant and one healthy plant and compare the roots.",
+    "Confirm with a soil test and a plant tissue test. For a tissue test, the youngest mature leaf is usually sampled from 20 to 30 plants.[[msu9]]",
+    "Remember that a crop can be short of a nutrient before any sign shows, so regular testing catches problems earlier.[[msu9]]"
+   ],
+   "reset": "Start again"
   }
  }
 }

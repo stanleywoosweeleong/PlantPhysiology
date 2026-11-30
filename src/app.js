@@ -788,6 +788,45 @@ function drawSym(){
 }
 $("sym-seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){symF=b.getAttribute("data-f");drawSym();}});
 
+/* ---------- all 17 essential elements (roles, source and mobility from MSU Extension Module 2) ---------- */
+/* [symbol, group, source, mobility in the plant: m moves, i stays put, s partly, n not applicable, index in the symptom finder or -1] */
+const NUT17=[["C",0,"air","n",-1],["H",0,"water","n",-1],["O",0,"airwater","n",-1],
+ ["N",1,"airsoil","m",0],["P",1,"soil","m",1],["K",1,"soil","m",2],
+ ["Ca",2,"soil","i",9],["Mg",2,"soil","m",3],["S",2,"soil","s",4],
+ ["B",3,"soil","i",10],["Cl",3,"soil","m",-1],["Cu",3,"soil","i",8],["Fe",3,"soil","i",5],["Mn",3,"soil","i",6],["Mo",3,"soil","m",11],["Ni",3,"soil","i",-1],["Zn",3,"soil","i",7]];
+function drawNut(){
+  const N=S.nut;$("nut-title").textContent=N.title;$("nut-tag").textContent=N.tag;$("nut-intro").innerHTML=cites(N.intro);$("nut-note").innerHTML=cites(N.note);
+  $("nut-list").innerHTML=N.groups.map((g,gi)=>`<h4 class="ngroup">${g}</h4>`+NUT17.filter(r=>r[1]===gi).map(([sym,,src,mob,fi])=>{const row=N.rows[sym];
+    return `<div class="nrow"><span class="nsym" aria-hidden="true">${sym}</span><div><b>${row[0]}</b> <span class="small">(${sym})</span><br>${row[1]}<div class="tags"><span class="ntag">${N.src[src]}</span>${N.mob[mob]?`<span class="ntag">${N.mob[mob]}</span>`:""}${fi>=0?`<span class="ntag find">✓ ${N.inFinder}</span>`:""}</div></div></div>`}).join("")).join("");
+}
+
+/* ---------- diagnosis guide: a list of things to check, never a verdict ---------- */
+/* nutrient candidates (indices into the symptom finder) for where the problem started and what it looks like */
+const DXMAP={"old|yellow":[0,11],"old|inter":[3],"old|edges":[2],"old|purple":[1],"young|yellow":[4],"young|inter":[5,6],"young|small":[7],"young|dead":[8],"tips|dead":[9,10],"tips|small":[7],"whole|yellow":[0,4]};
+let dx={where:null,look:null,soil:null,roots:null,hist:{}};
+function drawDx(){
+  const D=S.dx;$("dx-title").textContent=D.title;$("dx-tag").textContent=D.tag;$("dx-intro").innerHTML=cites(D.intro);$("dx-reset").textContent=D.reset;
+  const q=(i,key,opts,multi)=>`<div class="dxq"><p>${i+1}. ${D.q[i]}</p><div class="seg" role="group" aria-label="${D.q[i]}">`+Object.keys(opts).map(k=>
+    `<button type="button" data-dx="${key}" data-v="${k}" aria-pressed="${multi?!!dx.hist[k]:dx[key]===k}">${opts[k]}</button>`).join("")+`</div></div>`;
+  $("dx-qs").innerHTML=q(0,"where",D.where)+q(1,"look",D.look)+q(2,"soil",D.soil)+q(3,"roots",D.roots)+q(4,"hist",D.hist,true);
+  let nut;
+  if(!dx.where||!dx.look)nut=`<p>${D.pick}</p>`;
+  else{const c=DXMAP[dx.where+"|"+dx.look]||[];
+    nut=c.length?`<ul>${c.map(i=>`<li><b>${S.sym.items[i][0]} (${SYM[i][0]}).</b> ${S.sym.items[i][1]}</li>`).join("")}</ul>`:`<p>${D.noNut}</p>`;}
+  const O=D.other,oth=[];
+  if(dx.where==="whole")oth.push(O.whole);
+  if(dx.soil==="dry")oth.push(O.dry);if(dx.soil==="wet")oth.push(O.wet);
+  if(dx.roots==="bad")oth.push(O.bad);
+  ["herb","fert","pests","hard"].forEach(k=>{if(dx.hist[k])oth.push(O[k]);});
+  oth.push(O.always);
+  $("dx-out").innerHTML=`<h4>${D.rNut}</h4>${nut}<h4>${D.rOther}</h4><ul>${oth.map(t=>`<li>${cites(t)}</li>`).join("")}</ul><h4>${D.rCheck}</h4><ol>${D.checks.map(t=>`<li>${cites(t)}</li>`).join("")}</ol>`;
+  wireCites();
+}
+$("dx-qs").addEventListener("click",e=>{const b=e.target.closest("button[data-dx]");if(!b)return;const k=b.getAttribute("data-dx"),v=b.getAttribute("data-v");
+  if(k==="hist")dx.hist[v]=!dx.hist[v];else dx[k]=dx[k]===v?null:v;drawDx();
+  const nb=$("dx-qs").querySelector(`button[data-dx="${k}"][data-v="${v}"]`);if(nb)nb.focus();});
+$("dx-reset").onclick=()=>{dx={where:null,look:null,soil:null,roots:null,hist:{}};drawDx();};
+
 /* ---------- hormones ---------- */
 const HPIC=[
  '<path d="M32 6v34" stroke="var(--leaf)" stroke-width="5" stroke-linecap="round"/><ellipse cx="20" cy="18" rx="12" ry="5" transform="rotate(-25 20 18)" fill="var(--leaf)"/><ellipse cx="44" cy="14" rx="12" ry="5" transform="rotate(25 44 14)" fill="var(--leaf)"/><g stroke="var(--soil)" stroke-width="3" stroke-linecap="round"><path d="M32 40v18M32 42l-14 12M32 42l14 12M32 46l-8 14M32 46l8 14"/></g>',
@@ -903,7 +942,7 @@ function applyLang(){
   document.querySelectorAll(".farm h3").forEach(h=>h.insertAdjacentHTML("afterbegin",icon("tractor","24 24")));
   paintNav();paintCrops();drawStress();drawDeeper();
   const A=S.aria;[["hero","hero"],["md-svg","md"],["ps-scene","psScene"],["ps-chart","psChart"],["ty-svg","ty"],["rs-scene","rs"],["os-svg","os"],["vp-scene","vp"],["tr-svg","tr"],["barrel","barrel"],["sal-chart","sal"]].forEach(([id,k])=>{const e=$(id);if(e)e.setAttribute("aria-label",A[k]);});
-  drawWJ();drawPF();wireCites();
+  drawWJ();drawPF();drawNut();drawDx();wireCites();
   $("chkIntro").textContent=S.ui.chkIntro;document.querySelectorAll("#refs .chk").forEach(e=>{e.textContent=S.ui.chk[e.className.split("chk-")[1]];});
   drawHero();drawPlant();drawSort();drawPhoto();drawTypes();drawResp();drawOsm();drawVpd();drawTrans();drawBarrel();drawSym();drawHor();drawSal();drawQuiz();
   $("uptoastmsg").textContent=S.ui.update;$("uptoastgo").textContent=S.ui.refresh;

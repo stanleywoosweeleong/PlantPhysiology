@@ -137,6 +137,17 @@ ol.steps li::marker{font-weight:700;color:var(--leaf)}
 .card .pickbtn{align-self:flex-start;margin-top:auto;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--leaf);background:var(--surface);color:var(--leaf);font-weight:700}
 .card.no{border-color:var(--warn)}
 .backpill{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:26;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--leaf);background:var(--surface);color:var(--leaf);font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.18);max-width:calc(100% - 32px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ngroup{font-family:var(--display);font-weight:600;font-size:1rem;margin:14px 0 6px;color:var(--leaf)}
+.nrow{display:grid;grid-template-columns:52px minmax(0,1fr);gap:4px 12px;align-items:start;padding:10px 0;border-top:1px solid var(--line)}
+.nsym{width:52px;height:52px;border-radius:12px;background:var(--leaf-soft);display:grid;place-items:center;font-family:var(--display);font-weight:600;font-size:1.25rem;color:var(--leaf)}
+.nrow .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.ntag{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.ntag.find{border-color:var(--leaf);color:var(--leaf)}
+.dxqs{display:flex;flex-direction:column;gap:14px}
+.dxq p{font-weight:700;margin-bottom:6px}
+#dx-out h4{font-family:var(--display);font-weight:600;margin:10px 0 6px}
+#dx-out h4:first-child{margin-top:0}
+#dx-out ul,#dx-out ol{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:6px}
 .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.92rem;font-weight:600}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px}
 .legend b{font-variant-numeric:tabular-nums}
@@ -500,6 +511,19 @@ body.picking{overflow:hidden}
     <div class="seg" role="group" aria-label="Where symptoms show" id="sym-seg"></div>
     <div class="grid" id="sym-grid"></div>
     <p class="small" data-t="h110">Typical symptoms summarised from Marschner's Mineral Nutrition of Higher Plants<a class="cite" data-ref="marschner"></a> and Taiz et al.<a class="cite" data-ref="taiz"></a> The leaf drawings are simplified. Appearance varies with crop and variety.</p>
+  </div>
+  <div class="tool" id="nut-tool">
+    <h3><span id="nut-title"></span> <span class="tag" id="nut-tag"></span></h3>
+    <p id="nut-intro"></p>
+    <div id="nut-list"></div>
+    <p class="small" id="nut-note"></p>
+  </div>
+  <div class="tool" id="dx-tool">
+    <h3><span id="dx-title"></span> <span class="tag" id="dx-tag"></span></h3>
+    <p id="dx-intro"></p>
+    <div id="dx-qs" class="dxqs"></div>
+    <div class="readout" id="dx-out" role="status" aria-live="polite"></div>
+    <button type="button" class="btn" id="dx-reset" style="align-self:flex-start"></button>
   </div>
 </section>
 
