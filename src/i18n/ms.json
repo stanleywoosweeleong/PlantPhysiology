@@ -824,7 +824,10 @@
    "guard": "sel pengawal",
    "pore": "liang",
    "up": "air ↑",
-   "down": "gula ↓"
+   "down": "gula ↓",
+   "rootX": "Keratan rentas akar",
+   "hair": "akar rambut",
+   "endo": "endodermis"
   }
  }
 }

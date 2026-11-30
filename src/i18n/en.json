@@ -824,7 +824,10 @@
    "guard": "guard cells",
    "pore": "pore",
    "up": "water ↑",
-   "down": "sugar ↓"
+   "down": "sugar ↓",
+   "rootX": "Root, cut across",
+   "hair": "root hair",
+   "endo": "endodermis"
   }
  }
 }
