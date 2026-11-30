@@ -118,16 +118,22 @@ table.cmp th{font-family:var(--display);font-weight:600}
 /* dock */
 .dock{position:fixed;left:0;right:0;bottom:0;z-index:26;background:var(--surface);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
 .dock .wrap{display:flex;align-items:center;gap:10px;padding-block:8px}
-.dock .where{flex:1;min-width:0;min-height:44px;display:flex;align-items:center;justify-content:center;gap:8px;padding:0 10px;border:1px solid var(--line);border-radius:12px;background:var(--surface);font-weight:700;font-size:.95rem}
-.dock .where svg{width:20px;height:20px;flex:none}
-.dock .where .i-down,.dock .where[aria-expanded="true"] .i-list{display:none}
-.dock .where[aria-expanded="true"] .i-down{display:inline}
-.dock .where[aria-expanded="true"]{background:var(--sunk)}
+.dock .where{flex:1;min-width:0;min-height:48px;display:flex;align-items:center;justify-content:flex-start;gap:10px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-weight:700;font-size:1rem;text-align:left}
+.dock .where svg{width:22px;height:22px;flex:none}
+.dock .where span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dock .where[aria-expanded="true"]{background:var(--sunk);border-color:var(--leaf)}
+.tbtn{width:48px;height:48px;flex:none;border-radius:50%;border:1px solid var(--line);background:var(--sunk);color:var(--ink);display:grid;place-items:center}
+.tbtn svg{width:24px;height:24px}
+.tbtn.primary{background:var(--leaf);color:var(--on-leaf);border-color:var(--leaf)}
+.tbtn:disabled{opacity:.35;cursor:default}
+.tbtn .i-play,.tbtn.play .i-next{display:none}
+.tbtn.play .i-play{display:inline}
+.tbtn.play{width:56px;height:56px;margin-block:-4px}
 .prog{height:4px;background:var(--line)}
 .prog i{display:block;height:100%;background:var(--leaf);border-radius:0 2px 2px 0}
 .dock .where span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sheet-back{position:fixed;inset:0;background:#000;opacity:.5;z-index:24}
-.sheet{position:fixed;left:50%;bottom:calc(65px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(100%,520px);max-height:calc(100% - 150px - env(safe-area-inset-bottom,0px));overflow-y:auto;z-index:25;background:var(--surface);border-radius:22px 22px 0 0;padding:10px max(14px,env(safe-area-inset-right,0px)) 12px max(14px,env(safe-area-inset-left,0px));box-shadow:0 -6px 30px rgba(0,0,0,.25)}
+.sheet{position:fixed;left:50%;bottom:calc(69px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(100%,520px);max-height:calc(100% - 150px - env(safe-area-inset-bottom,0px));overflow-y:auto;z-index:25;background:var(--surface);border-radius:22px 22px 0 0;padding:10px max(14px,env(safe-area-inset-right,0px)) 12px max(14px,env(safe-area-inset-left,0px));box-shadow:0 -6px 30px rgba(0,0,0,.25)}
 .sheet-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:4px 4px 8px 8px;position:sticky;top:-10px;background:var(--surface)}
 #sheetList{display:flex;flex-direction:column;gap:4px}
 #sheetList a{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:center;min-height:50px;padding:6px 12px 6px 8px;border-radius:14px;text-decoration:none;color:var(--ink);font-weight:600}
@@ -137,7 +143,6 @@ table.cmp th{font-family:var(--display);font-weight:600}
 #sheetList .st{color:var(--sun);font-size:1.1rem}
 #sheetList a[aria-current="page"] .st{color:var(--on-leaf)}
 #sheetList hr{border:0;border-top:1px solid var(--line);margin:4px 8px}
-.dock .btn{min-width:84px}
 .toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--leaf);color:var(--on-leaf);padding:10px 18px;border-radius:999px;font-weight:700;z-index:20;width:max-content;max-width:calc(100% - 32px);text-align:center}
 .confetti{position:fixed;top:-12px;width:10px;height:14px;z-index:30;pointer-events:none;border-radius:2px}
 
@@ -486,9 +491,9 @@ table.cmp th{font-family:var(--display);font-weight:600}
 </main>
 
 <div class="dock"><div class="prog" aria-hidden="true"><i id="progBar"></i></div><div class="wrap">
-  <button class="btn" id="prevBtn">Back</button>
-  <button class="where" id="whereBtn" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-list" d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2.500" stroke-linecap="round"/><path class="i-down" d="M5 9l7 7 7-7" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg><span id="whereLbl"></span></button>
-  <button class="btn primary" id="nextBtn">Next</button>
+  <button class="where" id="whereBtn" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h11M4 12h11M4 18h7" stroke="currentColor" stroke-width="2.500" stroke-linecap="round"/><path d="M16 13.500v7l5.500-3.500z" fill="currentColor"/></svg><span id="whereLbl"></span></button>
+  <button class="tbtn" id="prevBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5v14" stroke="currentColor" stroke-width="2.500" stroke-linecap="round"/><path d="M19 5.500v13L9 12z" fill="currentColor"/></svg></button>
+  <button class="tbtn primary" id="nextBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="i-next"><path d="M18 5v14" stroke="currentColor" stroke-width="2.500" stroke-linecap="round"/><path d="M5 5.500v13L15 12z" fill="currentColor"/></g><path class="i-play" d="M8 4.500v15L20 12z" fill="currentColor"/></svg></button>
 </div></div>
 
 <div class="sheet-back" id="sheetBack" hidden></div>
@@ -622,7 +627,8 @@ function paintDock(){
   [...$("nav").children,...$("sheetList").querySelectorAll("a")].forEach(a=>{if(a.getAttribute("href")==="#"+VIEWS[cur])a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
   $("progBar").style.width=(cur/(VIEWS.length-1)*100)+"%";
   $("prevBtn").disabled=cur===0;$("nextBtn").disabled=cur===VIEWS.length-1;
-  $("prevBtn").textContent=S.ui.back;$("nextBtn").textContent=cur===0?S.ui.begin:S.ui.next;
+  $("prevBtn").setAttribute("aria-label",S.ui.back);$("prevBtn").title=S.ui.back;
+  const nl=cur===0?S.ui.begin:S.ui.next;$("nextBtn").setAttribute("aria-label",nl);$("nextBtn").title=nl;$("nextBtn").classList.toggle("play",cur===0);
   $("whereLbl").textContent=(cur>=1&&cur<=8?cur+". ":"")+S.views[cur][0];
   $("whereBtn").setAttribute("aria-label",S.ui.menu+": "+(cur>=1&&cur<=8?fill(S.ui.lessonOf,{n:cur})+", ":"")+S.views[cur][0]);
 }
@@ -637,7 +643,7 @@ function route(){
   else window.scrollTo(0,0);
 }
 window.addEventListener("hashchange",route);
-/* lesson menu, like a music player's queue: the list opens above the bottom bar, and Back and Next keep working while it is open */
+/* lesson menu, like a music player: the bottom bar shows the current lesson (tap it for the full list), a play button on the start page, and previous / next buttons that keep working while the list is open */
 function sheet(open){
   const was=!$("sheet").hidden;if(open===was)return;
   $("sheet").hidden=$("sheetBack").hidden=!open;$("whereBtn").setAttribute("aria-expanded",open);

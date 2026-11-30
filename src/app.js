@@ -121,7 +121,8 @@ function paintDock(){
   [...$("nav").children,...$("sheetList").querySelectorAll("a")].forEach(a=>{if(a.getAttribute("href")==="#"+VIEWS[cur])a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
   $("progBar").style.width=(cur/(VIEWS.length-1)*100)+"%";
   $("prevBtn").disabled=cur===0;$("nextBtn").disabled=cur===VIEWS.length-1;
-  $("prevBtn").textContent=S.ui.back;$("nextBtn").textContent=cur===0?S.ui.begin:S.ui.next;
+  $("prevBtn").setAttribute("aria-label",S.ui.back);$("prevBtn").title=S.ui.back;
+  const nl=cur===0?S.ui.begin:S.ui.next;$("nextBtn").setAttribute("aria-label",nl);$("nextBtn").title=nl;$("nextBtn").classList.toggle("play",cur===0);
   $("whereLbl").textContent=(cur>=1&&cur<=8?cur+". ":"")+S.views[cur][0];
   $("whereBtn").setAttribute("aria-label",S.ui.menu+": "+(cur>=1&&cur<=8?fill(S.ui.lessonOf,{n:cur})+", ":"")+S.views[cur][0]);
 }
@@ -136,7 +137,7 @@ function route(){
   else window.scrollTo(0,0);
 }
 window.addEventListener("hashchange",route);
-/* lesson menu, like a music player's queue: the list opens above the bottom bar, and Back and Next keep working while it is open */
+/* lesson menu, like a music player: the bottom bar shows the current lesson (tap it for the full list), a play button on the start page, and previous / next buttons that keep working while the list is open */
 function sheet(open){
   const was=!$("sheet").hidden;if(open===was)return;
   $("sheet").hidden=$("sheetBack").hidden=!open;$("whereBtn").setAttribute("aria-expanded",open);
