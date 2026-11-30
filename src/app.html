@@ -967,6 +967,8 @@ function drawHero(){const svg=$("hero"),h=S.hero;svg.textContent="";backdrop(svg
 /* ---------- plant explorer ---------- */
 /* which organ to highlight on the whole plant, and which magnified view (if any) shows the part */
 const PART_ORGAN=["root","stem","leaf","flower","leaf","stem","stem","stem","stem","stem"];
+/* button order: organs from the ground up, then tissues from the outside in (epidermis and its pores, cortex, phloem, cambium, xylem) */
+const PART_ORDER=[0,1,2,3,8,4,9,6,7,5];
 const PART_VIEW=["root","all","leafsec","flower","leaf","xylem","phloem","cambium","epidermis","cortex"];
 let plSel=2;
 /* small whole plant in the corner, with a ring showing where the magnified view comes from */
@@ -1139,7 +1141,7 @@ function drawLeafX(svg){
   lbl(svg,294,22,X.leafX,"end");
 }
 function drawPlant(){
-  $("pl-seg").innerHTML=S.parts.map((p,i)=>`<button data-i="${i}" aria-pressed="${i===plSel}">${p[0]}</button>`).join("");
+  $("pl-seg").innerHTML=PART_ORDER.map(i=>`<button data-i="${i}" aria-pressed="${i===plSel}">${S.parts[i][0]}</button>`).join("");
   const p=S.parts[plSel],svg=$("pl-svg"),v=PART_VIEW[plSel];svg.textContent="";
   if(v==="leaf")drawLeafX(svg);
   else if(v==="root")drawRootX(svg);
