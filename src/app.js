@@ -95,20 +95,28 @@ const REFS=[
  ["borland","Borland AM, Griffiths H, Hartwell J, Smith JAC (2009). Exploiting the potential of plants with crassulacean acid metabolism for bioenergy production on marginal lands. <i>Journal of Experimental Botany</i> 60: 2879–2896.","10.1093/jxb/erp118"],
  ["winter","Winter K, Holtum JAM (2014). Facultative crassulacean acid metabolism (CAM) plants: powerful tools for unravelling the functional elements of CAM photosynthesis. <i>Journal of Experimental Botany</i> 65: 3425–3441.","10.1093/jxb/eru063"],
  ["marshall07","Marshall JD, Brooks JR, Lajtha K (2007). Sources of variation in the stable isotopic composition of plants. In: Michener R, Lajtha K (eds) <i>Stable Isotopes in Ecology and Environmental Science</i>, 2nd edition, chapter 2. Blackwell.","","https://andrewsforest.oregonstate.edu/pubs/pdf/pub4334.pdf"],
- ["openstax8","Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 8.3: Using light energy to make organic molecules. OpenStax, Houston, TX.","","https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules"]
+ ["openstax8","Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 8.3: Using light energy to make organic molecules. OpenStax, Houston, TX.","","https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules"],
+ /* added after an app review */
+ ["openstax305","Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 30.5: Transport of water and solutes in plants. OpenStax, Houston, TX.","","https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants"],
+ ["openstax303","Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 30.3: Roots. OpenStax, Houston, TX.","","https://openstax.org/books/biology-2e/pages/30-3-roots"],
+ ["openstax322","Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 32.2: Pollination and fertilization. OpenStax, Houston, TX.","","https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization"],
+ ["mg040","Balerdi C, Crane J. <i>Banana Growing in the Florida Home Landscape</i>. EDIS publication HS10/MG040. University of Florida IFAS Extension.","","https://edis.ifas.ufl.edu/publication/MG040"],
+ ["moreno","Moreno-Villena JJ, Zhou H, Gilman IS, Tausta SL, Cheung CYM, Edwards EJ (2022). Spatial resolution of an integrated C4+CAM photosynthetic metabolism. <i>Science Advances</i> 8: eabn2349.","10.1126/sciadv.abn2349"],
+ ["udcalcium","Johnson G (2022). <i>Calcium disorders in vegetables and fruits</i>. Weekly Crop Update, University of Delaware Cooperative Extension.","","https://sites.udel.edu/weeklycropupdate/?p=20474"],
+ ["autio","Autio WR, Bramlage WJ. <i>Foliar Calcium Sprays for Apples</i>. Fact sheet F-119R. University of Massachusetts Extension.","","https://www.uvm.edu/~orchard/fruit/treefruit/tf_horticulture/AppleHortBasics/Readings/AutioFoliarCa.pdf"]
 ];
 /* how far the lesson claims citing each source were compared with it (from the citation check) */
-const CHECKED={full:"apg ainsworth ehleringer zhu peng buckley grossiord white fao56 knoblauch lemoine smith fao29 chaves hatfield bailey okco2 umncorn umdwilt ugadisease msu2 umnseeds openstax propg broschat_palm umn_graft chau_durian rossouw lopez_girdle osugi promusa",
+const CHECKED={full:"apg ainsworth ehleringer zhu peng buckley grossiord white fao56 knoblauch lemoine smith fao29 chaves hatfield bailey okco2 umncorn umdwilt ugadisease msu2 umnseeds openstax propg broschat_palm umn_graft chau_durian rossouw lopez_girdle osugi promusa openstax305 openstax303 openstax322 mg040 moreno udcalcium autio",
  partial:"amthor maas manik faopostharvest msu9 fatima kitinoja langdale ming marshall07 openstax8",abstract:"hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid postma yang2015 borland winter sage_sultmanis"};
 const chkOf=k=>Object.keys(CHECKED).find(c=>CHECKED[c].split(" ").includes(k))||"none";
-const refNo={};let pendingRef=null;
+const refNo={};let pendingRef=null,returnTo=null,pendingScroll=null;
 $("refs").innerHTML=REFS.map((r,i)=>{refNo[r[0]]=i+1;
   const link=r[2]?` <a href="https://doi.org/${r[2]}" target="_blank" rel="noopener">doi:${r[2]}</a>`:(r[3]?` <a href="${r[3]}" target="_blank" rel="noopener">fao.org</a>`:"");
   return `<li id="ref-${r[0]}"><span lang="en">${r[1]}${link}</span> <span class="chk chk-${chkOf(r[0])}"></span></li>`;}).join("");
 const cites=s=>s.replace(/\[\[(\w+)\]\]/g,(m,k)=>`<a class="cite" data-ref="${k}"></a>`);
 function wireCites(){document.querySelectorAll("a.cite:not([href])").forEach(a=>{
   const k=a.getAttribute("data-ref");a.textContent="["+refNo[k]+"]";a.href="#sources";a.title=fill(S.ui.seeSource,{n:refNo[k]});
-  a.addEventListener("click",e=>{e.preventDefault();pendingRef=k;if(location.hash==="#sources")route();else location.hash="sources";});});}
+  a.addEventListener("click",e=>{e.preventDefault();pendingRef=k;if(VIEWS[cur]!=="sources")returnTo={view:VIEWS[cur],y:window.scrollY};if(location.hash==="#sources")route();else location.hash="sources";});});}
 
 /* ---------- icons ---------- */
 const IC={
@@ -172,14 +180,22 @@ function route(){
   const a=$("nav").children[cur];if(a&&a.scrollIntoView)a.scrollIntoView({block:"nearest",inline:"center"});
   document.querySelectorAll("li.hit").forEach(l=>l.classList.remove("hit"));
   if(VIEWS[cur]==="sources"&&pendingRef){const li=$("ref-"+pendingRef);li.classList.add("hit");li.scrollIntoView({block:"center"});pendingRef=null;}
+  else if(pendingScroll!=null){window.scrollTo(0,pendingScroll);pendingScroll=null;}
   else window.scrollTo(0,0);
+  if(VIEWS[cur]!=="sources")returnTo=null;
+  paintBack();
 }
 window.addEventListener("hashchange",route);
+function paintBack(){const b=$("backBtn"),on=!!returnTo&&VIEWS[cur]==="sources";b.hidden=!on;
+  if(on){const i=VIEWS.indexOf(returnTo.view);b.textContent=fill(S.ui.backTo,{name:(i>=1&&i<=8?i+". ":"")+S.views[i][0]});}}
+$("backBtn").onclick=()=>{if(!returnTo)return;pendingScroll=returnTo.y;const v=returnTo.view;returnTo=null;location.hash=v;};
 /* lesson menu, like a music player: the bottom bar shows the current lesson (tap it for the full list), a play button on the start page, and previous / next buttons that keep working while the list is open */
 function sheet(open){
   const was=!$("sheet").hidden;if(open===was)return;
   $("sheet").hidden=$("sheetBack").hidden=!open;$("whereBtn").setAttribute("aria-expanded",open);
-  if(open){const a=$("sheetList").querySelector('[aria-current="page"]');if(a)a.scrollIntoView({block:"nearest"});}
+  /* the page behind is out of reach while the list is open; the player bar stays usable */
+  document.querySelectorAll("header.bar,main").forEach(n=>{n.inert=open;});
+  if(open){const a=$("sheetList").querySelector('[aria-current="page"]');if(a){a.scrollIntoView({block:"nearest"});a.focus();}}
   else if(document.activeElement&&$("sheet").contains(document.activeElement))$("whereBtn").focus();
 }
 $("whereBtn").onclick=()=>sheet($("sheet").hidden);
@@ -417,6 +433,8 @@ function drawPlant(){
   else if(v==="flower")drawFlowerSec(svg);
   else if(v)drawStemX(svg,v);
   else{backdrop(svg,300,250,170);svg.appendChild(plantGroup(PART_ORGAN[plSel]));}
+  const X=S.plx,title={root:X.rootX,all:X.stemX,leafsec:X.leafSec,flower:X.flowerSec,leaf:X.leafX}[v]||(v?X.stemX+": "+p[0]:"");
+  svg.setAttribute("aria-label",title||fill(S.aria.plWhole,{part:p[0].toLowerCase()}));
   $("pl-name").textContent=p[1];$("pl-what").innerHTML=cites(p[2]);$("pl-farm").innerHTML=cites(p[3]);wireCites();
 }
 $("pl-seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){plSel=+b.getAttribute("data-i");drawPlant();}});
@@ -521,9 +539,108 @@ function drawTypes(){
   $("ty-dl").innerHTML=[[Y.lblHow,Y.how],[Y.lblCrops,Y.crops],[Y.lblGood,Y.good]].map(r=>`<div><dt>${r[0]}</dt><dd>${cites(r[1][tySel])}</dd></div>`).join("");
   $("ty-tellTitle").textContent=Y.tellTitle;
   $("ty-tell").innerHTML=Y.tell.map(t=>`<li>${cites(t)}</li>`).join("");
-  wireCites();
+  drawCells();wireCites();
 }
 $("ty-seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){tySel=+b.getAttribute("data-i");drawTypes();}});
+
+/* ---------- the cells behind C3, C4 and CAM ---------- */
+function cycleIcon(svg,x,y,r){add(svg,"circle",{cx:x,cy:y,r,fill:"none",stroke:"var(--leaf)","stroke-width":4,"stroke-dasharray":`${(r*5).toFixed(0)} ${(r*1.3).toFixed(0)}`});
+  add(svg,"path",{d:`M${x+r-6} ${y-r+2}l8 2-2 8`,fill:"none",stroke:"var(--leaf)","stroke-width":4,"stroke-linecap":"round","stroke-linejoin":"round"});}
+function cubes(svg,x,y,n){for(let k=0;k<n;k++)add(svg,"rect",{x:x+(k%3)*13,y:y+Math.floor(k/3)*13,width:10,height:10,rx:2,fill:"var(--sunny)",stroke:"var(--soil)","stroke-width":1.2});}
+function arrowR(svg,x1,y,x2,col){add(svg,"line",{x1,y1:y,x2:x2-6,y2:y,stroke:col,"stroke-width":3,"stroke-dasharray":"6 5","class":"ray"});add(svg,"path",{d:`M${x2-8} ${y-6}L${x2} ${y}L${x2-8} ${y+6}z`,fill:col});}
+function pillT(svg,x,y,t,fillc){const w=[...t].reduce((n,c)=>n+(c.charCodeAt(0)>0x2e80?12.5:7),0)+14;add(svg,"rect",{x:x-w/2,y:y-12,width:w,height:20,rx:10,fill:fillc||"var(--surface)"});
+  add(svg,"text",{x,y:y+3,"text-anchor":"middle",style:"font-weight:700;font-size:12px;fill:var(--ink)"},t);}
+function drawCells(){
+  const C=S.cells,svg=$("ty-cells");svg.textContent="";
+  add(svg,"rect",{width:480,height:200,fill:"var(--sunk)"});
+  if(tySel===0){
+    add(svg,"rect",{x:150,y:36,width:200,height:110,rx:34,fill:"var(--leaf-soft)",stroke:"var(--leaf)","stroke-width":2.5});
+    pillT(svg,250,30,C.meso);arrowR(svg,40,92,150,"var(--muted)");lbl(svg,40,82,"CO₂","start");
+    cycleIcon(svg,222,92,20);add(svg,"text",{x:222,y:134,"text-anchor":"middle"},C.cycle);
+    arrowR(svg,250,92,282,"var(--sunny)");cubes(svg,288,80,6);
+  }else if(tySel===1){
+    add(svg,"rect",{x:56,y:36,width:150,height:110,rx:30,fill:"var(--leaf-soft)",stroke:"var(--leaf)","stroke-width":2.5});
+    add(svg,"rect",{x:246,y:36,width:150,height:110,rx:30,fill:"var(--surface)",stroke:"var(--warn)","stroke-width":2.5});
+    add(svg,"circle",{cx:440,cy:92,r:28,fill:"var(--water)",stroke:"var(--ink)","stroke-width":1.5});
+    pillT(svg,131,30,C.meso);pillT(svg,321,30,C.bs);pillT(svg,440,52,C.vein);
+    arrowR(svg,6,92,56,"var(--muted)");lbl(svg,8,80,"CO₂","start");
+    pillT(svg,131,92,C.acid4,"var(--sunny)");arrowR(svg,206,92,246,"var(--sun)");
+    cycleIcon(svg,290,92,18);arrowR(svg,312,92,338,"var(--sunny)");cubes(svg,342,80,6);
+  }else{
+    add(svg,"rect",{x:0,y:0,width:238,height:160,fill:"var(--night)"});add(svg,"rect",{x:242,y:0,width:238,height:160,fill:"var(--sky)"});
+    add(svg,"text",{x:14,y:24,style:"font-weight:700;fill:#fff"},C.night);add(svg,"text",{x:256,y:24,style:"font-weight:700;fill:var(--ink)"},C.day);
+    [[50,0],[292,1]].forEach(([x,d])=>add(svg,"rect",{x,y:40,width:168,height:100,rx:30,fill:"var(--leaf-soft)",stroke:"var(--leaf)","stroke-width":2.5}));
+    arrowR(svg,12,90,50,"#f4ecc2");lbl(svg,12,80,"CO₂","start","#fff");
+    add(svg,"rect",{x:112,y:64,width:66,height:56,rx:14,fill:"var(--sunny)",opacity:.85});add(svg,"text",{x:145,y:97,"text-anchor":"middle",style:"font-weight:700;font-size:12px;fill:var(--ink)"},C.malic);
+    pillT(svg,376,32,C.closed);add(svg,"rect",{x:300,y:72,width:40,height:40,rx:10,fill:"var(--sunny)",opacity:.55});
+    arrowR(svg,342,92,362,"var(--sun)");cycleIcon(svg,382,92,16);arrowR(svg,400,92,416,"var(--sunny)");cubes(svg,418,84,3);
+  }
+  const cap=C.cap[tySel].replace(/\[\[\w+\]\]/g,""),head=cap.split(/[:：]\s*/)[1].split(/(?<=[.。])/)[0];
+  add(svg,"text",{x:240,y:tySel===2?184:172,"text-anchor":"middle",style:"font-weight:700;font-size:14px;fill:var(--ink)"},head.charAt(0).toUpperCase()+head.slice(1));
+  svg.setAttribute("aria-label",cap);$("ty-cap").innerHTML=cites(C.cap[tySel]);
+}
+
+/* ---------- water's journey from soil to air ---------- */
+function drawWJ(){
+  const W=S.wj,L=W.lab,svg=$("wj-svg");svg.textContent="";
+  $("wj-title").textContent=W.title;$("wj-tag").textContent=W.tag;$("wj-intro").innerHTML=cites(W.intro);
+  $("wj-steps").innerHTML=W.steps.map(t=>`<li>${cites(t)}</li>`).join("");
+  add(svg,"rect",{width:480,height:200,fill:"var(--sky)"});add(svg,"rect",{y:200,width:480,height:90,fill:"var(--soil)"});
+  for(let k=0;k<14;k++)add(svg,"circle",{cx:20+k*29,cy:226+(k*17%50),r:4+(k%3),fill:"#f0dfbe",opacity:.25});
+  const R="#f0dfbe";
+  [[200,200,200,282,8],[200,226,170,262,4],[200,240,232,272,4]].forEach(r=>add(svg,"line",{x1:r[0],y1:r[1],x2:r[2],y2:r[3],stroke:R,"stroke-width":r[4],"stroke-linecap":"round"}));
+  add(svg,"path",{d:"M200 252Q160 254 120 262",fill:"none",stroke:R,"stroke-width":2.5});
+  add(svg,"rect",{x:193,y:66,width:14,height:136,rx:6,fill:"var(--leaf)"});
+  add(svg,"line",{x1:200,y1:200,x2:200,y2:70,stroke:"var(--water)","stroke-width":4});
+  add(svg,"ellipse",{cx:262,cy:62,rx:62,ry:18,transform:"rotate(-10 262 62)",fill:"var(--leaf)"});
+  add(svg,"ellipse",{cx:140,cy:96,rx:52,ry:15,transform:"rotate(12 140 96)",fill:"var(--leaf)"});
+  add(svg,"ellipse",{cx:300,cy:68,rx:6,ry:3,fill:"var(--night)"});
+  add(svg,"path",{d:"M176 176V96",stroke:"var(--ink)","stroke-width":2.5});add(svg,"path",{d:"M170 104l6-10 6 10z",fill:"var(--ink)"});
+  add(svg,"text",{x:170,y:146,"text-anchor":"end",style:"font-weight:700;fill:var(--ink)"},L.pull);
+  const P="M120 262Q160 254 200 250L200 70Q232 60 262 62Q288 64 300 68L306 18";
+  const path=add(svg,"path",{d:P,fill:"none",stroke:"none",id:"wjpath"});
+  const len=path.getTotalLength?path.getTotalLength():0;
+  for(let k=0;k<7;k++){const c=add(svg,"circle",{r:4.5,fill:"var(--water)",stroke:"#fff","stroke-width":1});
+    if(calm||!len){const pt=len?path.getPointAtLength(len*k/7):{x:120,y:262};c.setAttribute("cx",pt.x);c.setAttribute("cy",pt.y);}
+    else{const m=el("animateMotion",{dur:"7s",repeatCount:"indefinite",begin:`${-k}s`});const mp=el("mpath",{});mp.setAttributeNS("http://www.w3.org/1999/xlink","href","#wjpath");mp.setAttribute("href","#wjpath");m.appendChild(mp);c.appendChild(m);}}
+  const num=(x,y,n)=>{add(svg,"circle",{cx:x,cy:y,r:10,fill:"var(--surface)",stroke:"var(--ink)","stroke-width":1.5});add(svg,"text",{x,y:y+4,"text-anchor":"middle",style:"font-weight:700;font-size:12px;fill:var(--ink)"},n);};
+  num(112,250,1);num(222,238,2);num(222,150,3);num(250,40,4);num(322,32,5);
+  lbl(svg,104,282,L.hair,"end","#fff");lbl(svg,236,282,L.root,"start","#fff");lbl(svg,236,156,L.xylem,"start","var(--water)");
+  lbl(svg,330,82,L.leaf,"start");lbl(svg,310,100,L.stoma,"start","var(--muted)");lbl(svg,336,24,L.air,"start");
+  const g=el("linearGradient",{id:"wjg",x1:0,y1:1,x2:0,y2:0});g.appendChild(el("stop",{offset:0,style:"stop-color:var(--water)"}));g.appendChild(el("stop",{offset:1,style:"stop-color:var(--surface)"}));
+  const defs=add(svg,"defs",{});defs.appendChild(g);
+  add(svg,"rect",{x:440,y:34,width:16,height:228,rx:8,fill:"url(#wjg)",stroke:"var(--ink)","stroke-width":1.2});
+  add(svg,"path",{d:"M448 14l-9 14h18z",fill:"var(--ink)"});
+  add(svg,"text",{x:432,y:46,"text-anchor":"end",style:"font-size:12px;font-weight:700;fill:var(--ink)"},L.driest);
+  add(svg,"text",{x:432,y:258,"text-anchor":"end",style:"font-size:12px;font-weight:700;fill:#fff"},L.wettest);
+  svg.setAttribute("aria-label",W.title);
+}
+
+/* ---------- pressure flow in the phloem ---------- */
+function drawPF(){
+  const F=S.pf,L=F.lab,svg=$("pf-svg");svg.textContent="";
+  $("pf-title").textContent=F.title;$("pf-tag").textContent=F.tag;$("pf-intro").textContent="";
+  $("pf-steps").innerHTML=F.steps.map(t=>`<li>${cites(t)}</li>`).join("");
+  add(svg,"rect",{width:480,height:290,fill:"var(--sunk)"});add(svg,"rect",{y:262,width:480,height:28,fill:"var(--soil)"});
+  add(svg,"rect",{x:204,y:30,width:12,height:236,rx:5,fill:"var(--water)",opacity:.85});
+  add(svg,"rect",{x:224,y:30,width:12,height:236,rx:5,fill:"var(--sunny)"});
+  [[230,24,-20],[230,24,20]].forEach(([x,y,r])=>add(svg,"ellipse",{cx:x+r*.6,cy:y,rx:12,ry:6,transform:`rotate(${r} ${x+r*.6} ${y})`,fill:"var(--leaf)"}));
+  add(svg,"ellipse",{cx:318,cy:122,rx:74,ry:20,transform:"rotate(-8 318 122)",fill:"var(--leaf)"});
+  cubes(svg,262,112,3);
+  add(svg,"path",{d:"M224 184Q190 196 160 206",fill:"none",stroke:"var(--sunny)","stroke-width":8,"stroke-linecap":"round"});
+  add(svg,"circle",{cx:142,cy:220,r:22,fill:"var(--warn)"});
+  [[214,262,190,286],[214,262,240,288],[214,266,214,290]].forEach(r=>add(svg,"line",{x1:r[0],y1:r[1],x2:r[2],y2:r[3],stroke:"#f0dfbe","stroke-width":4,"stroke-linecap":"round"}));
+  const flow=(d,end)=>{add(svg,"path",{d,fill:"none",stroke:"var(--sun)","stroke-width":3,"stroke-dasharray":"6 6","class":"ray"});
+    add(svg,"path",{d:end,fill:"var(--sun)"});};
+  flow("M230 116V44","M224 50l6-10 6 10z");flow("M230 130V250","M224 244l6 10 6-10z");flow("M222 186Q192 198 168 208","M174 202l-10 8 12 2z");
+  const wat=(x1,y,x2)=>{add(svg,"line",{x1,y1:y,x2,y2:y,stroke:"var(--water)","stroke-width":3});add(svg,"path",{d:x2>x1?`M${x2} ${y}l-7-5v10z`:`M${x2} ${y}l7-5v10z`,fill:"var(--water)"});};
+  wat(212,104,228);wat(228,236,212);
+  const num=(x,y,n)=>{add(svg,"circle",{cx:x,cy:y,r:10,fill:"var(--surface)",stroke:"var(--ink)","stroke-width":1.5});add(svg,"text",{x,y:y+4,"text-anchor":"middle",style:"font-weight:700;font-size:12px;fill:var(--ink)"},n);};
+  num(272,96,1);num(186,104,2);num(252,70,3);num(252,200,3);num(110,206,4);num(186,236,4);
+  lbl(svg,300,160,L.source,"start");lbl(svg,248,26,L.shoot,"start");lbl(svg,142,256,L.fruit,"middle");lbl(svg,250,282,L.root,"start","#fff");
+  lbl(svg,198,64,L.xylem,"end","var(--water)");lbl(svg,244,232,L.phloem,"start","var(--sun)");lbl(svg,196,124,L.water,"end","var(--water)");
+  svg.setAttribute("aria-label",F.title);
+}
 
 /* ---------- respiration budget ---------- */
 function drawResp(){
@@ -591,15 +708,16 @@ function drawVpd(){
   $("vp-needle").style.left=Math.min(100,v/5*100)+"%";
   $("vp-msg").textContent=v<0.4?V.mWeak:v<1.6?V.mOk:v<2.5?V.mStrong:V.mVery;
   const svg=$("vp-scene");svg.textContent="";
-  const gap=v<0.4?16:v<1.6?18:v<2.5?8:1,cx=150,cy=84;
+  /* pores narrow gradually as the air dries; they do not snap shut at one value */
+  const gap=v<=1?18:Math.max(3,18-(v-1)*5),cx=150,cy=84;
   add(svg,"rect",{width:480,height:130,fill:"var(--sky)"});add(svg,"rect",{y:52,width:480,height:78,fill:"var(--leaf)"});
   add(svg,"text",{x:470,y:120,"text-anchor":"end",style:"fill:var(--on-leaf);font-weight:700"},V.surface);
   add(svg,"ellipse",{cx,cy,rx:gap/2+1,ry:20,fill:"var(--night)"});
   [-1,1].forEach(sg=>add(svg,"ellipse",{cx:cx+sg*(gap/2+11),cy,rx:12,ry:28,fill:"var(--leaf-soft)",stroke:"var(--ink)","stroke-width":2}));
-  const flow=Math.min(7,Math.round(gap*v/4)),dur=Math.max(1.2,3.2-v/2);
+  const flow=Math.max(1,Math.min(7,Math.round(gap*v/4))),dur=Math.max(1.2,3.2-v/2);
   for(let k=0;k<flow;k++)add(svg,"circle",{cx:cx-10+(k%3)*10,cy:54-(calm?k*6:0),r:4,fill:"var(--water)","class":"rise",style:`--d:${dur}s;animation-delay:${(-k*dur/flow).toFixed(2)}s`});
-  lbl(svg,cx+60,24,gap>=16?V.open:gap>1?V.closing:V.shut,"start");
-  lbl(svg,cx+60,44,flow?(flow>4?V.rush:V.vapour):(gap<=1?V.none:V.hardly),"start","var(--muted)");
+  lbl(svg,cx+60,24,gap>=16?V.open:gap>=8?V.closing:V.shut,"start");
+  lbl(svg,cx+60,44,v<0.4?V.hardly:gap<8?V.none:flow>4?V.rush:V.vapour,"start","var(--muted)");
   mission("water",T>=34&&v>=0.4&&v<1.6);
 }
 $("vp-t").oninput=$("vp-rh").oninput=drawVpd;
@@ -679,14 +797,22 @@ const HPIC=[
  '<circle cx="24" cy="40" r="18" fill="var(--sunny)"/><path d="M24 22q2-10 10-12" stroke="var(--soil)" stroke-width="3" fill="none" stroke-linecap="round"/><g stroke="var(--muted)" stroke-width="3" fill="none" stroke-linecap="round"><path d="M46 30q5-5 0-10q-5-5 0-10M56 36q5-5 0-10q-5-5 0-10"/></g>'];
 /* which hormone (index into S.hor.hormones) each practice works through */
 const PRAC_H=[0,0,4,3,2,2,1];
-let horSel=0;let horSeen={0:1};
+let horSel=0,horDone=false,horMsg=null,horStreak=0,horWrong=-1,horSet={};
+/* the learner picks the hormone for each practice; three different practices right in a row completes the mission */
 function drawHor(){
-  $("hor-seg").innerHTML=S.hor.prac.map((p,i)=>`<button data-i="${i}" aria-pressed="${i===horSel}">${p[0]}</button>`).join("");
-  const hi=PRAC_H[horSel];$("hor-msg").innerHTML="<b>"+S.hor.hormones[hi][0]+".</b> "+cites(S.hor.prac[horSel][1]);
-  $("hor-grid").innerHTML=S.hor.hormones.map((h,i)=>`<div class="card${i===hi?" on":""}"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true">${HPIC[i]}</svg><h3>${h[0]}</h3><p>${cites(h[1])}</p></div>`).join("");wireCites();
-  mission("hormones",Object.keys(horSeen).length>=PRAC_H.length);
+  const H2=S.hor,hi=PRAC_H[horSel];
+  const msg=horDone?`<b>${H2.right} ${H2.hormones[hi][0]}.</b> ${cites(H2.prac[horSel][1])}`:(horMsg||H2.ask);
+  $("hor-seg").innerHTML=H2.prac.map((p,i)=>`<button data-i="${i}" aria-pressed="${i===horSel}">${p[0]}</button>`+
+    (i===horSel?`<div class="readout hor-inline" id="hor-msg" role="status"><span>${msg}</span><span class="small">${fill(H2.streak,{n:horStreak})}</span></div>`:"")).join("");
+  $("hor-grid").innerHTML=H2.hormones.map((h,i)=>`<div class="card${horDone&&i===hi?" on":""}${!horDone&&i===horWrong?" no":""}"><svg class="pic" viewBox="0 0 64 64" aria-hidden="true">${HPIC[i]}</svg><h3>${h[0]}</h3><p>${cites(h[1])}</p>`+
+    (horDone?"":`<button type="button" class="pickbtn" data-h="${i}" aria-label="${H2.choose}: ${h[0]}">${H2.choose}</button>`)+`</div>`).join("");wireCites();
+  mission("hormones",horStreak>=3);
 }
-$("hor-seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){horSel=+b.getAttribute("data-i");horSeen[horSel]=1;drawHor();}});
+$("hor-seg").addEventListener("click",e=>{const b=e.target.closest("button[data-i]");if(b){horSel=+b.getAttribute("data-i");horDone=false;horMsg=null;horWrong=-1;drawHor();}});
+$("hor-grid").addEventListener("click",e=>{const b=e.target.closest("button[data-h]");if(!b||horDone)return;const g=+b.getAttribute("data-h");
+  if(g===PRAC_H[horSel]){horDone=true;horWrong=-1;if(!horSet[horSel]){horSet[horSel]=1;horStreak++;}}
+  else{horWrong=g;horMsg=S.hor.wrong;horStreak=0;horSet={};}
+  drawHor();const m=$("hor-msg");if(m&&m.scrollIntoView)m.scrollIntoView({block:"nearest"});});
 
 /* ---------- stress cards ---------- */
 const SPIC=[
@@ -721,7 +847,7 @@ function drawSal(){
 $("sal-crop").onchange=$("sal-ec").oninput=drawSal;
 
 /* ---------- quiz: index of the right option for each question ---------- */
-const QKEY=[0,1,2,1,0,0,1,0,1,1,0,1];
+const QKEY=[0,1,2,1,0,0,1,0,1,1,0,1,0,0,0];
 let answers=store.get("cpfs-quiz2",[])||[];
 function drawQuiz(){
   const Q=S.quiz;
@@ -732,11 +858,11 @@ function drawQuiz(){
       (a!=null?`<p><b>${a===QKEY[i]?Q.correct:Q.notQuite}</b> ${q[2]}</p>`:"")+"</div>"}).join("");
   const done=answers.filter(a=>a!=null).length,ok=answers.filter((a,i)=>a===QKEY[i]).length,n=QKEY.length;
   $("quiz-score").innerHTML=ok+` <span class="unit">${fill(Q.score,{d:done,n})}</span>`;
-  $("quiz-rank").textContent=done<n?"":Q.ranks[ok>=11?0:ok>=8?1:2];
+  $("quiz-rank").textContent=done<n?"":Q.ranks[ok>=n-1?0:ok>=Math.round(n*.65)?1:2];
   store.set("cpfs-quiz2",answers);return {done,ok,n};
 }
 $("quiz").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;const qi=+b.getAttribute("data-q"),a=+b.getAttribute("data-a");answers[qi]=a;
-  const r=drawQuiz();if(a===QKEY[qi]&&r.done===r.n&&r.ok>=11)confetti();});
+  const r=drawQuiz();if(a===QKEY[qi]&&r.done===r.n&&r.ok>=r.n-1)confetti();});
 $("quiz-reset").onclick=()=>{answers=[];drawQuiz();paintMissions();};
 
 /* ---------- replaying a mission, and resetting all progress ---------- */
@@ -749,7 +875,7 @@ function resetTool(k){
   if(k==="water"){back(["vp-t","vp-rh"]);drawVpd();}
   if(k==="transport"){back(["tr-l","tr-f"]);drawTrans();}
   if(k==="nutrients"){back(STAVE_START.map((v,i)=>"bar-"+i));drawBarrel();}
-  if(k==="hormones"){horSeen={0:1};horSel=0;drawHor();}
+  if(k==="hormones"){horSel=0;horDone=false;horMsg=null;horStreak=0;horWrong=-1;horSet={};drawHor();}
   if(k==="stress"){$("sal-crop").value=RICE;back(["sal-ec"]);drawSal();}
 }
 function replay(k){delete stars[k];store.set("cpfs-stars",stars);resetTool(k);paintMissions();}
@@ -775,7 +901,9 @@ function applyLang(){
   root.setAttribute("lang",lang==="zh"?"zh-Hans":lang);$("langSel").value=lang;
   document.querySelectorAll("[data-t]").forEach(e=>{const v=H[e.getAttribute("data-t")];if(v!=null)e.innerHTML=cites(v);});
   document.querySelectorAll(".farm h3").forEach(h=>h.insertAdjacentHTML("afterbegin",icon("tractor","24 24")));
-  paintNav();paintCrops();drawStress();drawDeeper();wireCites();
+  paintNav();paintCrops();drawStress();drawDeeper();
+  const A=S.aria;[["hero","hero"],["md-svg","md"],["ps-scene","psScene"],["ps-chart","psChart"],["ty-svg","ty"],["rs-scene","rs"],["os-svg","os"],["vp-scene","vp"],["tr-svg","tr"],["barrel","barrel"],["sal-chart","sal"]].forEach(([id,k])=>{const e=$(id);if(e)e.setAttribute("aria-label",A[k]);});
+  drawWJ();drawPF();wireCites();
   $("chkIntro").textContent=S.ui.chkIntro;document.querySelectorAll("#refs .chk").forEach(e=>{e.textContent=S.ui.chk[e.className.split("chk-")[1]];});
   drawHero();drawPlant();drawSort();drawPhoto();drawTypes();drawResp();drawOsm();drawVpd();drawTrans();drawBarrel();drawSym();drawHor();drawSal();drawQuiz();
   $("uptoastmsg").textContent=S.ui.update;$("uptoastgo").textContent=S.ui.refresh;

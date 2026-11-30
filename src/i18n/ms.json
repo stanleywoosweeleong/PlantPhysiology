@@ -44,7 +44,7 @@
   "h42": "Bentuk lengkung mengikut Marshall &amp; Biscoe[[marshall]]; kecekapan penggunaan cahaya dan kesan suhu mengikut Ehleringer &amp; Björkman[[ehleringer]] dan Sage &amp; Kubien.[[sage]] Tindak balas terhadap karbon dioksida mengikut Ainsworth &amp; Long.[[ainsworth]] Kadar puncak, suhu terbaik, lenturan lengkung dan pemalar karbon dioksida dalam model ini ialah nilai bulat pilihan kami sendiri untuk tujuan mengajar, dipilih supaya lengkung menunjukkan pola yang telah diterbitkan ini. Ia bukan ukuran mana-mana tanaman. Cahaya matahari penuh waktu tengah hari ialah kira-kira 2000 unit (µmol cahaya bagi setiap m² sesaat).",
   "h43": "Lebih banyak cahaya memberi lebih banyak gula, tetapi hanya sampai satu tahap. Sehelai daun mula penuh pada kira-kira satu perempat daripada cahaya matahari penuh.[[zhu]] Selepas itu, ada perkara lain yang menahannya: suhu, air, atau nutrien seperti nitrogen, yang diperlukan daun untuk membina jentera pembuat gulanya.[[farquhar]][[evans]]",
   "h44": "Klorofil, iaitu pigmen hijau, menangkap cahaya. Daun memerlukan nitrogen dan magnesium untuk membina klorofil, dan ferum untuk menghasilkannya. Jadi daun yang pucat ialah kilang yang lemah.[[marschner]] Karbon dioksida ialah bahan mentahnya. Udara hanya mengandungi kira-kira 0.04% karbon dioksida, dan dalam cahaya terang bekalan yang sedikit inilah yang sering menahan daun C3. Dalam ujian di ladang terbuka, menambah karbon dioksida kira-kira separuh lagi menaikkan fotosintesis dalam cahaya terang kira-kira satu pertiga pada tumbuhan C3, tetapi hanya kira-kira satu persepuluh pada tumbuhan C4.[[ainsworth]]",
-  "h45": "Tanaman terbahagi kepada dua jenis utama. <b>Tanaman C3</b> (padi, gandum, kacang soya) paling sesuai dengan cuaca sederhana hingga panas. <b>Tanaman C4</b> (jagung, tebu, sorgum) mempunyai pam tambahan yang memekatkan karbon dioksida di dalam daun, jadi ia terus bekerja dalam cahaya terik dan cuaca panas.[[zhu]][[sage]][[ehleringer]]",
+  "h45": "Tanaman membuat gula dengan salah satu daripada tiga cara. Kebanyakannya <b>tanaman C3</b> (padi, gandum, kacang soya), yang paling sesuai dengan cuaca sederhana hingga panas. <b>Tanaman C4</b> (jagung, tebu, sorgum) mempunyai pam tambahan yang memekatkan karbon dioksida di dalam daun, jadi ia terus bekerja dalam cahaya terik dan cuaca panas.[[zhu]][[sage]][[ehleringer]] Sebilangan kecil, seperti nanas, menggunakan cara ketiga yang dipanggil <b>CAM</b> dan mengambil karbon dioksida pada waktu malam. Perbandingan di bawah menunjukkan ketiga-tiganya.[[ming]]",
   "h46": "Tanaman yang sihat pun hanya menukar beberapa peratus cahaya matahari yang diterimanya menjadi bahan tumbuhan. Jadi setiap hari daun yang hilang adalah kerugian.[[zhu]]",
   "h47": "Di kebun",
   "h48": "Tanam pada jarak yang membolehkan kanopi cepat bertaut, tetapi tidak sampai daun bawah terlindung teruk.[[postma]]",
@@ -192,7 +192,8 @@
    "replay": "Main semula",
    "resetAll": "Set semula semua kemajuan",
    "resetConfirm": "Tekan sekali lagi untuk set semula",
-   "resetDone": "Kemajuan telah diset semula. Semua misi boleh dimainkan semula."
+   "resetDone": "Kemajuan telah diset semula. Semua misi boleh dimainkan semula.",
+   "backTo": "← Kembali ke {name}"
   },
   "views": [
    [
@@ -244,7 +245,7 @@
    "water": "Hari ini panas. Tetapkan 34 °C atau lebih, dan masih bawa jarum ke jalur hijau.",
    "transport": "Hasilkan sekurang-kurangnya 12 biji buah, semuanya bersaiz penuh.",
    "nutrients": "Isi tong sampai penuh ke bibir.",
-   "hormones": "Cuba kesemua tujuh amalan kebun.",
+   "hormones": "Pilih hormon yang betul untuk 3 amalan kebun berturut-turut.",
    "stress": "Cari tahap kemasinan yang menyebabkan padi kehilangan separuh hasilnya."
   },
   "hero": {
@@ -277,8 +278,8 @@
    [
     "Bunga",
     "Bunga dan buah",
-    "Organ pembiakan. Debunga dari bahagian jantan (anter) mesti sampai ke bahagian betina (stigma) sebelum buah dan biji boleh terbentuk.",
-    "Di kebun: tiada pendebungaan, tiada buah. Lindungi serangga pendebunga dan elakkan menyembur racun serangga pada bunga yang sedang kembang."
+    "Organ pembiakan. Debunga dari bahagian jantan (anter) mesti jatuh pada bahagian betina (stigma): inilah pendebungaan. Kemudian tiub debunga tumbuh ke bawah hingga ke ovul, tempat persenyawaan berlaku, dan ovari berkembang menjadi buah yang mengandungi biji.[[openstax322]]",
+    "Di kebun: kebanyakan tanaman buah dan bijian memerlukan pendebungaan, jadi lindungi serangga pendebunga dan elakkan menyembur racun serangga pada bunga yang sedang kembang.[[openstax322]] Sebilangan kecil tanaman, seperti pisang yang ditanam, membentuk buah tanpa pendebungaan, dan buahnya biasanya tiada biji.[[mg040]]"
    ],
    [
     "Stomata",
@@ -448,10 +449,10 @@
    "mVery": "Tarikan sangat kuat. Kebanyakan tanaman mengecilkan liangnya dengan ketara untuk menjimatkan air. Pembuatan makanan menjadi sangat perlahan dan daun menjadi panas, walaupun tanah basah.",
    "open": "Liang buka",
    "closing": "Liang menutup",
-   "shut": "Liang tutup",
+   "shut": "Liang hampir tertutup",
    "rush": "air keluar deras",
    "vapour": "wap air keluar",
-   "none": "air tak keluar, CO₂ tak masuk",
+   "none": "kurang CO₂ masuk, air masih hilang",
    "hardly": "air keluar sedikit",
    "surface": "permukaan daun, dibesarkan"
   },
@@ -593,7 +594,12 @@
      "Akar sihat mengekalkan daun hijau lebih lama",
      "Akar menghantar sitokinin naik ke pucuk, dan sitokinin melambatkan daun menguning. Akar yang sihat membantu mengekalkan daun hijau.[[osugi]][[openstax]]"
     ]
-   ]
+   ],
+   "ask": "Hormon manakah yang bertindak? Tekan kad yang betul di bawah.",
+   "wrong": "Bukan yang ini. Cuba kad lain.",
+   "right": "Betul!",
+   "streak": "Betul berturut-turut: {n}",
+   "choose": "Yang ini"
   },
   "stress": {
    "act": "Tindakan:",
@@ -775,6 +781,33 @@
       "Terlalu banyak baja"
      ],
      "Tanpa cahaya yang cukup, anak benih memanjang dan membuat sedikit klorofil. Inilah etiolasi."
+    ],
+    [
+     "Nanas menutup liang daunnya pada siang yang panas. Bilakah ia mengambil karbon dioksida?",
+     [
+      "Pada waktu malam",
+      "Pada tengah hari",
+      "Hanya apabila hujan"
+     ],
+     "Nanas ialah tanaman CAM. Ia membuka liangnya pada waktu malam dan menyimpan karbon dioksida sebagai asid untuk digunakan pada waktu siang."
+    ],
+    [
+     "Kemasinan tanah di sebuah sawah ialah 7 dS/m. Dengan kalkulator garam, kira-kira berapakah hasil yang dijangka?",
+     [
+      "Kira-kira separuh",
+      "Kira-kira 90%",
+      "Tiada kerugian langsung"
+     ],
+     "Padi tahan kira-kira 3 dS/m, kemudian kehilangan kira-kira 12% bagi setiap unit tambahan: 100 − 12 × (7 − 3) ≈ 52%."
+    ],
+    [
+     "Anda mencantas pucuk pokok cili. Mengapakah pokok itu menjadi lebih rimbun?",
+     [
+      "Sumber utama auksin sudah tiada, jadi tunas sisi boleh tumbuh",
+      "Pokok mendapat lebih banyak cahaya matahari",
+      "Etilena terkumpul di dalam batang"
+     ],
+     "Pucuk menghasilkan auksin yang memastikan tunas sisi terus tidur. Membuangnya membolehkan tunas sisi tumbuh."
     ]
    ]
   },
@@ -801,7 +834,8 @@
     "Tanaman berbeza dari segi banyaknya air simpanan tanah yang boleh digunakan sebelum ia mula terjejas: padi kira-kira 20%, salad 30%, pisang 35%, tomato 40%, jagung 55%, tebu dan palma 65%. Pada hari yang panas dan kering, tekanan bermula lebih awal.[[fao56]]",
     "Panas menaikkan kuasa pengering udara dengan mendadak walaupun kelembapan tidak berubah. Pada kelembapan tetap 20%, kenaikan suhu dari 25 °C ke 35 °C menaikkannya dari 2.5 ke 4.5 kPa.[[grossiord]]",
     "Dalam udara kering, tanaman sering menggunakan lebih banyak air, bukan kurang. Liang mengecil, tetapi jumlah kehilangan air masih cenderung meningkat, jadi tanah kering lebih cepat.[[grossiord]]",
-    "Kalsium masuk ke dalam saluran air pokok hanya di bahagian paling hujung akar. Hujung akar yang rosak atau kurang subur bermakna kurang kalsium untuk buah, walaupun tanah kaya dengan kalsium.[[white]]"
+    "Dari tanah, kalsium hanya boleh masuk ke dalam saluran air pokok berhampiran hujung akar dan di tempat akar sisi mula tumbuh. Hujung akar yang rosak atau kurang subur bermakna kurang kalsium untuk buah, walaupun tanah kaya dengan kalsium.[[white]]",
+    "Kalsium yang disembur pada daun kekal di tempat ia jatuh, kerana kalsium tidak bergerak melalui floem. Pada epal, semburan berulang yang mengenai buah meningkatkan kalsium dalam buah. Pada sayur-sayuran hasilnya tidak menentu, jadi anggap semburan sebagai bantuan, bukan penawar, bersama penyiraman yang tetap dan kalsium tanah yang cukup.[[udcalcium]][[autio]]"
    ],
    "transport": [
     "Daun matang yang sihat menyimpan sedikit sahaja daripada apa yang dibuatnya. Sehingga kira-kira 80% karbon yang diikatnya dihantar keluar melalui floem.[[lemoine]]",
@@ -891,7 +925,80 @@
     "Di bawah mikroskop, keratan rentas daun C4 menunjukkan gelang sel seperti kalungan di sekeliling setiap urat daun, dipanggil anatomi Kranz.[[langdale]]",
     "Dalam tumbuhan CAM, asid terkumpul dalam sel daun pada waktu malam dan digunakan semula pada waktu siang.[[marshall07]]",
     "Ujian makmal karbon dalam daun kering memberikan jawapan pasti: kira-kira −27 per mil bagi C3 dan kira-kira −14 bagi C4. Tumbuhan CAM memberi kira-kira −11, hampir sama dengan C4, jadi ujian ini tidak dapat membezakan kedua-duanya.[[marshall07]]",
-    "Sesetengah tumbuhan boleh bertukar. Contohnya gelang pasir menggunakan C3 apabila air cukup dan CAM semasa kemarau.[[winter]]"
+    "Sesetengah tumbuhan menghidupkan CAM semasa kemarau. Kebanyakannya biasanya tumbuhan C3, tetapi gelang pasir ialah tumbuhan C4 yang menambah CAM apabila kering.[[winter]][[moreno]]"
+   ]
+  },
+  "aria": {
+   "hero": "Pokok menyerap cahaya, karbon dioksida dan air, membebaskan oksigen dan menghantar gula ke akar",
+   "md": "Anak benih monokotiledon dengan satu daun benih, urat selari dan akar serabut, di sebelah anak benih dikotiledon dengan dua daun benih, urat jejala dan akar tunjang",
+   "psScene": "Matahari menyinari daun; karbon dioksida masuk, oksigen keluar dan gula terbentuk",
+   "psChart": "Carta kadar membuat gula melawan cahaya matahari bagi daun C3 dan C4",
+   "ty": "Bila liang daun terbuka dalam 24 jam",
+   "rs": "Siang dan malam, dengan kiub gula yang dibuat, dibakar dan disimpan",
+   "os": "Sel akar mengembang atau mengecut apabila air masuk atau keluar, dan pokok tegak atau layu",
+   "vp": "Liang daun terbuka atau mengecil, dengan wap air keluar",
+   "tr": "Pokok yang daunnya memberi makan buah; saiz buah berubah mengikut imbangan",
+   "barrel": "Tong dengan bilah yang berbeza tinggi, hanya penuh hingga bilah yang paling pendek",
+   "sal": "Carta hasil melawan kemasinan tanah",
+   "plWhole": "Pokok penuh dengan {part} ditonjolkan"
+  },
+  "wj": {
+   "title": "Perjalanan air: dari tanah ke udara",
+   "tag": "Ikut setitik air",
+   "intro": "Air sentiasa bergerak dari tempat ia dipegang longgar ke tempat ia dipegang kuat (dari keupayaan air tinggi ke rendah): tanah, akar, batang, daun, dan akhirnya udara.[[openstax305]]",
+   "steps": [
+    "Air tanah masuk ke dalam akar rambut secara osmosis.[[openstax305]]",
+    "Air merentasi korteks akar. Di endodermis, satu jalur berlilin (jalur Caspary) memaksa air melalui sel hidup, yang menapis bahan yang masuk.[[openstax303]]",
+    "Air masuk ke dalam xilem dan naik ke batang sebagai satu turus yang tidak putus, dipegang bersama oleh daya lekitan.[[openstax305]]",
+    "Di dalam daun, air menyejat dari dinding sel ke dalam ruang udara.[[openstax305]]",
+    "Wap keluar melalui stomata yang terbuka. Kehilangan ini mewujudkan tarikan yang menarik lebih banyak air naik dari akar.[[openstax305]]"
+   ],
+   "lab": {
+    "air": "udara",
+    "leaf": "daun",
+    "stoma": "stoma",
+    "xylem": "xilem",
+    "root": "korteks, endodermis",
+    "hair": "akar rambut",
+    "driest": "udara: paling kering",
+    "wettest": "tanah: paling lembap",
+    "pull": "tarikan"
+   }
+  },
+  "pf": {
+   "title": "Bagaimana gula bergerak: aliran tekanan",
+   "tag": "Sumber ke sinki",
+   "steps": [
+    "Muat: daun mengepam gula ke dalam floem dengan menggunakan tenaga.[[openstax305]]",
+    "Air menyusul: sap bergula menarik air dari xilem berdekatan secara osmosis, lalu tekanan meningkat.[[openstax305]][[knoblauch]]",
+    "Aliran: tekanan menolak sap ke tempat yang menggunakan gula. Daun atas memberi makan pucuk yang sedang tumbuh; daun bawah memberi makan akar; buah dan biji mengambil daripada kedua-duanya.[[openstax305]]",
+    "Punggah: di sinki, gula digunakan untuk tumbesaran atau disimpan sebagai kanji. Air keluar dari floem dan kembali ke xilem.[[openstax305]]"
+   ],
+   "lab": {
+    "source": "sumber: daun matang",
+    "shoot": "sinki: pucuk",
+    "fruit": "sinki: buah",
+    "root": "sinki: akar",
+    "xylem": "xilem",
+    "phloem": "floem",
+    "water": "air"
+   }
+  },
+  "cells": {
+   "meso": "sel mesofil",
+   "bs": "sel salut berkas",
+   "vein": "urat daun",
+   "acid4": "asid 4-karbon",
+   "malic": "asid malik",
+   "sugar": "gula",
+   "cycle": "kitaran membuat gula",
+   "night": "malam",
+   "day": "siang",
+   "closed": "liang tertutup",
+   "cap": [
+    "C3: satu jenis sel mengambil karbon dioksida dan membuat gula.",
+    "C4: dipisahkan mengikut tempat. Sel luar menangkap karbon dioksida sebagai asid; sel dalam di sekeliling urat daun membebaskannya dan membuat gula.[[langdale]]",
+    "CAM: dipisahkan mengikut masa. Pada waktu malam sel menyimpan karbon dioksida sebagai asid malik; pada waktu siang ia membuat gula dengan liang tertutup.[[openstax8]]"
    ]
   }
  }

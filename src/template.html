@@ -131,6 +131,12 @@ table.cmp th{font-family:var(--display);font-weight:600}
 .ty-dl dt{font-weight:700;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .ty-dl dd{margin:2px 0 0}
 #ty-tell{margin:0;padding-left:1.15em;display:flex;flex-direction:column;gap:8px}
+ol.steps{margin:0;padding-left:1.4em;display:flex;flex-direction:column;gap:8px;max-width:70ch}
+ol.steps li::marker{font-weight:700;color:var(--leaf)}
+.hor-inline{flex-basis:100%;margin:2px 0 6px}
+.card .pickbtn{align-self:flex-start;margin-top:auto;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--leaf);background:var(--surface);color:var(--leaf);font-weight:700}
+.card.no{border-color:var(--warn)}
+.backpill{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:26;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--leaf);background:var(--surface);color:var(--leaf);font-weight:700;box-shadow:0 4px 16px rgba(0,0,0,.18);max-width:calc(100% - 32px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.92rem;font-weight:600}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px}
 .legend b{font-variant-numeric:tabular-nums}
@@ -252,7 +258,7 @@ body.picking{overflow:hidden}
     </div>
     <div class="notes">
       <p data-t="h11">Flowering crops fall into two groups. <b>Monocots</b> (monokotiledon) sprout with one seed leaf. <b>Dicots</b> (dikotiledon) sprout with two. The difference runs through the whole plant.<a class="cite" data-ref="esau"></a></p>
-      <svg class="scene" viewBox="0 0 480 200" role="img" aria-label="A monocot seedling with one blade, parallel veins and fibrous roots beside a dicot seedling with two seed leaves, net veins and a taproot">
+      <svg id="md-svg" class="scene" viewBox="0 0 480 200" role="img" aria-label="A monocot seedling with one blade, parallel veins and fibrous roots beside a dicot seedling with two seed leaves, net veins and a taproot">
         <rect width="480" height="200" fill="var(--sky)"/><rect y="112" width="480" height="88" fill="var(--soil)"/>
         <line x1="240" y1="0" x2="240" y2="200" stroke="var(--surface)" stroke-width="3"/>
         <g stroke="#f0dfbe" stroke-width="2.500" fill="none" stroke-linecap="round"><path d="M70 112l-26 36M70 112l-13 46M70 112v50M70 112l13 46M70 112l26 36"/></g>
@@ -329,6 +335,8 @@ body.picking{overflow:hidden}
     <h3><span id="ty-title"></span> <span class="tag" id="ty-tag"></span></h3>
     <div class="seg" id="ty-seg" role="group"></div>
     <svg id="ty-svg" class="scene" viewBox="0 0 480 178" role="img" aria-label="When the leaf pores are open over 24 hours"></svg>
+    <svg id="ty-cells" class="scene" viewBox="0 0 480 200" role="img"></svg>
+    <p class="small" id="ty-cap"></p>
     <div class="types-body">
       <div class="readout"><h3 id="ty-name"></h3><dl class="ty-dl" id="ty-dl"></dl></div>
       <div class="notes"><h3 id="ty-tellTitle"></h3><ul id="ty-tell"></ul></div>
@@ -375,6 +383,12 @@ body.picking{overflow:hidden}
 <section class="view" id="view-water" hidden>
   <div class="head"><p class="eyebrow" data-t="h67">Lesson 4</p><h2 data-t="h68">Water: getting it in, and letting it go</h2>
   <p class="lede" data-t="h69">Roots take water in by osmosis (penyerapan). Almost all of it then passes straight through the plant and evaporates from the leaves (transpirasi). That stream cools the leaf and carries nutrients up from the roots.</p></div>
+    <div class="tool" id="wj-tool">
+    <h3><span id="wj-title"></span> <span class="tag" id="wj-tag"></span></h3>
+    <svg id="wj-svg" class="scene" viewBox="0 0 480 290" role="img"></svg>
+    <p id="wj-intro"></p>
+    <ol class="steps" id="wj-steps"></ol>
+  </div>
   <div class="split">
     <div class="tools">
     <div class="tool">
@@ -423,6 +437,12 @@ body.picking{overflow:hidden}
 <section class="view" id="view-transport" hidden>
   <div class="head"><p class="eyebrow" data-t="h84">Lesson 5</p><h2 data-t="h85">Transport: moving sugar to where it is needed</h2>
   <p class="lede" data-t="h86">A plant has two sets of pipes. One carries water up. The other carries sugar from the leaves to every part that cannot feed itself. Moving sugar is called translocation (translokasi).</p></div>
+    <div class="tool" id="pf-tool">
+    <h3><span id="pf-title"></span> <span class="tag" id="pf-tag"></span></h3>
+    <svg id="pf-svg" class="scene" viewBox="0 0 480 290" role="img"></svg>
+    <p id="pf-intro"></p>
+    <ol class="steps" id="pf-steps"></ol>
+  </div>
   <div class="split">
     <div class="tool">
       <h3 data-t="h87">Leaves and fruit: who gets the sugar? <span class="tag">Illustrative model</span></h3>
@@ -491,7 +511,6 @@ body.picking{overflow:hidden}
     <h3 data-t="h114">Pick a farm practice. See which message you are sending. <span class="tag">Tap to try</span></h3>
     <div class="mission" id="ms-hormones"></div>
     <div class="seg" id="hor-seg" role="group" aria-label="Farm practice"></div>
-    <div class="readout"><span id="hor-msg"></span></div>
     <div class="grid" id="hor-grid"></div>
   </div>
   <div class="notes"><div class="farm"><h3 data-t="h115">On the farm</h3><ul>
@@ -549,6 +568,7 @@ body.picking{overflow:hidden}
   <button class="tbtn primary" id="nextBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="i-next"><path d="M18 5v14" stroke="currentColor" stroke-width="2.500" stroke-linecap="round"/><path d="M5 5.500v13L15 12z" fill="currentColor"/></g><path class="i-play" d="M8 4.500v15L20 12z" fill="currentColor"/></svg></button>
 </div></div>
 
+<button type="button" class="backpill" id="backBtn" hidden></button>
 <div class="sheet-back" id="sheetBack" hidden></div>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
   <div class="sheet-head"><h3 id="sheetTitle"></h3><button class="icon-btn" id="sheetClose"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.500" stroke-linecap="round"/></svg></button></div>

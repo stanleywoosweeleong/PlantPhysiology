@@ -44,7 +44,7 @@
   "h42": "Curve shape after Marshall &amp; Biscoe[[marshall]]; light-use efficiency and temperature behaviour after Ehleringer &amp; Björkman[[ehleringer]] and Sage &amp; Kubien.[[sage]] Response to carbon dioxide after Ainsworth &amp; Long.[[ainsworth]] The peak rates, best temperatures, curve bend and carbon dioxide constants in this model are our own round teaching values, chosen so that the curves show these published patterns. They are not measurements of any crop. Full midday sun is about 2000 units (µmol of light per m² per second).",
   "h43": "More light gives more sugar, but only up to a point. A single leaf starts to fill up at about a quarter of full sun.[[zhu]] After that, something else is holding it back: temperature, water, or nutrients such as nitrogen, which the leaf needs to build its sugar-making machinery.[[farquhar]][[evans]]",
   "h44": "The green pigment chlorophyll catches the light. A leaf needs nitrogen and magnesium to build chlorophyll and iron to make it, so a pale leaf is a weak factory.[[marschner]] Carbon dioxide is the raw material. Air holds only about 0.04% of it, and in bright light that small supply is often what holds a C3 leaf back. In open-field trials, raising it by about half lifted bright-light photosynthesis by about a third in C3 plants, but by only about a tenth in C4 plants.[[ainsworth]]",
-  "h45": "Crops come in two main types. <b>C3 crops</b> (rice, wheat, soybean) do best in mild to warm weather. <b>C4 crops</b> (maize, sugarcane, sorghum) have an extra pump that concentrates carbon dioxide inside the leaf, so they keep working in strong sun and heat.[[zhu]][[sage]][[ehleringer]]",
+  "h45": "Crops make sugar in one of three ways. Most are <b>C3 crops</b> (rice, wheat, soybean), which do best in mild to warm weather. <b>C4 crops</b> (maize, sugarcane, sorghum) have an extra pump that concentrates carbon dioxide inside the leaf, so they keep working in strong sun and heat.[[zhu]][[sage]][[ehleringer]] A few, such as pineapple, use a third way called <b>CAM</b> and take in carbon dioxide at night. The comparison below shows all three.[[ming]]",
   "h46": "Even a healthy crop turns only a few percent of the sunlight it receives into plant material, so every lost leaf-day counts.[[zhu]]",
   "h47": "On the farm",
   "h48": "Plant at a spacing that lets the canopy close quickly but does not leave lower leaves in deep shade.[[postma]]",
@@ -192,7 +192,8 @@
    "replay": "Play again",
    "resetAll": "Reset all progress",
    "resetConfirm": "Tap again to reset",
-   "resetDone": "Progress reset. All missions are open again."
+   "resetDone": "Progress reset. All missions are open again.",
+   "backTo": "← Back to {name}"
   },
   "views": [
    [
@@ -244,7 +245,7 @@
    "water": "It is a hot day. Set 34 °C or more and still get the needle into the green band.",
    "transport": "Grow at least 12 fruits, all at full size.",
    "nutrients": "Fill the barrel to the brim.",
-   "hormones": "Try all seven farm practices.",
+   "hormones": "Pick the right hormone for 3 farm practices in a row.",
    "stress": "Find the salinity where rice loses half its yield."
   },
   "hero": {
@@ -277,8 +278,8 @@
    [
     "Flower",
     "Flower and fruit (bunga)",
-    "The reproductive organ. Pollen from the male part (anther) must reach the female part (stigma) before fruit and seed can form.",
-    "On the farm: no pollination, no fruit. Protect pollinating insects and avoid spraying insecticide on open flowers."
+    "The reproductive organ. Pollen from the male part (anther) must land on the female part (stigma): this is pollination. A pollen tube then grows down to the ovules, where fertilisation happens, and the ovary develops into the fruit with seeds inside.[[openstax322]]",
+    "On the farm: most fruit and seed crops need pollination, so protect pollinating insects and avoid spraying insecticide on open flowers.[[openstax322]] A few crops, such as cultivated bananas, form fruit without pollination, and their fruit is usually seedless.[[mg040]]"
    ],
    [
     "Stomata",
@@ -448,10 +449,10 @@
    "mVery": "Very strong pull. Most crops narrow their pores sharply to save water. Food-making slows right down and leaves heat up, even if the soil is wet.",
    "open": "Pore open",
    "closing": "Pore closing",
-   "shut": "Pore shut",
+   "shut": "Pore mostly closed",
    "rush": "water rushing out",
    "vapour": "water vapour out",
-   "none": "no water out, no CO₂ in",
+   "none": "less CO₂ in, water still lost",
    "hardly": "hardly any water out",
    "surface": "leaf surface, magnified"
   },
@@ -593,7 +594,12 @@
      "Healthy roots keep leaves green longer",
      "Roots send cytokinin up to the shoots, and cytokinin delays leaf yellowing. Healthy roots help keep leaves green.[[osugi]][[openstax]]"
     ]
-   ]
+   ],
+   "ask": "Which hormone is at work? Tap the right card below.",
+   "wrong": "Not this one. Try another card.",
+   "right": "Right!",
+   "streak": "Right in a row: {n}",
+   "choose": "This one"
   },
   "stress": {
    "act": "Act:",
@@ -775,6 +781,33 @@
       "Too much fertiliser"
      ],
      "Without enough light, seedlings stretch and make little chlorophyll. This is etiolation."
+    ],
+    [
+     "Pineapple keeps its leaf pores closed in the hot day. When does it take in carbon dioxide?",
+     [
+      "At night",
+      "At midday",
+      "Only when it rains"
+     ],
+     "Pineapple is a CAM crop. It opens its pores at night and stores the carbon dioxide as an acid for use in daylight."
+    ],
+    [
+     "The soil salinity in a rice field is 7 dS/m. Using the salt calculator, about what yield should you expect?",
+     [
+      "About half",
+      "About 90%",
+      "No loss at all"
+     ],
+     "Rice tolerates about 3 dS/m, then loses about 12% for each extra unit: 100 − 12 × (7 − 3) ≈ 52%."
+    ],
+    [
+     "You pinch out the shoot tip of a chilli plant. Why does it become bushier?",
+     [
+      "The main source of auxin is gone, so side buds can grow",
+      "The plant gets more sunlight",
+      "Ethylene builds up in the stem"
+     ],
+     "The shoot tip makes auxin that keeps side buds asleep. Removing it lets them grow."
     ]
    ]
   },
@@ -801,7 +834,8 @@
     "Crops differ in how much of the stored soil water they can use before they start to suffer: rice about 20%, lettuce 30%, banana 35%, tomato 40%, maize 55%, sugarcane and palms 65%. On hot, dry days stress starts sooner.[[fao56]]",
     "Heat raises the drying power of the air sharply even when humidity stays the same. At a steady 20% humidity, warming from 25 °C to 35 °C lifts it from 2.5 to 4.5 kPa.[[grossiord]]",
     "In dry air a crop often uses more water, not less. The pores narrow, but total water loss still tends to rise, so the soil dries faster.[[grossiord]]",
-    "Calcium enters the plant's water pipes only at the very tips of the roots. Damaged or poorly growing root tips mean less calcium for the fruit, even in calcium-rich soil.[[white]]"
+    "From the soil, calcium can enter the plant's water pipes only near the root tips and where side roots start. Damaged or poorly growing root tips mean less calcium for the fruit, even in calcium-rich soil.[[white]]",
+    "Calcium sprayed on leaves stays where it lands, because calcium does not move in the phloem. In apples, repeated sprays that cover the fruit raise fruit calcium. On vegetables results are mixed, so treat sprays as a help, not a cure, alongside steady watering and good soil calcium.[[udcalcium]][[autio]]"
    ],
    "transport": [
     "A healthy mature leaf keeps little of what it makes. Up to about 80% of the carbon it fixes is shipped out through the phloem.[[lemoine]]",
@@ -891,7 +925,80 @@
     "Under a microscope, a C4 leaf cut across shows a wreath of cells around each vein, called Kranz anatomy.[[langdale]]",
     "In CAM plants, acid builds up in the leaf cells during the night and is used up again during the day.[[marshall07]]",
     "A laboratory test of carbon in dried leaves settles it: about −27 per mil for C3 and about −14 for C4. CAM plants give about −11, close to C4, so this test cannot separate those two.[[marshall07]]",
-    "Some plants switch. Purslane, for example, uses C3 when water is plentiful and CAM during drought.[[winter]]"
+    "Some plants switch on CAM during drought. Most of these are normally C3 plants, but purslane is a C4 plant that adds CAM when it is dry.[[winter]][[moreno]]"
+   ]
+  },
+  "aria": {
+   "hero": "A plant taking in light, carbon dioxide and water, giving off oxygen and sending sugar down to its roots",
+   "md": "A monocot seedling with one seed leaf, parallel veins and fibrous roots, beside a dicot seedling with two seed leaves, net veins and a taproot",
+   "psScene": "Sun shining on a leaf; carbon dioxide goes in, oxygen comes out and sugar forms",
+   "psChart": "Chart of sugar-making rate against sunlight for C3 and C4 leaves",
+   "ty": "When the leaf pores are open over 24 hours",
+   "rs": "Day and night, with sugar cubes made, burned and kept",
+   "os": "A root cell swelling or shrinking as water moves in or out, and a plant standing or wilting",
+   "vp": "A leaf pore opening or narrowing, with water vapour escaping",
+   "tr": "A tree whose leaves feed its fruits; fruit size changes with the balance",
+   "barrel": "A barrel with staves of different heights, filled only to the shortest one",
+   "sal": "Chart of yield against soil salinity",
+   "plWhole": "A whole plant with the {part} highlighted"
+  },
+  "wj": {
+   "title": "Water's journey: from soil to air",
+   "tag": "Follow a drop",
+   "intro": "Water always moves from where it is held loosely to where it is held tightly (from higher to lower water potential): soil, then root, stem, leaf, and finally the air.[[openstax305]]",
+   "steps": [
+    "Soil water enters the root hairs by osmosis.[[openstax305]]",
+    "It crosses the root's cortex. At the endodermis a waxy band (the Casparian strip) makes it pass through living cells, which screen what gets in.[[openstax303]]",
+    "It enters the xylem and rises up the stem as an unbroken column, held together by cohesion.[[openstax305]]",
+    "In the leaf it evaporates from the cell walls into the air spaces.[[openstax305]]",
+    "Vapour leaves through the open stomata. This loss creates the pull that draws more water up from the roots.[[openstax305]]"
+   ],
+   "lab": {
+    "air": "air",
+    "leaf": "leaf",
+    "stoma": "stoma",
+    "xylem": "xylem",
+    "root": "cortex, endodermis",
+    "hair": "root hair",
+    "driest": "air: driest",
+    "wettest": "soil: wettest",
+    "pull": "pull"
+   }
+  },
+  "pf": {
+   "title": "How sugar travels: the pressure flow",
+   "tag": "Source to sink",
+   "steps": [
+    "Load: the leaf pumps sugar into the phloem, using energy.[[openstax305]]",
+    "Water follows: the sugary sap draws water in from the nearby xylem by osmosis, which builds pressure.[[openstax305]][[knoblauch]]",
+    "Flow: the pressure pushes the sap to places that use sugar. Upper leaves feed the growing shoot tip; lower leaves feed the roots; fruit and seeds draw from both.[[openstax305]]",
+    "Unload: at the sink, sugar is used for growth or stored as starch. Water leaves the phloem and goes back to the xylem.[[openstax305]]"
+   ],
+   "lab": {
+    "source": "source: mature leaf",
+    "shoot": "sink: shoot tip",
+    "fruit": "sink: fruit",
+    "root": "sink: roots",
+    "xylem": "xylem",
+    "phloem": "phloem",
+    "water": "water"
+   }
+  },
+  "cells": {
+   "meso": "mesophyll cell",
+   "bs": "bundle-sheath cell",
+   "vein": "vein",
+   "acid4": "4-carbon acid",
+   "malic": "malic acid",
+   "sugar": "sugar",
+   "cycle": "sugar-making cycle",
+   "night": "night",
+   "day": "day",
+   "closed": "pores closed",
+   "cap": [
+    "C3: one kind of cell takes in carbon dioxide and makes sugar.",
+    "C4: split in space. Outer cells catch carbon dioxide as an acid; inner cells around the vein release it and make sugar.[[langdale]]",
+    "CAM: split in time. At night the cell stores carbon dioxide as malic acid; by day it makes sugar with the pores closed.[[openstax8]]"
    ]
   }
  }
