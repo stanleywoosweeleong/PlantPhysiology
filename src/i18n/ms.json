@@ -874,6 +874,69 @@
       "Semai lebih: bahagikan kadar biasa dengan 0.70"
      ],
      "35 daripada 50 ialah 70%. Jika kurang daripada 85%, bahagikan kadar semaian biasa dengan kadar percambahan."
+    ],
+    [
+     "Bahagian bunga yang manakah menghasilkan debunga?",
+     [
+      "Ovari",
+      "Anter, pada stamen",
+      "Sepal"
+     ],
+     "Debunga terbentuk dalam anter, yang disokong oleh filamen stamen."
+    ],
+    [
+     "Sekuntum cendawan tumbuh pada kayu reput. Adakah ia tumbuhan?",
+     [
+      "Ya, kerana ia tumbuh dari tanah",
+      "Ya, kerana ia mempunyai akar",
+      "Tidak: kulat tiada klorofil dan lebih rapat dengan haiwan"
+     ],
+     "Kulat tidak dapat berfotosintesis; ia menyerap makanan dan dinding selnya daripada kitin."
+    ],
+    [
+     "Helaian daun yang terbahagi kepada tiga anak daun berasingan dipanggil…",
+     [
+      "daun trifoliat (majmuk)",
+      "daun kordat",
+      "daun linear"
+     ],
+     "Trifoliat bermaksud tiga anak daun. Kordat berbentuk jantung; linear panjang dan sempit."
+    ],
+    [
+     "Tisu manakah yang membolehkan batang durian menebal setiap tahun?",
+     [
+      "Meristem apeks di hujung pucuk",
+      "Kambium vaskular, sejenis meristem sisi",
+      "Epidermis"
+     ],
+     "Meristem sisi menebalkan batang. Meristem apeks memanjangkannya."
+    ],
+    [
+     "Dalam fotosintesis, dari manakah datangnya oksigen yang dibebaskan?",
+     [
+      "Karbon dioksida",
+      "Tanah",
+      "Air yang dipecahkan dalam tindak balas cahaya"
+     ],
+     "Tenaga cahaya memecahkan air dalam tilakoid, dan oksigen dibebaskan."
+    ],
+    [
+     "Pada pagi yang sejuk dan lembap, terdapat titisan air di sepanjang tepi daun tanaman walaupun tidak hujan. Apakah yang menolaknya keluar?",
+     [
+      "Tekanan akar (gutasi)",
+      "Tarikan transpirasi",
+      "Tindakan kapilari"
+     ],
+     "Dalam keadaan sejuk dan lembap, tekanan akar menolak air naik lebih cepat daripada yang hilang dari daun, lalu titisan keluar di tepi daun."
+    ],
+    [
+     "Kotiledon kacang muncul di atas tanah; kotiledon jagung kekal di bawah. Ini ialah…",
+     [
+      "pertumbuhan primer dan sekunder",
+      "percambahan epigeal dan hipogeal",
+      "pendebungaan sendiri dan kacuk"
+     ],
+     "Epigeal: kotiledon diangkat ke atas tanah. Hipogeal: kotiledon kekal di bawah."
     ]
    ]
   },
@@ -1564,6 +1627,66 @@
     "cortex": [
      "Korteks",
      "Lapisan sel di antara epidermis dengan salur di tengah batang atau akar. Air dan mineral merentasi korteks akar untuk sampai ke xilem.[[esau]][[openstax303]][[openstax302]]"
+    ],
+    "sepal": [
+     "Sepal",
+     "Bahagian luar bunga yang hijau, bersama-sama dipanggil kaliks, yang melindungi kudup bunga.[[openstax321]]"
+    ],
+    "stamen": [
+     "Stamen",
+     "Bahagian jantan bunga: filamen yang menyokong anter, tempat debunga terbentuk.[[openstax321]]"
+    ],
+    "carpel": [
+     "Karpel (pistil)",
+     "Bahagian betina bunga: stigma, stil dan ovari yang mengandungi ovul.[[openstax321]]"
+    ],
+    "petiole": [
+     "Petiol",
+     "Tangkai daun yang menyambungkan lamina kepada batang.[[openstax304]]"
+    ],
+    "compound": [
+     "Daun majmuk",
+     "Daun yang helaiannya terbahagi kepada anak daun berasingan, tersusun seperti jari (palmat) atau seperti bulu pelepah (pinat).[[openstax304]][[ufgloss]]"
+    ],
+    "meristem": [
+     "Meristem",
+     "Kumpulan sel yang terus membahagi. Meristem apeks di hujung memanjangkan tumbuhan; meristem sisi menebalkannya.[[openstax302]]"
+    ],
+    "secondary": [
+     "Pertumbuhan sekunder",
+     "Pertumbuhan menebal daripada kambium vaskular dan kambium gabus. Biasa pada pokok dikotiledon, sangat jarang pada monokotiledon.[[openstax302]]"
+    ],
+    "chloroplast": [
+     "Kloroplas",
+     "Bahagian sel daun tempat fotosintesis berlaku. Ia menyimpan klorofil dalam membran bertimbun yang dipanggil tilakoid.[[openstax81]]"
+    ],
+    "lightreact": [
+     "Tindak balas cahaya",
+     "Peringkat pertama fotosintesis: cahaya ditangkap, air dipecahkan, oksigen dibebaskan, dan tenaga disimpan dalam ATP dan NADPH.[[openstax81]][[openstax82]]"
+    ],
+    "calvin": [
+     "Kitaran Calvin",
+     "Peringkat kedua fotosintesis, dalam stroma, ketika karbon dioksida diikat menjadi gula. Dahulu dipanggil tindak balas gelap.[[openstax8]]"
+    ],
+    "rootpressure": [
+     "Tekanan akar",
+     "Tolakan kecil air naik melalui xilem dari akar, paling kuat dalam keadaan sejuk dan lembap.[[librewater]][[kimballxylem]]"
+    ],
+    "guttation": [
+     "Gutasi",
+     "Titisan air yang ditolak keluar di tepi daun apabila tekanan akar menolak lebih banyak air daripada yang hilang dari daun.[[librewater]]"
+    ],
+    "epigeal": [
+     "Percambahan epigeal",
+     "Percambahan yang mengangkat kotiledon ke atas tanah, seperti pada kacang.[[libregerm]][[cfrseed]]"
+    ],
+    "hypogeal": [
+     "Percambahan hipogeal",
+     "Percambahan yang kotiledonnya kekal di bawah tanah, seperti pada kacang pis dan jagung.[[libregerm]][[cfrseed]]"
+    ],
+    "plumule": [
+     "Plumul",
+     "Hujung pucuk embrio, yang tumbuh menjadi batang dan daun pertama.[[libregerm]]"
     ]
    },
    "count1": "1 istilah",
@@ -1748,6 +1871,223 @@
    "more": "Lagi…",
    "qr": "Kod QR yang membuka aplikasi Fisiologi Tanaman",
    "msg": "Fisiologi Tanaman: aplikasi percuma tentang cara tanaman tumbuh, dalam bahasa Inggeris, Cina dan Melayu. Ia berfungsi di luar talian selepas dibuka sekali."
+  },
+  "info": {
+   "flower": {
+    "title": "Bahagian bunga",
+    "tag": "Pelajaran 1",
+    "intro": "Bunga biasa mempunyai empat lingkaran bahagian, yang terletak pada dasar bunga di hujung tangkainya.[[openstax321]]",
+    "items": [
+     [
+      "Sepal",
+      "Lingkaran luar yang hijau, bersama-sama dipanggil kaliks. Sepal melindungi bunga semasa masih kudup.[[openstax321]]"
+     ],
+     [
+      "Kelopak bunga (petal)",
+      "Lingkaran seterusnya, bersama-sama dipanggil korola, selalunya berwarna terang.[[openstax321]] Lebah mengunjungi bunga yang berwarna terang dan berbau harum, dan sesetengah kelopak mempunyai tanda yang memandu lebah ke nektar. Bunga yang didebungakan oleh angin selalunya mempunyai kelopak kecil atau tiada langsung.[[openstax322]]"
+     ],
+     [
+      "Stamen (jantan)",
+      "Setiap stamen ialah filamen halus yang menyokong anter, tempat debunga terbentuk.[[openstax321]]"
+     ],
+     [
+      "Karpel atau pistil (betina)",
+      "Terdiri daripada stigma yang menangkap debunga, stil, dan ovari yang mengandungi satu atau lebih ovul. Selepas persenyawaan, ovul menjadi biji dan ovari menjadi buah.[[openstax321]][[openstax322]]"
+     ],
+     [
+      "Bunga lengkap dan tidak lengkap",
+      "Bunga yang mempunyai keempat-empat lingkaran ialah bunga lengkap. Jika mana-mana lingkaran tiada, ia bunga tidak lengkap.[[openstax321]]"
+     ]
+    ]
+   },
+   "leaf": {
+    "title": "Bahagian dan bentuk daun",
+    "tag": "Pelajaran 1",
+    "intro": "Bentuk daun ialah salah satu cara paling mudah untuk membezakan tumbuhan di ladang.",
+    "items": [
+     [
+      "Lamina (helaian daun)",
+      "Bahagian daun yang leper dan paling lebar, tempat kebanyakan makanan dibuat.[[openstax304]]"
+     ],
+     [
+      "Petiol (tangkai daun)",
+      "Tangkai yang menyambungkan banyak daun kepada batang.[[openstax304]]"
+     ],
+     [
+      "Tunas ketiak",
+      "Tunas di sudut antara pangkal daun dan batang. Ia boleh tumbuh menjadi dahan atau bunga.[[openstax302]]"
+     ],
+     [
+      "Daun ringkas dan daun majmuk",
+      "Daun ringkas mempunyai satu helaian yang tidak terbahagi. Daun majmuk terbahagi kepada anak daun yang berasingan: anak daun majmuk palmat bercapah dari satu titik seperti jari, anak daun majmuk pinat tersusun di sepanjang tangkai tengah seperti bulu pelepah.[[openstax304]] Daun trifoliat mempunyai tiga anak daun.[[ufgloss]]"
+     ],
+     [
+      "Urat daun",
+      "Daun monokotiledon biasanya berurat selari; daun dikotiledon berurat jala.[[openstax304]]"
+     ],
+     [
+      "Bentuk",
+      "Linear: panjang dan sempit dengan sisi hampir selari. Lanseolat: seperti mata lembing, meruncing ke hujung. Obovat: berbentuk telur, paling lebar di atas bahagian tengah. Kordat: berbentuk jantung.[[ufgloss]]"
+     ]
+    ],
+    "shapes": [
+     "Linear",
+     "Lanseolat",
+     "Obovat",
+     "Kordat",
+     "Trifoliat",
+     "Palmat"
+    ],
+    "parts": [
+     "Lamina",
+     "Petiol",
+     "Tunas ketiak",
+     "Batang"
+    ],
+    "aria": "Sehelai daun pada batang dengan bahagiannya dilabel, dan enam bentuk daun"
+   },
+   "growth": {
+    "title": "Bertambah panjang, bertambah tebal",
+    "tag": "Pelajaran 1",
+    "intro": "Tumbuhan tumbuh daripada meristem, iaitu kumpulan sel yang terus membahagi.[[openstax302]]",
+    "items": [
+     [
+      "Pertumbuhan primer: lebih panjang",
+      "Meristem apeks di hujung pucuk dan hujung akar memanjangkan tumbuhan.[[openstax302]]"
+     ],
+     [
+      "Pertumbuhan sekunder: lebih tebal",
+      "Meristem sisi menebalkan batang dan akar. Ini ialah kambium vaskular dan, pada tumbuhan berkayu, kambium gabus. Ia biasa pada pokok dikotiledon tetapi sangat jarang pada monokotiledon. Itulah sebabnya batang durian menebal tahun demi tahun, tetapi batang palma hampir tidak berubah.[[openstax302]]"
+     ],
+     [
+      "Faktor yang mempengaruhi pertumbuhan",
+      "Persekitaran: cahaya, suhu, air dan nutrien. Jika mana-mana satu jauh daripada keadaan ideal, ia mengehadkan pertumbuhan.[[osuenv]] Baka tumbuhan itu sendiri: jenis tumbuhan yang berbeza tumbuh secara berbeza di tempat yang sama.[[mumg2]] Perosak dan penyakit, yang menyerang apabila patogen, tumbuhan yang mudah dijangkiti dan keadaan yang sesuai wujud bersama.[[ncsudis]] Dan pengawal atur pertumbuhan yang digunakan oleh manusia, yang bertindak seperti hormon tumbuhan sendiri.[[osuhorm]]"
+     ]
+    ]
+   },
+   "types": {
+    "title": "Tumbuhan berbunga dan tidak berbunga",
+    "tag": "Pelajaran 1",
+    "intro": "Semua tanaman utama kita ialah tumbuhan berbunga, tetapi mereka berkongsi tanah dengan kumpulan lain.",
+    "items": [
+     [
+      "Tumbuhan berbunga",
+      "Biji terbentuk di dalam ovari, yang menjadi buah. Ia terbahagi kepada monokotiledon dan dikotiledon.[[openstax263]]"
+     ],
+     [
+      "Tumbuhan berkon",
+      "Seperti pokok pain. Bijinya tidak dibalut ovari, jadi ia dipanggil tumbuhan berbiji terdedah.[[openstax262]]"
+     ],
+     [
+      "Paku pakis",
+      "Mempunyai xilem dan floem tetapi tiada biji. Spora terbentuk dalam kelompok di bawah daun, dan persenyawaan memerlukan air.[[openstax254]]"
+     ],
+     [
+      "Lumut",
+      "Tumbuhan kecil tanpa xilem dan floem sebenar. Ia membiak dengan spora dan memerlukan air untuk persenyawaan.[[openstax253]]"
+     ],
+     [
+      "Alga",
+      "Alga hijau ialah saudara terdekat tumbuhan darat. Ahli biologi berbeza pendapat sama ada alga patut dipanggil tumbuhan.[[openstax251]]"
+     ],
+     [
+      "Kulat (cendawan dan kulapuk)",
+      "Bukan tumbuhan. Kulat tiada klorofil, tidak dapat berfotosintesis, menyerap makanannya, mempunyai dinding sel daripada kitin, dan lebih rapat dengan haiwan.[[openstax241]]"
+     ]
+    ]
+   },
+   "matter": {
+    "title": "Kepentingan tumbuhan, dan tempat ia tumbuh",
+    "tag": "Pelajaran 1",
+    "intro": "",
+    "items": [
+     [
+      "Makanan",
+      "Bijirin seperti padi dan jagung ialah makanan ruji ramai orang.[[openstax264]]"
+     ],
+     [
+      "Udara dan iklim",
+      "Hutan tropika yang luas membebaskan oksigen dan menyimpan karbon dioksida, dan tumbuhan membantu menyederhanakan iklim.[[openstax264]]"
+     ],
+     [
+      "Tanah dan air",
+      "Tumbuhan memegang tanah, mengurangkan hakisan dan melindungi kawasan tadahan air.[[openstax264]]"
+     ],
+     [
+      "Bahan dan ubat",
+      "Kayu, bahan api dan gentian seperti kapas datang daripada tumbuhan, dan banyak ubat, seperti aspirin, mula-mula ditemui dalam tumbuhan.[[openstax264]]"
+     ],
+     [
+      "Tempat tinggal hidupan liar",
+      "Tumbuhan memberi perlindungan dan makanan kepada banyak haiwan.[[openstax264]]"
+     ],
+     [
+      "Tempat tumbuhan tumbuh",
+      "Suhu dan hujan, yang berubah mengikut latitud dan ketinggian dari aras laut, menentukan tumbuhan yang boleh tumbuh di sesuatu tempat. Tekstur, pH dan nutrien tanah, cahaya, angin dan api juga penting.[[openstax442]][[osuenv]]"
+     ]
+    ]
+   },
+   "stages": {
+    "title": "Di dalam kloroplas: dua peringkat",
+    "tag": "Pelajaran 2",
+    "intro": "Fotosintesis berlaku dalam kloroplas. Di dalamnya terdapat timbunan cakera leper yang dipanggil tilakoid, dikelilingi cecair yang dipanggil stroma.[[openstax81]]",
+    "items": [
+     [
+      "Peringkat 1: tindak balas cahaya",
+      "Pada membran tilakoid, klorofil menyerap cahaya. Air dipecahkan, oksigen dibebaskan, dan tenaga cahaya disimpan dalam dua pembawa tenaga, ATP dan NADPH.[[openstax81]][[openstax82]]"
+     ],
+     [
+      "Peringkat 2: kitaran Calvin",
+      "Dalam stroma, karbon dioksida diikat menjadi gula menggunakan ATP dan NADPH. Nama lamanya, tindak balas gelap, mengelirukan: ia tidak berlaku pada waktu malam sahaja.[[openstax8]]"
+     ],
+     [
+      "Persamaan perkataan",
+      "Karbon dioksida + air → (cahaya, klorofil) → gula + oksigen. Dengan nombor: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. Kitaran itu mula-mula membuat gula kecil dengan tiga karbon; dua daripadanya membentuk satu glukosa.[[openstax81]][[openstax8]]"
+     ]
+    ]
+   },
+   "lift": {
+    "title": "Apakah yang menaikkan air?",
+    "tag": "Pelajaran 4",
+    "intro": "",
+    "items": [
+     [
+      "Tarikan transpirasi (pemacu utama)",
+      "Penyejatan dari daun menarik turus air yang tidak terputus dalam xilem. Tarikan kohesi–tegangan ini menggerakkan kebanyakan air.[[openstax305]]"
+     ],
+     [
+      "Tekanan akar (tolakan kecil)",
+      "Akar boleh menolak air naik sedikit. Ia paling penting dalam cuaca sejuk dan lembap, dan sedikit atau tiada langsung dapat diukur pada hari panas. Ia tidak menerangkan kebanyakan pergerakan air.[[librewater]][[kimballxylem]]"
+     ],
+     [
+      "Gutasi",
+      "Apabila tekanan akar menolak air naik lebih cepat daripada yang hilang dari daun, titisan air ditolak keluar di tepi daun. Itulah barisan titisan seperti embun yang kadangkala kelihatan di tepi daun pada awal pagi.[[librewater]]"
+     ],
+     [
+      "Tindakan kapilari",
+      "Air merayap naik dalam tiub halus, tetapi salur xilem terlalu lebar untuk menaikkan air ke puncak tumbuhan yang tinggi dengan cara ini.[[saupewater]]"
+     ]
+    ]
+   },
+   "emerge": {
+    "title": "Dua cara anak benih muncul",
+    "tag": "Pelajaran 8",
+    "intro": "Plumul ialah hujung pucuk embrio. Pada banyak anak benih, plumul ditarik naik di belakang cangkuk, menghala ke bawah, supaya tidak rosak oleh tanah.[[libregerm]]",
+    "items": [
+     [
+      "Percambahan epigeal: kotiledon naik",
+      "Batang di bawah kotiledon (hipokotil) memanjang dan mengangkat kotiledon ke atas tanah. Contoh: kacang, kacang hijau dan kacang tunggak.[[libregerm]][[cfrseed]] Kacang tanah juga dikelaskan sebagai epigeal, walaupun kotiledonnya hanya sampai ke permukaan tanah.[[cfrseed]]"
+     ],
+     [
+      "Percambahan hipogeal: kotiledon kekal di bawah",
+      "Batang di atas kotiledon (epikotil) memanjang dan kotiledon kekal di dalam tanah. Contoh: kacang pis dan kacang kuda, serta jagung dan rumput lain, yang koleoptilnya muncul dahulu.[[libregerm]][[cfrseed]]"
+     ],
+     [
+      "Di kebun",
+      "Anak benih epigeal mesti menolak kotiledonnya naik melalui tanah, jadi semaian yang terlalu dalam melambatkannya dan melemahkan dirian tanaman. Semai pada kedalaman yang disyorkan.[[ncsudeep]]"
+     ]
+    ]
+   }
   }
  }
 }

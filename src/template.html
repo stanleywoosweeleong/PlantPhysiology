@@ -115,6 +115,10 @@ a.gw:hover,a.gw:focus-visible{background:var(--leaf-soft);border-radius:4px}
 .gl.hit{border-color:var(--leaf);background:var(--leaf-soft)}
 .listen{margin-top:10px}
 .listen[aria-pressed="true"]{background:var(--leaf-soft);border-color:var(--leaf)}
+.info dl{margin:6px 0 0;display:grid;gap:10px}
+.info dl>div{border-left:3px solid var(--leaf-soft);padding-left:10px}
+.info dt{font-weight:800}
+.info dd{margin:2px 0 0}
 .fields label{display:flex;flex-direction:column;gap:3px;font-weight:600;font-size:.92rem}
 select,input[type=number],input[type=search]{font:inherit;padding:10px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
 .cite{font-size:.72em;vertical-align:super;line-height:0;text-decoration:none;font-weight:700;padding:0 1px}
@@ -361,6 +365,7 @@ body.picking{overflow:hidden}
       <div class="deeper" id="dp-plant"></div>
     </div>
   </div>
+  <div class="tool info" data-info="flower"></div>
   <div class="tool" id="ff-tool">
     <h3><span id="ff-title"></span> <span class="tag" id="ff-tag"></span></h3>
     <div class="seg" id="ff-seg" role="group"></div>
@@ -369,6 +374,10 @@ body.picking{overflow:hidden}
     <div class="row"><button type="button" class="btn primary" id="ff-play"></button></div>
     <p class="small" id="ff-farm"></p>
   </div>
+  <div class="tool info" data-info="leaf"></div>
+  <div class="tool info" data-info="growth"></div>
+  <div class="tool info" data-info="types"></div>
+  <div class="tool info" data-info="matter"></div>
 </section>
 
 <!-- LIGHT -->
@@ -420,6 +429,7 @@ body.picking{overflow:hidden}
       <div class="notes"><h3 id="ty-tellTitle"></h3><ul id="ty-tell"></ul></div>
     </div>
   </div>
+  <div class="tool info" data-info="stages"></div>
 </section>
 
 <!-- RESPIRATION -->
@@ -509,6 +519,7 @@ body.picking{overflow:hidden}
       <div class="deeper" id="dp-water"></div>
     </div>
   </div>
+  <div class="tool info" data-info="lift"></div>
 </section>
 
 <!-- TRANSPORT -->
@@ -630,6 +641,7 @@ body.picking{overflow:hidden}
     <div class="readout" role="status" aria-live="polite"><h3 id="gm-name"></h3><p id="gm-text"></p></div>
     <div class="row"><button type="button" class="btn primary" id="gm-play"></button></div>
   </div>
+  <div class="tool info" data-info="emerge"></div>
   <div class="tool">
     <h3 data-t="h160">Test your seed before you sow</h3>
     <p class="small" id="gt-intro"></p>

@@ -63,6 +63,7 @@ J_GROUPS = [
     ("Lesson 7 · Hormones", ["hor"]),
     ("Lesson 8 · Germination simulator and seed test", ["germ"]),
     ("Lesson 9 · Stress cards and salt calculator", ["stress", "sal"]),
+    ("Syllabus cards (flower, leaf, growth, plant types, why plants matter, photosynthesis stages, water lift, seedling emergence)", ["info"]),
     ("Try it yourself · Investigations", ["inv"]),
     ("Glossary", ["gloss"]),
     ("Quiz questions", ["quiz"]),

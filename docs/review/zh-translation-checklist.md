@@ -1,6 +1,6 @@
 # Chinese (Simplified) translation review checklist
 
-For the reviewer of the Chinese (Simplified) text in **Crop Physiology**. It covers all 1156 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Chinese (Simplified) text in **Crop Physiology**. It covers all 1328 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *摘要：这份清单供中文审稿人使用。每一项都并列英文原文和目前的中文译文。确认无误就打勾；需要修改的，请把正确的写法写在下面。请先处理“关键术语”和“与安全有关的建议”。*
 
@@ -2582,6 +2582,330 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: Predicted yield reaches zero near {z} dS/m.
   - 中文: 预测产量在大约 {z} dS/m 时降到零。
 
+### Syllabus cards (flower, leaf, growth, plant types, why plants matter, photosynthesis stages, water lift, seedling emergence)
+
+- [ ] `j.info.flower.title`
+  - EN: Parts of a flower
+  - 中文: 花的构造
+- [ ] `j.info.flower.tag`
+  - EN: Lesson 1
+  - 中文: 第 1 课
+- [ ] `j.info.flower.intro`
+  - EN: A typical flower has four rings of parts, held on the receptacle at the top of its stalk.[openstax321]
+  - 中文: 典型的花有四轮结构，长在花柄顶端的花托上。[openstax321]
+- [ ] `j.info.flower.items.0.0`
+  - EN: Sepals
+  - 中文: 萼片
+- [ ] `j.info.flower.items.0.1`
+  - EN: The green outer ring, together called the calyx. They protect the flower while it is a bud.[openstax321]
+  - 中文: 最外面一轮绿色的部分，合称花萼。花还是花蕾时，萼片保护它。[openstax321]
+- [ ] `j.info.flower.items.1.0`
+  - EN: Petals
+  - 中文: 花瓣
+- [ ] `j.info.flower.items.1.1`
+  - EN: The next ring, together called the corolla, often brightly coloured.[openstax321] Bees visit flowers that are brightly coloured and scented, and some petals carry markings that guide them to the nectar. Wind-pollinated flowers often have small petals or none.[openstax322]
+  - 中文: 第二轮，合称花冠，颜色常常很鲜艳。[openstax321]蜜蜂喜欢颜色鲜艳、有香味的花，有些花瓣上还有引导蜜蜂找到花蜜的花纹。靠风授粉的花，花瓣往往很小或者没有。[openstax322]
+- [ ] `j.info.flower.items.2.0`
+  - EN: Stamens (male)
+  - 中文: 雄蕊（雄性）
+- [ ] `j.info.flower.items.2.1`
+  - EN: Each stamen is a thin filament holding up an anther, where the pollen grains form.[openstax321]
+  - 中文: 每枚雄蕊由细长的花丝撑着花药，花粉就在花药里形成。[openstax321]
+- [ ] `j.info.flower.items.3.0`
+  - EN: Carpel or pistil (female)
+  - 中文: 心皮或雌蕊（雌性）
+- [ ] `j.info.flower.items.3.1`
+  - EN: Made of the stigma, which catches pollen, the style, and the ovary, which holds one or more ovules. After fertilisation the ovules become seeds and the ovary becomes the fruit.[openstax321][openstax322]
+  - 中文: 由接住花粉的柱头、花柱和子房组成，子房里有一个或多个胚珠。受精后，胚珠变成种子，子房变成果实。[openstax321][openstax322]
+- [ ] `j.info.flower.items.4.0`
+  - EN: Complete and incomplete flowers
+  - 中文: 完全花和不完全花
+- [ ] `j.info.flower.items.4.1`
+  - EN: A flower with all four rings is complete. If any ring is missing it is incomplete.[openstax321]
+  - 中文: 四轮都齐全的叫完全花；缺少任何一轮的叫不完全花。[openstax321]
+- [ ] `j.info.leaf.title`
+  - EN: Leaf parts and shapes
+  - 中文: 叶的构造和形状
+- [ ] `j.info.leaf.tag`
+  - EN: Lesson 1
+  - 中文: 第 1 课
+- [ ] `j.info.leaf.intro`
+  - EN: Leaf shape is one of the easiest ways to tell plants apart in the field.
+  - 中文: 在田里，叶形是分辨植物最容易的方法之一。
+- [ ] `j.info.leaf.items.0.0`
+  - EN: Blade (lamina)
+  - 中文: 叶片
+- [ ] `j.info.leaf.items.0.1`
+  - EN: The flat, widest part of the leaf, where most food is made.[openstax304]
+  - 中文: 叶子扁平、最宽的部分，大部分养料在这里制造。[openstax304]
+- [ ] `j.info.leaf.items.1.0`
+  - EN: Petiole
+  - 中文: 叶柄
+- [ ] `j.info.leaf.items.1.1`
+  - EN: The leaf stalk that joins many leaves to the stem.[openstax304]
+  - 中文: 把许多叶子连到茎上的叶柄。[openstax304]
+- [ ] `j.info.leaf.items.2.0`
+  - EN: Axillary bud
+  - 中文: 腋芽
+- [ ] `j.info.leaf.items.2.1`
+  - EN: A bud in the angle between the leaf base and the stem. It can grow into a branch or a flower.[openstax302]
+  - 中文: 长在叶基和茎之间夹角里的芽，可以长成枝条或花。[openstax302]
+- [ ] `j.info.leaf.items.3.0`
+  - EN: Simple and compound leaves
+  - 中文: 单叶和复叶
+- [ ] `j.info.leaf.items.3.1`
+  - EN: A simple leaf has one undivided blade. A compound leaf is divided into separate leaflets: palmately compound leaflets spread from one point like fingers, pinnately compound ones sit along a central stalk like a feather.[openstax304] A trifoliate leaf has three leaflets.[ufgloss]
+  - 中文: 单叶只有一片完整的叶片。复叶的叶片分成几片独立的小叶：掌状复叶的小叶像手指一样从一点散开，羽状复叶的小叶像羽毛一样排在中轴两边。[openstax304]三出复叶有三片小叶。[ufgloss]
+- [ ] `j.info.leaf.items.4.0`
+  - EN: Veins
+  - 中文: 叶脉
+- [ ] `j.info.leaf.items.4.1`
+  - EN: Monocot leaves usually have parallel veins; dicot leaves have a network of veins.[openstax304]
+  - 中文: 单子叶植物的叶脉通常是平行的；双子叶植物的叶脉呈网状。[openstax304]
+- [ ] `j.info.leaf.items.5.0`
+  - EN: Shapes
+  - 中文: 叶形
+- [ ] `j.info.leaf.items.5.1`
+  - EN: Linear: long and narrow with nearly parallel sides. Lanceolate: shaped like a spearhead, tapering to the tip. Obovate: egg-shaped, widest above the middle. Cordate: heart-shaped.[ufgloss]
+  - 中文: 线形：细长，两边几乎平行。披针形：像矛头，向叶尖渐尖。倒卵形：像蛋，最宽处在中部以上。心形：像心脏。[ufgloss]
+- [ ] `j.info.leaf.shapes.0`
+  - EN: Linear
+  - 中文: 线形
+- [ ] `j.info.leaf.shapes.1`
+  - EN: Lanceolate
+  - 中文: 披针形
+- [ ] `j.info.leaf.shapes.2`
+  - EN: Obovate
+  - 中文: 倒卵形
+- [ ] `j.info.leaf.shapes.3`
+  - EN: Cordate
+  - 中文: 心形
+- [ ] `j.info.leaf.shapes.4`
+  - EN: Trifoliate
+  - 中文: 三出复叶
+- [ ] `j.info.leaf.shapes.5`
+  - EN: Palmate
+  - 中文: 掌状复叶
+- [ ] `j.info.leaf.parts.0`
+  - EN: Blade (lamina)
+  - 中文: 叶片
+- [ ] `j.info.leaf.parts.1`
+  - EN: Petiole
+  - 中文: 叶柄
+- [ ] `j.info.leaf.parts.2`
+  - EN: Axillary bud
+  - 中文: 腋芽
+- [ ] `j.info.leaf.parts.3`
+  - EN: Stem
+  - 中文: 茎
+- [ ] `j.info.leaf.aria`
+  - EN: A leaf on a stem with its parts labelled, and six leaf shapes
+  - 中文: 茎上的一片叶子和它各部分的名称，以及六种叶形
+- [ ] `j.info.growth.title`
+  - EN: Growing longer, growing thicker
+  - 中文: 长高和长粗
+- [ ] `j.info.growth.tag`
+  - EN: Lesson 1
+  - 中文: 第 1 课
+- [ ] `j.info.growth.intro`
+  - EN: Plants grow from meristems, groups of cells that keep dividing.[openstax302]
+  - 中文: 植物靠分生组织生长，那是一群不断分裂的细胞。[openstax302]
+- [ ] `j.info.growth.items.0.0`
+  - EN: Primary growth: longer
+  - 中文: 初生生长：变长
+- [ ] `j.info.growth.items.0.1`
+  - EN: Apical meristems at the shoot tip and root tip make the plant longer.[openstax302]
+  - 中文: 枝梢顶端和根尖的顶端分生组织让植物变长。[openstax302]
+- [ ] `j.info.growth.items.1.0`
+  - EN: Secondary growth: thicker
+  - 中文: 次生生长：变粗
+- [ ] `j.info.growth.items.1.1`
+  - EN: Lateral meristems make stems and roots thicker. These are the vascular cambium and, in woody plants, the cork cambium. It is common in dicot trees but very rare in monocots, which is why a durian trunk thickens year after year and a palm trunk hardly does.[openstax302]
+  - 中文: 侧生分生组织让茎和根变粗，包括维管形成层，木本植物还有木栓形成层。双子叶树木常有次生生长，单子叶植物却很少有，所以榴梿的树干年年变粗，棕榈的树干却几乎不变。[openstax302]
+- [ ] `j.info.growth.items.2.0`
+  - EN: What affects growth
+  - 中文: 影响生长的因素
+- [ ] `j.info.growth.items.2.1`
+  - EN: The environment: light, temperature, water and nutrients. If any one is far from ideal, it limits growth.[osuenv] The plant's own inheritance: different kinds of plant grow differently in the same place.[mumg2] Pests and disease, which strike when a pathogen, a susceptible plant and favourable conditions come together.[ncsudis] And growth regulators that people apply, which act like the plant's own hormones.[osuhorm]
+  - 中文: 环境：光、温度、水和养分。任何一项远离理想，都会限制生长。[osuenv]植物本身的遗传：在同一个地方，不同种类的植物长得不一样。[mumg2]病虫害：当病原体、易感的植物和有利的条件同时出现时就会发病。[ncsudis]还有人施用的植物生长调节剂，它们的作用就像植物自己的激素。[osuhorm]
+- [ ] `j.info.types.title`
+  - EN: Plants with and without flowers
+  - 中文: 开花植物和不开花植物
+- [ ] `j.info.types.tag`
+  - EN: Lesson 1
+  - 中文: 第 1 课
+- [ ] `j.info.types.intro`
+  - EN: All our main crops are flowering plants, but they share the land with other groups.
+  - 中文: 我们的主要作物都是开花植物，但它们和其他植物类群共享土地。
+- [ ] `j.info.types.items.0.0`
+  - EN: Flowering plants
+  - 中文: 开花植物
+- [ ] `j.info.types.items.0.1`
+  - EN: Seeds form inside an ovary, which becomes the fruit. They are split into monocots and dicots.[openstax263]
+  - 中文: 种子在子房里形成，子房变成果实。开花植物分为单子叶植物和双子叶植物。[openstax263]
+- [ ] `j.info.types.items.1.0`
+  - EN: Cone-bearing plants
+  - 中文: 结球果的植物
+- [ ] `j.info.types.items.1.1`
+  - EN: Such as pine. Their seeds are not enclosed in an ovary, so they are called naked-seed plants.[openstax262]
+  - 中文: 例如松树。它们的种子不包在子房里，所以叫裸子植物。[openstax262]
+- [ ] `j.info.types.items.2.0`
+  - EN: Ferns
+  - 中文: 蕨类
+- [ ] `j.info.types.items.2.1`
+  - EN: They have xylem and phloem but no seeds. Spores form in clusters under the fronds, and fertilisation needs water.[openstax254]
+  - 中文: 有木质部和韧皮部，但没有种子。孢子成簇长在叶背，受精需要水。[openstax254]
+- [ ] `j.info.types.items.3.0`
+  - EN: Mosses
+  - 中文: 苔藓
+- [ ] `j.info.types.items.3.1`
+  - EN: Small plants without true xylem and phloem. They spread by spores and need water for fertilisation.[openstax253]
+  - 中文: 没有真正木质部和韧皮部的小型植物，靠孢子繁殖，受精需要水。[openstax253]
+- [ ] `j.info.types.items.4.0`
+  - EN: Algae
+  - 中文: 藻类
+- [ ] `j.info.types.items.4.1`
+  - EN: Green algae are the closest relatives of land plants. Biologists differ on whether algae should be called plants.[openstax251]
+  - 中文: 绿藻是陆生植物最近的亲戚。生物学家对藻类算不算植物，看法不一。[openstax251]
+- [ ] `j.info.types.items.5.0`
+  - EN: Fungi (mushrooms and moulds)
+  - 中文: 真菌（蘑菇和霉）
+- [ ] `j.info.types.items.5.1`
+  - EN: Not plants. They have no chlorophyll, cannot photosynthesise, absorb their food, have cell walls made of chitin, and are more closely related to animals.[openstax241]
+  - 中文: 不是植物。它们没有叶绿素，不能进行光合作用，靠吸收取得养料，细胞壁由几丁质构成，和动物的亲缘关系更近。[openstax241]
+- [ ] `j.info.matter.title`
+  - EN: Why plants matter, and where they grow
+  - 中文: 植物为什么重要，又长在哪里
+- [ ] `j.info.matter.tag`
+  - EN: Lesson 1
+  - 中文: 第 1 课
+- [ ] `j.info.matter.intro`
+  - EN: 
+  - 中文: 
+- [ ] `j.info.matter.items.0.0`
+  - EN: Food
+  - 中文: 粮食
+- [ ] `j.info.matter.items.0.1`
+  - EN: Cereals such as rice and maize are the staple food of many people.[openstax264]
+  - 中文: 稻米、玉米等谷物是许多人的主食。[openstax264]
+- [ ] `j.info.matter.items.1.0`
+  - EN: Air and climate
+  - 中文: 空气和气候
+- [ ] `j.info.matter.items.1.1`
+  - EN: Large tropical forests release oxygen and store carbon dioxide, and plants help moderate the climate.[openstax264]
+  - 中文: 大片热带森林放出氧气、储存二氧化碳，植物也帮助调节气候。[openstax264]
+- [ ] `j.info.matter.items.2.0`
+  - EN: Soil and water
+  - 中文: 土壤和水
+- [ ] `j.info.matter.items.2.1`
+  - EN: Plants hold soil in place, reduce erosion and protect water catchments.[openstax264]
+  - 中文: 植物固定土壤、减少侵蚀，并保护集水区。[openstax264]
+- [ ] `j.info.matter.items.3.0`
+  - EN: Materials and medicine
+  - 中文: 材料和药物
+- [ ] `j.info.matter.items.3.1`
+  - EN: Timber, fuel and fibres such as cotton come from plants, and many medicines, such as aspirin, were first found in plants.[openstax264]
+  - 中文: 木材、燃料和棉花等纤维都来自植物，许多药物（例如阿司匹林）最初也是在植物里发现的。[openstax264]
+- [ ] `j.info.matter.items.4.0`
+  - EN: Homes for wildlife
+  - 中文: 野生动物的家
+- [ ] `j.info.matter.items.4.1`
+  - EN: Plants give shelter and food to many animals.[openstax264]
+  - 中文: 植物为许多动物提供庇护和食物。[openstax264]
+- [ ] `j.info.matter.items.5.0`
+  - EN: Where plants grow
+  - 中文: 植物长在哪里
+- [ ] `j.info.matter.items.5.1`
+  - EN: Temperature and rainfall, which change with latitude and height above sea level, decide which plants can grow where. Soil texture, pH and nutrients, light, wind and fire matter too.[openstax442][osuenv]
+  - 中文: 温度和雨量随纬度和海拔改变，决定哪里能长哪些植物。土壤的质地、酸碱度和养分，以及光照、风和火也有影响。[openstax442][osuenv]
+- [ ] `j.info.stages.title`
+  - EN: Inside the chloroplast: two stages
+  - 中文: 叶绿体里的两个阶段
+- [ ] `j.info.stages.tag`
+  - EN: Lesson 2
+  - 中文: 第 2 课
+- [ ] `j.info.stages.intro`
+  - EN: Photosynthesis happens in chloroplasts. Inside them are stacks of flat discs called thylakoids, surrounded by a fluid called the stroma.[openstax81]
+  - 中文: 光合作用在叶绿体里进行。叶绿体里有一叠叠叫做类囊体的扁平小盘，周围是叫做基质的液体。[openstax81]
+- [ ] `j.info.stages.items.0.0`
+  - EN: Stage 1: light-dependent reactions
+  - 中文: 第一阶段：光反应
+- [ ] `j.info.stages.items.0.1`
+  - EN: In the thylakoid membranes, chlorophyll absorbs light. Water is split, oxygen is given off, and the light energy is stored in two energy carriers, ATP and NADPH.[openstax81][openstax82]
+  - 中文: 在类囊体膜上，叶绿素吸收光。水被分解，放出氧气，光能储存在 ATP 和 NADPH 这两种能量载体里。[openstax81][openstax82]
+- [ ] `j.info.stages.items.1.0`
+  - EN: Stage 2: the Calvin cycle
+  - 中文: 第二阶段：卡尔文循环
+- [ ] `j.info.stages.items.1.1`
+  - EN: In the stroma, carbon dioxide is fixed into sugar using the ATP and NADPH. Its old name, the dark reaction, is misleading: it does not happen only at night.[openstax8]
+  - 中文: 在基质里，利用 ATP 和 NADPH 把二氧化碳固定成糖。它的旧名称“暗反应”容易误导：它并不只在夜里进行。[openstax8]
+- [ ] `j.info.stages.items.2.0`
+  - EN: The word equation
+  - 中文: 文字方程式
+- [ ] `j.info.stages.items.2.1`
+  - EN: Carbon dioxide + water → (light, chlorophyll) → sugar + oxygen. With numbers: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. The cycle first makes a small three-carbon sugar; two of these make one glucose.[openstax81][openstax8]
+  - 中文: 二氧化碳 + 水 →（光、叶绿素）→ 糖 + 氧气。写成化学式：6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂。卡尔文循环先制造一种含三个碳的小糖分子，两个这样的分子合成一个葡萄糖。[openstax81][openstax8]
+- [ ] `j.info.lift.title`
+  - EN: What lifts the water?
+  - 中文: 是什么把水往上送？
+- [ ] `j.info.lift.tag`
+  - EN: Lesson 4
+  - 中文: 第 4 课
+- [ ] `j.info.lift.intro`
+  - EN: 
+  - 中文: 
+- [ ] `j.info.lift.items.0.0`
+  - EN: Transpiration pull (main driver)
+  - 中文: 蒸腾拉力（主要动力）
+- [ ] `j.info.lift.items.0.1`
+  - EN: Evaporation from the leaves pulls on the unbroken water columns in the xylem. This cohesion–tension pull moves most of the water.[openstax305]
+  - 中文: 叶片的蒸发拉动木质部里不断的水柱。这种内聚力和张力的拉动，送走了大部分的水。[openstax305]
+- [ ] `j.info.lift.items.1.0`
+  - EN: Root pressure (a small push)
+  - 中文: 根压（小小的推力）
+- [ ] `j.info.lift.items.1.1`
+  - EN: Roots can push water up a little. It matters most in cool, humid weather, and little or none can be measured on hot summer days. It does not explain most water movement.[librewater][kimballxylem]
+  - 中文: 根可以把水往上推一点。在凉爽潮湿的天气里作用最大，炎热的夏天几乎测不到。它解释不了大部分的水分运输。[librewater][kimballxylem]
+- [ ] `j.info.lift.items.2.0`
+  - EN: Guttation
+  - 中文: 吐水
+- [ ] `j.info.lift.items.2.1`
+  - EN: When root pressure pushes water up faster than the leaves lose it, droplets are forced out at the leaf edges. That is the row of dew-like drops sometimes seen along leaf edges in the early morning.[librewater]
+  - 中文: 根压把水往上推得比叶片散失得快时，水滴就从叶缘被挤出来，这就是清晨有时在叶缘看到的一排像露珠的水滴。[librewater]
+- [ ] `j.info.lift.items.3.0`
+  - EN: Capillary action
+  - 中文: 毛细作用
+- [ ] `j.info.lift.items.3.1`
+  - EN: Water creeps up narrow tubes, but xylem vessels are too wide for this to lift water to the top of a tall plant.[saupewater]
+  - 中文: 水会沿着细管往上爬，但木质部导管太宽，单靠毛细作用无法把水送到高大植物的顶端。[saupewater]
+- [ ] `j.info.emerge.title`
+  - EN: Two ways seedlings come up
+  - 中文: 幼苗出土的两种方式
+- [ ] `j.info.emerge.tag`
+  - EN: Lesson 8
+  - 中文: 第 8 课
+- [ ] `j.info.emerge.intro`
+  - EN: The plumule is the embryo's shoot tip. In many seedlings it is pulled up behind a hook, pointing down, so the soil does not damage it.[libregerm]
+  - 中文: 胚芽是胚的芽尖。许多幼苗把它拉在一个钩子后面、尖端朝下出土，免得被泥土弄伤。[libregerm]
+- [ ] `j.info.emerge.items.0.0`
+  - EN: Epigeal: seed leaves come up
+  - 中文: 子叶出土型：子叶长出地面
+- [ ] `j.info.emerge.items.0.1`
+  - EN: The stem below the seed leaves (the hypocotyl) lengthens and lifts the seed leaves above the soil. Examples: beans, mung bean and cowpea.[libregerm][cfrseed] Groundnut is classed as epigeal too, though its seed leaves reach only the soil surface.[cfrseed]
+  - 中文: 子叶下面的茎（下胚轴）伸长，把子叶举出土面。例如：豆类、绿豆和豇豆。[libregerm][cfrseed]花生也归为子叶出土型，不过它的子叶只到达土面。[cfrseed]
+- [ ] `j.info.emerge.items.1.0`
+  - EN: Hypogeal: seed leaves stay below
+  - 中文: 子叶留土型：子叶留在土里
+- [ ] `j.info.emerge.items.1.1`
+  - EN: The stem above the seed leaves (the epicotyl) lengthens and the seed leaves stay in the soil. Examples: pea and chickpea, and maize and other grasses, whose coleoptile comes up first.[libregerm][cfrseed]
+  - 中文: 子叶上面的茎（上胚轴）伸长，子叶留在土里。例如：豌豆和鹰嘴豆，还有玉米和其他禾本科植物，它们的胚芽鞘先出土。[libregerm][cfrseed]
+- [ ] `j.info.emerge.items.2.0`
+  - EN: On the farm
+  - 中文: 在农场上
+- [ ] `j.info.emerge.items.2.1`
+  - EN: Epigeal seedlings must push their seed leaves up through the soil, so sowing too deep delays them and weakens the stand. Sow at the recommended depth.[ncsudeep]
+  - 中文: 子叶出土型的幼苗要把子叶顶出土面，所以播得太深会推迟出苗、让苗势变弱。请按建议的深度播种。[ncsudeep]
+
 ### Try it yourself · Investigations
 
 - [ ] `j.inv.eyebrow`
@@ -3187,6 +3511,96 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
 - [ ] `j.gloss.items.cortex.1`
   - EN: The layer of cells between the epidermis and the central pipes of a stem or root. Water and minerals cross the root cortex on their way to the xylem.[esau][openstax303][openstax302]
   - 中文: 茎或根里，介于表皮和中央管道之间的细胞层。水和矿物质穿过根的皮层，才到达木质部。[esau][openstax303][openstax302]
+- [ ] `j.gloss.items.sepal.0`
+  - EN: Sepal
+  - 中文: 萼片
+- [ ] `j.gloss.items.sepal.1`
+  - EN: One of the green outer parts of a flower, together called the calyx, that protect the flower bud.[openstax321]
+  - 中文: 花最外面绿色的部分，合称花萼，用来保护花蕾。[openstax321]
+- [ ] `j.gloss.items.stamen.0`
+  - EN: Stamen
+  - 中文: 雄蕊
+- [ ] `j.gloss.items.stamen.1`
+  - EN: The male part of a flower: a filament holding an anther, where pollen forms.[openstax321]
+  - 中文: 花的雄性部分：花丝撑着花药，花粉在花药里形成。[openstax321]
+- [ ] `j.gloss.items.carpel.0`
+  - EN: Carpel (pistil)
+  - 中文: 心皮（雌蕊）
+- [ ] `j.gloss.items.carpel.1`
+  - EN: The female part of a flower: stigma, style and an ovary holding the ovules.[openstax321]
+  - 中文: 花的雌性部分：柱头、花柱和装着胚珠的子房。[openstax321]
+- [ ] `j.gloss.items.petiole.0`
+  - EN: Petiole
+  - 中文: 叶柄
+- [ ] `j.gloss.items.petiole.1`
+  - EN: The leaf stalk that joins the leaf blade to the stem.[openstax304]
+  - 中文: 把叶片连到茎上的柄。[openstax304]
+- [ ] `j.gloss.items.compound.0`
+  - EN: Compound leaf
+  - 中文: 复叶
+- [ ] `j.gloss.items.compound.1`
+  - EN: A leaf whose blade is divided into separate leaflets, arranged like fingers (palmate) or like a feather (pinnate).[openstax304][ufgloss]
+  - 中文: 叶片分成几片独立小叶的叶子，小叶排成掌状或羽状。[openstax304][ufgloss]
+- [ ] `j.gloss.items.meristem.0`
+  - EN: Meristem
+  - 中文: 分生组织
+- [ ] `j.gloss.items.meristem.1`
+  - EN: A group of cells that keep dividing. Apical meristems at the tips make the plant longer; lateral meristems make it thicker.[openstax302]
+  - 中文: 不断分裂的细胞群。顶端分生组织让植物变长，侧生分生组织让它变粗。[openstax302]
+- [ ] `j.gloss.items.secondary.0`
+  - EN: Secondary growth
+  - 中文: 次生生长
+- [ ] `j.gloss.items.secondary.1`
+  - EN: Growth in thickness from the vascular cambium and cork cambium. Common in dicot trees, very rare in monocots.[openstax302]
+  - 中文: 由维管形成层和木栓形成层造成的加粗生长。双子叶树木常见，单子叶植物很少有。[openstax302]
+- [ ] `j.gloss.items.chloroplast.0`
+  - EN: Chloroplast
+  - 中文: 叶绿体
+- [ ] `j.gloss.items.chloroplast.1`
+  - EN: The part of a leaf cell where photosynthesis happens. It holds chlorophyll in stacked membranes called thylakoids.[openstax81]
+  - 中文: 叶细胞里进行光合作用的部位，叶绿素就在叫做类囊体的叠层膜上。[openstax81]
+- [ ] `j.gloss.items.lightreact.0`
+  - EN: Light-dependent reactions
+  - 中文: 光反应
+- [ ] `j.gloss.items.lightreact.1`
+  - EN: The first stage of photosynthesis: light is captured, water is split, oxygen is released, and energy is stored in ATP and NADPH.[openstax81][openstax82]
+  - 中文: 光合作用的第一阶段：捕捉光、分解水、放出氧气，并把能量储存在 ATP 和 NADPH 里。[openstax81][openstax82]
+- [ ] `j.gloss.items.calvin.0`
+  - EN: Calvin cycle
+  - 中文: 卡尔文循环
+- [ ] `j.gloss.items.calvin.1`
+  - EN: The second stage of photosynthesis, in the stroma, where carbon dioxide is fixed into sugar. Once called the dark reaction.[openstax8]
+  - 中文: 光合作用的第二阶段，在基质里把二氧化碳固定成糖。以前叫暗反应。[openstax8]
+- [ ] `j.gloss.items.rootpressure.0`
+  - EN: Root pressure
+  - 中文: 根压
+- [ ] `j.gloss.items.rootpressure.1`
+  - EN: A small push of water up the xylem from the roots, strongest in cool, humid conditions.[librewater][kimballxylem]
+  - 中文: 根把水沿木质部往上推的小小推力，在凉爽潮湿时最强。[librewater][kimballxylem]
+- [ ] `j.gloss.items.guttation.0`
+  - EN: Guttation
+  - 中文: 吐水
+- [ ] `j.gloss.items.guttation.1`
+  - EN: Water droplets forced out at leaf edges when root pressure pushes up more water than the leaves lose.[librewater]
+  - 中文: 根压推上来的水比叶片散失的多时，水滴从叶缘被挤出来的现象。[librewater]
+- [ ] `j.gloss.items.epigeal.0`
+  - EN: Epigeal germination
+  - 中文: 子叶出土型发芽
+- [ ] `j.gloss.items.epigeal.1`
+  - EN: Germination in which the seed leaves are lifted above the soil, as in beans.[libregerm][cfrseed]
+  - 中文: 子叶被举出土面的发芽方式，例如豆类。[libregerm][cfrseed]
+- [ ] `j.gloss.items.hypogeal.0`
+  - EN: Hypogeal germination
+  - 中文: 子叶留土型发芽
+- [ ] `j.gloss.items.hypogeal.1`
+  - EN: Germination in which the seed leaves stay below the soil, as in pea and maize.[libregerm][cfrseed]
+  - 中文: 子叶留在土里的发芽方式，例如豌豆和玉米。[libregerm][cfrseed]
+- [ ] `j.gloss.items.plumule.0`
+  - EN: Plumule
+  - 中文: 胚芽
+- [ ] `j.gloss.items.plumule.1`
+  - EN: The embryo's shoot tip, which grows into the stem and first leaves.[libregerm]
+  - 中文: 胚的芽尖，将来长成茎和第一批叶子。[libregerm]
 - [ ] `j.gloss.count1`
   - EN: 1 word
   - 中文: 共 1 个词
@@ -3508,6 +3922,111 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
 - [ ] `j.quiz.items.17.2`
   - EN: 35 of 50 is 70%. Below 85%, divide the normal seeding rate by the germination rate.
   - 中文: 50 粒发了 35 粒，就是 70%。低于 85% 时，把平常的播种量除以发芽率。
+- [ ] `j.quiz.items.18.0`
+  - EN: Which part of a flower makes pollen?
+  - 中文: 花的哪个部分制造花粉？
+- [ ] `j.quiz.items.18.1.0`
+  - EN: The ovary
+  - 中文: 子房
+- [ ] `j.quiz.items.18.1.1`
+  - EN: The anther, on the stamen
+  - 中文: 雄蕊上的花药
+- [ ] `j.quiz.items.18.1.2`
+  - EN: The sepal
+  - 中文: 萼片
+- [ ] `j.quiz.items.18.2`
+  - EN: Pollen forms in the anthers, held up on the filaments of the stamens.
+  - 中文: 花粉在花药里形成，花药由雄蕊的花丝撑着。
+- [ ] `j.quiz.items.19.0`
+  - EN: A mushroom grows on a rotting log. Is it a plant?
+  - 中文: 烂木头上长出一朵蘑菇。它是植物吗？
+- [ ] `j.quiz.items.19.1.0`
+  - EN: Yes, because it grows from the ground
+  - 中文: 是，因为它从地上长出来
+- [ ] `j.quiz.items.19.1.1`
+  - EN: Yes, because it has roots
+  - 中文: 是，因为它有根
+- [ ] `j.quiz.items.19.1.2`
+  - EN: No: fungi have no chlorophyll and are closer to animals
+  - 中文: 不是：真菌没有叶绿素，和动物的关系更近
+- [ ] `j.quiz.items.19.2`
+  - EN: Fungi cannot photosynthesise; they absorb food and have cell walls of chitin.
+  - 中文: 真菌不能进行光合作用，它们靠吸收取得养料，细胞壁由几丁质构成。
+- [ ] `j.quiz.items.20.0`
+  - EN: A leaf blade split into three separate leaflets is called…
+  - 中文: 叶片分成三片独立的小叶，这种叶叫……
+- [ ] `j.quiz.items.20.1.0`
+  - EN: a trifoliate (compound) leaf
+  - 中文: 三出复叶
+- [ ] `j.quiz.items.20.1.1`
+  - EN: a cordate leaf
+  - 中文: 心形叶
+- [ ] `j.quiz.items.20.1.2`
+  - EN: a linear leaf
+  - 中文: 线形叶
+- [ ] `j.quiz.items.20.2`
+  - EN: Trifoliate means three leaflets. Cordate is heart-shaped; linear is long and narrow.
+  - 中文: 三出指三片小叶。心形像心脏，线形是细长的。
+- [ ] `j.quiz.items.21.0`
+  - EN: Which tissue lets a durian trunk grow thicker every year?
+  - 中文: 哪种组织让榴梿树干年年变粗？
+- [ ] `j.quiz.items.21.1.0`
+  - EN: The apical meristem at the shoot tip
+  - 中文: 枝梢顶端的顶端分生组织
+- [ ] `j.quiz.items.21.1.1`
+  - EN: The vascular cambium, a lateral meristem
+  - 中文: 维管形成层，一种侧生分生组织
+- [ ] `j.quiz.items.21.1.2`
+  - EN: The epidermis
+  - 中文: 表皮
+- [ ] `j.quiz.items.21.2`
+  - EN: Lateral meristems make stems thicker. Apical meristems make them longer.
+  - 中文: 侧生分生组织让茎变粗，顶端分生组织让茎变长。
+- [ ] `j.quiz.items.22.0`
+  - EN: In photosynthesis, where does the oxygen given off come from?
+  - 中文: 光合作用放出的氧气来自哪里？
+- [ ] `j.quiz.items.22.1.0`
+  - EN: Carbon dioxide
+  - 中文: 二氧化碳
+- [ ] `j.quiz.items.22.1.1`
+  - EN: The soil
+  - 中文: 土壤
+- [ ] `j.quiz.items.22.1.2`
+  - EN: Water split in the light-dependent reactions
+  - 中文: 在光反应中被分解的水
+- [ ] `j.quiz.items.22.2`
+  - EN: Light energy splits water in the thylakoids, and oxygen is released.
+  - 中文: 光能在类囊体里把水分解，放出氧气。
+- [ ] `j.quiz.items.23.0`
+  - EN: On a cool, humid morning there are drops of water along the edges of a crop's leaves, though it did not rain. What pushed them out?
+  - 中文: 凉爽潮湿的早晨，作物叶缘有一排水滴，可是并没有下雨。是什么把水挤出来的？
+- [ ] `j.quiz.items.23.1.0`
+  - EN: Root pressure (guttation)
+  - 中文: 根压（吐水）
+- [ ] `j.quiz.items.23.1.1`
+  - EN: Transpiration pull
+  - 中文: 蒸腾拉力
+- [ ] `j.quiz.items.23.1.2`
+  - EN: Capillary action
+  - 中文: 毛细作用
+- [ ] `j.quiz.items.23.2`
+  - EN: In cool, humid conditions root pressure can push water up faster than the leaves lose it, forcing drops out at the leaf edges.
+  - 中文: 在凉爽潮湿时，根压把水往上推得比叶片散失得快，水滴就从叶缘被挤出来。
+- [ ] `j.quiz.items.24.0`
+  - EN: Bean seed leaves come up above the soil; maize seed leaves stay below. This is…
+  - 中文: 豆的子叶长出土面，玉米的子叶留在土里。这叫……
+- [ ] `j.quiz.items.24.1.0`
+  - EN: primary and secondary growth
+  - 中文: 初生生长和次生生长
+- [ ] `j.quiz.items.24.1.1`
+  - EN: epigeal and hypogeal germination
+  - 中文: 子叶出土型和子叶留土型发芽
+- [ ] `j.quiz.items.24.1.2`
+  - EN: self- and cross-pollination
+  - 中文: 自花授粉和异花授粉
+- [ ] `j.quiz.items.24.2`
+  - EN: Epigeal: seed leaves lifted above the soil. Hypogeal: they stay below.
+  - 中文: 子叶出土型：子叶被举出土面；子叶留土型：子叶留在土里。
 
 ### Go deeper panels (findings from the research)
 

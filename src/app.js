@@ -74,6 +74,25 @@ const REFS=[
  ["openstax304", "Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 30.4: Leaves. OpenStax, Houston, TX.", "", "https://openstax.org/books/biology-2e/pages/30-4-leaves"],
  ["openstax311", "Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 31.1: Nutritional requirements of plants. OpenStax, Houston, TX.", "", "https://openstax.org/books/biology-2e/pages/31-1-nutritional-requirements-of-plants"],
  ["openstax81", "Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 8.1: Overview of photosynthesis. OpenStax, Houston, TX.", "", "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis"],
+ ["openstax321", "Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 32.1: Reproductive development and structure. OpenStax, Houston, TX.", "", "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure"],
+ ["openstax251", "Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 25.1: Early plant life. OpenStax, Houston, TX.", "", "https://openstax.org/books/biology-2e/pages/25-1-early-plant-life"],
+ ["openstax253", "Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 25.3: Bryophytes. OpenStax, Houston, TX.", "", "https://openstax.org/books/biology-2e/pages/25-3-bryophytes"],
+ ["openstax254", "Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 25.4: Seedless vascular plants. OpenStax, Houston, TX.", "", "https://openstax.org/books/biology-2e/pages/25-4-seedless-vascular-plants"],
+ ["openstax262", "Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 26.2: Gymnosperms. OpenStax, Houston, TX.", "", "https://openstax.org/books/biology-2e/pages/26-2-gymnosperms"],
+ ["openstax241", "Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 24.1: Characteristics of fungi. OpenStax, Houston, TX.", "", "https://openstax.org/books/biology-2e/pages/24-1-characteristics-of-fungi"],
+ ["openstax264", "Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 26.4: The role of seed plants. OpenStax, Houston, TX.", "", "https://openstax.org/books/biology-2e/pages/26-4-the-role-of-seed-plants"],
+ ["openstax442", "Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 44.2: Biogeography. OpenStax, Houston, TX.", "", "https://openstax.org/books/biology-2e/pages/44-2-biogeography"],
+ ["openstax82", "Clark MA, Douglas M, Choi J (2018). <i>Biology 2e</i>, section 8.2: The light-dependent reactions of photosynthesis. OpenStax, Houston, TX.", "", "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis"],
+ ["ufgloss", "UF/IFAS Extension. <i>Florida Plant ID: glossary of botanical terms</i>. Florida Master Gardener Volunteer Program, University of Florida.", "", "https://gardeningsolutions.ifas.ufl.edu/mastergardener/resources/plantid/glossary/a-d/"],
+ ["osuenv", "VanDerZanden AM (2008, reviewed 2024). <i>Environmental factors affecting plant growth</i>. EM 9903, Oregon State University Extension Service.", "", "https://extension.oregonstate.edu/gardening/techniques/environmental-factors-affecting-plant-growth"],
+ ["osuhorm", "VanDerZanden AM (2012, reviewed 2024). <i>How hormones and growth regulators affect your plants</i>. EM 9902, Oregon State University Extension Service.", "", "https://extension.oregonstate.edu/gardening/techniques/plant-hormones-growth-regulators"],
+ ["ncsudis", "NC State Extension. <i>Extension Gardener Handbook</i>, chapter 5: Diseases and disorders. North Carolina State University.", "", "https://content.ces.ncsu.edu/extension-gardener-handbook/5-diseases-and-disorders"],
+ ["mumg2", "Trinklein D. <i>Plants and their environment</i>. MG2, Missouri Master Gardener Core Manual. University of Missouri Extension.", "", "https://extension.missouri.edu/publications/mg2"],
+ ["librewater", "Ha M, Morrow M, Algiers K. <i>Botany</i>, section 4.5.1.4: Water absorption. LibreTexts / ASCCC OERI.", "", "https://bio.libretexts.org/Bookshelves/Botany/Botany_(Ha_Morrow_and_Algiers)/04%3A_Plant_Physiology_and_Regulation/4.05%3A_Transport/4.5.01%3A_Water_Transport/4.5.1.04%3A_Water_Absorption"],
+ ["kimballxylem", "Kimball JW. <i>Xylem transport</i>, section 7.3 in Foundations of Form and Function. LibreTexts.", "", "https://bio.libretexts.org/Courses/Saint_Mary's_College_Notre_Dame_IN/Foundations_of_Form_and_Function/07%3A_Transport_and_Gas_Exchange/7.03%3A_Xylem_Transport"],
+ ["saupewater", "Saupe SG (2009). <i>Water transport</i>. Plant Physiology (Biol 327) lecture notes, College of St. Benedict and St. John's University.", "", "https://employees.csbsju.edu/SSAUPE/biol327/Lecture/water-trans.htm"],
+ ["libregerm", "Friedrich Finnern T, Ha M. <i>BIO 5: General Botany</i>, section 15.4: Germination. Norco College, LibreTexts.", "", "https://bio.libretexts.org/Courses/Norco_College/BIO_5%3A_General_Botany_(Friedrich_Finnern)/15%3A_Development/15.04%3A_Germination"],
+ ["cfrseed", "U.S. Code of Federal Regulations (2025). 7 CFR §201.56-6: Legume or pea family, Fabaceae (seedling descriptions under the Federal Seed Act).", "", "https://www.govinfo.gov/content/pkg/CFR-2025-title7-vol3/pdf/CFR-2025-title7-vol3-sec201-56-6.pdf"],
  ["tyree","Tyree MT (1997). The cohesion–tension theory of sap ascent: current controversies. <i>Journal of Experimental Botany</i> 48: 1753–1765.","10.1093/jxb/48.10.1753"],
  ["grossiord","Grossiord C, Buckley TN, Cernusak LA, Novick KA, Poulter B, Siegwolf RTW, Sperry JS, McDowell NG (2020). Plant responses to rising vapor pressure deficit. <i>New Phytologist</i> 226: 1550–1566.","10.1111/nph.16485"],
  ["white","White PJ, Broadley MR (2003). Calcium in plants. <i>Annals of Botany</i> 92: 487–511.","10.1093/aob/mcg164"],
@@ -139,8 +158,8 @@ const REFS=[
  ["autio","Autio WR, Bramlage WJ. <i>Foliar Calcium Sprays for Apples</i>. Fact sheet F-119R. University of Massachusetts Extension.","","https://www.uvm.edu/~orchard/fruit/treefruit/tf_horticulture/AppleHortBasics/Readings/AutioFoliarCa.pdf"]
 ];
 /* how far the lesson claims citing each source were compared with it (from the citation check) */
-const CHECKED={full:"jplbag usgsbag rhsdye jicxylem sciampotato libreetiol nybgseed ucanrripe umdethylene faotree uaexgerm ucdrag apg ainsworth ehleringer zhu peng buckley grossiord white fao56 knoblauch lemoine smith fao29 chaves hatfield bailey okco2 umncorn umdwilt ugadisease msu2 umnseeds openstax propg broschat_palm umn_graft chau_durian rossouw lopez_girdle osugi promusa openstax305 openstax303 openstax322 mg040 moreno udcalcium autio neumann winterholtum fu2011",
- partial:"openstax263 openstax301 openstax302 openstax304 openstax311 openstax81 vsvspotato hochholdinger oecdmaize magneschi kumarladha ncsudeep wiebold faogene scoffoni amthor maas manik faopostharvest msu9 fatima kitinoja langdale ming marshall07 openstax8",abstract:"gealy hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid postma yang2015 borland winter sage_sultmanis brownhu miwa"};
+const CHECKED={full:"openstax321 ufgloss libregerm cfrseed jplbag usgsbag rhsdye jicxylem sciampotato libreetiol nybgseed ucanrripe umdethylene faotree uaexgerm ucdrag apg ainsworth ehleringer zhu peng buckley grossiord white fao56 knoblauch lemoine smith fao29 chaves hatfield bailey okco2 umncorn umdwilt ugadisease msu2 umnseeds openstax propg broschat_palm umn_graft chau_durian rossouw lopez_girdle osugi promusa openstax305 openstax303 openstax322 mg040 moreno udcalcium autio neumann winterholtum fu2011",
+ partial:"openstax251 openstax253 openstax254 openstax262 openstax241 openstax264 openstax442 openstax82 osuenv osuhorm ncsudis mumg2 librewater kimballxylem saupewater openstax263 openstax301 openstax302 openstax304 openstax311 openstax81 vsvspotato hochholdinger oecdmaize magneschi kumarladha ncsudeep wiebold faogene scoffoni amthor maas manik faopostharvest msu9 fatima kitinoja langdale ming marshall07 openstax8",abstract:"gealy hetherington grossmann farquhar evans sage marshall atkin maurel munns brown ploeg hartemink santner wahid postma yang2015 borland winter sage_sultmanis brownhu miwa"};
 const chkOf=k=>Object.keys(CHECKED).find(c=>CHECKED[c].split(" ").includes(k))||"none";
 const refNo={};let pendingRef=null,returnTo=null,pendingScroll=null;
 $("refs").innerHTML=REFS.map((r,i)=>{refNo[r[0]]=i+1;
@@ -631,7 +650,7 @@ function drawGt(){const G=S.germ.test,n=Math.max(0,+$("gt-n").value||0),k=Math.m
 $("gt-n").oninput=$("gt-k").oninput=drawGt;
 
 /* ---------- glossary: each word in all three languages, linked to its lesson ---------- */
-const GLOSS={"cortex": "plant", "monocot": "plant", "dicot": "plant", "cotyledon": "plant", "xylem": "plant", "phloem": "plant", "stomata": "plant", "roothair": "plant", "cambium": "plant", "pollination": "plant", "doublefert": "plant", "photosynthesis": "light", "chlorophyll": "light", "c3": "light", "c4": "light", "cam": "light", "respiration": "respiration", "breakeven": "respiration", "waterpot": "water", "osmosis": "water", "turgor": "water", "transpiration": "water", "cohesion": "water", "vpd": "water", "wilting": "water", "source": "transport", "sink": "transport", "girdling": "transport", "macro": "nutrients", "micro": "nutrients", "mobile": "nutrients", "chlorosis": "nutrients", "minimum": "nutrients", "auxin": "hormones", "cytokinin": "hormones", "gibberellin": "hormones", "aba": "hormones", "ethylene": "hormones", "apical": "hormones", "germination": "germination", "dormancy": "germination", "radicle": "germination", "coleoptile": "germination", "endosperm": "germination", "dampingoff": "germination", "germrate": "germination", "salinity": "stress", "waterlogging": "stress"};
+const GLOSS={"sepal": "plant","stamen": "plant","carpel": "plant","petiole": "plant","compound": "plant","meristem": "plant","secondary": "plant","chloroplast": "light","lightreact": "light","calvin": "light","rootpressure": "water","guttation": "water","epigeal": "germination","hypogeal": "germination","plumule": "germination", "cortex": "plant", "monocot": "plant", "dicot": "plant", "cotyledon": "plant", "xylem": "plant", "phloem": "plant", "stomata": "plant", "roothair": "plant", "cambium": "plant", "pollination": "plant", "doublefert": "plant", "photosynthesis": "light", "chlorophyll": "light", "c3": "light", "c4": "light", "cam": "light", "respiration": "respiration", "breakeven": "respiration", "waterpot": "water", "osmosis": "water", "turgor": "water", "transpiration": "water", "cohesion": "water", "vpd": "water", "wilting": "water", "source": "transport", "sink": "transport", "girdling": "transport", "macro": "nutrients", "micro": "nutrients", "mobile": "nutrients", "chlorosis": "nutrients", "minimum": "nutrients", "auxin": "hormones", "cytokinin": "hormones", "gibberellin": "hormones", "aba": "hormones", "ethylene": "hormones", "apical": "hormones", "germination": "germination", "dormancy": "germination", "radicle": "germination", "coleoptile": "germination", "endosperm": "germination", "dampingoff": "germination", "germrate": "germination", "salinity": "stress", "waterlogging": "stress"};
 const GL_HOR={"auxin": 0, "cytokinin": 1, "gibberellin": 2, "aba": 3, "ethylene": 4};   // hormone entries reuse the hormone cards' names and descriptions
 /* the word in the other languages, skipping repeats (e.g. "Osmosis" in both English and Malay) */
 const glAlt=(k,cur)=>{const seen=new Set([cur.toLowerCase()]);return Object.keys(PACKS).filter(x=>x!==lang).map(o=>[o,glItem(o,k)[0]]).filter(([o,t])=>!seen.has(t.toLowerCase())&&seen.add(t.toLowerCase()));};
@@ -702,7 +721,7 @@ function glMatchers(){
 function linkGloss(){
   const M=glMatchers();
   VIEWS.slice(1,NL+1).forEach(v=>{const used=new Set();
-    const roots=[...$("view-"+v).querySelectorAll(".lede[data-t], p[data-t], li[data-t], .deeper li")];
+    const roots=[...$("view-"+v).querySelectorAll(".lede[data-t], p[data-t], li[data-t], .deeper li, .info dd, .info > p")];
     roots.forEach(root=>{
       const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest("a,button,h1,h2,h3,h4,svg,summary,.eyebrow")?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
       const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
@@ -742,7 +761,7 @@ function paintListen(){const ok=!!ttsVoice();
     b.hidden=!ok;b.textContent=ttsOn===v?S.ui.listenStop:S.ui.listen;b.setAttribute("aria-pressed",ttsOn===v);});}
 function ttsRead(v){
   const voice=ttsVoice();if(!voice)return;speechSynthesis.cancel();
-  const els=[...$("view-"+v).querySelectorAll(".head h2, .head .lede, p[data-t], li[data-t]")].filter(e=>!e.closest(".eyebrow")&&e.offsetParent!==null);
+  const els=[...$("view-"+v).querySelectorAll(".head h2, .head .lede, p[data-t], li[data-t], .info h3, .info > p, .info dt, .info dd")].filter(e=>!e.closest(".eyebrow")&&e.offsetParent!==null);
   const text=els.map(e=>{const c=e.cloneNode(true);c.querySelectorAll(".cite").forEach(x=>x.remove());return c.textContent.trim();}).filter(Boolean);
   /* speak sentence by sentence: long utterances get cut off on some phones */
   const parts=text.flatMap(t=>t.match(/[^.!?。！？]+[.!?。！？]*/g)||[t]).map(t=>t.trim()).filter(Boolean);
@@ -752,6 +771,43 @@ function ttsRead(v){
 }
 document.addEventListener("click",e=>{const b=e.target.closest("[data-listen]");if(!b)return;const v=b.dataset.listen;if(ttsOn===v)ttsStop();else ttsRead(v);});
 if(TTS)speechSynthesis.addEventListener?.("voiceschanged",paintListen);
+
+/* ---------- syllabus cards: short titled lists filled from the language pack ---------- */
+function drawInfo(){
+  document.querySelectorAll("[data-info]").forEach(box=>{const k=box.dataset.info,I=S.info[k];
+    box.innerHTML=`<h3>${I.title}</h3>`+(I.intro?`<p>${cites(I.intro)}</p>`:"")+
+      (k==="leaf"?`<svg id="leaf-svg" class="scene" viewBox="0 0 480 300" role="img" aria-label="${I.aria}"></svg>`:"")+
+      `<dl>${I.items.map(([t,d])=>`<div><dt>${t}</dt><dd>${cites(d)}</dd></div>`).join("")}</dl>`;});
+  drawLeafSvg();
+}
+/* a leaf on its stem with the parts named, and a row of six leaf shapes */
+function drawLeafSvg(){
+  const svg=$("leaf-svg");if(!svg)return;const L=S.info.leaf,f="var(--leaf)",vein="var(--leaf-soft)";
+  add(svg,"rect",{width:480,height:300,fill:"var(--sunk)"});
+  add(svg,"path",{d:"M70 160V12",stroke:"#6b8f3a","stroke-width":7,"stroke-linecap":"round",fill:"none"});
+  add(svg,"path",{d:"M72 96Q92 84 112 76",stroke:"#6b8f3a","stroke-width":4,fill:"none","stroke-linecap":"round"});
+  add(svg,"path",{d:"M112 76C150 36 220 18 260 26C238 64 176 96 112 76Z",fill:f});
+  add(svg,"path",{d:"M112 76Q186 50 258 27",stroke:vein,"stroke-width":2,fill:"none"});
+  add(svg,"ellipse",{cx:79,cy:102,rx:6,ry:8,fill:"#9cc46a",stroke:"#4f7a2a","stroke-width":1.5});
+  callout(svg,200,48,300,40,L.parts[0],"start");callout(svg,96,85,300,74,L.parts[1],"start");
+  callout(svg,82,106,300,108,L.parts[2],"start");callout(svg,70,140,300,142,L.parts[3],"start");
+  const stub=(x,y)=>add(svg,"path",{d:`M${x} ${y}V${y+10}`,stroke:"#6b8f3a","stroke-width":3,fill:"none"});
+  const mid=(x,y1,y2)=>add(svg,"path",{d:`M${x} ${y1}V${y2}`,stroke:vein,"stroke-width":1.5,fill:"none"});
+  const cy=222,X=[40,120,200,280,360,440];
+  /* linear, lanceolate, obovate, cordate */
+  add(svg,"ellipse",{cx:X[0],cy,rx:6,ry:44,fill:f});stub(X[0],cy+44);
+  let x=X[1];add(svg,"path",{d:`M${x} ${cy+44}C${x-24} ${cy+28} ${x-10} ${cy-20} ${x} ${cy-46}C${x+10} ${cy-20} ${x+24} ${cy+28} ${x} ${cy+44}Z`,fill:f});stub(x,cy+44);mid(x,cy+40,cy-40);
+  x=X[2];add(svg,"path",{d:`M${x} ${cy+44}C${x-8} ${cy+30} ${x-32} ${cy-18} ${x} ${cy-42}C${x+32} ${cy-18} ${x+8} ${cy+30} ${x} ${cy+44}Z`,fill:f});stub(x,cy+44);mid(x,cy+40,cy-38);
+  x=X[3];add(svg,"path",{d:`M${x} ${cy-44}C${x+30} ${cy-16} ${x+40} ${cy+22} ${x+22} ${cy+38}C${x+12} ${cy+46} ${x+2} ${cy+36} ${x} ${cy+22}C${x-2} ${cy+36} ${x-12} ${cy+46} ${x-22} ${cy+38}C${x-40} ${cy+22} ${x-30} ${cy-16} ${x} ${cy-44}Z`,fill:f});
+  add(svg,"path",{d:`M${x} ${cy+22}V${cy+50}`,stroke:"#6b8f3a","stroke-width":3,fill:"none"});mid(x,cy+20,cy-38);
+  /* trifoliate and palmate (compound) */
+  x=X[4];add(svg,"path",{d:`M${x} ${cy+48}V${cy+4}`,stroke:"#6b8f3a","stroke-width":3,fill:"none"});
+  add(svg,"ellipse",{cx:x,cy:cy-22,rx:10,ry:22,fill:f});
+  [[-1,-55],[1,55]].forEach(([sgn,r])=>add(svg,"ellipse",{cx:x+sgn*20,cy:cy+4,rx:9,ry:19,fill:f,transform:`rotate(${r} ${x+sgn*20} ${cy+4})`}));
+  x=X[5];add(svg,"path",{d:`M${x} ${cy+48}V${cy+10}`,stroke:"#6b8f3a","stroke-width":3,fill:"none"});
+  [-64,-32,0,32,64].forEach(r=>add(svg,"ellipse",{cx:x,cy:cy-14,rx:6.5,ry:22,fill:f,transform:`rotate(${r} ${x} ${cy+10})`}));
+  X.forEach((x,i)=>add(svg,"text",{x,y:292,"text-anchor":"middle",style:"font-weight:700;font-size:13px;fill:var(--ink)"},L.shapes[i]));
+}
 
 const SORT_TYPE="mdmdmdmdmdmdmdmd";
 let soI=0,soOK=0,soN=0,soDone=false,soStreak=0,soLast=null;
@@ -1258,9 +1314,9 @@ function drawSal(){
 $("sal-crop").onchange=$("sal-ec").oninput=drawSal;
 
 /* ---------- quiz: index of the right option for each question ---------- */
-const QKEY=[0,1,2,0,0,0,1,0,1,1,0,1,0,0,0,0,1,2];
+const QKEY=[0,1,2,0,0,0,1,0,1,1,0,1,0,0,0,0,1,2,1,2,0,1,2,0,1];
 /* answers are saved by question id; give a question a new id whenever its options are reordered */
-const QID=["q1","q2","q3","q4b","q5","q6","q7","q8","q9","q10","q11","q12","q13","q14","q15","q16","q17","q18"];
+const QID=["q1","q2","q3","q4b","q5","q6","q7","q8","q9","q10","q11","q12","q13","q14","q15","q16","q17","q18","q19","q20","q21","q22","q23","q24","q25"];
 let answers=(()=>{let o=store.get("cpfs-quiz3",null);
   if(!o){o={};const old=store.get("cpfs-quiz2",null);   // older saves: question 4's options were reordered, so drop that answer
     if(Array.isArray(old))old.forEach((a,i)=>{if(a!=null&&i!==3&&QID[i])o[QID[i]]=a;});
@@ -1321,7 +1377,7 @@ function applyLang(){
   document.querySelectorAll(".farm h3").forEach(h=>h.insertAdjacentHTML("afterbegin",icon("tractor","24 24")));
   paintNav();paintCrops();drawStress();drawDeeper();
   const A=S.aria;[["hero","hero"],["md-svg","md"],["ps-scene","psScene"],["ps-chart","psChart"],["ty-svg","ty"],["rs-scene","rs"],["os-svg","os"],["vp-scene","vp"],["tr-svg","tr"],["barrel","barrel"],["sal-chart","sal"]].forEach(([id,k])=>{const e=$(id);if(e)e.setAttribute("aria-label",A[k]);});
-  drawWJ();drawPF();drawNut();drawDx();drawFF();drawGerm();drawGloss();drawInv();drawShare();linkGloss();if(ttsOn)ttsStop();else paintListen();$("gt-intro").innerHTML=cites(S.germ.test.intro);["n","k"].forEach(x=>$("gt-l"+x).textContent=S.germ.test[x]);$("gt-lp").textContent=S.germ.test.pct;$("gm-svg").setAttribute("aria-label",S.germ.aria);drawGt();wireCites();
+  drawWJ();drawPF();drawNut();drawDx();drawFF();drawGerm();drawGloss();drawInv();drawShare();drawInfo();linkGloss();if(ttsOn)ttsStop();else paintListen();$("gt-intro").innerHTML=cites(S.germ.test.intro);["n","k"].forEach(x=>$("gt-l"+x).textContent=S.germ.test[x]);$("gt-lp").textContent=S.germ.test.pct;$("gm-svg").setAttribute("aria-label",S.germ.aria);drawGt();wireCites();
   $("chkIntro").textContent=S.ui.chkIntro;document.querySelectorAll("#refs .chk").forEach(e=>{e.textContent=S.ui.chk[e.className.split("chk-")[1]];});
   drawHero();drawPlant();drawSort();drawPhoto();drawTypes();drawResp();drawOsm();drawVpd();drawTrans();drawBarrel();drawSym();drawHor();drawSal();drawQuiz();
   $("uptoastmsg").textContent=S.ui.update;$("uptoastgo").textContent=S.ui.refresh;

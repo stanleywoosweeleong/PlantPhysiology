@@ -874,6 +874,69 @@
       "Sow more: divide the normal rate by 0.70"
      ],
      "35 of 50 is 70%. Below 85%, divide the normal seeding rate by the germination rate."
+    ],
+    [
+     "Which part of a flower makes pollen?",
+     [
+      "The ovary",
+      "The anther, on the stamen",
+      "The sepal"
+     ],
+     "Pollen forms in the anthers, held up on the filaments of the stamens."
+    ],
+    [
+     "A mushroom grows on a rotting log. Is it a plant?",
+     [
+      "Yes, because it grows from the ground",
+      "Yes, because it has roots",
+      "No: fungi have no chlorophyll and are closer to animals"
+     ],
+     "Fungi cannot photosynthesise; they absorb food and have cell walls of chitin."
+    ],
+    [
+     "A leaf blade split into three separate leaflets is called…",
+     [
+      "a trifoliate (compound) leaf",
+      "a cordate leaf",
+      "a linear leaf"
+     ],
+     "Trifoliate means three leaflets. Cordate is heart-shaped; linear is long and narrow."
+    ],
+    [
+     "Which tissue lets a durian trunk grow thicker every year?",
+     [
+      "The apical meristem at the shoot tip",
+      "The vascular cambium, a lateral meristem",
+      "The epidermis"
+     ],
+     "Lateral meristems make stems thicker. Apical meristems make them longer."
+    ],
+    [
+     "In photosynthesis, where does the oxygen given off come from?",
+     [
+      "Carbon dioxide",
+      "The soil",
+      "Water split in the light-dependent reactions"
+     ],
+     "Light energy splits water in the thylakoids, and oxygen is released."
+    ],
+    [
+     "On a cool, humid morning there are drops of water along the edges of a crop's leaves, though it did not rain. What pushed them out?",
+     [
+      "Root pressure (guttation)",
+      "Transpiration pull",
+      "Capillary action"
+     ],
+     "In cool, humid conditions root pressure can push water up faster than the leaves lose it, forcing drops out at the leaf edges."
+    ],
+    [
+     "Bean seed leaves come up above the soil; maize seed leaves stay below. This is…",
+     [
+      "primary and secondary growth",
+      "epigeal and hypogeal germination",
+      "self- and cross-pollination"
+     ],
+     "Epigeal: seed leaves lifted above the soil. Hypogeal: they stay below."
     ]
    ]
   },
@@ -1564,6 +1627,66 @@
     "cortex": [
      "Cortex",
      "The layer of cells between the epidermis and the central pipes of a stem or root. Water and minerals cross the root cortex on their way to the xylem.[[esau]][[openstax303]][[openstax302]]"
+    ],
+    "sepal": [
+     "Sepal",
+     "One of the green outer parts of a flower, together called the calyx, that protect the flower bud.[[openstax321]]"
+    ],
+    "stamen": [
+     "Stamen",
+     "The male part of a flower: a filament holding an anther, where pollen forms.[[openstax321]]"
+    ],
+    "carpel": [
+     "Carpel (pistil)",
+     "The female part of a flower: stigma, style and an ovary holding the ovules.[[openstax321]]"
+    ],
+    "petiole": [
+     "Petiole",
+     "The leaf stalk that joins the leaf blade to the stem.[[openstax304]]"
+    ],
+    "compound": [
+     "Compound leaf",
+     "A leaf whose blade is divided into separate leaflets, arranged like fingers (palmate) or like a feather (pinnate).[[openstax304]][[ufgloss]]"
+    ],
+    "meristem": [
+     "Meristem",
+     "A group of cells that keep dividing. Apical meristems at the tips make the plant longer; lateral meristems make it thicker.[[openstax302]]"
+    ],
+    "secondary": [
+     "Secondary growth",
+     "Growth in thickness from the vascular cambium and cork cambium. Common in dicot trees, very rare in monocots.[[openstax302]]"
+    ],
+    "chloroplast": [
+     "Chloroplast",
+     "The part of a leaf cell where photosynthesis happens. It holds chlorophyll in stacked membranes called thylakoids.[[openstax81]]"
+    ],
+    "lightreact": [
+     "Light-dependent reactions",
+     "The first stage of photosynthesis: light is captured, water is split, oxygen is released, and energy is stored in ATP and NADPH.[[openstax81]][[openstax82]]"
+    ],
+    "calvin": [
+     "Calvin cycle",
+     "The second stage of photosynthesis, in the stroma, where carbon dioxide is fixed into sugar. Once called the dark reaction.[[openstax8]]"
+    ],
+    "rootpressure": [
+     "Root pressure",
+     "A small push of water up the xylem from the roots, strongest in cool, humid conditions.[[librewater]][[kimballxylem]]"
+    ],
+    "guttation": [
+     "Guttation",
+     "Water droplets forced out at leaf edges when root pressure pushes up more water than the leaves lose.[[librewater]]"
+    ],
+    "epigeal": [
+     "Epigeal germination",
+     "Germination in which the seed leaves are lifted above the soil, as in beans.[[libregerm]][[cfrseed]]"
+    ],
+    "hypogeal": [
+     "Hypogeal germination",
+     "Germination in which the seed leaves stay below the soil, as in pea and maize.[[libregerm]][[cfrseed]]"
+    ],
+    "plumule": [
+     "Plumule",
+     "The embryo's shoot tip, which grows into the stem and first leaves.[[libregerm]]"
     ]
    },
    "count1": "1 word",
@@ -1748,6 +1871,223 @@
    "more": "More…",
    "qr": "QR code that opens the Crop Physiology app",
    "msg": "Crop Physiology: a free app that shows how crops grow, in English, Chinese and Malay. It works offline once opened."
+  },
+  "info": {
+   "flower": {
+    "title": "Parts of a flower",
+    "tag": "Lesson 1",
+    "intro": "A typical flower has four rings of parts, held on the receptacle at the top of its stalk.[[openstax321]]",
+    "items": [
+     [
+      "Sepals",
+      "The green outer ring, together called the calyx. They protect the flower while it is a bud.[[openstax321]]"
+     ],
+     [
+      "Petals",
+      "The next ring, together called the corolla, often brightly coloured.[[openstax321]] Bees visit flowers that are brightly coloured and scented, and some petals carry markings that guide them to the nectar. Wind-pollinated flowers often have small petals or none.[[openstax322]]"
+     ],
+     [
+      "Stamens (male)",
+      "Each stamen is a thin filament holding up an anther, where the pollen grains form.[[openstax321]]"
+     ],
+     [
+      "Carpel or pistil (female)",
+      "Made of the stigma, which catches pollen, the style, and the ovary, which holds one or more ovules. After fertilisation the ovules become seeds and the ovary becomes the fruit.[[openstax321]][[openstax322]]"
+     ],
+     [
+      "Complete and incomplete flowers",
+      "A flower with all four rings is complete. If any ring is missing it is incomplete.[[openstax321]]"
+     ]
+    ]
+   },
+   "leaf": {
+    "title": "Leaf parts and shapes",
+    "tag": "Lesson 1",
+    "intro": "Leaf shape is one of the easiest ways to tell plants apart in the field.",
+    "items": [
+     [
+      "Blade (lamina)",
+      "The flat, widest part of the leaf, where most food is made.[[openstax304]]"
+     ],
+     [
+      "Petiole",
+      "The leaf stalk that joins many leaves to the stem.[[openstax304]]"
+     ],
+     [
+      "Axillary bud",
+      "A bud in the angle between the leaf base and the stem. It can grow into a branch or a flower.[[openstax302]]"
+     ],
+     [
+      "Simple and compound leaves",
+      "A simple leaf has one undivided blade. A compound leaf is divided into separate leaflets: palmately compound leaflets spread from one point like fingers, pinnately compound ones sit along a central stalk like a feather.[[openstax304]] A trifoliate leaf has three leaflets.[[ufgloss]]"
+     ],
+     [
+      "Veins",
+      "Monocot leaves usually have parallel veins; dicot leaves have a network of veins.[[openstax304]]"
+     ],
+     [
+      "Shapes",
+      "Linear: long and narrow with nearly parallel sides. Lanceolate: shaped like a spearhead, tapering to the tip. Obovate: egg-shaped, widest above the middle. Cordate: heart-shaped.[[ufgloss]]"
+     ]
+    ],
+    "shapes": [
+     "Linear",
+     "Lanceolate",
+     "Obovate",
+     "Cordate",
+     "Trifoliate",
+     "Palmate"
+    ],
+    "parts": [
+     "Blade (lamina)",
+     "Petiole",
+     "Axillary bud",
+     "Stem"
+    ],
+    "aria": "A leaf on a stem with its parts labelled, and six leaf shapes"
+   },
+   "growth": {
+    "title": "Growing longer, growing thicker",
+    "tag": "Lesson 1",
+    "intro": "Plants grow from meristems, groups of cells that keep dividing.[[openstax302]]",
+    "items": [
+     [
+      "Primary growth: longer",
+      "Apical meristems at the shoot tip and root tip make the plant longer.[[openstax302]]"
+     ],
+     [
+      "Secondary growth: thicker",
+      "Lateral meristems make stems and roots thicker. These are the vascular cambium and, in woody plants, the cork cambium. It is common in dicot trees but very rare in monocots, which is why a durian trunk thickens year after year and a palm trunk hardly does.[[openstax302]]"
+     ],
+     [
+      "What affects growth",
+      "The environment: light, temperature, water and nutrients. If any one is far from ideal, it limits growth.[[osuenv]] The plant's own inheritance: different kinds of plant grow differently in the same place.[[mumg2]] Pests and disease, which strike when a pathogen, a susceptible plant and favourable conditions come together.[[ncsudis]] And growth regulators that people apply, which act like the plant's own hormones.[[osuhorm]]"
+     ]
+    ]
+   },
+   "types": {
+    "title": "Plants with and without flowers",
+    "tag": "Lesson 1",
+    "intro": "All our main crops are flowering plants, but they share the land with other groups.",
+    "items": [
+     [
+      "Flowering plants",
+      "Seeds form inside an ovary, which becomes the fruit. They are split into monocots and dicots.[[openstax263]]"
+     ],
+     [
+      "Cone-bearing plants",
+      "Such as pine. Their seeds are not enclosed in an ovary, so they are called naked-seed plants.[[openstax262]]"
+     ],
+     [
+      "Ferns",
+      "They have xylem and phloem but no seeds. Spores form in clusters under the fronds, and fertilisation needs water.[[openstax254]]"
+     ],
+     [
+      "Mosses",
+      "Small plants without true xylem and phloem. They spread by spores and need water for fertilisation.[[openstax253]]"
+     ],
+     [
+      "Algae",
+      "Green algae are the closest relatives of land plants. Biologists differ on whether algae should be called plants.[[openstax251]]"
+     ],
+     [
+      "Fungi (mushrooms and moulds)",
+      "Not plants. They have no chlorophyll, cannot photosynthesise, absorb their food, have cell walls made of chitin, and are more closely related to animals.[[openstax241]]"
+     ]
+    ]
+   },
+   "matter": {
+    "title": "Why plants matter, and where they grow",
+    "tag": "Lesson 1",
+    "intro": "",
+    "items": [
+     [
+      "Food",
+      "Cereals such as rice and maize are the staple food of many people.[[openstax264]]"
+     ],
+     [
+      "Air and climate",
+      "Large tropical forests release oxygen and store carbon dioxide, and plants help moderate the climate.[[openstax264]]"
+     ],
+     [
+      "Soil and water",
+      "Plants hold soil in place, reduce erosion and protect water catchments.[[openstax264]]"
+     ],
+     [
+      "Materials and medicine",
+      "Timber, fuel and fibres such as cotton come from plants, and many medicines, such as aspirin, were first found in plants.[[openstax264]]"
+     ],
+     [
+      "Homes for wildlife",
+      "Plants give shelter and food to many animals.[[openstax264]]"
+     ],
+     [
+      "Where plants grow",
+      "Temperature and rainfall, which change with latitude and height above sea level, decide which plants can grow where. Soil texture, pH and nutrients, light, wind and fire matter too.[[openstax442]][[osuenv]]"
+     ]
+    ]
+   },
+   "stages": {
+    "title": "Inside the chloroplast: two stages",
+    "tag": "Lesson 2",
+    "intro": "Photosynthesis happens in chloroplasts. Inside them are stacks of flat discs called thylakoids, surrounded by a fluid called the stroma.[[openstax81]]",
+    "items": [
+     [
+      "Stage 1: light-dependent reactions",
+      "In the thylakoid membranes, chlorophyll absorbs light. Water is split, oxygen is given off, and the light energy is stored in two energy carriers, ATP and NADPH.[[openstax81]][[openstax82]]"
+     ],
+     [
+      "Stage 2: the Calvin cycle",
+      "In the stroma, carbon dioxide is fixed into sugar using the ATP and NADPH. Its old name, the dark reaction, is misleading: it does not happen only at night.[[openstax8]]"
+     ],
+     [
+      "The word equation",
+      "Carbon dioxide + water → (light, chlorophyll) → sugar + oxygen. With numbers: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. The cycle first makes a small three-carbon sugar; two of these make one glucose.[[openstax81]][[openstax8]]"
+     ]
+    ]
+   },
+   "lift": {
+    "title": "What lifts the water?",
+    "tag": "Lesson 4",
+    "intro": "",
+    "items": [
+     [
+      "Transpiration pull (main driver)",
+      "Evaporation from the leaves pulls on the unbroken water columns in the xylem. This cohesion–tension pull moves most of the water.[[openstax305]]"
+     ],
+     [
+      "Root pressure (a small push)",
+      "Roots can push water up a little. It matters most in cool, humid weather, and little or none can be measured on hot summer days. It does not explain most water movement.[[librewater]][[kimballxylem]]"
+     ],
+     [
+      "Guttation",
+      "When root pressure pushes water up faster than the leaves lose it, droplets are forced out at the leaf edges. That is the row of dew-like drops sometimes seen along leaf edges in the early morning.[[librewater]]"
+     ],
+     [
+      "Capillary action",
+      "Water creeps up narrow tubes, but xylem vessels are too wide for this to lift water to the top of a tall plant.[[saupewater]]"
+     ]
+    ]
+   },
+   "emerge": {
+    "title": "Two ways seedlings come up",
+    "tag": "Lesson 8",
+    "intro": "The plumule is the embryo's shoot tip. In many seedlings it is pulled up behind a hook, pointing down, so the soil does not damage it.[[libregerm]]",
+    "items": [
+     [
+      "Epigeal: seed leaves come up",
+      "The stem below the seed leaves (the hypocotyl) lengthens and lifts the seed leaves above the soil. Examples: beans, mung bean and cowpea.[[libregerm]][[cfrseed]] Groundnut is classed as epigeal too, though its seed leaves reach only the soil surface.[[cfrseed]]"
+     ],
+     [
+      "Hypogeal: seed leaves stay below",
+      "The stem above the seed leaves (the epicotyl) lengthens and the seed leaves stay in the soil. Examples: pea and chickpea, and maize and other grasses, whose coleoptile comes up first.[[libregerm]][[cfrseed]]"
+     ],
+     [
+      "On the farm",
+      "Epigeal seedlings must push their seed leaves up through the soil, so sowing too deep delays them and weakens the stand. Sow at the recommended depth.[[ncsudeep]]"
+     ]
+    ]
+   }
   }
  }
 }

@@ -1,6 +1,6 @@
 # Bahasa Melayu translation review checklist
 
-For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 1156 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 1328 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *Ringkasan: senarai semak ini untuk penyemak bahasa. Setiap item menunjukkan teks Inggeris dan terjemahan Bahasa Melayu yang digunakan sekarang. Tandakan item yang betul; jika perlu dibetulkan, tulis ayat yang betul di bawahnya. Mulakan dengan istilah utama dan nasihat keselamatan.*
 
@@ -2594,6 +2594,330 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Predicted yield reaches zero near {z} dS/m.
   - BM: Hasil yang diramalkan menjadi sifar hampir {z} dS/m.
 
+### Syllabus cards (flower, leaf, growth, plant types, why plants matter, photosynthesis stages, water lift, seedling emergence)
+
+- [ ] `j.info.flower.title`
+  - EN: Parts of a flower
+  - BM: Bahagian bunga
+- [ ] `j.info.flower.tag`
+  - EN: Lesson 1
+  - BM: Pelajaran 1
+- [ ] `j.info.flower.intro`
+  - EN: A typical flower has four rings of parts, held on the receptacle at the top of its stalk.[openstax321]
+  - BM: Bunga biasa mempunyai empat lingkaran bahagian, yang terletak pada dasar bunga di hujung tangkainya.[openstax321]
+- [ ] `j.info.flower.items.0.0`
+  - EN: Sepals
+  - BM: Sepal
+- [ ] `j.info.flower.items.0.1`
+  - EN: The green outer ring, together called the calyx. They protect the flower while it is a bud.[openstax321]
+  - BM: Lingkaran luar yang hijau, bersama-sama dipanggil kaliks. Sepal melindungi bunga semasa masih kudup.[openstax321]
+- [ ] `j.info.flower.items.1.0`
+  - EN: Petals
+  - BM: Kelopak bunga (petal)
+- [ ] `j.info.flower.items.1.1`
+  - EN: The next ring, together called the corolla, often brightly coloured.[openstax321] Bees visit flowers that are brightly coloured and scented, and some petals carry markings that guide them to the nectar. Wind-pollinated flowers often have small petals or none.[openstax322]
+  - BM: Lingkaran seterusnya, bersama-sama dipanggil korola, selalunya berwarna terang.[openstax321] Lebah mengunjungi bunga yang berwarna terang dan berbau harum, dan sesetengah kelopak mempunyai tanda yang memandu lebah ke nektar. Bunga yang didebungakan oleh angin selalunya mempunyai kelopak kecil atau tiada langsung.[openstax322]
+- [ ] `j.info.flower.items.2.0`
+  - EN: Stamens (male)
+  - BM: Stamen (jantan)
+- [ ] `j.info.flower.items.2.1`
+  - EN: Each stamen is a thin filament holding up an anther, where the pollen grains form.[openstax321]
+  - BM: Setiap stamen ialah filamen halus yang menyokong anter, tempat debunga terbentuk.[openstax321]
+- [ ] `j.info.flower.items.3.0`
+  - EN: Carpel or pistil (female)
+  - BM: Karpel atau pistil (betina)
+- [ ] `j.info.flower.items.3.1`
+  - EN: Made of the stigma, which catches pollen, the style, and the ovary, which holds one or more ovules. After fertilisation the ovules become seeds and the ovary becomes the fruit.[openstax321][openstax322]
+  - BM: Terdiri daripada stigma yang menangkap debunga, stil, dan ovari yang mengandungi satu atau lebih ovul. Selepas persenyawaan, ovul menjadi biji dan ovari menjadi buah.[openstax321][openstax322]
+- [ ] `j.info.flower.items.4.0`
+  - EN: Complete and incomplete flowers
+  - BM: Bunga lengkap dan tidak lengkap
+- [ ] `j.info.flower.items.4.1`
+  - EN: A flower with all four rings is complete. If any ring is missing it is incomplete.[openstax321]
+  - BM: Bunga yang mempunyai keempat-empat lingkaran ialah bunga lengkap. Jika mana-mana lingkaran tiada, ia bunga tidak lengkap.[openstax321]
+- [ ] `j.info.leaf.title`
+  - EN: Leaf parts and shapes
+  - BM: Bahagian dan bentuk daun
+- [ ] `j.info.leaf.tag`
+  - EN: Lesson 1
+  - BM: Pelajaran 1
+- [ ] `j.info.leaf.intro`
+  - EN: Leaf shape is one of the easiest ways to tell plants apart in the field.
+  - BM: Bentuk daun ialah salah satu cara paling mudah untuk membezakan tumbuhan di ladang.
+- [ ] `j.info.leaf.items.0.0`
+  - EN: Blade (lamina)
+  - BM: Lamina (helaian daun)
+- [ ] `j.info.leaf.items.0.1`
+  - EN: The flat, widest part of the leaf, where most food is made.[openstax304]
+  - BM: Bahagian daun yang leper dan paling lebar, tempat kebanyakan makanan dibuat.[openstax304]
+- [ ] `j.info.leaf.items.1.0`
+  - EN: Petiole
+  - BM: Petiol (tangkai daun)
+- [ ] `j.info.leaf.items.1.1`
+  - EN: The leaf stalk that joins many leaves to the stem.[openstax304]
+  - BM: Tangkai yang menyambungkan banyak daun kepada batang.[openstax304]
+- [ ] `j.info.leaf.items.2.0`
+  - EN: Axillary bud
+  - BM: Tunas ketiak
+- [ ] `j.info.leaf.items.2.1`
+  - EN: A bud in the angle between the leaf base and the stem. It can grow into a branch or a flower.[openstax302]
+  - BM: Tunas di sudut antara pangkal daun dan batang. Ia boleh tumbuh menjadi dahan atau bunga.[openstax302]
+- [ ] `j.info.leaf.items.3.0`
+  - EN: Simple and compound leaves
+  - BM: Daun ringkas dan daun majmuk
+- [ ] `j.info.leaf.items.3.1`
+  - EN: A simple leaf has one undivided blade. A compound leaf is divided into separate leaflets: palmately compound leaflets spread from one point like fingers, pinnately compound ones sit along a central stalk like a feather.[openstax304] A trifoliate leaf has three leaflets.[ufgloss]
+  - BM: Daun ringkas mempunyai satu helaian yang tidak terbahagi. Daun majmuk terbahagi kepada anak daun yang berasingan: anak daun majmuk palmat bercapah dari satu titik seperti jari, anak daun majmuk pinat tersusun di sepanjang tangkai tengah seperti bulu pelepah.[openstax304] Daun trifoliat mempunyai tiga anak daun.[ufgloss]
+- [ ] `j.info.leaf.items.4.0`
+  - EN: Veins
+  - BM: Urat daun
+- [ ] `j.info.leaf.items.4.1`
+  - EN: Monocot leaves usually have parallel veins; dicot leaves have a network of veins.[openstax304]
+  - BM: Daun monokotiledon biasanya berurat selari; daun dikotiledon berurat jala.[openstax304]
+- [ ] `j.info.leaf.items.5.0`
+  - EN: Shapes
+  - BM: Bentuk
+- [ ] `j.info.leaf.items.5.1`
+  - EN: Linear: long and narrow with nearly parallel sides. Lanceolate: shaped like a spearhead, tapering to the tip. Obovate: egg-shaped, widest above the middle. Cordate: heart-shaped.[ufgloss]
+  - BM: Linear: panjang dan sempit dengan sisi hampir selari. Lanseolat: seperti mata lembing, meruncing ke hujung. Obovat: berbentuk telur, paling lebar di atas bahagian tengah. Kordat: berbentuk jantung.[ufgloss]
+- [ ] `j.info.leaf.shapes.0`
+  - EN: Linear
+  - BM: Linear
+- [ ] `j.info.leaf.shapes.1`
+  - EN: Lanceolate
+  - BM: Lanseolat
+- [ ] `j.info.leaf.shapes.2`
+  - EN: Obovate
+  - BM: Obovat
+- [ ] `j.info.leaf.shapes.3`
+  - EN: Cordate
+  - BM: Kordat
+- [ ] `j.info.leaf.shapes.4`
+  - EN: Trifoliate
+  - BM: Trifoliat
+- [ ] `j.info.leaf.shapes.5`
+  - EN: Palmate
+  - BM: Palmat
+- [ ] `j.info.leaf.parts.0`
+  - EN: Blade (lamina)
+  - BM: Lamina
+- [ ] `j.info.leaf.parts.1`
+  - EN: Petiole
+  - BM: Petiol
+- [ ] `j.info.leaf.parts.2`
+  - EN: Axillary bud
+  - BM: Tunas ketiak
+- [ ] `j.info.leaf.parts.3`
+  - EN: Stem
+  - BM: Batang
+- [ ] `j.info.leaf.aria`
+  - EN: A leaf on a stem with its parts labelled, and six leaf shapes
+  - BM: Sehelai daun pada batang dengan bahagiannya dilabel, dan enam bentuk daun
+- [ ] `j.info.growth.title`
+  - EN: Growing longer, growing thicker
+  - BM: Bertambah panjang, bertambah tebal
+- [ ] `j.info.growth.tag`
+  - EN: Lesson 1
+  - BM: Pelajaran 1
+- [ ] `j.info.growth.intro`
+  - EN: Plants grow from meristems, groups of cells that keep dividing.[openstax302]
+  - BM: Tumbuhan tumbuh daripada meristem, iaitu kumpulan sel yang terus membahagi.[openstax302]
+- [ ] `j.info.growth.items.0.0`
+  - EN: Primary growth: longer
+  - BM: Pertumbuhan primer: lebih panjang
+- [ ] `j.info.growth.items.0.1`
+  - EN: Apical meristems at the shoot tip and root tip make the plant longer.[openstax302]
+  - BM: Meristem apeks di hujung pucuk dan hujung akar memanjangkan tumbuhan.[openstax302]
+- [ ] `j.info.growth.items.1.0`
+  - EN: Secondary growth: thicker
+  - BM: Pertumbuhan sekunder: lebih tebal
+- [ ] `j.info.growth.items.1.1`
+  - EN: Lateral meristems make stems and roots thicker. These are the vascular cambium and, in woody plants, the cork cambium. It is common in dicot trees but very rare in monocots, which is why a durian trunk thickens year after year and a palm trunk hardly does.[openstax302]
+  - BM: Meristem sisi menebalkan batang dan akar. Ini ialah kambium vaskular dan, pada tumbuhan berkayu, kambium gabus. Ia biasa pada pokok dikotiledon tetapi sangat jarang pada monokotiledon. Itulah sebabnya batang durian menebal tahun demi tahun, tetapi batang palma hampir tidak berubah.[openstax302]
+- [ ] `j.info.growth.items.2.0`
+  - EN: What affects growth
+  - BM: Faktor yang mempengaruhi pertumbuhan
+- [ ] `j.info.growth.items.2.1`
+  - EN: The environment: light, temperature, water and nutrients. If any one is far from ideal, it limits growth.[osuenv] The plant's own inheritance: different kinds of plant grow differently in the same place.[mumg2] Pests and disease, which strike when a pathogen, a susceptible plant and favourable conditions come together.[ncsudis] And growth regulators that people apply, which act like the plant's own hormones.[osuhorm]
+  - BM: Persekitaran: cahaya, suhu, air dan nutrien. Jika mana-mana satu jauh daripada keadaan ideal, ia mengehadkan pertumbuhan.[osuenv] Baka tumbuhan itu sendiri: jenis tumbuhan yang berbeza tumbuh secara berbeza di tempat yang sama.[mumg2] Perosak dan penyakit, yang menyerang apabila patogen, tumbuhan yang mudah dijangkiti dan keadaan yang sesuai wujud bersama.[ncsudis] Dan pengawal atur pertumbuhan yang digunakan oleh manusia, yang bertindak seperti hormon tumbuhan sendiri.[osuhorm]
+- [ ] `j.info.types.title`
+  - EN: Plants with and without flowers
+  - BM: Tumbuhan berbunga dan tidak berbunga
+- [ ] `j.info.types.tag`
+  - EN: Lesson 1
+  - BM: Pelajaran 1
+- [ ] `j.info.types.intro`
+  - EN: All our main crops are flowering plants, but they share the land with other groups.
+  - BM: Semua tanaman utama kita ialah tumbuhan berbunga, tetapi mereka berkongsi tanah dengan kumpulan lain.
+- [ ] `j.info.types.items.0.0`
+  - EN: Flowering plants
+  - BM: Tumbuhan berbunga
+- [ ] `j.info.types.items.0.1`
+  - EN: Seeds form inside an ovary, which becomes the fruit. They are split into monocots and dicots.[openstax263]
+  - BM: Biji terbentuk di dalam ovari, yang menjadi buah. Ia terbahagi kepada monokotiledon dan dikotiledon.[openstax263]
+- [ ] `j.info.types.items.1.0`
+  - EN: Cone-bearing plants
+  - BM: Tumbuhan berkon
+- [ ] `j.info.types.items.1.1`
+  - EN: Such as pine. Their seeds are not enclosed in an ovary, so they are called naked-seed plants.[openstax262]
+  - BM: Seperti pokok pain. Bijinya tidak dibalut ovari, jadi ia dipanggil tumbuhan berbiji terdedah.[openstax262]
+- [ ] `j.info.types.items.2.0`
+  - EN: Ferns
+  - BM: Paku pakis
+- [ ] `j.info.types.items.2.1`
+  - EN: They have xylem and phloem but no seeds. Spores form in clusters under the fronds, and fertilisation needs water.[openstax254]
+  - BM: Mempunyai xilem dan floem tetapi tiada biji. Spora terbentuk dalam kelompok di bawah daun, dan persenyawaan memerlukan air.[openstax254]
+- [ ] `j.info.types.items.3.0`
+  - EN: Mosses
+  - BM: Lumut
+- [ ] `j.info.types.items.3.1`
+  - EN: Small plants without true xylem and phloem. They spread by spores and need water for fertilisation.[openstax253]
+  - BM: Tumbuhan kecil tanpa xilem dan floem sebenar. Ia membiak dengan spora dan memerlukan air untuk persenyawaan.[openstax253]
+- [ ] `j.info.types.items.4.0`
+  - EN: Algae
+  - BM: Alga
+- [ ] `j.info.types.items.4.1`
+  - EN: Green algae are the closest relatives of land plants. Biologists differ on whether algae should be called plants.[openstax251]
+  - BM: Alga hijau ialah saudara terdekat tumbuhan darat. Ahli biologi berbeza pendapat sama ada alga patut dipanggil tumbuhan.[openstax251]
+- [ ] `j.info.types.items.5.0`
+  - EN: Fungi (mushrooms and moulds)
+  - BM: Kulat (cendawan dan kulapuk)
+- [ ] `j.info.types.items.5.1`
+  - EN: Not plants. They have no chlorophyll, cannot photosynthesise, absorb their food, have cell walls made of chitin, and are more closely related to animals.[openstax241]
+  - BM: Bukan tumbuhan. Kulat tiada klorofil, tidak dapat berfotosintesis, menyerap makanannya, mempunyai dinding sel daripada kitin, dan lebih rapat dengan haiwan.[openstax241]
+- [ ] `j.info.matter.title`
+  - EN: Why plants matter, and where they grow
+  - BM: Kepentingan tumbuhan, dan tempat ia tumbuh
+- [ ] `j.info.matter.tag`
+  - EN: Lesson 1
+  - BM: Pelajaran 1
+- [ ] `j.info.matter.intro`
+  - EN: 
+  - BM: 
+- [ ] `j.info.matter.items.0.0`
+  - EN: Food
+  - BM: Makanan
+- [ ] `j.info.matter.items.0.1`
+  - EN: Cereals such as rice and maize are the staple food of many people.[openstax264]
+  - BM: Bijirin seperti padi dan jagung ialah makanan ruji ramai orang.[openstax264]
+- [ ] `j.info.matter.items.1.0`
+  - EN: Air and climate
+  - BM: Udara dan iklim
+- [ ] `j.info.matter.items.1.1`
+  - EN: Large tropical forests release oxygen and store carbon dioxide, and plants help moderate the climate.[openstax264]
+  - BM: Hutan tropika yang luas membebaskan oksigen dan menyimpan karbon dioksida, dan tumbuhan membantu menyederhanakan iklim.[openstax264]
+- [ ] `j.info.matter.items.2.0`
+  - EN: Soil and water
+  - BM: Tanah dan air
+- [ ] `j.info.matter.items.2.1`
+  - EN: Plants hold soil in place, reduce erosion and protect water catchments.[openstax264]
+  - BM: Tumbuhan memegang tanah, mengurangkan hakisan dan melindungi kawasan tadahan air.[openstax264]
+- [ ] `j.info.matter.items.3.0`
+  - EN: Materials and medicine
+  - BM: Bahan dan ubat
+- [ ] `j.info.matter.items.3.1`
+  - EN: Timber, fuel and fibres such as cotton come from plants, and many medicines, such as aspirin, were first found in plants.[openstax264]
+  - BM: Kayu, bahan api dan gentian seperti kapas datang daripada tumbuhan, dan banyak ubat, seperti aspirin, mula-mula ditemui dalam tumbuhan.[openstax264]
+- [ ] `j.info.matter.items.4.0`
+  - EN: Homes for wildlife
+  - BM: Tempat tinggal hidupan liar
+- [ ] `j.info.matter.items.4.1`
+  - EN: Plants give shelter and food to many animals.[openstax264]
+  - BM: Tumbuhan memberi perlindungan dan makanan kepada banyak haiwan.[openstax264]
+- [ ] `j.info.matter.items.5.0`
+  - EN: Where plants grow
+  - BM: Tempat tumbuhan tumbuh
+- [ ] `j.info.matter.items.5.1`
+  - EN: Temperature and rainfall, which change with latitude and height above sea level, decide which plants can grow where. Soil texture, pH and nutrients, light, wind and fire matter too.[openstax442][osuenv]
+  - BM: Suhu dan hujan, yang berubah mengikut latitud dan ketinggian dari aras laut, menentukan tumbuhan yang boleh tumbuh di sesuatu tempat. Tekstur, pH dan nutrien tanah, cahaya, angin dan api juga penting.[openstax442][osuenv]
+- [ ] `j.info.stages.title`
+  - EN: Inside the chloroplast: two stages
+  - BM: Di dalam kloroplas: dua peringkat
+- [ ] `j.info.stages.tag`
+  - EN: Lesson 2
+  - BM: Pelajaran 2
+- [ ] `j.info.stages.intro`
+  - EN: Photosynthesis happens in chloroplasts. Inside them are stacks of flat discs called thylakoids, surrounded by a fluid called the stroma.[openstax81]
+  - BM: Fotosintesis berlaku dalam kloroplas. Di dalamnya terdapat timbunan cakera leper yang dipanggil tilakoid, dikelilingi cecair yang dipanggil stroma.[openstax81]
+- [ ] `j.info.stages.items.0.0`
+  - EN: Stage 1: light-dependent reactions
+  - BM: Peringkat 1: tindak balas cahaya
+- [ ] `j.info.stages.items.0.1`
+  - EN: In the thylakoid membranes, chlorophyll absorbs light. Water is split, oxygen is given off, and the light energy is stored in two energy carriers, ATP and NADPH.[openstax81][openstax82]
+  - BM: Pada membran tilakoid, klorofil menyerap cahaya. Air dipecahkan, oksigen dibebaskan, dan tenaga cahaya disimpan dalam dua pembawa tenaga, ATP dan NADPH.[openstax81][openstax82]
+- [ ] `j.info.stages.items.1.0`
+  - EN: Stage 2: the Calvin cycle
+  - BM: Peringkat 2: kitaran Calvin
+- [ ] `j.info.stages.items.1.1`
+  - EN: In the stroma, carbon dioxide is fixed into sugar using the ATP and NADPH. Its old name, the dark reaction, is misleading: it does not happen only at night.[openstax8]
+  - BM: Dalam stroma, karbon dioksida diikat menjadi gula menggunakan ATP dan NADPH. Nama lamanya, tindak balas gelap, mengelirukan: ia tidak berlaku pada waktu malam sahaja.[openstax8]
+- [ ] `j.info.stages.items.2.0`
+  - EN: The word equation
+  - BM: Persamaan perkataan
+- [ ] `j.info.stages.items.2.1`
+  - EN: Carbon dioxide + water → (light, chlorophyll) → sugar + oxygen. With numbers: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. The cycle first makes a small three-carbon sugar; two of these make one glucose.[openstax81][openstax8]
+  - BM: Karbon dioksida + air → (cahaya, klorofil) → gula + oksigen. Dengan nombor: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. Kitaran itu mula-mula membuat gula kecil dengan tiga karbon; dua daripadanya membentuk satu glukosa.[openstax81][openstax8]
+- [ ] `j.info.lift.title`
+  - EN: What lifts the water?
+  - BM: Apakah yang menaikkan air?
+- [ ] `j.info.lift.tag`
+  - EN: Lesson 4
+  - BM: Pelajaran 4
+- [ ] `j.info.lift.intro`
+  - EN: 
+  - BM: 
+- [ ] `j.info.lift.items.0.0`
+  - EN: Transpiration pull (main driver)
+  - BM: Tarikan transpirasi (pemacu utama)
+- [ ] `j.info.lift.items.0.1`
+  - EN: Evaporation from the leaves pulls on the unbroken water columns in the xylem. This cohesion–tension pull moves most of the water.[openstax305]
+  - BM: Penyejatan dari daun menarik turus air yang tidak terputus dalam xilem. Tarikan kohesi–tegangan ini menggerakkan kebanyakan air.[openstax305]
+- [ ] `j.info.lift.items.1.0`
+  - EN: Root pressure (a small push)
+  - BM: Tekanan akar (tolakan kecil)
+- [ ] `j.info.lift.items.1.1`
+  - EN: Roots can push water up a little. It matters most in cool, humid weather, and little or none can be measured on hot summer days. It does not explain most water movement.[librewater][kimballxylem]
+  - BM: Akar boleh menolak air naik sedikit. Ia paling penting dalam cuaca sejuk dan lembap, dan sedikit atau tiada langsung dapat diukur pada hari panas. Ia tidak menerangkan kebanyakan pergerakan air.[librewater][kimballxylem]
+- [ ] `j.info.lift.items.2.0`
+  - EN: Guttation
+  - BM: Gutasi
+- [ ] `j.info.lift.items.2.1`
+  - EN: When root pressure pushes water up faster than the leaves lose it, droplets are forced out at the leaf edges. That is the row of dew-like drops sometimes seen along leaf edges in the early morning.[librewater]
+  - BM: Apabila tekanan akar menolak air naik lebih cepat daripada yang hilang dari daun, titisan air ditolak keluar di tepi daun. Itulah barisan titisan seperti embun yang kadangkala kelihatan di tepi daun pada awal pagi.[librewater]
+- [ ] `j.info.lift.items.3.0`
+  - EN: Capillary action
+  - BM: Tindakan kapilari
+- [ ] `j.info.lift.items.3.1`
+  - EN: Water creeps up narrow tubes, but xylem vessels are too wide for this to lift water to the top of a tall plant.[saupewater]
+  - BM: Air merayap naik dalam tiub halus, tetapi salur xilem terlalu lebar untuk menaikkan air ke puncak tumbuhan yang tinggi dengan cara ini.[saupewater]
+- [ ] `j.info.emerge.title`
+  - EN: Two ways seedlings come up
+  - BM: Dua cara anak benih muncul
+- [ ] `j.info.emerge.tag`
+  - EN: Lesson 8
+  - BM: Pelajaran 8
+- [ ] `j.info.emerge.intro`
+  - EN: The plumule is the embryo's shoot tip. In many seedlings it is pulled up behind a hook, pointing down, so the soil does not damage it.[libregerm]
+  - BM: Plumul ialah hujung pucuk embrio. Pada banyak anak benih, plumul ditarik naik di belakang cangkuk, menghala ke bawah, supaya tidak rosak oleh tanah.[libregerm]
+- [ ] `j.info.emerge.items.0.0`
+  - EN: Epigeal: seed leaves come up
+  - BM: Percambahan epigeal: kotiledon naik
+- [ ] `j.info.emerge.items.0.1`
+  - EN: The stem below the seed leaves (the hypocotyl) lengthens and lifts the seed leaves above the soil. Examples: beans, mung bean and cowpea.[libregerm][cfrseed] Groundnut is classed as epigeal too, though its seed leaves reach only the soil surface.[cfrseed]
+  - BM: Batang di bawah kotiledon (hipokotil) memanjang dan mengangkat kotiledon ke atas tanah. Contoh: kacang, kacang hijau dan kacang tunggak.[libregerm][cfrseed] Kacang tanah juga dikelaskan sebagai epigeal, walaupun kotiledonnya hanya sampai ke permukaan tanah.[cfrseed]
+- [ ] `j.info.emerge.items.1.0`
+  - EN: Hypogeal: seed leaves stay below
+  - BM: Percambahan hipogeal: kotiledon kekal di bawah
+- [ ] `j.info.emerge.items.1.1`
+  - EN: The stem above the seed leaves (the epicotyl) lengthens and the seed leaves stay in the soil. Examples: pea and chickpea, and maize and other grasses, whose coleoptile comes up first.[libregerm][cfrseed]
+  - BM: Batang di atas kotiledon (epikotil) memanjang dan kotiledon kekal di dalam tanah. Contoh: kacang pis dan kacang kuda, serta jagung dan rumput lain, yang koleoptilnya muncul dahulu.[libregerm][cfrseed]
+- [ ] `j.info.emerge.items.2.0`
+  - EN: On the farm
+  - BM: Di kebun
+- [ ] `j.info.emerge.items.2.1`
+  - EN: Epigeal seedlings must push their seed leaves up through the soil, so sowing too deep delays them and weakens the stand. Sow at the recommended depth.[ncsudeep]
+  - BM: Anak benih epigeal mesti menolak kotiledonnya naik melalui tanah, jadi semaian yang terlalu dalam melambatkannya dan melemahkan dirian tanaman. Semai pada kedalaman yang disyorkan.[ncsudeep]
+
 ### Try it yourself · Investigations
 
 - [ ] `j.inv.eyebrow`
@@ -3199,6 +3523,96 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.gloss.items.cortex.1`
   - EN: The layer of cells between the epidermis and the central pipes of a stem or root. Water and minerals cross the root cortex on their way to the xylem.[esau][openstax303][openstax302]
   - BM: Lapisan sel di antara epidermis dengan salur di tengah batang atau akar. Air dan mineral merentasi korteks akar untuk sampai ke xilem.[esau][openstax303][openstax302]
+- [ ] `j.gloss.items.sepal.0`
+  - EN: Sepal
+  - BM: Sepal
+- [ ] `j.gloss.items.sepal.1`
+  - EN: One of the green outer parts of a flower, together called the calyx, that protect the flower bud.[openstax321]
+  - BM: Bahagian luar bunga yang hijau, bersama-sama dipanggil kaliks, yang melindungi kudup bunga.[openstax321]
+- [ ] `j.gloss.items.stamen.0`
+  - EN: Stamen
+  - BM: Stamen
+- [ ] `j.gloss.items.stamen.1`
+  - EN: The male part of a flower: a filament holding an anther, where pollen forms.[openstax321]
+  - BM: Bahagian jantan bunga: filamen yang menyokong anter, tempat debunga terbentuk.[openstax321]
+- [ ] `j.gloss.items.carpel.0`
+  - EN: Carpel (pistil)
+  - BM: Karpel (pistil)
+- [ ] `j.gloss.items.carpel.1`
+  - EN: The female part of a flower: stigma, style and an ovary holding the ovules.[openstax321]
+  - BM: Bahagian betina bunga: stigma, stil dan ovari yang mengandungi ovul.[openstax321]
+- [ ] `j.gloss.items.petiole.0`
+  - EN: Petiole
+  - BM: Petiol
+- [ ] `j.gloss.items.petiole.1`
+  - EN: The leaf stalk that joins the leaf blade to the stem.[openstax304]
+  - BM: Tangkai daun yang menyambungkan lamina kepada batang.[openstax304]
+- [ ] `j.gloss.items.compound.0`
+  - EN: Compound leaf
+  - BM: Daun majmuk
+- [ ] `j.gloss.items.compound.1`
+  - EN: A leaf whose blade is divided into separate leaflets, arranged like fingers (palmate) or like a feather (pinnate).[openstax304][ufgloss]
+  - BM: Daun yang helaiannya terbahagi kepada anak daun berasingan, tersusun seperti jari (palmat) atau seperti bulu pelepah (pinat).[openstax304][ufgloss]
+- [ ] `j.gloss.items.meristem.0`
+  - EN: Meristem
+  - BM: Meristem
+- [ ] `j.gloss.items.meristem.1`
+  - EN: A group of cells that keep dividing. Apical meristems at the tips make the plant longer; lateral meristems make it thicker.[openstax302]
+  - BM: Kumpulan sel yang terus membahagi. Meristem apeks di hujung memanjangkan tumbuhan; meristem sisi menebalkannya.[openstax302]
+- [ ] `j.gloss.items.secondary.0`
+  - EN: Secondary growth
+  - BM: Pertumbuhan sekunder
+- [ ] `j.gloss.items.secondary.1`
+  - EN: Growth in thickness from the vascular cambium and cork cambium. Common in dicot trees, very rare in monocots.[openstax302]
+  - BM: Pertumbuhan menebal daripada kambium vaskular dan kambium gabus. Biasa pada pokok dikotiledon, sangat jarang pada monokotiledon.[openstax302]
+- [ ] `j.gloss.items.chloroplast.0`
+  - EN: Chloroplast
+  - BM: Kloroplas
+- [ ] `j.gloss.items.chloroplast.1`
+  - EN: The part of a leaf cell where photosynthesis happens. It holds chlorophyll in stacked membranes called thylakoids.[openstax81]
+  - BM: Bahagian sel daun tempat fotosintesis berlaku. Ia menyimpan klorofil dalam membran bertimbun yang dipanggil tilakoid.[openstax81]
+- [ ] `j.gloss.items.lightreact.0`
+  - EN: Light-dependent reactions
+  - BM: Tindak balas cahaya
+- [ ] `j.gloss.items.lightreact.1`
+  - EN: The first stage of photosynthesis: light is captured, water is split, oxygen is released, and energy is stored in ATP and NADPH.[openstax81][openstax82]
+  - BM: Peringkat pertama fotosintesis: cahaya ditangkap, air dipecahkan, oksigen dibebaskan, dan tenaga disimpan dalam ATP dan NADPH.[openstax81][openstax82]
+- [ ] `j.gloss.items.calvin.0`
+  - EN: Calvin cycle
+  - BM: Kitaran Calvin
+- [ ] `j.gloss.items.calvin.1`
+  - EN: The second stage of photosynthesis, in the stroma, where carbon dioxide is fixed into sugar. Once called the dark reaction.[openstax8]
+  - BM: Peringkat kedua fotosintesis, dalam stroma, ketika karbon dioksida diikat menjadi gula. Dahulu dipanggil tindak balas gelap.[openstax8]
+- [ ] `j.gloss.items.rootpressure.0`
+  - EN: Root pressure
+  - BM: Tekanan akar
+- [ ] `j.gloss.items.rootpressure.1`
+  - EN: A small push of water up the xylem from the roots, strongest in cool, humid conditions.[librewater][kimballxylem]
+  - BM: Tolakan kecil air naik melalui xilem dari akar, paling kuat dalam keadaan sejuk dan lembap.[librewater][kimballxylem]
+- [ ] `j.gloss.items.guttation.0`
+  - EN: Guttation
+  - BM: Gutasi
+- [ ] `j.gloss.items.guttation.1`
+  - EN: Water droplets forced out at leaf edges when root pressure pushes up more water than the leaves lose.[librewater]
+  - BM: Titisan air yang ditolak keluar di tepi daun apabila tekanan akar menolak lebih banyak air daripada yang hilang dari daun.[librewater]
+- [ ] `j.gloss.items.epigeal.0`
+  - EN: Epigeal germination
+  - BM: Percambahan epigeal
+- [ ] `j.gloss.items.epigeal.1`
+  - EN: Germination in which the seed leaves are lifted above the soil, as in beans.[libregerm][cfrseed]
+  - BM: Percambahan yang mengangkat kotiledon ke atas tanah, seperti pada kacang.[libregerm][cfrseed]
+- [ ] `j.gloss.items.hypogeal.0`
+  - EN: Hypogeal germination
+  - BM: Percambahan hipogeal
+- [ ] `j.gloss.items.hypogeal.1`
+  - EN: Germination in which the seed leaves stay below the soil, as in pea and maize.[libregerm][cfrseed]
+  - BM: Percambahan yang kotiledonnya kekal di bawah tanah, seperti pada kacang pis dan jagung.[libregerm][cfrseed]
+- [ ] `j.gloss.items.plumule.0`
+  - EN: Plumule
+  - BM: Plumul
+- [ ] `j.gloss.items.plumule.1`
+  - EN: The embryo's shoot tip, which grows into the stem and first leaves.[libregerm]
+  - BM: Hujung pucuk embrio, yang tumbuh menjadi batang dan daun pertama.[libregerm]
 - [ ] `j.gloss.count1`
   - EN: 1 word
   - BM: 1 istilah
@@ -3520,6 +3934,111 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.quiz.items.17.2`
   - EN: 35 of 50 is 70%. Below 85%, divide the normal seeding rate by the germination rate.
   - BM: 35 daripada 50 ialah 70%. Jika kurang daripada 85%, bahagikan kadar semaian biasa dengan kadar percambahan.
+- [ ] `j.quiz.items.18.0`
+  - EN: Which part of a flower makes pollen?
+  - BM: Bahagian bunga yang manakah menghasilkan debunga?
+- [ ] `j.quiz.items.18.1.0`
+  - EN: The ovary
+  - BM: Ovari
+- [ ] `j.quiz.items.18.1.1`
+  - EN: The anther, on the stamen
+  - BM: Anter, pada stamen
+- [ ] `j.quiz.items.18.1.2`
+  - EN: The sepal
+  - BM: Sepal
+- [ ] `j.quiz.items.18.2`
+  - EN: Pollen forms in the anthers, held up on the filaments of the stamens.
+  - BM: Debunga terbentuk dalam anter, yang disokong oleh filamen stamen.
+- [ ] `j.quiz.items.19.0`
+  - EN: A mushroom grows on a rotting log. Is it a plant?
+  - BM: Sekuntum cendawan tumbuh pada kayu reput. Adakah ia tumbuhan?
+- [ ] `j.quiz.items.19.1.0`
+  - EN: Yes, because it grows from the ground
+  - BM: Ya, kerana ia tumbuh dari tanah
+- [ ] `j.quiz.items.19.1.1`
+  - EN: Yes, because it has roots
+  - BM: Ya, kerana ia mempunyai akar
+- [ ] `j.quiz.items.19.1.2`
+  - EN: No: fungi have no chlorophyll and are closer to animals
+  - BM: Tidak: kulat tiada klorofil dan lebih rapat dengan haiwan
+- [ ] `j.quiz.items.19.2`
+  - EN: Fungi cannot photosynthesise; they absorb food and have cell walls of chitin.
+  - BM: Kulat tidak dapat berfotosintesis; ia menyerap makanan dan dinding selnya daripada kitin.
+- [ ] `j.quiz.items.20.0`
+  - EN: A leaf blade split into three separate leaflets is called…
+  - BM: Helaian daun yang terbahagi kepada tiga anak daun berasingan dipanggil…
+- [ ] `j.quiz.items.20.1.0`
+  - EN: a trifoliate (compound) leaf
+  - BM: daun trifoliat (majmuk)
+- [ ] `j.quiz.items.20.1.1`
+  - EN: a cordate leaf
+  - BM: daun kordat
+- [ ] `j.quiz.items.20.1.2`
+  - EN: a linear leaf
+  - BM: daun linear
+- [ ] `j.quiz.items.20.2`
+  - EN: Trifoliate means three leaflets. Cordate is heart-shaped; linear is long and narrow.
+  - BM: Trifoliat bermaksud tiga anak daun. Kordat berbentuk jantung; linear panjang dan sempit.
+- [ ] `j.quiz.items.21.0`
+  - EN: Which tissue lets a durian trunk grow thicker every year?
+  - BM: Tisu manakah yang membolehkan batang durian menebal setiap tahun?
+- [ ] `j.quiz.items.21.1.0`
+  - EN: The apical meristem at the shoot tip
+  - BM: Meristem apeks di hujung pucuk
+- [ ] `j.quiz.items.21.1.1`
+  - EN: The vascular cambium, a lateral meristem
+  - BM: Kambium vaskular, sejenis meristem sisi
+- [ ] `j.quiz.items.21.1.2`
+  - EN: The epidermis
+  - BM: Epidermis
+- [ ] `j.quiz.items.21.2`
+  - EN: Lateral meristems make stems thicker. Apical meristems make them longer.
+  - BM: Meristem sisi menebalkan batang. Meristem apeks memanjangkannya.
+- [ ] `j.quiz.items.22.0`
+  - EN: In photosynthesis, where does the oxygen given off come from?
+  - BM: Dalam fotosintesis, dari manakah datangnya oksigen yang dibebaskan?
+- [ ] `j.quiz.items.22.1.0`
+  - EN: Carbon dioxide
+  - BM: Karbon dioksida
+- [ ] `j.quiz.items.22.1.1`
+  - EN: The soil
+  - BM: Tanah
+- [ ] `j.quiz.items.22.1.2`
+  - EN: Water split in the light-dependent reactions
+  - BM: Air yang dipecahkan dalam tindak balas cahaya
+- [ ] `j.quiz.items.22.2`
+  - EN: Light energy splits water in the thylakoids, and oxygen is released.
+  - BM: Tenaga cahaya memecahkan air dalam tilakoid, dan oksigen dibebaskan.
+- [ ] `j.quiz.items.23.0`
+  - EN: On a cool, humid morning there are drops of water along the edges of a crop's leaves, though it did not rain. What pushed them out?
+  - BM: Pada pagi yang sejuk dan lembap, terdapat titisan air di sepanjang tepi daun tanaman walaupun tidak hujan. Apakah yang menolaknya keluar?
+- [ ] `j.quiz.items.23.1.0`
+  - EN: Root pressure (guttation)
+  - BM: Tekanan akar (gutasi)
+- [ ] `j.quiz.items.23.1.1`
+  - EN: Transpiration pull
+  - BM: Tarikan transpirasi
+- [ ] `j.quiz.items.23.1.2`
+  - EN: Capillary action
+  - BM: Tindakan kapilari
+- [ ] `j.quiz.items.23.2`
+  - EN: In cool, humid conditions root pressure can push water up faster than the leaves lose it, forcing drops out at the leaf edges.
+  - BM: Dalam keadaan sejuk dan lembap, tekanan akar menolak air naik lebih cepat daripada yang hilang dari daun, lalu titisan keluar di tepi daun.
+- [ ] `j.quiz.items.24.0`
+  - EN: Bean seed leaves come up above the soil; maize seed leaves stay below. This is…
+  - BM: Kotiledon kacang muncul di atas tanah; kotiledon jagung kekal di bawah. Ini ialah…
+- [ ] `j.quiz.items.24.1.0`
+  - EN: primary and secondary growth
+  - BM: pertumbuhan primer dan sekunder
+- [ ] `j.quiz.items.24.1.1`
+  - EN: epigeal and hypogeal germination
+  - BM: percambahan epigeal dan hipogeal
+- [ ] `j.quiz.items.24.1.2`
+  - EN: self- and cross-pollination
+  - BM: pendebungaan sendiri dan kacuk
+- [ ] `j.quiz.items.24.2`
+  - EN: Epigeal: seed leaves lifted above the soil. Hypogeal: they stay below.
+  - BM: Epigeal: kotiledon diangkat ke atas tanah. Hipogeal: kotiledon kekal di bawah.
 
 ### Go deeper panels (findings from the research)
 
