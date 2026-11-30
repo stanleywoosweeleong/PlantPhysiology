@@ -3155,8 +3155,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Macronutrient
   - BM: Makronutrien
 - [ ] `j.gloss.items.macro.1`
-  - EN: A nutrient needed in large amounts: nitrogen, phosphorus and potassium, and in moderate amounts calcium, magnesium and sulfur.[msu2]
-  - BM: Nutrien yang diperlukan dalam jumlah besar: nitrogen, fosforus dan kalium, dan dalam jumlah sederhana kalsium, magnesium dan sulfur.[msu2]
+  - EN: A nutrient needed in large amounts. Carbon, hydrogen and oxygen come from air and water. The mineral macronutrients come from the soil: nitrogen, phosphorus and potassium, and in moderate amounts calcium, magnesium and sulfur.[msu2]
+  - BM: Nutrien yang diperlukan dalam jumlah besar. Karbon, hidrogen dan oksigen datang dari udara dan air. Makronutrien mineral datang dari tanah: nitrogen, fosforus dan kalium, dan dalam jumlah sederhana kalsium, magnesium dan sulfur.[msu2]
 - [ ] `j.gloss.items.micro.0`
   - EN: Micronutrient
   - BM: Mikronutrien
@@ -3203,8 +3203,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Radicle
   - BM: Radikel
 - [ ] `j.gloss.items.radicle.1`
-  - EN: The embryo's first root, the first part to break out of a germinating seed.[openstax322]
-  - BM: Akar pertama embrio, bahagian pertama yang keluar daripada biji yang bercambah.[openstax322]
+  - EN: The embryo's first root. It is usually the first part to break out of a germinating seed.[openstax322] Rice without oxygen is an exception: its coleoptile grows first while the root waits.[magneschi]
+  - BM: Akar pertama embrio. Ia biasanya bahagian pertama yang keluar daripada biji yang bercambah.[openstax322] Padi tanpa oksigen ialah pengecualian: koleoptilnya tumbuh dahulu manakala akar menunggu.[magneschi]
 - [ ] `j.gloss.items.coleoptile.0`
   - EN: Coleoptile
   - BM: Koleoptil
