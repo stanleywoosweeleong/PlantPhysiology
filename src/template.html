@@ -164,6 +164,23 @@ a.gw:hover,a.gw:focus-visible{background:var(--leaf-soft);border-radius:4px}
 #sizeBtn span{font-family:var(--display);font-weight:600;font-size:18px;line-height:1;letter-spacing:-.02em}
 #sizeBtn small{font-size:12px}
 .about a{font-weight:700}
+@media print{
+  :root:root:root{   /* outranks the dark-mode colours: always print light */
+    --bg:#fff;--surface:#fff;--sunk:#f2f2f2;--ink:#000;--muted:#333;--line:#bbb;
+    --leaf:#266b22;--leaf-soft:#d8efcd;--sun:#8f5400;--sunny:#f5b833;--sky:#cfeaf8;--night:#27365f;
+    --water:#1a6c9d;--soil:#8b5b37;--warn:#b0391b;--on-leaf:#ffffff;color-scheme:light}
+  body{background:#fff;color:#000;font-size:11pt;line-height:1.45}
+  header.bar,nav,.dock,.backpill,.toast,#uptoast,.gpop,#sheet,#langpick,.mission,.seg,.ctl,.fields,.row .btn,.btn,#installBtn,#iosHint,.share,.teachers,.confetti,input,select{display:none!important}
+  main{padding:0!important;margin:0!important}
+  .tool,.card,.info dl>div,.gl,.inv,figure{break-inside:avoid;box-shadow:none!important}
+  h1,h2,h3{break-after:avoid}
+  a{color:#000;text-decoration:none}
+  a.cite{color:#333}
+  a.gw{text-decoration:none}
+  .reading{background:none!important;box-shadow:none!important}
+  .view:not([hidden])::after{content:"Crop Physiology · stanleywoosweeleong.github.io/PlantPhysiology";display:block;margin-top:16px;padding-top:6px;border-top:1px solid #bbb;font-size:9pt;color:#555}
+  @page{margin:14mm}
+}
 .fields label{display:flex;flex-direction:column;gap:3px;font-weight:600;font-size:.92rem}
 select,input[type=number],input[type=search]{font:inherit;padding:10px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
 .cite{font-size:.72em;vertical-align:super;line-height:0;text-decoration:none;font-weight:700;padding:0 1px}
@@ -321,7 +338,7 @@ body.picking{overflow:hidden}
 
 <header class="bar"><div class="wrap">
   <div class="brand"><h1 class="brandname" data-t="brand">Crop Physiology</h1>
-    <span class="pill" title="Missions completed"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3l5 11 12 1.300-9 8 2.600 11.700L20 29l-10.600 6 2.600-11.700-9-8L15 14z" fill="var(--sunny)"/></svg><span id="starCount">0/8</span></span>
+    <span class="pill" id="starPill" title="Missions completed"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3l5 11 12 1.300-9 8 2.600 11.700L20 29l-10.600 6 2.600-11.700-9-8L15 14z" fill="var(--sunny)"/></svg><span id="starCount">0/8</span></span>
     <button class="icon-btn" id="sizeBtn" aria-label="Text size"><span aria-hidden="true">A<small>A</small></span></button>
     <button class="icon-btn" id="themeBtn" aria-label="Switch between light and dark mode"></button>
     <select id="langSel" aria-label="Language"><option value="en">EN</option><option value="zh">中文</option><option value="ms">BM</option></select>
@@ -437,7 +454,7 @@ body.picking{overflow:hidden}
       <h3 data-t="h41">Leaf food-making simulator <span class="tag">Illustrative model</span></h3>
       <div class="mission" id="ms-light"></div>
       <svg id="ps-scene" class="scene" viewBox="0 0 480 150" role="img" aria-label="Sun shining on a leaf, carbon dioxide going in, oxygen coming out and sugar forming"></svg>
-      <div class="seg" role="group" aria-label="Crop type">
+      <div class="seg" id="ps-seg" role="group" aria-label="Crop type">
         <button id="ps-c3" aria-pressed="true" data-t="h133">C3 crop (rice, chilli)</button>
         <button id="ps-c4" aria-pressed="false" data-t="h134">C4 crop (maize, sugarcane)</button>
       </div>

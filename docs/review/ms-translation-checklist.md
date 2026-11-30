@@ -1,6 +1,6 @@
 # Bahasa Melayu translation review checklist
 
-For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 1362 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 1370 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *Ringkasan: senarai semak ini untuk penyemak bahasa. Setiap item menunjukkan teks Inggeris dan terjemahan Bahasa Melayu yang digunakan sekarang. Tandakan item yang betul; jika perlu dibetulkan, tulis ayat yang betul di bawahnya. Mulakan dengan istilah utama dan nasihat keselamatan.*
 
@@ -787,6 +787,30 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.ui.forTeachers`
   - EN: For teachers:
   - BM: Untuk guru:
+- [ ] `j.ui.labels.stars`
+  - EN: Missions completed
+  - BM: Misi yang selesai
+- [ ] `j.ui.labels.theme`
+  - EN: Switch between light and dark mode
+  - BM: Tukar antara mod cerah dan gelap
+- [ ] `j.ui.labels.language`
+  - EN: Language
+  - BM: Bahasa
+- [ ] `j.ui.labels.lessons`
+  - EN: Lessons
+  - BM: Pelajaran
+- [ ] `j.ui.labels.plantPart`
+  - EN: Plant part
+  - BM: Bahagian tumbuhan
+- [ ] `j.ui.labels.cropType`
+  - EN: Crop type
+  - BM: Jenis tanaman
+- [ ] `j.ui.labels.symWhere`
+  - EN: Where symptoms show
+  - BM: Tempat simptom kelihatan
+- [ ] `j.ui.labels.practice`
+  - EN: Farm practice
+  - BM: Amalan kebun
 - [ ] `j.views.0.0` · *label*
   - EN: Start
   - BM: Mula

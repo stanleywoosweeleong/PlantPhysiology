@@ -219,7 +219,17 @@
    "version": "Version {id} · content last updated {date}",
    "guide": "Teacher's guide",
    "guideNote": "(opens on GitHub, in English)",
-   "forTeachers": "For teachers:"
+   "forTeachers": "For teachers:",
+   "labels": {
+    "stars": "Missions completed",
+    "theme": "Switch between light and dark mode",
+    "language": "Language",
+    "lessons": "Lessons",
+    "plantPart": "Plant part",
+    "cropType": "Crop type",
+    "symWhere": "Where symptoms show",
+    "practice": "Farm practice"
+   }
   },
   "views": [
    [

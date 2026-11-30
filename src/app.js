@@ -713,6 +713,11 @@ async function copyLink(){
 $("sh-copy").onclick=copyLink;
 $("sh-more").onclick=()=>{navigator.share({title:document.title,text:S.share.msg,url:APP_URL}).catch(()=>{});};
 
+/* printing: open closed "go deeper" panels so their findings print, then restore them */
+let printOpened=[];
+addEventListener("beforeprint",()=>{document.querySelectorAll(".view:not([hidden]) details:not([open])").forEach(d=>{d.open=true;printOpened.push(d);});});
+addEventListener("afterprint",()=>{printOpened.forEach(d=>d.open=false);printOpened=[];});
+
 /* ---------- glossary words in the lessons: the first mention of each word in a lesson gets a dotted link;
    tapping it shows the meaning in a small card, with a way into the glossary and back ---------- */
 let glMatch=null,glMatchLang=null,pendingGloss=null,gpopKey=null;
@@ -784,11 +789,16 @@ function ttsMark(el){document.querySelectorAll(".reading").forEach(e=>e.classLis
   if(r.top<90||r.bottom>innerHeight-dock-16)window.scrollTo({top:scrollY+r.top-innerHeight*.28,behavior:calm?"auto":"smooth"});}
 function ttsStop(){ttsTok++;if(TTS)speechSynthesis.cancel();tts={view:null,parts:[],i:0,playing:false};ttsMark(null);paintListen();}
 function ttsBuild(v){
-  const els=[...$("view-"+v).querySelectorAll(".head h2, .head .lede, p[data-t], li[data-t], .info h3, .info > p, .info dt, .info dd, "+
-    "#lessonCards h3, #lessonCards a > span:not(.star), .shtext h3, .shtext > p.small, .inv h3, .inv > p, .inv li, .inv .readout p, #quiz .q h3, #quiz .opts button, #quiz .q > p")].filter(e=>!e.closest(".eyebrow")&&!e.closest("details:not([open])")&&e.offsetParent!==null);
+  /* every block of reading text in page order: headings, paragraphs, list items, card text, nutrient rows;
+     not controls, drawings, closed sections or the diagnosis questions; an element inside another chosen one is skipped */
+  const view=$("view-"+v),SKIP="svg,button:not(.qopt),.seg,.eyebrow,label,output,.ctl,.dxq,.mission,details:not([open]),table,.fields";
+  view.querySelectorAll("#quiz .opts button").forEach(x=>x.classList.add("qopt"));
+  const cand=[...view.querySelectorAll("h2,h3,h4,p,li,dt,dd,.nrow > div,#lessonCards a > span:not(.star),#quiz .opts button")]
+    .filter(e=>e.offsetParent!==null&&!e.parentElement.closest(SKIP)&&!(e.matches("button")&&!e.classList.contains("qopt"))&&e.textContent.trim());
+  const set=new Set(cand),els=cand.filter(e=>{for(let a=e.parentElement;a&&a!==view;a=a.parentElement)if(set.has(a))return false;return true;});
   const parts=[];els.forEach(e=>{const c=e.cloneNode(true);c.querySelectorAll(".cite").forEach(x=>x.remove());const t=c.textContent.trim().replace(/^(\d+)\.\s*/,"$1 ");if(!t)return;   // "1. The plant" is read as one phrase
     /* sentences end at 。！？ or at . ! ? followed by a space: "0.04" and "2.5" are not sentence ends */
-    t.split(/(?<=[。！？])\s*|(?<=[.!?])\s+/).map(x=>x.trim()).filter(Boolean).forEach(x=>parts.push({el:e,text:sayable(x)}));});
+    t.replace(/([。！？])\s*/g,"$1\u0001").replace(/([.!?])\s+/g,"$1\u0001").split("\u0001").map(x=>x.trim()).filter(Boolean).forEach(x=>parts.push({el:e,text:sayable(x)}));});
   return parts;
 }
 function ttsNext(){
@@ -997,7 +1007,7 @@ function drawCells(){
     pillT(svg,376,32,C.closed);add(svg,"rect",{x:300,y:72,width:40,height:40,rx:10,fill:"var(--sunny)",opacity:.55});
     arrowR(svg,342,92,362,"var(--sun)");cycleIcon(svg,382,92,16);arrowR(svg,400,92,416,"var(--sunny)");cubes(svg,418,84,3);
   }
-  const cap=C.cap[tySel].replace(/\[\[\w+\]\]/g,""),head=cap.split(/[:：]\s*/)[1].split(/(?<=[.。])/)[0];
+  const cap=C.cap[tySel].replace(/\[\[\w+\]\]/g,""),head=(cap.split(/[:：]\s*/)[1].match(/^[^.。]*[.。]?/)||[""])[0];
   add(svg,"text",{x:240,y:tySel===2?184:172,"text-anchor":"middle",style:"font-weight:700;font-size:14px;fill:var(--ink)"},head.charAt(0).toUpperCase()+head.slice(1));
   svg.setAttribute("aria-label",cap);$("ty-cap").innerHTML=cites(C.cap[tySel]);
 }
@@ -1430,6 +1440,10 @@ function applyLang(){
   drawWJ();drawPF();drawNut();drawDx();drawFF();drawGerm();drawGloss();drawInv();drawShare();drawInfo();linkGloss();ttsStop();$("gt-intro").innerHTML=cites(S.germ.test.intro);["n","k"].forEach(x=>$("gt-l"+x).textContent=S.germ.test[x]);$("gt-lp").textContent=S.germ.test.pct;$("gm-svg").setAttribute("aria-label",S.germ.aria);drawGt();wireCites();
   $("chkIntro").textContent=S.ui.chkIntro;document.querySelectorAll("#refs .chk").forEach(e=>{e.textContent=S.ui.chk[e.className.split("chk-")[1]];});
   drawHero();drawPlant();drawSort();drawPhoto();drawTypes();drawResp();drawOsm();drawVpd();drawTrans();drawBarrel();drawSym();drawHor();drawSal();drawQuiz();
+  const LB=S.ui.labels;$("starPill").title=LB.stars;$("starPill").setAttribute("aria-label",LB.stars);$("themeBtn").setAttribute("aria-label",LB.theme);$("themeBtn").title=LB.theme;
+  $("langSel").setAttribute("aria-label",LB.language);$("nav").setAttribute("aria-label",LB.lessons);$("pl-seg").setAttribute("aria-label",LB.plantPart);
+  $("ps-seg").setAttribute("aria-label",LB.cropType);$("sym-seg").setAttribute("aria-label",LB.symWhere);$("hor-seg").setAttribute("aria-label",LB.practice);
+  document.title=H.brand;
   paintSize();
   $("tg-lbl").textContent=S.ui.forTeachers;$("tg-link").textContent=S.ui.guide;$("tg-note").textContent=S.ui.guideNote;
   $("ab-title").textContent=S.ui.aboutTitle;$("ab-guide").textContent=S.ui.guide;$("ab-note").textContent=S.ui.guideNote;

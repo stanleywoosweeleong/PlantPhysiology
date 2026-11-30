@@ -1,6 +1,6 @@
 # Chinese (Simplified) translation review checklist
 
-For the reviewer of the Chinese (Simplified) text in **Crop Physiology**. It covers all 1362 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Chinese (Simplified) text in **Crop Physiology**. It covers all 1370 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *摘要：这份清单供中文审稿人使用。每一项都并列英文原文和目前的中文译文。确认无误就打勾；需要修改的，请把正确的写法写在下面。请先处理“关键术语”和“与安全有关的建议”。*
 
@@ -775,6 +775,30 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
 - [ ] `j.ui.forTeachers`
   - EN: For teachers:
   - 中文: 给老师：
+- [ ] `j.ui.labels.stars`
+  - EN: Missions completed
+  - 中文: 已完成的任务
+- [ ] `j.ui.labels.theme`
+  - EN: Switch between light and dark mode
+  - 中文: 切换浅色和深色模式
+- [ ] `j.ui.labels.language`
+  - EN: Language
+  - 中文: 语言
+- [ ] `j.ui.labels.lessons`
+  - EN: Lessons
+  - 中文: 课程
+- [ ] `j.ui.labels.plantPart`
+  - EN: Plant part
+  - 中文: 植物部位
+- [ ] `j.ui.labels.cropType`
+  - EN: Crop type
+  - 中文: 作物类型
+- [ ] `j.ui.labels.symWhere`
+  - EN: Where symptoms show
+  - 中文: 症状出现的位置
+- [ ] `j.ui.labels.practice`
+  - EN: Farm practice
+  - 中文: 农事操作
 - [ ] `j.views.0.0` · *label*
   - EN: Start
   - 中文: 开始

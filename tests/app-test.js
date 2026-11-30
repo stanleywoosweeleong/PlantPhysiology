@@ -170,6 +170,22 @@ const views = p => p.evaluate(() => [...document.querySelectorAll("section.view"
     await c.close();
   }
 
+  /* older iPhones (Safari before 16.4) cannot parse regular-expression lookbehind; one use blanks the whole app */
+  {
+    const html = fs.readFileSync(path.resolve(process.argv[2] || "index.html"), "utf8");
+    check("no lookbehind in the app's code (works on iOS 15 and older)", !/\(\?<[=!]/.test(html));
+  }
+
+  /* in Chinese and Malay, no control is labelled in English, and the page title is translated */
+  for (const [L, title] of [["zh", "作物生理"], ["ms", "Fisiologi Tanaman"]]) {
+    const p = await page(b, L, "plant");
+    const eng = await p.evaluate(() => [...document.querySelectorAll("[aria-label],[title]")].map(e => e.getAttribute("aria-label") || e.getAttribute("title"))
+      .filter(t => /^[A-Za-z][A-Za-z ,.'·-]{3,}$/.test(t)));
+    const ok = L === "ms" ? true : eng.length === 0;   // Malay labels use Latin letters too, so only the title is checked there
+    check(`${L} labels translated and page title is "${title}"`, ok && (await p.title()) === title, eng.join(" | "));
+    await p.context().close();
+  }
+
   /* a double tap on Next moves one lesson, not two, and the page cannot be double-tap zoomed */
   {
     const p = await page(b, "en", "water");

@@ -219,7 +219,17 @@
    "version": "版本 {id} · 内容最后更新于 {date}",
    "guide": "教师指南",
    "guideNote": "（在 GitHub 上打开，英文版）",
-   "forTeachers": "给老师："
+   "forTeachers": "给老师：",
+   "labels": {
+    "stars": "已完成的任务",
+    "theme": "切换浅色和深色模式",
+    "language": "语言",
+    "lessons": "课程",
+    "plantPart": "植物部位",
+    "cropType": "作物类型",
+    "symWhere": "症状出现的位置",
+    "practice": "农事操作"
+   }
   },
   "views": [
    [

@@ -219,7 +219,17 @@
    "version": "Versi {id} · kandungan dikemas kini pada {date}",
    "guide": "Panduan guru",
    "guideNote": "(dibuka di GitHub, dalam bahasa Inggeris)",
-   "forTeachers": "Untuk guru:"
+   "forTeachers": "Untuk guru:",
+   "labels": {
+    "stars": "Misi yang selesai",
+    "theme": "Tukar antara mod cerah dan gelap",
+    "language": "Bahasa",
+    "lessons": "Pelajaran",
+    "plantPart": "Bahagian tumbuhan",
+    "cropType": "Jenis tanaman",
+    "symWhere": "Tempat simptom kelihatan",
+    "practice": "Amalan kebun"
+   }
   },
   "views": [
    [
