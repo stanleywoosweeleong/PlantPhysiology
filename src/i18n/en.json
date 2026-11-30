@@ -207,7 +207,19 @@
    "o2": "O₂",
    "listenPlay": "Read this lesson aloud",
    "listenPause": "Pause reading",
-   "listenResume": "Resume reading"
+   "listenResume": "Resume reading",
+   "textSize": "Text size",
+   "sizes": [
+    "Normal",
+    "Large",
+    "Extra large"
+   ],
+   "textSizeNow": "Text size: {s}",
+   "aboutTitle": "About this app",
+   "version": "Version {id} · content last updated {date}",
+   "guide": "Teacher's guide",
+   "guideNote": "(opens on GitHub, in English)",
+   "forTeachers": "For teachers:"
   },
   "views": [
    [
@@ -721,7 +733,7 @@
       "Palms have no leaves",
       "Durian has fibrous roots"
      ],
-     "A graft joins where the cambium of the two pieces meets. Monocots such as palms have no cambium."
+     "A graft joins where the cambium of the two pieces meets. Monocots such as palms have no cambium.[[umn_graft]][[broschat_palm]]"
     ],
     [
      "A leaf in full midday sun is already 'full' of light. What is most likely to raise its food-making now?",
@@ -730,7 +742,7 @@
       "Fixing a water, nutrient or carbon dioxide shortage",
       "Removing neighbouring plants"
      ],
-     "Once light is no longer the limit, another factor sets the pace."
+     "Once light is no longer the limit, another factor sets the pace.[[osuenv]]"
     ],
     [
      "Which crop keeps working best in strong sun and heat?",
@@ -739,7 +751,7 @@
       "Soybean (C3)",
       "Maize (C4)"
      ],
-     "C4 crops concentrate carbon dioxide in the leaf, which suits heat and bright light."
+     "C4 crops concentrate carbon dioxide in the leaf, which suits heat and bright light.[[sage]][[ehleringer]]"
     ],
     [
      "In the sugar-budget model in Lesson 3, the night gets warmer and everything else stays the same. What happens to the sugar kept for growth?",
@@ -748,7 +760,7 @@
       "It goes up",
       "It stays the same"
      ],
-     "In the model, respiration speeds up with warmth, so more sugar is burned overnight. In real fields other effects also play a part."
+     "In the model, respiration speeds up with warmth, so more sugar is burned overnight. In real fields other effects also play a part.[[atkin]]"
     ],
     [
      "A farmer drops a handful of fertiliser right at the base of a seedling. Next day it has wilted. Why?",
@@ -757,7 +769,7 @@
       "The fertiliser blocked the sunlight",
       "The seedling grew too fast"
      ],
-     "Water moves towards the more concentrated side. A very strong fertiliser solution draws water out of root cells."
+     "Water moves towards the more concentrated side. A very strong fertiliser solution draws water out of root cells.[[openstax305]][[fao29]]"
     ],
     [
      "The soil is moist, but at 2 pm on a hot, dry, windy day the crop wilts. Why?",
@@ -766,7 +778,7 @@
       "The roots have died",
       "The crop needs nitrogen"
      ],
-     "Hot, dry, moving air has high drying power. The plant closes its pores and may still wilt for a few hours."
+     "Hot, dry, moving air has high drying power. The plant closes its pores and may still wilt for a few hours.[[fao56]][[grossiord]]"
     ],
     [
      "In marcotting, a ring of bark is removed from a branch. Why do roots form above the cut?",
@@ -775,7 +787,7 @@
       "Sugar moving down the phloem collects there",
       "The xylem is cut"
      ],
-     "The bark holds the phloem. Sugar and hormones coming down from the leaves pile up above the ring."
+     "The bark holds the phloem. Sugar and hormones coming down from the leaves pile up above the ring.[[propg]][[lemoine]]"
     ],
     [
      "A tree is carrying far more fruit than its leaves can feed. What is the result?",
@@ -784,7 +796,7 @@
       "A few giant fruits",
       "More leaves"
      ],
-     "Fruits are sinks that compete for the same sugar supply. Thinning gives fewer, larger fruits."
+     "Fruits are sinks that compete for the same sugar supply. Thinning gives fewer, larger fruits.[[lemoine]][[smith]]"
     ],
     [
      "The oldest leaves are yellowing first while the top stays green. Which shortage fits best?",
@@ -793,7 +805,7 @@
       "Nitrogen",
       "Calcium"
      ],
-     "Nitrogen can move, so the plant takes it from old leaves to feed new ones."
+     "Nitrogen can move, so the plant takes it from old leaves to feed new ones.[[msu2]]"
     ],
     [
      "You apply plenty of nitrogen but potassium is very low. What happens to yield?",
@@ -802,7 +814,7 @@
       "It stays held back by potassium",
       "It doubles"
      ],
-     "The law of the minimum: the shortest stave sets the level."
+     "The law of the minimum: the shortest stave sets the level.[[ploeg]]"
     ],
     [
      "Why does one ripe mango speed up the ripening of the others in the box?",
@@ -811,7 +823,7 @@
       "It warms the box",
       "It uses up the oxygen"
      ],
-     "Ethylene is a gas hormone that switches on ripening."
+     "Ethylene is a gas hormone that switches on ripening.[[openstax]][[kitinoja]]"
     ],
     [
      "Seedlings raised in a dark corner are tall, thin and pale. What went wrong?",
@@ -820,7 +832,7 @@
       "Too little light",
       "Too much fertiliser"
      ],
-     "Without enough light, seedlings stretch and make little chlorophyll. This is etiolation."
+     "Without enough light, seedlings stretch and make little chlorophyll. This is etiolation.[[libreetiol]]"
     ],
     [
      "Pineapple keeps its leaf pores closed in the hot day. When does it take in carbon dioxide?",
@@ -829,7 +841,7 @@
       "At midday",
       "Only when it rains"
      ],
-     "Pineapple is a CAM crop. It opens its pores at night and stores the carbon dioxide as an acid for use in daylight."
+     "Pineapple is a CAM crop. It opens its pores at night and stores the carbon dioxide as an acid for use in daylight.[[openstax8]][[ming]]"
     ],
     [
      "The soil salinity in a rice field is 7 dS/m. Using the salt calculator, about what yield should you expect?",
@@ -838,7 +850,7 @@
       "About 90%",
       "No loss at all"
      ],
-     "Rice tolerates about 3 dS/m, then loses about 12% for each extra unit: 100 − 12 × (7 − 3) ≈ 52%."
+     "Rice tolerates about 3 dS/m, then loses about 12% for each extra unit: 100 − 12 × (7 − 3) ≈ 52%.[[maas]][[fao29]]"
     ],
     [
      "You pinch out the shoot tip of a chilli plant. Why does it become bushier?",
@@ -847,7 +859,7 @@
       "The plant gets more sunlight",
       "Ethylene builds up in the stem"
      ],
-     "The shoot tip makes auxin that keeps side buds asleep. Removing it lets them grow."
+     "The shoot tip makes auxin that keeps side buds asleep. Removing it lets them grow.[[openstax]]"
     ],
     [
      "You sow tiny sawi seeds 5 cm deep. Few come up. Why?",
@@ -856,7 +868,7 @@
       "Sawi needs cold soil to sprout",
       "The soil is too warm at that depth"
      ],
-     "Small seeds carry little food, so sow them near the surface."
+     "Small seeds carry little food, so sow them near the surface.[[openstax322]][[ncsudeep]]"
     ],
     [
      "Maize seed sits in a waterlogged field for a week and rots. Why?",
@@ -865,7 +877,7 @@
       "Water filled the soil pores and pushed out the oxygen the seeds need",
       "The soil was too warm"
      ],
-     "Most seeds cannot germinate without oxygen. Rice is the main exception."
+     "Most seeds cannot germinate without oxygen. Rice is the main exception.[[magneschi]]"
     ],
     [
      "Only 35 of 50 seeds sprouted in your paper-towel test. What should you do?",
@@ -874,7 +886,7 @@
       "Throw all the seed away",
       "Sow more: divide the normal rate by 0.70"
      ],
-     "35 of 50 is 70%. Below 85%, divide the normal seeding rate by the germination rate."
+     "35 of 50 is 70%. Below 85%, divide the normal seeding rate by the germination rate.[[uaexgerm]]"
     ],
     [
      "Which part of a flower makes pollen?",
@@ -883,7 +895,7 @@
       "The anther, on the stamen",
       "The sepal"
      ],
-     "Pollen forms in the anthers, held up on the filaments of the stamens."
+     "Pollen forms in the anthers, held up on the filaments of the stamens.[[openstax321]]"
     ],
     [
      "A mushroom grows on a rotting log. Is it a plant?",
@@ -892,7 +904,7 @@
       "Yes, because it has roots",
       "No: fungi have no chlorophyll and are closer to animals"
      ],
-     "Fungi cannot photosynthesise; they absorb food and have cell walls of chitin."
+     "Fungi cannot photosynthesise; they absorb food and have cell walls of chitin.[[openstax241]]"
     ],
     [
      "A leaf blade split into three separate leaflets is called…",
@@ -901,7 +913,7 @@
       "a cordate leaf",
       "a linear leaf"
      ],
-     "Trifoliate means three leaflets. Cordate is heart-shaped; linear is long and narrow."
+     "Trifoliate means three leaflets. Cordate is heart-shaped; linear is long and narrow.[[ufgloss]]"
     ],
     [
      "Which tissue lets a durian trunk grow thicker every year?",
@@ -910,7 +922,7 @@
       "The vascular cambium, a lateral meristem",
       "The epidermis"
      ],
-     "Lateral meristems make stems thicker. Apical meristems make them longer."
+     "Lateral meristems make stems thicker. Apical meristems make them longer.[[openstax302]]"
     ],
     [
      "In photosynthesis, where does the oxygen given off come from?",
@@ -919,7 +931,7 @@
       "The soil",
       "Water split in the light-dependent reactions"
      ],
-     "Light energy splits water in the thylakoids, and oxygen is released."
+     "Light energy splits water in the thylakoids, and oxygen is released.[[openstax81]][[openstax82]]"
     ],
     [
      "On a cool, humid morning there are drops of water along the edges of a crop's leaves, though it did not rain. What pushed them out?",
@@ -928,7 +940,7 @@
       "Transpiration pull",
       "Capillary action"
      ],
-     "In cool, humid conditions root pressure can push water up faster than the leaves lose it, forcing drops out at the leaf edges."
+     "In cool, humid conditions root pressure can push water up faster than the leaves lose it, forcing drops out at the leaf edges.[[librewater]]"
     ],
     [
      "Bean seed leaves come up above the soil; maize seed leaves stay below. This is…",
@@ -937,7 +949,7 @@
       "epigeal and hypogeal germination",
       "self- and cross-pollination"
      ],
-     "Epigeal: seed leaves lifted above the soil. Hypogeal: they stay below."
+     "Epigeal: seed leaves lifted above the soil. Hypogeal: they stay below.[[libregerm]]"
     ],
     [
      "A field stays waterlogged for days. Why do the roots start to struggle?",
@@ -946,7 +958,7 @@
       "They run short of oxygen for respiration",
       "The water is too cold to drink"
      ],
-     "Roots respire too. In waterlogged soil they run short of oxygen and fall back on a far less efficient way of getting energy."
+     "Roots respire too. In waterlogged soil they run short of oxygen and fall back on a far less efficient way of getting energy.[[bailey]]"
     ],
     [
      "A dry spell begins. What is one of the crop's first responses?",
@@ -955,7 +967,7 @@
       "It grows more leaves",
       "It flowers at once"
      ],
-     "Closing the pores saves water but cuts food-making, so growth slows before leaves wilt."
+     "Closing the pores saves water but cuts food-making, so growth slows before leaves wilt.[[chaves]]"
     ]
    ]
   },

@@ -42,3 +42,7 @@ Browser tests (need Node and Playwright with Chromium): `node tests/update-test.
 ## For teachers
 
 `docs/teacher-guide.md` maps the KSSM Pertanian Form 5 chapter 1 topics to the app, summarises each lesson and investigation, and gives the quiz answer key. Regenerate it after content changes with `python3 tools/teacher_guide.py`. Translation review checklists for Malay and Chinese are in `docs/review/` (`python3 tools/review_checklist.py ms` or `zh`).
+
+## Fonts and version
+
+The live site uses its own copies of Fredoka and Source Sans 3 in `fonts/` (SIL Open Font License, see the `OFL-*.txt` files there), cached for offline use. `build.py` stamps a short content id and the date the content last changed into the app (`src/build-stamp.json`); the Sources page shows them.

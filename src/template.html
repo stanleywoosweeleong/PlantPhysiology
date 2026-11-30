@@ -50,9 +50,10 @@ html,body{overflow-x:clip}
 @media (max-width:480px){
   :lang(zh) h1,:lang(zh) .herotitle{font-size:clamp(1.6rem,6.8vw,2.2rem)}
   :lang(zh) h2{font-size:1.4rem}
-  :lang(zh) body{font-size:17px}
+  :lang(zh) body{font-size:1.0625rem}
 }
-body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.5}
+html{font-size:calc(100% * var(--fs,1))}   /* the text-size button sets --fs to 1, 1.15 or 1.3 */
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.5}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
 h1,h2,h3{font-family:var(--display);line-height:1.15;text-wrap:balance;margin:0;font-weight:600}
 h1,.herotitle{font-size:clamp(1.75rem,7vw,2.6rem)} h2{font-size:1.5rem} h3{font-size:1.1rem}
@@ -156,6 +157,13 @@ a.gw:hover,a.gw:focus-visible{background:var(--leaf-soft);border-radius:4px}
 .info dl>div{border-left:3px solid var(--leaf-soft);padding-left:10px}
 .info dt{font-weight:800}
 .info dd{margin:2px 0 0}
+@media (max-width:400px){   /* small phones: tighter header so the app name still shows */
+  .brand{gap:6px}.brand .icon-btn{width:40px;height:40px}#langSel{min-width:46px;padding:6px 8px}.pill{padding:4px 7px;gap:3px}
+}
+@media (max-width:340px){.brand .pill{display:none}}   /* stars still show in the lesson menu and on the lesson cards */
+#sizeBtn span{font-family:var(--display);font-weight:600;font-size:18px;line-height:1;letter-spacing:-.02em}
+#sizeBtn small{font-size:12px}
+.about a{font-weight:700}
 .fields label{display:flex;flex-direction:column;gap:3px;font-weight:600;font-size:.92rem}
 select,input[type=number],input[type=search]{font:inherit;padding:10px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
 .cite{font-size:.72em;vertical-align:super;line-height:0;text-decoration:none;font-weight:700;padding:0 1px}
@@ -315,6 +323,7 @@ body.picking{overflow:hidden}
   <div class="brand"><h1 class="brandname" data-t="brand">Crop Physiology</h1>
     <span class="pill" title="Missions completed"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3l5 11 12 1.300-9 8 2.600 11.700L20 29l-10.600 6 2.600-11.700-9-8L15 14z" fill="var(--sunny)"/></svg><span id="starCount">0/8</span></span>
     <select id="langSel" aria-label="Language"><option value="en">EN</option><option value="zh">中文</option><option value="ms">BM</option></select>
+    <button class="icon-btn" id="sizeBtn" aria-label="Text size"><span aria-hidden="true">A<small>A</small></span></button>
     <button class="icon-btn" id="themeBtn" aria-label="Switch between light and dark mode"></button>
   </div>
   <nav id="nav" aria-label="Lessons"></nav>
@@ -334,6 +343,7 @@ body.picking{overflow:hidden}
     <svg id="hero" class="scene" viewBox="0 0 360 250" role="img" aria-label="A plant taking in light, carbon dioxide and water, releasing oxygen and moving sugar to its roots"></svg>
   </div>
   <div class="lessons" id="lessonCards"></div>
+  <p class="small teachers"><span id="tg-lbl"></span> <a id="tg-link" href="https://github.com/stanleywoosweeleong/PlantPhysiology/blob/main/docs/teacher-guide.md" target="_blank" rel="noopener"></a> <span id="tg-note"></span></p>
   <div class="tool share" id="share">
     <div class="qrbox"><svg class="qr" viewBox="0 0 45 45" role="img" id="sh-qr"><path fill="#fff" d="M0 0h45v45h-45z"/><path class="qrline" stroke="#1b3a1f" d="M4 4.5h7m1 0h2m1 0h2m2 0h1m1 0h2m3 0h1m1 0h2m2 0h1m1 0h7m-37 1h1m5 0h1m2 0h2m6 0h1m1 0h1m2 0h1m2 0h4m1 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m5 0h2m3 0h1m2 0h2m2 0h1m1 0h3m1 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m2 0h2m4 0h1m1 0h1m4 0h1m1 0h2m1 0h1m2 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m3 0h2m1 0h1m1 0h1m4 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m1 0h3m1 0h2m2 0h1m1 0h3m1 0h1m4 0h2m1 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-28 1h4m2 0h1m1 0h1m2 0h3m1 0h1m1 0h1m1 0h1m-28 1h7m1 0h3m2 0h4m1 0h2m3 0h2m2 0h1m2 0h2m3 0h1m-33 1h2m2 0h2m1 0h1m1 0h1m1 0h5m3 0h1m1 0h1m2 0h1m2 0h1m1 0h3m-33 1h1m2 0h2m1 0h5m1 0h2m1 0h1m1 0h1m1 0h1m1 0h5m1 0h3m2 0h2m-35 1h4m2 0h1m1 0h3m6 0h1m1 0h1m1 0h1m2 0h1m1 0h1m1 0h3m2 0h2m-37 1h1m1 0h3m1 0h1m1 0h2m6 0h2m4 0h6m1 0h2m1 0h1m1 0h1m-34 1h1m2 0h2m1 0h3m1 0h2m1 0h1m1 0h1m3 0h1m1 0h2m1 0h2m1 0h2m1 0h1m1 0h3m-34 1h2m2 0h1m2 0h1m1 0h1m1 0h1m2 0h1m2 0h2m1 0h1m3 0h3m1 0h2m1 0h1m1 0h2m-34 1h1m1 0h1m1 0h1m3 0h2m1 0h1m2 0h1m1 0h1m4 0h1m2 0h1m1 0h1m1 0h1m3 0h2m-37 1h1m1 0h1m1 0h7m2 0h3m5 0h2m1 0h3m2 0h4m1 0h1m-34 1h3m1 0h1m6 0h5m1 0h1m6 0h1m2 0h2m1 0h1m-32 1h1m1 0h1m1 0h3m2 0h2m3 0h1m1 0h2m1 0h10m1 0h3m1 0h3m-37 1h1m1 0h1m1 0h2m1 0h2m2 0h2m2 0h1m1 0h2m2 0h1m1 0h1m2 0h3m2 0h2m-31 1h2m1 0h5m1 0h3m6 0h1m1 0h3m1 0h2m2 0h7m-37 1h1m1 0h4m1 0h2m4 0h2m1 0h2m1 0h2m2 0h1m1 0h2m4 0h1m3 0h1m-36 1h1m2 0h1m2 0h2m2 0h3m2 0h3m1 0h1m2 0h1m1 0h4m1 0h1m3 0h1m1 0h2m-37 1h4m1 0h1m1 0h3m3 0h2m1 0h1m1 0h1m2 0h1m4 0h1m3 0h2m4 0h1m-34 1h1m2 0h1m1 0h1m2 0h4m3 0h1m3 0h3m4 0h2m1 0h3m-35 1h1m1 0h1m2 0h1m1 0h1m4 0h4m4 0h2m1 0h1m4 0h1m2 0h1m1 0h1m-34 1h1m3 0h6m2 0h3m1 0h2m1 0h4m2 0h1m1 0h2m1 0h2m2 0h3m-37 1h1m2 0h3m2 0h1m1 0h1m1 0h5m1 0h2m1 0h1m1 0h1m2 0h1m1 0h2m2 0h1m2 0h1m-36 1h1m4 0h2m1 0h1m1 0h2m1 0h1m3 0h1m3 0h6m1 0h9m-29 1h2m3 0h3m1 0h1m2 0h4m2 0h3m3 0h1m2 0h1m-36 1h7m1 0h4m2 0h1m3 0h2m1 0h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h2m1 0h2m-37 1h1m5 0h1m1 0h6m1 0h1m1 0h1m1 0h4m3 0h1m1 0h1m3 0h1m2 0h2m-37 1h1m1 0h3m1 0h1m1 0h3m2 0h2m3 0h1m2 0h1m2 0h9m1 0h3m-37 1h1m1 0h3m1 0h1m1 0h3m1 0h1m1 0h1m2 0h2m1 0h3m1 0h1m2 0h2m1 0h3m1 0h2m-36 1h1m1 0h3m1 0h1m1 0h3m1 0h2m1 0h2m1 0h2m1 0h1m2 0h1m3 0h2m1 0h1m2 0h1m1 0h1m-37 1h1m5 0h1m1 0h4m3 0h1m2 0h4m2 0h1m2 0h4m5 0h1m-37 1h7m2 0h3m1 0h1m1 0h2m1 0h2m2 0h1m1 0h3m2 0h1m2 0h5"/></svg></div>
     <div class="shtext">
@@ -748,6 +758,8 @@ body.picking{overflow:hidden}
   <div class="note" data-t="note"><b>How this material was prepared.</b> The choice and order of topics follow chapter 1, Plant Science, of the Malaysian KSSM Form 5 Agriculture syllabus. Scientific facts and equations are not owned by anyone, but the credit for discovering them is, so each one is cited. The pictures and charts are drawn by this app from simple equations and published parameter values, and are labelled as illustrative where they simplify.</div>
   <p class="small" id="chkIntro" style="max-width:80ch"></p>
   <ol class="refs" id="refs"></ol>
+  <div class="tool about"><h3 id="ab-title"></h3><p class="small" id="ab-ver"></p>
+    <p><a id="ab-guide" href="https://github.com/stanleywoosweeleong/PlantPhysiology/blob/main/docs/teacher-guide.md" target="_blank" rel="noopener"></a> <span class="small" id="ab-note"></span></p></div>
 </section>
 </main>
 

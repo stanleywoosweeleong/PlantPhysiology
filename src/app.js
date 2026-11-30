@@ -22,6 +22,12 @@ const MOON='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.500A8.50
 function isDark(){const t=root.getAttribute("data-theme");return t?t==="dark":!!(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches);}
 function paintTheme(){$("themeBtn").innerHTML=isDark()?SUN:MOON;}
 (function(){const t=store.get("cpfs-theme",null);if(t==="dark"||t==="light")root.setAttribute("data-theme",t);paintTheme();})();
+/* text size: Normal, Large, Extra large; remembered on this phone */
+const SIZES=[1,1.15,1.3];let sizeI=Math.max(0,SIZES.indexOf(store.get("cpfs-size",1)));
+function paintSize(){root.style.setProperty("--fs",SIZES[sizeI]);const b=$("sizeBtn");if(!S)return;
+  const t=fill(S.ui.textSizeNow,{s:S.ui.sizes[sizeI]});b.setAttribute("aria-label",t);b.title=t;}
+paintSize();
+$("sizeBtn").onclick=()=>{sizeI=(sizeI+1)%SIZES.length;store.set("cpfs-size",SIZES[sizeI]);paintSize();toast(fill(S.ui.textSizeNow,{s:S.ui.sizes[sizeI]}));};
 $("themeBtn").onclick=()=>{const t=isDark()?"light":"dark";root.setAttribute("data-theme",t);store.set("cpfs-theme",t);paintTheme();};
 
 /* ---------- references (kept in their original language) ---------- */
@@ -1353,11 +1359,11 @@ function drawQuiz(){
     return `<div class="q"><h3>${i+1}. ${q[0]}</h3><div class="opts">`+q[1].map((o,j)=>{
       const cls=a==null?"":(j===QKEY[i]?"right":(j===a?"wrong":""));
       return `<button data-q="${i}" data-a="${j}" class="${cls}"${a!=null?" disabled":""}>${o}</button>`}).join("")+"</div>"+
-      (a!=null?`<p><b>${a===QKEY[i]?Q.correct:Q.notQuite}</b> ${q[2]}</p>`:"")+"</div>"}).join("");
+      (a!=null?`<p><b>${a===QKEY[i]?Q.correct:Q.notQuite}</b> ${cites(q[2])}</p>`:"")+"</div>"}).join("");
   const done=answers.filter(a=>a!=null).length,ok=answers.filter((a,i)=>a===QKEY[i]).length,n=QKEY.length;
   $("quiz-score").innerHTML=ok+` <span class="unit">${fill(Q.score,{d:done,n})}</span>`;
   $("quiz-rank").textContent=done<n?"":Q.ranks[ok>=n-1?0:ok>=Math.round(n*.65)?1:2];
-  const o={};QID.forEach((id,i)=>{if(answers[i]!=null)o[id]=answers[i];});store.set("cpfs-quiz3",o);return {done,ok,n};
+  const o={};QID.forEach((id,i)=>{if(answers[i]!=null)o[id]=answers[i];});store.set("cpfs-quiz3",o);wireCites();return {done,ok,n};
 }
 $("quiz").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;const qi=+b.getAttribute("data-q"),a=+b.getAttribute("data-a");answers[qi]=a;
   const r=drawQuiz();if(a===QKEY[qi]&&r.done===r.n&&r.ok>=r.n-1)confetti();});
@@ -1405,6 +1411,10 @@ function applyLang(){
   drawWJ();drawPF();drawNut();drawDx();drawFF();drawGerm();drawGloss();drawInv();drawShare();drawInfo();linkGloss();ttsStop();$("gt-intro").innerHTML=cites(S.germ.test.intro);["n","k"].forEach(x=>$("gt-l"+x).textContent=S.germ.test[x]);$("gt-lp").textContent=S.germ.test.pct;$("gm-svg").setAttribute("aria-label",S.germ.aria);drawGt();wireCites();
   $("chkIntro").textContent=S.ui.chkIntro;document.querySelectorAll("#refs .chk").forEach(e=>{e.textContent=S.ui.chk[e.className.split("chk-")[1]];});
   drawHero();drawPlant();drawSort();drawPhoto();drawTypes();drawResp();drawOsm();drawVpd();drawTrans();drawBarrel();drawSym();drawHor();drawSal();drawQuiz();
+  paintSize();
+  $("tg-lbl").textContent=S.ui.forTeachers;$("tg-link").textContent=S.ui.guide;$("tg-note").textContent=S.ui.guideNote;
+  $("ab-title").textContent=S.ui.aboutTitle;$("ab-guide").textContent=S.ui.guide;$("ab-note").textContent=S.ui.guideNote;
+  $("ab-ver").textContent=fill(S.ui.version,{id:BUILD.id,date:new Intl.DateTimeFormat(lang==="zh"?"zh-CN":lang==="ms"?"ms-MY":"en-GB",{dateStyle:"long"}).format(new Date(BUILD.date+"T00:00:00"))});
   $("uptoastmsg").textContent=S.ui.update;$("uptoastgo").textContent=S.ui.refresh;
   $("installBtn").textContent=S.ui.install;$("iosHint").textContent=S.ui.iosHint;
   paintMissions();paintDock();

@@ -207,7 +207,19 @@
    "o2": "O₂",
    "listenPlay": "Bacakan pelajaran ini",
    "listenPause": "Jeda bacaan",
-   "listenResume": "Sambung bacaan"
+   "listenResume": "Sambung bacaan",
+   "textSize": "Saiz teks",
+   "sizes": [
+    "Biasa",
+    "Besar",
+    "Sangat besar"
+   ],
+   "textSizeNow": "Saiz teks: {s}",
+   "aboutTitle": "Tentang aplikasi ini",
+   "version": "Versi {id} · kandungan dikemas kini pada {date}",
+   "guide": "Panduan guru",
+   "guideNote": "(dibuka di GitHub, dalam bahasa Inggeris)",
+   "forTeachers": "Untuk guru:"
   },
   "views": [
    [
@@ -721,7 +733,7 @@
       "Palma tiada daun",
       "Durian berakar serabut"
      ],
-     "Cantuman bersambung di tempat kambium kedua-dua bahagian bertemu. Monokotiledon seperti palma tidak mempunyai kambium."
+     "Cantuman bersambung di tempat kambium kedua-dua bahagian bertemu. Monokotiledon seperti palma tidak mempunyai kambium.[[umn_graft]][[broschat_palm]]"
     ],
     [
      "Daun di bawah matahari penuh tengah hari sudah 'penuh' cahaya. Apakah yang paling mungkin menaikkan pembuatan makanannya sekarang?",
@@ -730,7 +742,7 @@
       "Membetulkan kekurangan air, nutrien atau karbon dioksida",
       "Membuang pokok di sebelahnya"
      ],
-     "Apabila cahaya bukan lagi penghad, faktor lain yang menentukan kadarnya."
+     "Apabila cahaya bukan lagi penghad, faktor lain yang menentukan kadarnya.[[osuenv]]"
     ],
     [
      "Tanaman mana yang terus bekerja paling baik dalam cahaya terik dan cuaca panas?",
@@ -739,7 +751,7 @@
       "Kacang soya (C3)",
       "Jagung (C4)"
      ],
-     "Tanaman C4 memekatkan karbon dioksida di dalam daun, sesuai untuk cuaca panas dan cahaya terang."
+     "Tanaman C4 memekatkan karbon dioksida di dalam daun, sesuai untuk cuaca panas dan cahaya terang.[[sage]][[ehleringer]]"
     ],
     [
      "Dalam model belanjawan gula di Pelajaran 3, malam menjadi lebih panas dan perkara lain kekal sama. Apakah yang berlaku kepada gula yang disimpan untuk tumbesaran?",
@@ -748,7 +760,7 @@
       "Bertambah",
       "Kekal sama"
      ],
-     "Dalam model ini, respirasi menjadi lebih cepat apabila panas, jadi lebih banyak gula dibakar pada waktu malam. Di ladang sebenar, kesan lain juga memainkan peranan."
+     "Dalam model ini, respirasi menjadi lebih cepat apabila panas, jadi lebih banyak gula dibakar pada waktu malam. Di ladang sebenar, kesan lain juga memainkan peranan.[[atkin]]"
     ],
     [
      "Seorang petani meletakkan segenggam baja betul-betul di pangkal anak benih. Esoknya anak benih itu layu. Mengapa?",
@@ -757,7 +769,7 @@
       "Baja menghalang cahaya matahari",
       "Anak benih tumbuh terlalu cepat"
      ],
-     "Air bergerak ke arah bahagian yang lebih pekat. Larutan baja yang sangat pekat menarik air keluar dari sel akar."
+     "Air bergerak ke arah bahagian yang lebih pekat. Larutan baja yang sangat pekat menarik air keluar dari sel akar.[[openstax305]][[fao29]]"
     ],
     [
      "Tanah lembap, tetapi pada pukul 2 petang pada hari yang panas, kering dan berangin, tanaman layu. Mengapa?",
@@ -766,7 +778,7 @@
       "Akar sudah mati",
       "Tanaman memerlukan nitrogen"
      ],
-     "Udara yang panas, kering dan bergerak mempunyai kuasa pengering yang tinggi. Pokok menutup liangnya dan mungkin masih layu selama beberapa jam."
+     "Udara yang panas, kering dan bergerak mempunyai kuasa pengering yang tinggi. Pokok menutup liangnya dan mungkin masih layu selama beberapa jam.[[fao56]][[grossiord]]"
     ],
     [
      "Dalam tut, segelang kulit kayu dibuang dari dahan. Mengapa akar tumbuh di atas potongan itu?",
@@ -775,7 +787,7 @@
       "Gula yang turun melalui floem terkumpul di situ",
       "Xilem terputus"
      ],
-     "Floem terletak pada kulit kayu. Gula dan hormon yang turun dari daun terkumpul di atas gelang itu."
+     "Floem terletak pada kulit kayu. Gula dan hormon yang turun dari daun terkumpul di atas gelang itu.[[propg]][[lemoine]]"
     ],
     [
      "Sebatang pokok berbuah jauh lebih banyak daripada yang mampu ditampung oleh daunnya. Apakah akibatnya?",
@@ -784,7 +796,7 @@
       "Beberapa biji buah gergasi",
       "Lebih banyak daun"
      ],
-     "Buah ialah sinki yang berebut bekalan gula yang sama. Penjarangan memberi buah yang kurang bilangannya tetapi lebih besar."
+     "Buah ialah sinki yang berebut bekalan gula yang sama. Penjarangan memberi buah yang kurang bilangannya tetapi lebih besar.[[lemoine]][[smith]]"
     ],
     [
      "Daun paling tua menguning dahulu sedangkan bahagian atas kekal hijau. Kekurangan apa yang paling sepadan?",
@@ -793,7 +805,7 @@
       "Nitrogen",
       "Kalsium"
      ],
-     "Nitrogen boleh bergerak, jadi pokok mengambilnya dari daun tua untuk memberi makan daun baharu."
+     "Nitrogen boleh bergerak, jadi pokok mengambilnya dari daun tua untuk memberi makan daun baharu.[[msu2]]"
     ],
     [
      "Anda membubuh banyak nitrogen tetapi kalium sangat rendah. Apa yang berlaku kepada hasil?",
@@ -802,7 +814,7 @@
       "Kekal tertahan oleh kalium",
       "Menjadi dua kali ganda"
      ],
-     "Hukum minimum: bilah tong yang paling pendek menentukan parasnya."
+     "Hukum minimum: bilah tong yang paling pendek menentukan parasnya.[[ploeg]]"
     ],
     [
      "Mengapa sebiji mangga masak mempercepat pemasakan mangga lain di dalam kotak?",
@@ -811,7 +823,7 @@
       "Ia memanaskan kotak",
       "Ia menghabiskan oksigen"
      ],
-     "Etilena ialah hormon berbentuk gas yang menghidupkan proses pemasakan."
+     "Etilena ialah hormon berbentuk gas yang menghidupkan proses pemasakan.[[openstax]][[kitinoja]]"
     ],
     [
      "Anak benih yang dibesarkan di sudut gelap menjadi tinggi, kurus dan pucat. Apa yang tidak kena?",
@@ -820,7 +832,7 @@
       "Terlalu sedikit cahaya",
       "Terlalu banyak baja"
      ],
-     "Tanpa cahaya yang cukup, anak benih memanjang dan membuat sedikit klorofil. Inilah etiolasi."
+     "Tanpa cahaya yang cukup, anak benih memanjang dan membuat sedikit klorofil. Inilah etiolasi.[[libreetiol]]"
     ],
     [
      "Nanas menutup liang daunnya pada siang yang panas. Bilakah ia mengambil karbon dioksida?",
@@ -829,7 +841,7 @@
       "Pada tengah hari",
       "Hanya apabila hujan"
      ],
-     "Nanas ialah tanaman CAM. Ia membuka liangnya pada waktu malam dan menyimpan karbon dioksida sebagai asid untuk digunakan pada waktu siang."
+     "Nanas ialah tanaman CAM. Ia membuka liangnya pada waktu malam dan menyimpan karbon dioksida sebagai asid untuk digunakan pada waktu siang.[[openstax8]][[ming]]"
     ],
     [
      "Kemasinan tanah di sebuah sawah ialah 7 dS/m. Dengan kalkulator garam, kira-kira berapakah hasil yang dijangka?",
@@ -838,7 +850,7 @@
       "Kira-kira 90%",
       "Tiada kerugian langsung"
      ],
-     "Padi tahan kira-kira 3 dS/m, kemudian kehilangan kira-kira 12% bagi setiap unit tambahan: 100 − 12 × (7 − 3) ≈ 52%."
+     "Padi tahan kira-kira 3 dS/m, kemudian kehilangan kira-kira 12% bagi setiap unit tambahan: 100 − 12 × (7 − 3) ≈ 52%.[[maas]][[fao29]]"
     ],
     [
      "Anda mencantas pucuk pokok cili. Mengapakah pokok itu menjadi lebih rimbun?",
@@ -847,7 +859,7 @@
       "Pokok mendapat lebih banyak cahaya matahari",
       "Etilena terkumpul di dalam batang"
      ],
-     "Pucuk menghasilkan auksin yang memastikan tunas sisi terus tidur. Membuangnya membolehkan tunas sisi tumbuh."
+     "Pucuk menghasilkan auksin yang memastikan tunas sisi terus tidur. Membuangnya membolehkan tunas sisi tumbuh.[[openstax]]"
     ],
     [
      "Anda menyemai biji sawi yang halus sedalam 5 cm. Sedikit sahaja yang tumbuh. Mengapa?",
@@ -856,7 +868,7 @@
       "Sawi memerlukan tanah sejuk untuk bercambah",
       "Tanah terlalu hangat pada kedalaman itu"
      ],
-     "Biji kecil membawa sedikit makanan, jadi semai dekat permukaan."
+     "Biji kecil membawa sedikit makanan, jadi semai dekat permukaan.[[openstax322]][[ncsudeep]]"
     ],
     [
      "Biji jagung terendam di ladang bertakung air selama seminggu dan reput. Mengapa?",
@@ -865,7 +877,7 @@
       "Air memenuhi liang tanah dan menolak keluar oksigen yang diperlukan biji",
       "Tanah terlalu hangat"
      ],
-     "Kebanyakan biji tidak boleh bercambah tanpa oksigen. Padi ialah pengecualian utama."
+     "Kebanyakan biji tidak boleh bercambah tanpa oksigen. Padi ialah pengecualian utama.[[magneschi]]"
     ],
     [
      "Hanya 35 daripada 50 biji bercambah dalam ujian tuala kertas anda. Apa yang patut dibuat?",
@@ -874,7 +886,7 @@
       "Buang semua biji",
       "Semai lebih: bahagikan kadar biasa dengan 0.70"
      ],
-     "35 daripada 50 ialah 70%. Jika kurang daripada 85%, bahagikan kadar semaian biasa dengan kadar percambahan."
+     "35 daripada 50 ialah 70%. Jika kurang daripada 85%, bahagikan kadar semaian biasa dengan kadar percambahan.[[uaexgerm]]"
     ],
     [
      "Bahagian bunga yang manakah menghasilkan debunga?",
@@ -883,7 +895,7 @@
       "Anter, pada stamen",
       "Sepal"
      ],
-     "Debunga terbentuk dalam anter, yang disokong oleh filamen stamen."
+     "Debunga terbentuk dalam anter, yang disokong oleh filamen stamen.[[openstax321]]"
     ],
     [
      "Sekuntum cendawan tumbuh pada kayu reput. Adakah ia tumbuhan?",
@@ -892,7 +904,7 @@
       "Ya, kerana ia mempunyai akar",
       "Tidak: kulat tiada klorofil dan lebih rapat dengan haiwan"
      ],
-     "Kulat tidak dapat berfotosintesis; ia menyerap makanan dan dinding selnya daripada kitin."
+     "Kulat tidak dapat berfotosintesis; ia menyerap makanan dan dinding selnya daripada kitin.[[openstax241]]"
     ],
     [
      "Helaian daun yang terbahagi kepada tiga anak daun berasingan dipanggil…",
@@ -901,7 +913,7 @@
       "daun kordat",
       "daun linear"
      ],
-     "Trifoliat bermaksud tiga anak daun. Kordat berbentuk jantung; linear panjang dan sempit."
+     "Trifoliat bermaksud tiga anak daun. Kordat berbentuk jantung; linear panjang dan sempit.[[ufgloss]]"
     ],
     [
      "Tisu manakah yang membolehkan batang durian menebal setiap tahun?",
@@ -910,7 +922,7 @@
       "Kambium vaskular, sejenis meristem sisi",
       "Epidermis"
      ],
-     "Meristem sisi menebalkan batang. Meristem apeks memanjangkannya."
+     "Meristem sisi menebalkan batang. Meristem apeks memanjangkannya.[[openstax302]]"
     ],
     [
      "Dalam fotosintesis, dari manakah datangnya oksigen yang dibebaskan?",
@@ -919,7 +931,7 @@
       "Tanah",
       "Air yang dipecahkan dalam tindak balas cahaya"
      ],
-     "Tenaga cahaya memecahkan air dalam tilakoid, dan oksigen dibebaskan."
+     "Tenaga cahaya memecahkan air dalam tilakoid, dan oksigen dibebaskan.[[openstax81]][[openstax82]]"
     ],
     [
      "Pada pagi yang sejuk dan lembap, terdapat titisan air di sepanjang tepi daun tanaman walaupun tidak hujan. Apakah yang menolaknya keluar?",
@@ -928,7 +940,7 @@
       "Tarikan transpirasi",
       "Tindakan kapilari"
      ],
-     "Dalam keadaan sejuk dan lembap, tekanan akar menolak air naik lebih cepat daripada yang hilang dari daun, lalu titisan keluar di tepi daun."
+     "Dalam keadaan sejuk dan lembap, tekanan akar menolak air naik lebih cepat daripada yang hilang dari daun, lalu titisan keluar di tepi daun.[[librewater]]"
     ],
     [
      "Kotiledon kacang muncul di atas tanah; kotiledon jagung kekal di bawah. Ini ialah…",
@@ -937,7 +949,7 @@
       "percambahan epigeal dan hipogeal",
       "pendebungaan sendiri dan kacuk"
      ],
-     "Epigeal: kotiledon diangkat ke atas tanah. Hipogeal: kotiledon kekal di bawah."
+     "Epigeal: kotiledon diangkat ke atas tanah. Hipogeal: kotiledon kekal di bawah.[[libregerm]]"
     ],
     [
      "Sebidang ladang bertakung air selama beberapa hari. Mengapa akar mula menghadapi masalah?",
@@ -946,7 +958,7 @@
       "Akar kekurangan oksigen untuk respirasi",
       "Air terlalu sejuk untuk diminum"
      ],
-     "Akar juga berespirasi. Dalam tanah bertakung air, akar kekurangan oksigen dan terpaksa menggunakan cara yang jauh kurang cekap untuk mendapatkan tenaga."
+     "Akar juga berespirasi. Dalam tanah bertakung air, akar kekurangan oksigen dan terpaksa menggunakan cara yang jauh kurang cekap untuk mendapatkan tenaga.[[bailey]]"
     ],
     [
      "Musim kering bermula. Apakah salah satu tindak balas pertama tanaman?",
@@ -955,7 +967,7 @@
       "Menumbuhkan lebih banyak daun",
       "Terus berbunga"
      ],
-     "Menutup liang menjimatkan air tetapi mengurangkan pembuatan makanan, jadi pertumbuhan menjadi perlahan sebelum daun layu."
+     "Menutup liang menjimatkan air tetapi mengurangkan pembuatan makanan, jadi pertumbuhan menjadi perlahan sebelum daun layu.[[chaves]]"
     ]
    ]
   },

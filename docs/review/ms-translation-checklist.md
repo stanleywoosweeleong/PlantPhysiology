@@ -1,6 +1,6 @@
 # Bahasa Melayu translation review checklist
 
-For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 1352 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 1362 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *Ringkasan: senarai semak ini untuk penyemak bahasa. Setiap item menunjukkan teks Inggeris dan terjemahan Bahasa Melayu yang digunakan sekarang. Tandakan item yang betul; jika perlu dibetulkan, tulis ayat yang betul di bawahnya. Mulakan dengan istilah utama dan nasihat keselamatan.*
 
@@ -757,6 +757,36 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.ui.listenResume`
   - EN: Resume reading
   - BM: Sambung bacaan
+- [ ] `j.ui.textSize`
+  - EN: Text size
+  - BM: Saiz teks
+- [ ] `j.ui.sizes.0`
+  - EN: Normal
+  - BM: Biasa
+- [ ] `j.ui.sizes.1`
+  - EN: Large
+  - BM: Besar
+- [ ] `j.ui.sizes.2`
+  - EN: Extra large
+  - BM: Sangat besar
+- [ ] `j.ui.textSizeNow`
+  - EN: Text size: {s}
+  - BM: Saiz teks: {s}
+- [ ] `j.ui.aboutTitle`
+  - EN: About this app
+  - BM: Tentang aplikasi ini
+- [ ] `j.ui.version`
+  - EN: Version {id} · content last updated {date}
+  - BM: Versi {id} · kandungan dikemas kini pada {date}
+- [ ] `j.ui.guide`
+  - EN: Teacher's guide
+  - BM: Panduan guru
+- [ ] `j.ui.guideNote`
+  - EN: (opens on GitHub, in English)
+  - BM: (dibuka di GitHub, dalam bahasa Inggeris)
+- [ ] `j.ui.forTeachers`
+  - EN: For teachers:
+  - BM: Untuk guru:
 - [ ] `j.views.0.0` · *label*
   - EN: Start
   - BM: Mula
@@ -3719,8 +3749,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Durian has fibrous roots
   - BM: Durian berakar serabut
 - [ ] `j.quiz.items.0.2`
-  - EN: A graft joins where the cambium of the two pieces meets. Monocots such as palms have no cambium.
-  - BM: Cantuman bersambung di tempat kambium kedua-dua bahagian bertemu. Monokotiledon seperti palma tidak mempunyai kambium.
+  - EN: A graft joins where the cambium of the two pieces meets. Monocots such as palms have no cambium.[umn_graft][broschat_palm]
+  - BM: Cantuman bersambung di tempat kambium kedua-dua bahagian bertemu. Monokotiledon seperti palma tidak mempunyai kambium.[umn_graft][broschat_palm]
 - [ ] `j.quiz.items.1.0`
   - EN: A leaf in full midday sun is already 'full' of light. What is most likely to raise its food-making now?
   - BM: Daun di bawah matahari penuh tengah hari sudah 'penuh' cahaya. Apakah yang paling mungkin menaikkan pembuatan makanannya sekarang?
@@ -3734,8 +3764,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Removing neighbouring plants
   - BM: Membuang pokok di sebelahnya
 - [ ] `j.quiz.items.1.2`
-  - EN: Once light is no longer the limit, another factor sets the pace.
-  - BM: Apabila cahaya bukan lagi penghad, faktor lain yang menentukan kadarnya.
+  - EN: Once light is no longer the limit, another factor sets the pace.[osuenv]
+  - BM: Apabila cahaya bukan lagi penghad, faktor lain yang menentukan kadarnya.[osuenv]
 - [ ] `j.quiz.items.2.0`
   - EN: Which crop keeps working best in strong sun and heat?
   - BM: Tanaman mana yang terus bekerja paling baik dalam cahaya terik dan cuaca panas?
@@ -3749,8 +3779,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Maize (C4)
   - BM: Jagung (C4)
 - [ ] `j.quiz.items.2.2`
-  - EN: C4 crops concentrate carbon dioxide in the leaf, which suits heat and bright light.
-  - BM: Tanaman C4 memekatkan karbon dioksida di dalam daun, sesuai untuk cuaca panas dan cahaya terang.
+  - EN: C4 crops concentrate carbon dioxide in the leaf, which suits heat and bright light.[sage][ehleringer]
+  - BM: Tanaman C4 memekatkan karbon dioksida di dalam daun, sesuai untuk cuaca panas dan cahaya terang.[sage][ehleringer]
 - [ ] `j.quiz.items.3.0`
   - EN: In the sugar-budget model in Lesson 3, the night gets warmer and everything else stays the same. What happens to the sugar kept for growth?
   - BM: Dalam model belanjawan gula di Pelajaran 3, malam menjadi lebih panas dan perkara lain kekal sama. Apakah yang berlaku kepada gula yang disimpan untuk tumbesaran?
@@ -3764,8 +3794,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: It stays the same
   - BM: Kekal sama
 - [ ] `j.quiz.items.3.2`
-  - EN: In the model, respiration speeds up with warmth, so more sugar is burned overnight. In real fields other effects also play a part.
-  - BM: Dalam model ini, respirasi menjadi lebih cepat apabila panas, jadi lebih banyak gula dibakar pada waktu malam. Di ladang sebenar, kesan lain juga memainkan peranan.
+  - EN: In the model, respiration speeds up with warmth, so more sugar is burned overnight. In real fields other effects also play a part.[atkin]
+  - BM: Dalam model ini, respirasi menjadi lebih cepat apabila panas, jadi lebih banyak gula dibakar pada waktu malam. Di ladang sebenar, kesan lain juga memainkan peranan.[atkin]
 - [ ] `j.quiz.items.4.0`
   - EN: A farmer drops a handful of fertiliser right at the base of a seedling. Next day it has wilted. Why?
   - BM: Seorang petani meletakkan segenggam baja betul-betul di pangkal anak benih. Esoknya anak benih itu layu. Mengapa?
@@ -3779,8 +3809,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: The seedling grew too fast
   - BM: Anak benih tumbuh terlalu cepat
 - [ ] `j.quiz.items.4.2`
-  - EN: Water moves towards the more concentrated side. A very strong fertiliser solution draws water out of root cells.
-  - BM: Air bergerak ke arah bahagian yang lebih pekat. Larutan baja yang sangat pekat menarik air keluar dari sel akar.
+  - EN: Water moves towards the more concentrated side. A very strong fertiliser solution draws water out of root cells.[openstax305][fao29]
+  - BM: Air bergerak ke arah bahagian yang lebih pekat. Larutan baja yang sangat pekat menarik air keluar dari sel akar.[openstax305][fao29]
 - [ ] `j.quiz.items.5.0`
   - EN: The soil is moist, but at 2 pm on a hot, dry, windy day the crop wilts. Why?
   - BM: Tanah lembap, tetapi pada pukul 2 petang pada hari yang panas, kering dan berangin, tanaman layu. Mengapa?
@@ -3794,8 +3824,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: The crop needs nitrogen
   - BM: Tanaman memerlukan nitrogen
 - [ ] `j.quiz.items.5.2`
-  - EN: Hot, dry, moving air has high drying power. The plant closes its pores and may still wilt for a few hours.
-  - BM: Udara yang panas, kering dan bergerak mempunyai kuasa pengering yang tinggi. Pokok menutup liangnya dan mungkin masih layu selama beberapa jam.
+  - EN: Hot, dry, moving air has high drying power. The plant closes its pores and may still wilt for a few hours.[fao56][grossiord]
+  - BM: Udara yang panas, kering dan bergerak mempunyai kuasa pengering yang tinggi. Pokok menutup liangnya dan mungkin masih layu selama beberapa jam.[fao56][grossiord]
 - [ ] `j.quiz.items.6.0`
   - EN: In marcotting, a ring of bark is removed from a branch. Why do roots form above the cut?
   - BM: Dalam tut, segelang kulit kayu dibuang dari dahan. Mengapa akar tumbuh di atas potongan itu?
@@ -3809,8 +3839,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: The xylem is cut
   - BM: Xilem terputus
 - [ ] `j.quiz.items.6.2`
-  - EN: The bark holds the phloem. Sugar and hormones coming down from the leaves pile up above the ring.
-  - BM: Floem terletak pada kulit kayu. Gula dan hormon yang turun dari daun terkumpul di atas gelang itu.
+  - EN: The bark holds the phloem. Sugar and hormones coming down from the leaves pile up above the ring.[propg][lemoine]
+  - BM: Floem terletak pada kulit kayu. Gula dan hormon yang turun dari daun terkumpul di atas gelang itu.[propg][lemoine]
 - [ ] `j.quiz.items.7.0`
   - EN: A tree is carrying far more fruit than its leaves can feed. What is the result?
   - BM: Sebatang pokok berbuah jauh lebih banyak daripada yang mampu ditampung oleh daunnya. Apakah akibatnya?
@@ -3824,8 +3854,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: More leaves
   - BM: Lebih banyak daun
 - [ ] `j.quiz.items.7.2`
-  - EN: Fruits are sinks that compete for the same sugar supply. Thinning gives fewer, larger fruits.
-  - BM: Buah ialah sinki yang berebut bekalan gula yang sama. Penjarangan memberi buah yang kurang bilangannya tetapi lebih besar.
+  - EN: Fruits are sinks that compete for the same sugar supply. Thinning gives fewer, larger fruits.[lemoine][smith]
+  - BM: Buah ialah sinki yang berebut bekalan gula yang sama. Penjarangan memberi buah yang kurang bilangannya tetapi lebih besar.[lemoine][smith]
 - [ ] `j.quiz.items.8.0`
   - EN: The oldest leaves are yellowing first while the top stays green. Which shortage fits best?
   - BM: Daun paling tua menguning dahulu sedangkan bahagian atas kekal hijau. Kekurangan apa yang paling sepadan?
@@ -3839,8 +3869,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Calcium
   - BM: Kalsium
 - [ ] `j.quiz.items.8.2`
-  - EN: Nitrogen can move, so the plant takes it from old leaves to feed new ones.
-  - BM: Nitrogen boleh bergerak, jadi pokok mengambilnya dari daun tua untuk memberi makan daun baharu.
+  - EN: Nitrogen can move, so the plant takes it from old leaves to feed new ones.[msu2]
+  - BM: Nitrogen boleh bergerak, jadi pokok mengambilnya dari daun tua untuk memberi makan daun baharu.[msu2]
 - [ ] `j.quiz.items.9.0`
   - EN: You apply plenty of nitrogen but potassium is very low. What happens to yield?
   - BM: Anda membubuh banyak nitrogen tetapi kalium sangat rendah. Apa yang berlaku kepada hasil?
@@ -3854,8 +3884,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: It doubles
   - BM: Menjadi dua kali ganda
 - [ ] `j.quiz.items.9.2`
-  - EN: The law of the minimum: the shortest stave sets the level.
-  - BM: Hukum minimum: bilah tong yang paling pendek menentukan parasnya.
+  - EN: The law of the minimum: the shortest stave sets the level.[ploeg]
+  - BM: Hukum minimum: bilah tong yang paling pendek menentukan parasnya.[ploeg]
 - [ ] `j.quiz.items.10.0`
   - EN: Why does one ripe mango speed up the ripening of the others in the box?
   - BM: Mengapa sebiji mangga masak mempercepat pemasakan mangga lain di dalam kotak?
@@ -3869,8 +3899,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: It uses up the oxygen
   - BM: Ia menghabiskan oksigen
 - [ ] `j.quiz.items.10.2`
-  - EN: Ethylene is a gas hormone that switches on ripening.
-  - BM: Etilena ialah hormon berbentuk gas yang menghidupkan proses pemasakan.
+  - EN: Ethylene is a gas hormone that switches on ripening.[openstax][kitinoja]
+  - BM: Etilena ialah hormon berbentuk gas yang menghidupkan proses pemasakan.[openstax][kitinoja]
 - [ ] `j.quiz.items.11.0`
   - EN: Seedlings raised in a dark corner are tall, thin and pale. What went wrong?
   - BM: Anak benih yang dibesarkan di sudut gelap menjadi tinggi, kurus dan pucat. Apa yang tidak kena?
@@ -3884,8 +3914,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Too much fertiliser
   - BM: Terlalu banyak baja
 - [ ] `j.quiz.items.11.2`
-  - EN: Without enough light, seedlings stretch and make little chlorophyll. This is etiolation.
-  - BM: Tanpa cahaya yang cukup, anak benih memanjang dan membuat sedikit klorofil. Inilah etiolasi.
+  - EN: Without enough light, seedlings stretch and make little chlorophyll. This is etiolation.[libreetiol]
+  - BM: Tanpa cahaya yang cukup, anak benih memanjang dan membuat sedikit klorofil. Inilah etiolasi.[libreetiol]
 - [ ] `j.quiz.items.12.0`
   - EN: Pineapple keeps its leaf pores closed in the hot day. When does it take in carbon dioxide?
   - BM: Nanas menutup liang daunnya pada siang yang panas. Bilakah ia mengambil karbon dioksida?
@@ -3899,8 +3929,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Only when it rains
   - BM: Hanya apabila hujan
 - [ ] `j.quiz.items.12.2`
-  - EN: Pineapple is a CAM crop. It opens its pores at night and stores the carbon dioxide as an acid for use in daylight.
-  - BM: Nanas ialah tanaman CAM. Ia membuka liangnya pada waktu malam dan menyimpan karbon dioksida sebagai asid untuk digunakan pada waktu siang.
+  - EN: Pineapple is a CAM crop. It opens its pores at night and stores the carbon dioxide as an acid for use in daylight.[openstax8][ming]
+  - BM: Nanas ialah tanaman CAM. Ia membuka liangnya pada waktu malam dan menyimpan karbon dioksida sebagai asid untuk digunakan pada waktu siang.[openstax8][ming]
 - [ ] `j.quiz.items.13.0`
   - EN: The soil salinity in a rice field is 7 dS/m. Using the salt calculator, about what yield should you expect?
   - BM: Kemasinan tanah di sebuah sawah ialah 7 dS/m. Dengan kalkulator garam, kira-kira berapakah hasil yang dijangka?
@@ -3914,8 +3944,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: No loss at all
   - BM: Tiada kerugian langsung
 - [ ] `j.quiz.items.13.2`
-  - EN: Rice tolerates about 3 dS/m, then loses about 12% for each extra unit: 100 − 12 × (7 − 3) ≈ 52%.
-  - BM: Padi tahan kira-kira 3 dS/m, kemudian kehilangan kira-kira 12% bagi setiap unit tambahan: 100 − 12 × (7 − 3) ≈ 52%.
+  - EN: Rice tolerates about 3 dS/m, then loses about 12% for each extra unit: 100 − 12 × (7 − 3) ≈ 52%.[maas][fao29]
+  - BM: Padi tahan kira-kira 3 dS/m, kemudian kehilangan kira-kira 12% bagi setiap unit tambahan: 100 − 12 × (7 − 3) ≈ 52%.[maas][fao29]
 - [ ] `j.quiz.items.14.0`
   - EN: You pinch out the shoot tip of a chilli plant. Why does it become bushier?
   - BM: Anda mencantas pucuk pokok cili. Mengapakah pokok itu menjadi lebih rimbun?
@@ -3929,8 +3959,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Ethylene builds up in the stem
   - BM: Etilena terkumpul di dalam batang
 - [ ] `j.quiz.items.14.2`
-  - EN: The shoot tip makes auxin that keeps side buds asleep. Removing it lets them grow.
-  - BM: Pucuk menghasilkan auksin yang memastikan tunas sisi terus tidur. Membuangnya membolehkan tunas sisi tumbuh.
+  - EN: The shoot tip makes auxin that keeps side buds asleep. Removing it lets them grow.[openstax]
+  - BM: Pucuk menghasilkan auksin yang memastikan tunas sisi terus tidur. Membuangnya membolehkan tunas sisi tumbuh.[openstax]
 - [ ] `j.quiz.items.15.0`
   - EN: You sow tiny sawi seeds 5 cm deep. Few come up. Why?
   - BM: Anda menyemai biji sawi yang halus sedalam 5 cm. Sedikit sahaja yang tumbuh. Mengapa?
@@ -3944,8 +3974,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: The soil is too warm at that depth
   - BM: Tanah terlalu hangat pada kedalaman itu
 - [ ] `j.quiz.items.15.2`
-  - EN: Small seeds carry little food, so sow them near the surface.
-  - BM: Biji kecil membawa sedikit makanan, jadi semai dekat permukaan.
+  - EN: Small seeds carry little food, so sow them near the surface.[openstax322][ncsudeep]
+  - BM: Biji kecil membawa sedikit makanan, jadi semai dekat permukaan.[openstax322][ncsudeep]
 - [ ] `j.quiz.items.16.0`
   - EN: Maize seed sits in a waterlogged field for a week and rots. Why?
   - BM: Biji jagung terendam di ladang bertakung air selama seminggu dan reput. Mengapa?
@@ -3959,8 +3989,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: The soil was too warm
   - BM: Tanah terlalu hangat
 - [ ] `j.quiz.items.16.2`
-  - EN: Most seeds cannot germinate without oxygen. Rice is the main exception.
-  - BM: Kebanyakan biji tidak boleh bercambah tanpa oksigen. Padi ialah pengecualian utama.
+  - EN: Most seeds cannot germinate without oxygen. Rice is the main exception.[magneschi]
+  - BM: Kebanyakan biji tidak boleh bercambah tanpa oksigen. Padi ialah pengecualian utama.[magneschi]
 - [ ] `j.quiz.items.17.0`
   - EN: Only 35 of 50 seeds sprouted in your paper-towel test. What should you do?
   - BM: Hanya 35 daripada 50 biji bercambah dalam ujian tuala kertas anda. Apa yang patut dibuat?
@@ -3974,8 +4004,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Sow more: divide the normal rate by 0.70
   - BM: Semai lebih: bahagikan kadar biasa dengan 0.70
 - [ ] `j.quiz.items.17.2`
-  - EN: 35 of 50 is 70%. Below 85%, divide the normal seeding rate by the germination rate.
-  - BM: 35 daripada 50 ialah 70%. Jika kurang daripada 85%, bahagikan kadar semaian biasa dengan kadar percambahan.
+  - EN: 35 of 50 is 70%. Below 85%, divide the normal seeding rate by the germination rate.[uaexgerm]
+  - BM: 35 daripada 50 ialah 70%. Jika kurang daripada 85%, bahagikan kadar semaian biasa dengan kadar percambahan.[uaexgerm]
 - [ ] `j.quiz.items.18.0`
   - EN: Which part of a flower makes pollen?
   - BM: Bahagian bunga yang manakah menghasilkan debunga?
@@ -3989,8 +4019,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: The sepal
   - BM: Sepal
 - [ ] `j.quiz.items.18.2`
-  - EN: Pollen forms in the anthers, held up on the filaments of the stamens.
-  - BM: Debunga terbentuk dalam anter, yang disokong oleh filamen stamen.
+  - EN: Pollen forms in the anthers, held up on the filaments of the stamens.[openstax321]
+  - BM: Debunga terbentuk dalam anter, yang disokong oleh filamen stamen.[openstax321]
 - [ ] `j.quiz.items.19.0`
   - EN: A mushroom grows on a rotting log. Is it a plant?
   - BM: Sekuntum cendawan tumbuh pada kayu reput. Adakah ia tumbuhan?
@@ -4004,8 +4034,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: No: fungi have no chlorophyll and are closer to animals
   - BM: Tidak: kulat tiada klorofil dan lebih rapat dengan haiwan
 - [ ] `j.quiz.items.19.2`
-  - EN: Fungi cannot photosynthesise; they absorb food and have cell walls of chitin.
-  - BM: Kulat tidak dapat berfotosintesis; ia menyerap makanan dan dinding selnya daripada kitin.
+  - EN: Fungi cannot photosynthesise; they absorb food and have cell walls of chitin.[openstax241]
+  - BM: Kulat tidak dapat berfotosintesis; ia menyerap makanan dan dinding selnya daripada kitin.[openstax241]
 - [ ] `j.quiz.items.20.0`
   - EN: A leaf blade split into three separate leaflets is called…
   - BM: Helaian daun yang terbahagi kepada tiga anak daun berasingan dipanggil…
@@ -4019,8 +4049,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: a linear leaf
   - BM: daun linear
 - [ ] `j.quiz.items.20.2`
-  - EN: Trifoliate means three leaflets. Cordate is heart-shaped; linear is long and narrow.
-  - BM: Trifoliat bermaksud tiga anak daun. Kordat berbentuk jantung; linear panjang dan sempit.
+  - EN: Trifoliate means three leaflets. Cordate is heart-shaped; linear is long and narrow.[ufgloss]
+  - BM: Trifoliat bermaksud tiga anak daun. Kordat berbentuk jantung; linear panjang dan sempit.[ufgloss]
 - [ ] `j.quiz.items.21.0`
   - EN: Which tissue lets a durian trunk grow thicker every year?
   - BM: Tisu manakah yang membolehkan batang durian menebal setiap tahun?
@@ -4034,8 +4064,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: The epidermis
   - BM: Epidermis
 - [ ] `j.quiz.items.21.2`
-  - EN: Lateral meristems make stems thicker. Apical meristems make them longer.
-  - BM: Meristem sisi menebalkan batang. Meristem apeks memanjangkannya.
+  - EN: Lateral meristems make stems thicker. Apical meristems make them longer.[openstax302]
+  - BM: Meristem sisi menebalkan batang. Meristem apeks memanjangkannya.[openstax302]
 - [ ] `j.quiz.items.22.0`
   - EN: In photosynthesis, where does the oxygen given off come from?
   - BM: Dalam fotosintesis, dari manakah datangnya oksigen yang dibebaskan?
@@ -4049,8 +4079,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Water split in the light-dependent reactions
   - BM: Air yang dipecahkan dalam tindak balas cahaya
 - [ ] `j.quiz.items.22.2`
-  - EN: Light energy splits water in the thylakoids, and oxygen is released.
-  - BM: Tenaga cahaya memecahkan air dalam tilakoid, dan oksigen dibebaskan.
+  - EN: Light energy splits water in the thylakoids, and oxygen is released.[openstax81][openstax82]
+  - BM: Tenaga cahaya memecahkan air dalam tilakoid, dan oksigen dibebaskan.[openstax81][openstax82]
 - [ ] `j.quiz.items.23.0`
   - EN: On a cool, humid morning there are drops of water along the edges of a crop's leaves, though it did not rain. What pushed them out?
   - BM: Pada pagi yang sejuk dan lembap, terdapat titisan air di sepanjang tepi daun tanaman walaupun tidak hujan. Apakah yang menolaknya keluar?
@@ -4064,8 +4094,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: Capillary action
   - BM: Tindakan kapilari
 - [ ] `j.quiz.items.23.2`
-  - EN: In cool, humid conditions root pressure can push water up faster than the leaves lose it, forcing drops out at the leaf edges.
-  - BM: Dalam keadaan sejuk dan lembap, tekanan akar menolak air naik lebih cepat daripada yang hilang dari daun, lalu titisan keluar di tepi daun.
+  - EN: In cool, humid conditions root pressure can push water up faster than the leaves lose it, forcing drops out at the leaf edges.[librewater]
+  - BM: Dalam keadaan sejuk dan lembap, tekanan akar menolak air naik lebih cepat daripada yang hilang dari daun, lalu titisan keluar di tepi daun.[librewater]
 - [ ] `j.quiz.items.24.0`
   - EN: Bean seed leaves come up above the soil; maize seed leaves stay below. This is…
   - BM: Kotiledon kacang muncul di atas tanah; kotiledon jagung kekal di bawah. Ini ialah…
@@ -4079,8 +4109,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: self- and cross-pollination
   - BM: pendebungaan sendiri dan kacuk
 - [ ] `j.quiz.items.24.2`
-  - EN: Epigeal: seed leaves lifted above the soil. Hypogeal: they stay below.
-  - BM: Epigeal: kotiledon diangkat ke atas tanah. Hipogeal: kotiledon kekal di bawah.
+  - EN: Epigeal: seed leaves lifted above the soil. Hypogeal: they stay below.[libregerm]
+  - BM: Epigeal: kotiledon diangkat ke atas tanah. Hipogeal: kotiledon kekal di bawah.[libregerm]
 - [ ] `j.quiz.items.25.0`
   - EN: A field stays waterlogged for days. Why do the roots start to struggle?
   - BM: Sebidang ladang bertakung air selama beberapa hari. Mengapa akar mula menghadapi masalah?
@@ -4094,8 +4124,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: The water is too cold to drink
   - BM: Air terlalu sejuk untuk diminum
 - [ ] `j.quiz.items.25.2`
-  - EN: Roots respire too. In waterlogged soil they run short of oxygen and fall back on a far less efficient way of getting energy.
-  - BM: Akar juga berespirasi. Dalam tanah bertakung air, akar kekurangan oksigen dan terpaksa menggunakan cara yang jauh kurang cekap untuk mendapatkan tenaga.
+  - EN: Roots respire too. In waterlogged soil they run short of oxygen and fall back on a far less efficient way of getting energy.[bailey]
+  - BM: Akar juga berespirasi. Dalam tanah bertakung air, akar kekurangan oksigen dan terpaksa menggunakan cara yang jauh kurang cekap untuk mendapatkan tenaga.[bailey]
 - [ ] `j.quiz.items.26.0`
   - EN: A dry spell begins. What is one of the crop's first responses?
   - BM: Musim kering bermula. Apakah salah satu tindak balas pertama tanaman?
@@ -4109,8 +4139,8 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: It flowers at once
   - BM: Terus berbunga
 - [ ] `j.quiz.items.26.2`
-  - EN: Closing the pores saves water but cuts food-making, so growth slows before leaves wilt.
-  - BM: Menutup liang menjimatkan air tetapi mengurangkan pembuatan makanan, jadi pertumbuhan menjadi perlahan sebelum daun layu.
+  - EN: Closing the pores saves water but cuts food-making, so growth slows before leaves wilt.[chaves]
+  - BM: Menutup liang menjimatkan air tetapi mengurangkan pembuatan makanan, jadi pertumbuhan menjadi perlahan sebelum daun layu.[chaves]
 
 ### Go deeper panels (findings from the research)
 

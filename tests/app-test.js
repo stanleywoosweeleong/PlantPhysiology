@@ -135,6 +135,21 @@ const views = p => p.evaluate(() => [...document.querySelectorAll("section.view"
     await c.close();
   }
 
+  /* text size: three steps, remembered after a reload; quiz explanations carry citations; version line shows */
+  {
+    const p = await page(b, "en", "water", { http: true });
+    const fs = () => p.evaluate(() => parseFloat(getComputedStyle(document.querySelector("#view-water .lede")).fontSize));
+    const a = await fs(); await p.click("#sizeBtn"); const b2 = await fs(); await p.click("#sizeBtn"); const c2 = await fs();
+    await p.waitForTimeout(300); await p.reload(); await p.waitForTimeout(300);
+    check("text size grows in steps and is remembered", b2 > a && c2 > b2 && Math.abs((await fs()) - c2) < 0.5, [a, b2, c2].join(" "));
+    await p.click("#sizeBtn");
+    await p.evaluate(() => location.hash = "quiz"); await p.waitForTimeout(200); await p.click("#quiz .q button");
+    check("quiz explanations carry a citation", !!(await p.$("#quiz .q p a.cite")));
+    await p.evaluate(() => location.hash = "sources"); await p.waitForTimeout(200);
+    check("Sources page shows the version and the teacher's guide link", /[0-9a-f]{7}/.test(await p.textContent("#ab-ver")) && (await p.getAttribute("#ab-guide", "href")).includes("teacher-guide"));
+    await p.context().close();
+  }
+
   /* a double tap on Next moves one lesson, not two, and the page cannot be double-tap zoomed */
   {
     const p = await page(b, "en", "water");

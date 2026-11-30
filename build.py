@@ -44,14 +44,26 @@ for lang in LANGS:
 template = (root / "src" / "template.html").read_text(encoding="utf-8")
 js = (root / "src" / "app.js").read_text(encoding="utf-8")
 data = json.dumps(packs, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-body = f"{template.rstrip()}\n\n<script>\nconst PACKS={data};\n{js}</script>\n"
+
+# version stamp: a short id from the content, and the date the content last changed. The date only moves when
+# the content does, so rebuilding unchanged content gives the same index.html (no needless "new version" toast).
+import hashlib, datetime
+cid = hashlib.sha256((template + js + data).encode("utf-8")).hexdigest()[:7]
+stamp_file = root / "src" / "build-stamp.json"
+stamp = json.loads(stamp_file.read_text(encoding="utf-8")) if stamp_file.exists() else {}
+if stamp.get("id") != cid:
+    stamp = {"id": cid, "date": datetime.date.today().isoformat()}
+    stamp_file.write_text(json.dumps(stamp) + "\n", encoding="utf-8")
+build = json.dumps(stamp)
+
+body = f"{template.rstrip()}\n\n<script>\nconst PACKS={data};\nconst BUILD={build};\n{js}</script>\n"
 (root / "src" / "app.html").write_text(body, encoding="utf-8")
 
 head = (
     '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
     '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
     '<meta name="description" content="Plant science lessons for farmers, with interactive tools, in English, Chinese and Malay. Works offline.">\n'
-    '<meta name="theme-color" content="#2c7a27" media="(prefers-color-scheme: light)">\n'
+    '<meta name="theme-color" content="#266b22" media="(prefers-color-scheme: light)">\n'
     '<meta name="theme-color" content="#172014" media="(prefers-color-scheme: dark)">\n'
     '<link rel="manifest" href="manifest.webmanifest">\n'
     '<link rel="icon" type="image/png" href="icons/favicon-64.png">\n'
@@ -62,5 +74,12 @@ head = (
     "<style>body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>\n"
     "</head>\n<body>\n"
 )
-(root / "index.html").write_text(head + body + "</body>\n</html>\n", encoding="utf-8")
+# the live site uses its own copies of the two web fonts (cached for offline use by sw.js);
+# the single-file preview keeps loading them from Google Fonts
+GOOGLE = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Source+Sans+3:wght@400;600;700&display=swap">'
+LOCAL = ('<link rel="preload" href="fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>\n'
+         '<style>@font-face{font-family:"Fredoka";font-style:normal;font-weight:300 700;font-display:swap;src:url(fonts/fredoka-latin.woff2) format("woff2")}'
+         '@font-face{font-family:"Source Sans 3";font-style:normal;font-weight:200 900;font-display:swap;src:url(fonts/source-sans-3-latin.woff2) format("woff2")}</style>')
+assert body.count(GOOGLE) == 1, "font link not found in template"
+(root / "index.html").write_text(head + body.replace(GOOGLE, LOCAL) + "</body>\n</html>\n", encoding="utf-8")
 print(f"built src/app.html and index.html ({len(body) // 1024} KB)")

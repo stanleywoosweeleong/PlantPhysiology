@@ -1,6 +1,6 @@
 # Chinese (Simplified) translation review checklist
 
-For the reviewer of the Chinese (Simplified) text in **Crop Physiology**. It covers all 1352 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Chinese (Simplified) text in **Crop Physiology**. It covers all 1362 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *摘要：这份清单供中文审稿人使用。每一项都并列英文原文和目前的中文译文。确认无误就打勾；需要修改的，请把正确的写法写在下面。请先处理“关键术语”和“与安全有关的建议”。*
 
@@ -745,6 +745,36 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
 - [ ] `j.ui.listenResume`
   - EN: Resume reading
   - 中文: 继续朗读
+- [ ] `j.ui.textSize`
+  - EN: Text size
+  - 中文: 字体大小
+- [ ] `j.ui.sizes.0`
+  - EN: Normal
+  - 中文: 标准
+- [ ] `j.ui.sizes.1`
+  - EN: Large
+  - 中文: 大
+- [ ] `j.ui.sizes.2`
+  - EN: Extra large
+  - 中文: 特大
+- [ ] `j.ui.textSizeNow`
+  - EN: Text size: {s}
+  - 中文: 字体大小：{s}
+- [ ] `j.ui.aboutTitle`
+  - EN: About this app
+  - 中文: 关于这个应用
+- [ ] `j.ui.version`
+  - EN: Version {id} · content last updated {date}
+  - 中文: 版本 {id} · 内容最后更新于 {date}
+- [ ] `j.ui.guide`
+  - EN: Teacher's guide
+  - 中文: 教师指南
+- [ ] `j.ui.guideNote`
+  - EN: (opens on GitHub, in English)
+  - 中文: （在 GitHub 上打开，英文版）
+- [ ] `j.ui.forTeachers`
+  - EN: For teachers:
+  - 中文: 给老师：
 - [ ] `j.views.0.0` · *label*
   - EN: Start
   - 中文: 开始
@@ -3707,8 +3737,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: Durian has fibrous roots
   - 中文: 榴梿长的是须根
 - [ ] `j.quiz.items.0.2`
-  - EN: A graft joins where the cambium of the two pieces meets. Monocots such as palms have no cambium.
-  - 中文: 嫁接是在两段枝条的形成层相接的地方愈合的。棕榈这类单子叶植物没有形成层。
+  - EN: A graft joins where the cambium of the two pieces meets. Monocots such as palms have no cambium.[umn_graft][broschat_palm]
+  - 中文: 嫁接是在两段枝条的形成层相接的地方愈合的。棕榈这类单子叶植物没有形成层。[umn_graft][broschat_palm]
 - [ ] `j.quiz.items.1.0`
   - EN: A leaf in full midday sun is already 'full' of light. What is most likely to raise its food-making now?
   - 中文: 正午全日照下的一片叶子，光已经“吃饱”了。这时最可能提高它制造养料的做法是什么？
@@ -3722,8 +3752,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: Removing neighbouring plants
   - 中文: 拔掉旁边的植株
 - [ ] `j.quiz.items.1.2`
-  - EN: Once light is no longer the limit, another factor sets the pace.
-  - 中文: 一旦光不再是限制，就由另一个因素决定快慢。
+  - EN: Once light is no longer the limit, another factor sets the pace.[osuenv]
+  - 中文: 一旦光不再是限制，就由另一个因素决定快慢。[osuenv]
 - [ ] `j.quiz.items.2.0`
   - EN: Which crop keeps working best in strong sun and heat?
   - 中文: 哪种作物在烈日和高温下工作得最好？
@@ -3737,8 +3767,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: Maize (C4)
   - 中文: 玉米 (C4)
 - [ ] `j.quiz.items.2.2`
-  - EN: C4 crops concentrate carbon dioxide in the leaf, which suits heat and bright light.
-  - 中文: C4作物把二氧化碳浓缩在叶片里，适合高温和强光。
+  - EN: C4 crops concentrate carbon dioxide in the leaf, which suits heat and bright light.[sage][ehleringer]
+  - 中文: C4作物把二氧化碳浓缩在叶片里，适合高温和强光。[sage][ehleringer]
 - [ ] `j.quiz.items.3.0`
   - EN: In the sugar-budget model in Lesson 3, the night gets warmer and everything else stays the same. What happens to the sugar kept for growth?
   - 中文: 在第 3 课的糖分收支模型里，夜里变暖，其他条件都不变。留给生长的糖会怎样？
@@ -3752,8 +3782,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: It stays the same
   - 中文: 不变
 - [ ] `j.quiz.items.3.2`
-  - EN: In the model, respiration speeds up with warmth, so more sugar is burned overnight. In real fields other effects also play a part.
-  - 中文: 在这个模型里，呼吸作用随着变暖而加快，所以夜里烧掉的糖更多。在真实的田里，还有其他因素也会起作用。
+  - EN: In the model, respiration speeds up with warmth, so more sugar is burned overnight. In real fields other effects also play a part.[atkin]
+  - 中文: 在这个模型里，呼吸作用随着变暖而加快，所以夜里烧掉的糖更多。在真实的田里，还有其他因素也会起作用。[atkin]
 - [ ] `j.quiz.items.4.0`
   - EN: A farmer drops a handful of fertiliser right at the base of a seedling. Next day it has wilted. Why?
   - 中文: 一位农民把一把肥料直接撒在幼苗根部。第二天幼苗萎蔫了。为什么？
@@ -3767,8 +3797,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: The seedling grew too fast
   - 中文: 幼苗长得太快
 - [ ] `j.quiz.items.4.2`
-  - EN: Water moves towards the more concentrated side. A very strong fertiliser solution draws water out of root cells.
-  - 中文: 水流向浓度较高的一边。很浓的肥料溶液会把水从根细胞里吸出来。
+  - EN: Water moves towards the more concentrated side. A very strong fertiliser solution draws water out of root cells.[openstax305][fao29]
+  - 中文: 水流向浓度较高的一边。很浓的肥料溶液会把水从根细胞里吸出来。[openstax305][fao29]
 - [ ] `j.quiz.items.5.0`
   - EN: The soil is moist, but at 2 pm on a hot, dry, windy day the crop wilts. Why?
   - 中文: 土壤是湿润的，但在又热又干又有风的下午 2 点，作物萎蔫了。为什么？
@@ -3782,8 +3812,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: The crop needs nitrogen
   - 中文: 作物需要氮
 - [ ] `j.quiz.items.5.2`
-  - EN: Hot, dry, moving air has high drying power. The plant closes its pores and may still wilt for a few hours.
-  - 中文: 又热又干、流动的空气干燥力很高。植物会关闭气孔，但仍可能萎蔫几个小时。
+  - EN: Hot, dry, moving air has high drying power. The plant closes its pores and may still wilt for a few hours.[fao56][grossiord]
+  - 中文: 又热又干、流动的空气干燥力很高。植物会关闭气孔，但仍可能萎蔫几个小时。[fao56][grossiord]
 - [ ] `j.quiz.items.6.0`
   - EN: In marcotting, a ring of bark is removed from a branch. Why do roots form above the cut?
   - 中文: 高空压条时，要从枝条上剥掉一圈树皮。为什么根会长在切口上方？
@@ -3797,8 +3827,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: The xylem is cut
   - 中文: 木质部被切断了
 - [ ] `j.quiz.items.6.2`
-  - EN: The bark holds the phloem. Sugar and hormones coming down from the leaves pile up above the ring.
-  - 中文: 韧皮部在树皮里。从叶片往下运的糖和激素堆积在环剥处的上方。
+  - EN: The bark holds the phloem. Sugar and hormones coming down from the leaves pile up above the ring.[propg][lemoine]
+  - 中文: 韧皮部在树皮里。从叶片往下运的糖和激素堆积在环剥处的上方。[propg][lemoine]
 - [ ] `j.quiz.items.7.0`
   - EN: A tree is carrying far more fruit than its leaves can feed. What is the result?
   - 中文: 一棵树结的果远远超过叶片能养活的数量。结果会怎样？
@@ -3812,8 +3842,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: More leaves
   - 中文: 长出更多叶子
 - [ ] `j.quiz.items.7.2`
-  - EN: Fruits are sinks that compete for the same sugar supply. Thinning gives fewer, larger fruits.
-  - 中文: 果实是库，争夺同一份糖的供应。疏果之后，果实少一些，但个头更大。
+  - EN: Fruits are sinks that compete for the same sugar supply. Thinning gives fewer, larger fruits.[lemoine][smith]
+  - 中文: 果实是库，争夺同一份糖的供应。疏果之后，果实少一些，但个头更大。[lemoine][smith]
 - [ ] `j.quiz.items.8.0`
   - EN: The oldest leaves are yellowing first while the top stays green. Which shortage fits best?
   - 中文: 最老的叶片先发黄，顶部还是绿的。最符合哪一种养分不足？
@@ -3827,8 +3857,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: Calcium
   - 中文: 钙
 - [ ] `j.quiz.items.8.2`
-  - EN: Nitrogen can move, so the plant takes it from old leaves to feed new ones.
-  - 中文: 氮能移动，所以植物从老叶抽走氮去供应新叶。
+  - EN: Nitrogen can move, so the plant takes it from old leaves to feed new ones.[msu2]
+  - 中文: 氮能移动，所以植物从老叶抽走氮去供应新叶。[msu2]
 - [ ] `j.quiz.items.9.0`
   - EN: You apply plenty of nitrogen but potassium is very low. What happens to yield?
   - 中文: 您施了很多氮，但钾非常低。产量会怎样？
@@ -3842,8 +3872,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: It doubles
   - 中文: 增加一倍
 - [ ] `j.quiz.items.9.2`
-  - EN: The law of the minimum: the shortest stave sets the level.
-  - 中文: 最小养分律：最短的木板决定水位。
+  - EN: The law of the minimum: the shortest stave sets the level.[ploeg]
+  - 中文: 最小养分律：最短的木板决定水位。[ploeg]
 - [ ] `j.quiz.items.10.0`
   - EN: Why does one ripe mango speed up the ripening of the others in the box?
   - 中文: 为什么一个熟芒果会让箱子里其他芒果熟得更快？
@@ -3857,8 +3887,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: It uses up the oxygen
   - 中文: 它把氧气用光了
 - [ ] `j.quiz.items.10.2`
-  - EN: Ethylene is a gas hormone that switches on ripening.
-  - 中文: 乙烯是一种气体激素，能启动成熟。
+  - EN: Ethylene is a gas hormone that switches on ripening.[openstax][kitinoja]
+  - 中文: 乙烯是一种气体激素，能启动成熟。[openstax][kitinoja]
 - [ ] `j.quiz.items.11.0`
   - EN: Seedlings raised in a dark corner are tall, thin and pale. What went wrong?
   - 中文: 在阴暗角落里育出的幼苗又高又细又淡。哪里出了问题？
@@ -3872,8 +3902,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: Too much fertiliser
   - 中文: 肥料太多
 - [ ] `j.quiz.items.11.2`
-  - EN: Without enough light, seedlings stretch and make little chlorophyll. This is etiolation.
-  - 中文: 光不够时，幼苗会拼命伸长，叶绿素也造得很少。这就是黄化。
+  - EN: Without enough light, seedlings stretch and make little chlorophyll. This is etiolation.[libreetiol]
+  - 中文: 光不够时，幼苗会拼命伸长，叶绿素也造得很少。这就是黄化。[libreetiol]
 - [ ] `j.quiz.items.12.0`
   - EN: Pineapple keeps its leaf pores closed in the hot day. When does it take in carbon dioxide?
   - 中文: 黄梨在炎热的白天关着叶片气孔。它什么时候吸收二氧化碳？
@@ -3887,8 +3917,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: Only when it rains
   - 中文: 只有下雨时
 - [ ] `j.quiz.items.12.2`
-  - EN: Pineapple is a CAM crop. It opens its pores at night and stores the carbon dioxide as an acid for use in daylight.
-  - 中文: 黄梨是 CAM 作物。它在夜里打开气孔，把二氧化碳以酸的形式储存起来，留到白天使用。
+  - EN: Pineapple is a CAM crop. It opens its pores at night and stores the carbon dioxide as an acid for use in daylight.[openstax8][ming]
+  - 中文: 黄梨是 CAM 作物。它在夜里打开气孔，把二氧化碳以酸的形式储存起来，留到白天使用。[openstax8][ming]
 - [ ] `j.quiz.items.13.0`
   - EN: The soil salinity in a rice field is 7 dS/m. Using the salt calculator, about what yield should you expect?
   - 中文: 一块稻田的土壤盐度是 7 dS/m。用盐分计算器估算，大约会有多少产量？
@@ -3902,8 +3932,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: No loss at all
   - 中文: 完全不减产
 - [ ] `j.quiz.items.13.2`
-  - EN: Rice tolerates about 3 dS/m, then loses about 12% for each extra unit: 100 − 12 × (7 − 3) ≈ 52%.
-  - 中文: 水稻能耐受大约 3 dS/m，之后每多 1 个单位减产约 12%：100 − 12 × (7 − 3) ≈ 52%。
+  - EN: Rice tolerates about 3 dS/m, then loses about 12% for each extra unit: 100 − 12 × (7 − 3) ≈ 52%.[maas][fao29]
+  - 中文: 水稻能耐受大约 3 dS/m，之后每多 1 个单位减产约 12%：100 − 12 × (7 − 3) ≈ 52%。[maas][fao29]
 - [ ] `j.quiz.items.14.0`
   - EN: You pinch out the shoot tip of a chilli plant. Why does it become bushier?
   - 中文: 您把辣椒的顶芽摘掉。为什么植株会长得更茂密？
@@ -3917,8 +3947,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: Ethylene builds up in the stem
   - 中文: 乙烯在茎里积累
 - [ ] `j.quiz.items.14.2`
-  - EN: The shoot tip makes auxin that keeps side buds asleep. Removing it lets them grow.
-  - 中文: 顶芽制造的生长素让侧芽保持休眠。摘掉顶芽，侧芽就能生长。
+  - EN: The shoot tip makes auxin that keeps side buds asleep. Removing it lets them grow.[openstax]
+  - 中文: 顶芽制造的生长素让侧芽保持休眠。摘掉顶芽，侧芽就能生长。[openstax]
 - [ ] `j.quiz.items.15.0`
   - EN: You sow tiny sawi seeds 5 cm deep. Few come up. Why?
   - 中文: 你把细小的菜心种子播到 5 厘米深，结果很少出苗。为什么？
@@ -3932,8 +3962,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: The soil is too warm at that depth
   - 中文: 那个深度的土太暖了
 - [ ] `j.quiz.items.15.2`
-  - EN: Small seeds carry little food, so sow them near the surface.
-  - 中文: 小粒种子带的养料少，所以要播在接近土表的地方。
+  - EN: Small seeds carry little food, so sow them near the surface.[openstax322][ncsudeep]
+  - 中文: 小粒种子带的养料少，所以要播在接近土表的地方。[openstax322][ncsudeep]
 - [ ] `j.quiz.items.16.0`
   - EN: Maize seed sits in a waterlogged field for a week and rots. Why?
   - 中文: 玉米种子在积水的田里泡了一个星期，烂掉了。为什么？
@@ -3947,8 +3977,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: The soil was too warm
   - 中文: 土壤太暖了
 - [ ] `j.quiz.items.16.2`
-  - EN: Most seeds cannot germinate without oxygen. Rice is the main exception.
-  - 中文: 大多数种子没有氧气就不能发芽。水稻是主要的例外。
+  - EN: Most seeds cannot germinate without oxygen. Rice is the main exception.[magneschi]
+  - 中文: 大多数种子没有氧气就不能发芽。水稻是主要的例外。[magneschi]
 - [ ] `j.quiz.items.17.0`
   - EN: Only 35 of 50 seeds sprouted in your paper-towel test. What should you do?
   - 中文: 纸巾发芽测试里，50 粒种子只有 35 粒发芽。你该怎么做？
@@ -3962,8 +3992,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: Sow more: divide the normal rate by 0.70
   - 中文: 多播一些：把平常的播种量除以 0.70
 - [ ] `j.quiz.items.17.2`
-  - EN: 35 of 50 is 70%. Below 85%, divide the normal seeding rate by the germination rate.
-  - 中文: 50 粒发了 35 粒，就是 70%。低于 85% 时，把平常的播种量除以发芽率。
+  - EN: 35 of 50 is 70%. Below 85%, divide the normal seeding rate by the germination rate.[uaexgerm]
+  - 中文: 50 粒发了 35 粒，就是 70%。低于 85% 时，把平常的播种量除以发芽率。[uaexgerm]
 - [ ] `j.quiz.items.18.0`
   - EN: Which part of a flower makes pollen?
   - 中文: 花的哪个部分制造花粉？
@@ -3977,8 +4007,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: The sepal
   - 中文: 萼片
 - [ ] `j.quiz.items.18.2`
-  - EN: Pollen forms in the anthers, held up on the filaments of the stamens.
-  - 中文: 花粉在花药里形成，花药由雄蕊的花丝撑着。
+  - EN: Pollen forms in the anthers, held up on the filaments of the stamens.[openstax321]
+  - 中文: 花粉在花药里形成，花药由雄蕊的花丝撑着。[openstax321]
 - [ ] `j.quiz.items.19.0`
   - EN: A mushroom grows on a rotting log. Is it a plant?
   - 中文: 烂木头上长出一朵蘑菇。它是植物吗？
@@ -3992,8 +4022,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: No: fungi have no chlorophyll and are closer to animals
   - 中文: 不是：真菌没有叶绿素，和动物的关系更近
 - [ ] `j.quiz.items.19.2`
-  - EN: Fungi cannot photosynthesise; they absorb food and have cell walls of chitin.
-  - 中文: 真菌不能进行光合作用，它们靠吸收取得养料，细胞壁由几丁质构成。
+  - EN: Fungi cannot photosynthesise; they absorb food and have cell walls of chitin.[openstax241]
+  - 中文: 真菌不能进行光合作用，它们靠吸收取得养料，细胞壁由几丁质构成。[openstax241]
 - [ ] `j.quiz.items.20.0`
   - EN: A leaf blade split into three separate leaflets is called…
   - 中文: 叶片分成三片独立的小叶，这种叶叫……
@@ -4007,8 +4037,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: a linear leaf
   - 中文: 线形叶
 - [ ] `j.quiz.items.20.2`
-  - EN: Trifoliate means three leaflets. Cordate is heart-shaped; linear is long and narrow.
-  - 中文: 三出指三片小叶。心形像心脏，线形是细长的。
+  - EN: Trifoliate means three leaflets. Cordate is heart-shaped; linear is long and narrow.[ufgloss]
+  - 中文: 三出指三片小叶。心形像心脏，线形是细长的。[ufgloss]
 - [ ] `j.quiz.items.21.0`
   - EN: Which tissue lets a durian trunk grow thicker every year?
   - 中文: 哪种组织让榴梿树干年年变粗？
@@ -4022,8 +4052,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: The epidermis
   - 中文: 表皮
 - [ ] `j.quiz.items.21.2`
-  - EN: Lateral meristems make stems thicker. Apical meristems make them longer.
-  - 中文: 侧生分生组织让茎变粗，顶端分生组织让茎变长。
+  - EN: Lateral meristems make stems thicker. Apical meristems make them longer.[openstax302]
+  - 中文: 侧生分生组织让茎变粗，顶端分生组织让茎变长。[openstax302]
 - [ ] `j.quiz.items.22.0`
   - EN: In photosynthesis, where does the oxygen given off come from?
   - 中文: 光合作用放出的氧气来自哪里？
@@ -4037,8 +4067,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: Water split in the light-dependent reactions
   - 中文: 在光反应中被分解的水
 - [ ] `j.quiz.items.22.2`
-  - EN: Light energy splits water in the thylakoids, and oxygen is released.
-  - 中文: 光能在类囊体里把水分解，放出氧气。
+  - EN: Light energy splits water in the thylakoids, and oxygen is released.[openstax81][openstax82]
+  - 中文: 光能在类囊体里把水分解，放出氧气。[openstax81][openstax82]
 - [ ] `j.quiz.items.23.0`
   - EN: On a cool, humid morning there are drops of water along the edges of a crop's leaves, though it did not rain. What pushed them out?
   - 中文: 凉爽潮湿的早晨，作物叶缘有一排水滴，可是并没有下雨。是什么把水挤出来的？
@@ -4052,8 +4082,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: Capillary action
   - 中文: 毛细作用
 - [ ] `j.quiz.items.23.2`
-  - EN: In cool, humid conditions root pressure can push water up faster than the leaves lose it, forcing drops out at the leaf edges.
-  - 中文: 在凉爽潮湿时，根压把水往上推得比叶片散失得快，水滴就从叶缘被挤出来。
+  - EN: In cool, humid conditions root pressure can push water up faster than the leaves lose it, forcing drops out at the leaf edges.[librewater]
+  - 中文: 在凉爽潮湿时，根压把水往上推得比叶片散失得快，水滴就从叶缘被挤出来。[librewater]
 - [ ] `j.quiz.items.24.0`
   - EN: Bean seed leaves come up above the soil; maize seed leaves stay below. This is…
   - 中文: 豆的子叶长出土面，玉米的子叶留在土里。这叫……
@@ -4067,8 +4097,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: self- and cross-pollination
   - 中文: 自花授粉和异花授粉
 - [ ] `j.quiz.items.24.2`
-  - EN: Epigeal: seed leaves lifted above the soil. Hypogeal: they stay below.
-  - 中文: 子叶出土型：子叶被举出土面；子叶留土型：子叶留在土里。
+  - EN: Epigeal: seed leaves lifted above the soil. Hypogeal: they stay below.[libregerm]
+  - 中文: 子叶出土型：子叶被举出土面；子叶留土型：子叶留在土里。[libregerm]
 - [ ] `j.quiz.items.25.0`
   - EN: A field stays waterlogged for days. Why do the roots start to struggle?
   - 中文: 田里积水好几天，根为什么开始吃不消？
@@ -4082,8 +4112,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: The water is too cold to drink
   - 中文: 水太冷，喝不下
 - [ ] `j.quiz.items.25.2`
-  - EN: Roots respire too. In waterlogged soil they run short of oxygen and fall back on a far less efficient way of getting energy.
-  - 中文: 根也要呼吸。在积水的土壤里，根缺氧，只好改用效率低得多的方式取得能量。
+  - EN: Roots respire too. In waterlogged soil they run short of oxygen and fall back on a far less efficient way of getting energy.[bailey]
+  - 中文: 根也要呼吸。在积水的土壤里，根缺氧，只好改用效率低得多的方式取得能量。[bailey]
 - [ ] `j.quiz.items.26.0`
   - EN: A dry spell begins. What is one of the crop's first responses?
   - 中文: 旱季开始了。作物最早的反应之一是什么？
@@ -4097,8 +4127,8 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: It flowers at once
   - 中文: 立刻开花
 - [ ] `j.quiz.items.26.2`
-  - EN: Closing the pores saves water but cuts food-making, so growth slows before leaves wilt.
-  - 中文: 关闭气孔能省水，但也减少了制造养料，所以在叶子萎蔫之前，生长就已经变慢。
+  - EN: Closing the pores saves water but cuts food-making, so growth slows before leaves wilt.[chaves]
+  - 中文: 关闭气孔能省水，但也减少了制造养料，所以在叶子萎蔫之前，生长就已经变慢。[chaves]
 
 ### Go deeper panels (findings from the research)
 

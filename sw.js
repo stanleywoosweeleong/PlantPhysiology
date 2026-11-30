@@ -7,8 +7,7 @@
 
    The whole app (text in three languages, pictures and logic) is inside
    index.html, so caching the files below is enough to work fully offline.
-   Web fonts come from Google Fonts and are not cached; offline, the app falls
-   back to the phone's own fonts. */
+   The two web fonts are the app's own copies in fonts/, cached with the rest. */
 "use strict";
 
 var CACHE_PREFIX = "crop-physiology-";        /* unique to THIS app — see activate */
@@ -22,7 +21,9 @@ var SHELL = [
   "./icons/icon-512.png",
   "./icons/icon-maskable-512.png",
   "./icons/apple-touch-icon.png",
-  "./icons/favicon-64.png"
+  "./icons/favicon-64.png",
+  "./fonts/fredoka-latin.woff2",
+  "./fonts/source-sans-3-latin.woff2"
 ];
 
 function sameBytes(a, b){
