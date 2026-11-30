@@ -224,11 +224,81 @@ function drawHero(){const svg=$("hero"),h=S.hero;svg.textContent="";backdrop(svg
 }
 
 /* ---------- plant explorer ---------- */
-const PART_ORGAN=["root","stem","leaf","flower","leaf","stem","stem","stem","leaf"];
+/* which organ to highlight on the whole plant, and which magnified view (if any) shows the part */
+const PART_ORGAN=["root","stem","leaf","flower","leaf","stem","stem","stem","stem"];
+const PART_VIEW=[null,null,null,null,"leaf","xylem","phloem","cambium","epidermis"];
 let plSel=2;
+/* small whole plant in the corner, with a ring showing where the magnified view comes from */
+function locator(svg,organ){
+  const g=add(svg,"g",{transform:"translate(6,6) scale(.25)"});
+  add(g,"rect",{width:300,height:250,rx:24,fill:"var(--sky)"});add(g,"rect",{y:170,width:300,height:80,fill:"var(--soil)"});
+  g.appendChild(plantGroup(organ));
+  const at=organ==="leaf"?[100,125]:[150,148];
+  const x=6+at[0]*.25,y=6+at[1]*.25;
+  add(svg,"circle",{cx:x,cy:y,r:7,fill:"none",stroke:"var(--ink)","stroke-width":2});
+  return [x,y];
+}
+function callout(svg,x1,y1,x2,y2,text,anchor){
+  add(svg,"line",{x1,y1,x2,y2,stroke:"var(--ink)","stroke-width":1.5});
+  add(svg,"circle",{cx:x1,cy:y1,r:3,fill:"var(--ink)"});
+  add(svg,"text",{x:x2+(anchor==="end"?-4:4),y:y2+5,"text-anchor":anchor||"start",style:"font-weight:700;font-size:14px;fill:var(--ink)"},text);
+}
+/* stem cross-section: epidermis, cortex, a ring of bundles (phloem outside, cambium, xylem inside), pith */
+function drawStemX(svg,hl){
+  const X=S.plx,cx=182,cy=132,R=102,on=k=>hl===k?"":"dim";
+  add(svg,"rect",{width:300,height:250,fill:"var(--sunk)"});
+  const [lx,ly]=locator(svg,"stem");
+  add(svg,"line",{x1:lx+6,y1:ly+4,x2:cx-R*.72,y2:cy-R*.72,stroke:"var(--ink)","stroke-width":1.5,"stroke-dasharray":"4 4"});
+  add(svg,"circle",{cx,cy,r:R,fill:"var(--leaf-soft)"});
+  add(svg,"circle",{cx,cy,r:R-2,fill:"none",stroke:"var(--leaf)","stroke-width":7,"class":on("epidermis")});
+  if(hl==="epidermis")add(svg,"circle",{cx,cy,r:R+3,fill:"none",stroke:"var(--sunny)","stroke-width":2.5});
+  add(svg,"circle",{cx,cy,r:34,fill:"var(--surface)",stroke:"var(--line)","stroke-width":1.5});
+  add(svg,"text",{x:cx,y:cy+5,"text-anchor":"middle"},X.pith);
+  add(svg,"circle",{cx,cy,r:63,fill:"none",stroke:"var(--warn)","stroke-width":hl==="cambium"?4:2,"class":on("cambium")});
+  for(let k=0;k<8;k++){
+    const a=k*45+22.5,g=add(svg,"g",{transform:`translate(${cx} ${cy}) rotate(${a}) translate(63 0)`});
+    const ph=add(g,"ellipse",{cx:13,cy:0,rx:11,ry:15,fill:"var(--sunny)","class":on("phloem")});
+    const xy=add(g,"ellipse",{cx:-12,cy:0,rx:13,ry:16,fill:"var(--water)","class":on("xylem")});
+    [[-14,-7],[-7,4],[-17,6],[-10,-10]].forEach(c=>add(g,"circle",{cx:c[0],cy:c[1],r:3,fill:"var(--surface)","class":on("xylem")}));
+    add(g,"line",{x1:0,y1:-16,x2:0,y2:16,stroke:"var(--warn)","stroke-width":hl==="cambium"?4:2,"class":on("cambium")});
+  }
+  add(svg,"text",{x:cx+48,y:cy-R+38,"text-anchor":"middle"},X.cortex);
+  /* point at one bundle (the one at lower right) */
+  const a=67.5*Math.PI/180,pt=r=>[cx+r*Math.cos(a),cy+r*Math.sin(a)];
+  const tgt={xylem:pt(51),phloem:pt(76),cambium:pt(63),epidermis:pt(R-2)}[hl];
+  if(tgt)callout(svg,tgt[0],tgt[1],70,236,S.parts[PART_VIEW.indexOf(hl)][0],"end");
+  if(hl==="xylem")lbl(svg,8,206,X.up,"start","var(--water)");
+  if(hl==="phloem")lbl(svg,8,206,X.down,"start","var(--sun)");
+  lbl(svg,294,22,X.stemX,"end");
+}
+/* underside of a leaf: skin cells with pairs of guard cells around each pore */
+function drawLeafX(svg){
+  const X=S.plx;
+  add(svg,"rect",{width:300,height:250,fill:"var(--sunk)"});
+  const cells=add(svg,"g",{});
+  for(let r=0;r<9;r++)for(let c=0;c<9;c++){const x=112+c*28+(r%2?14:0),y=34+r*26;
+    add(cells,"path",{d:`M${x} ${y-14}l13 7v14l-13 7l-13-7v-14z`,fill:"var(--surface)",stroke:"var(--leaf)","stroke-width":1.2,opacity:.85});}
+  const st=[[176,96],[262,70],[232,168],[156,206]];
+  st.forEach(([x,y],i)=>{
+    add(svg,"ellipse",{cx:x,cy:y,rx:26,ry:30,fill:"var(--surface)",stroke:"var(--leaf)","stroke-width":1.2});
+    add(svg,"ellipse",{cx:x,cy:y,rx:5,ry:15,fill:"var(--night)"});
+    [-1,1].forEach(sg=>{add(svg,"ellipse",{cx:x+sg*11,cy:y,rx:8,ry:20,fill:"var(--leaf)"});
+      [[-7],[0],[7]].forEach(d=>add(svg,"circle",{cx:x+sg*12,cy:y+d[0],r:2.2,fill:"var(--leaf-soft)"}));});
+  });
+  add(svg,"rect",{x:0,y:0,width:104,height:250,fill:"var(--sunk)"});
+  const [lx,ly]=locator(svg,"leaf");
+  add(svg,"line",{x1:lx+6,y1:ly+4,x2:122,y2:40,stroke:"var(--ink)","stroke-width":1.5,"stroke-dasharray":"4 4"});
+  callout(svg,165,112,100,146,X.guard,"end");
+  callout(svg,176,96,100,104,X.pore,"end");
+  add(svg,"rect",{x:104,y:0,width:196,height:30,fill:"var(--sunk)"});
+  lbl(svg,294,22,X.leafX,"end");
+}
 function drawPlant(){
   $("pl-seg").innerHTML=S.parts.map((p,i)=>`<button data-i="${i}" aria-pressed="${i===plSel}">${p[0]}</button>`).join("");
-  const p=S.parts[plSel],svg=$("pl-svg");svg.textContent="";backdrop(svg,300,250,170);svg.appendChild(plantGroup(PART_ORGAN[plSel]));
+  const p=S.parts[plSel],svg=$("pl-svg"),v=PART_VIEW[plSel];svg.textContent="";
+  if(v==="leaf")drawLeafX(svg);
+  else if(v)drawStemX(svg,v);
+  else{backdrop(svg,300,250,170);svg.appendChild(plantGroup(PART_ORGAN[plSel]));}
   $("pl-name").textContent=p[1];$("pl-what").innerHTML=cites(p[2]);$("pl-farm").innerHTML=cites(p[3]);wireCites();
 }
 $("pl-seg").addEventListener("click",e=>{const b=e.target.closest("button");if(b){plSel=+b.getAttribute("data-i");drawPlant();}});

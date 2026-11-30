@@ -815,6 +815,16 @@
     "After some seasons, soil ends up about 1.5 times as salty as the irrigation water if 15 to 20% extra water drains through. With only 5% drainage it becomes about 3.2 times as salty.[[fao29]]",
     "Seeds and seedlings are often more sensitive to salt than the established crop. Surface-soil salinity above about 4 dS/m can slow or stop germination.[[fao29]]"
    ]
+  },
+  "plx": {
+   "stemX": "Stem, cut across",
+   "leafX": "Underside of a leaf",
+   "pith": "pith",
+   "cortex": "cortex",
+   "guard": "guard cells",
+   "pore": "pore",
+   "up": "water ↑",
+   "down": "sugar ↓"
   }
  }
 }

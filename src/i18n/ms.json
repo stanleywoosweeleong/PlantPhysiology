@@ -815,6 +815,16 @@
     "Selepas beberapa musim, tanah menjadi kira-kira 1.5 kali lebih masin daripada air pengairan jika 15 hingga 20% air tambahan tersalir keluar. Dengan saliran 5% sahaja, tanah menjadi kira-kira 3.2 kali lebih masin.[[fao29]]",
     "Biji benih dan anak benih sering lebih sensitif terhadap garam berbanding tanaman yang sudah teguh. Kemasinan tanah permukaan melebihi kira-kira 4 dS/m boleh melambatkan atau menghentikan percambahan.[[fao29]]"
    ]
+  },
+  "plx": {
+   "stemX": "Keratan rentas batang",
+   "leafX": "Permukaan bawah daun",
+   "pith": "empulur",
+   "cortex": "korteks",
+   "guard": "sel pengawal",
+   "pore": "liang",
+   "up": "air ↑",
+   "down": "gula ↓"
   }
  }
 }
