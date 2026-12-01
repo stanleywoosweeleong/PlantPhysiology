@@ -2006,7 +2006,17 @@
       "What affects growth",
       "The environment: light, temperature, water and nutrients. If any one is far from ideal, it limits growth.[[osuenv]] The plant's own inheritance: different kinds of plant grow differently in the same place.[[mumg2]] Pests and disease, which strike when a pathogen, a susceptible plant and favourable conditions come together.[[ncsudis]] And growth regulators that people apply, which act like the plant's own hormones.[[osuhorm]]"
      ]
-    ]
+    ],
+    "lab": {
+     "apical": "apical meristem",
+     "longer": "grows longer",
+     "durian": "durian trunk",
+     "cambium": "cambium ring",
+     "thicker": "grows thicker",
+     "palm": "palm trunk",
+     "none": "no cambium",
+     "aria": "Growing tips make a plant longer; a cambium ring makes a durian trunk thicker, while a palm trunk has none"
+    }
    },
    "types": {
     "title": "Plants with and without flowers",
@@ -2037,7 +2047,18 @@
       "Fungi (mushrooms and moulds)",
       "Not plants. They have no chlorophyll, cannot photosynthesise, absorb their food, have cell walls made of chitin, and are more closely related to animals.[[openstax241]]"
      ]
-    ]
+    ],
+    "lab": {
+     "groups": [
+      "Flowering",
+      "Cone-bearing",
+      "Fern",
+      "Moss",
+      "Algae",
+      "Fungus: not a plant"
+     ],
+     "aria": "A flowering plant, a pine cone, a fern with spores, moss, green algae and a mushroom"
+    }
    },
    "matter": {
     "title": "Why plants matter, and where they grow",
@@ -2087,7 +2108,18 @@
       "The word equation",
       "Carbon dioxide + water → (light, chlorophyll) → sugar + oxygen. With numbers: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. The cycle first makes a small three-carbon sugar; two of these make one glucose.[[openstax81]][[openstax8]]"
      ]
-    ]
+    ],
+    "lab": {
+     "s1": "Stage 1",
+     "s2": "Stage 2: Calvin cycle",
+     "grana": "thylakoids",
+     "stroma": "stroma",
+     "light": "light",
+     "water": "water",
+     "energy": "ATP + NADPH",
+     "sugar": "sugar",
+     "aria": "A chloroplast: light and water enter the thylakoid stacks, oxygen leaves; energy carriers pass to the Calvin cycle, which takes in carbon dioxide and makes sugar"
+    }
    },
    "lift": {
     "title": "What lifts the water?",
@@ -2110,7 +2142,14 @@
       "Capillary action",
       "Water creeps up narrow tubes, but xylem vessels are too wide for this to lift water to the top of a tall plant.[[saupewater]]"
      ]
-    ]
+    ],
+    "lab": {
+     "drops": "guttation drops",
+     "push": "root pressure",
+     "narrow": "narrow",
+     "wide": "wide",
+     "aria": "Root pressure pushing water drops out of leaf edges, and water rising higher in a narrow tube than a wide one"
+    }
    },
    "emerge": {
     "title": "Two ways seedlings come up",
@@ -2129,7 +2168,14 @@
       "On the farm",
       "Epigeal seedlings must push their seed leaves up through the soil, so sowing too deep delays them and weakens the stand. Sow at the recommended depth.[[ncsudeep]]"
      ]
-    ]
+    ],
+    "lab": {
+     "epi": "Epigeal: bean",
+     "hypo": "Hypogeal: maize, pea",
+     "seedLeaves": "seed leaves",
+     "below": "seed stays in soil",
+     "aria": "A bean seedling lifting its seed leaves above the soil beside a maize seedling whose seed stays below"
+    }
    },
    "needs": {
     "title": "What a plant needs",
@@ -2156,7 +2202,17 @@
       "Suitable warmth",
       "Temperature affects photosynthesis, respiration, transpiration, germination and flowering.[[osuenv]]"
      ]
-    ]
+    ],
+    "lab": {
+     "aria": "Sun for light, a water drop, air with carbon dioxide and oxygen, soil, and a thermometer for warmth",
+     "short": [
+      "Light",
+      "Water",
+      "Air",
+      "Soil",
+      "Warmth"
+     ]
+    }
    }
   }
  }

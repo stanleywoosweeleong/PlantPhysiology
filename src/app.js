@@ -686,12 +686,13 @@ let invTried=store.get("cpfs-inv",{})||{},invPick={};
 function drawInv(){
   const I=S.inv;$("inv-eyebrow").textContent=I.eyebrow;$("inv-title").textContent=I.title;$("inv-lede").textContent=I.lede;$("inv-safety").textContent=I.safety;
   $("inv-list").innerHTML=I.items.map((it,n)=>{const [k,v,ans]=INV[n],vi=VIEWS.indexOf(v),pk=invPick[k],open=$("inv-"+k)&&$("inv-"+k).querySelector("details[open]");
-    return `<article class="card inv" id="inv-${k}"><h3>${it.title}</h3><p class="meta">${it.time} · <a href="#${v}">${fill(I.go,{n:vi,name:S.views[vi][0]})}</a></p>`+
+    return `<article class="card inv" id="inv-${k}"><h3>${it.title}</h3><svg class="scene invart" data-art="${k}" viewBox="0 0 480 170" role="img" aria-label="${it.title}"></svg><p class="meta">${it.time} · <a href="#${v}">${fill(I.go,{n:vi,name:S.views[vi][0]})}</a></p>`+
       `<details${open?" open":""}><summary>${I.how}</summary><h4>${I.need}</h4><ul>${it.need.map(x=>`<li>${cites(x)}</li>`).join("")}</ul>`+
       `<h4>${I.steps}</h4><ol>${it.steps.map(x=>`<li>${cites(x)}</li>`).join("")}</ol></details>`+
       `<p><b>${I.predict}</b> ${it.q}</p><div class="seg" role="group" aria-label="${it.q}">${it.opts.map((o,j)=>`<button type="button" data-inv="${k}" data-o="${j}" aria-pressed="${pk===j}"${pk!=null?" disabled":""}>${o}</button>`).join("")}</div>`+
       (pk!=null?`<div class="readout" role="status"><p><b>${pk===ans?I.right:I.notQuite}</b> ${cites(it.result)}</p><p><b>${I.why}</b> ${cites(it.why)}</p></div>`:"")+
       `<div class="row">${pk!=null?`<button type="button" class="btn" data-invagain="${k}">${I.again}</button>`:""}<button type="button" class="btn${invTried[k]?" on":""}" data-tried="${k}" aria-pressed="${!!invTried[k]}">${invTried[k]?I.triedDone:I.tried}</button></div></article>`;}).join("");
+  document.querySelectorAll("#inv-list svg[data-art]").forEach(svg=>INV_ART[svg.dataset.art](svg));
   wireCites();
 }
 $("inv-list").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset;
@@ -851,13 +852,156 @@ $("listenBtn").onclick=()=>{
 if(TTS){speechSynthesis.addEventListener?.("voiceschanged",paintListen);if("onvoiceschanged" in speechSynthesis&&!speechSynthesis.onvoiceschanged)speechSynthesis.onvoiceschanged=paintListen;
   setTimeout(paintListen,1000);setTimeout(paintListen,3000);}
 
+/* ---------- pictures for the syllabus cards and the investigations ---------- */
+const sl=(svg,x,y,t,anchor,fill,size)=>add(svg,"text",{x,y,"text-anchor":anchor||"start",style:`font-weight:700;font-size:${size||14}px;fill:${fill||"var(--ink)"}`},t);
+/* a straight arrow from (x1,y1) to (x2,y2) */
+function arw(svg,x1,y1,x2,y2,col,dash){
+  const a=Math.atan2(y2-y1,x2-x1),h=9,bx=x2-h*Math.cos(a),by=y2-h*Math.sin(a);
+  add(svg,"line",{x1,y1,x2:bx,y2:by,stroke:col,"stroke-width":3,"stroke-linecap":"round","stroke-dasharray":dash?"6 5":null});
+  add(svg,"path",{d:`M${x2} ${y2}L${bx-5*Math.sin(a)} ${by+5*Math.cos(a)}L${bx+5*Math.sin(a)} ${by-5*Math.cos(a)}Z`,fill:col});
+}
+const sky=(svg,w,h)=>add(svg,"rect",{width:w,height:h,fill:"var(--sunk)"});
+function sun(svg,x,y,r){add(svg,"circle",{cx:x,cy:y,r,fill:"var(--sunny)"});for(let k=0;k<8;k++){const a=k*Math.PI/4;add(svg,"line",{x1:x+(r+4)*Math.cos(a),y1:y+(r+4)*Math.sin(a),x2:x+(r+10)*Math.cos(a),y2:y+(r+10)*Math.sin(a),stroke:"var(--sunny)","stroke-width":3,"stroke-linecap":"round"});}}
+
+const INFO_ART={
+  /* chloroplast: stage 1 on the thylakoid stacks, stage 2 (Calvin cycle) in the stroma */
+  stages:{vb:"0 0 480 300",draw(svg,L){
+    sky(svg,480,300);sun(svg,36,40,15);
+    sl(svg,175,28,L.s1,"middle","var(--leaf)",15);sl(svg,370,28,L.s2,"middle","var(--leaf)",15);
+    add(svg,"ellipse",{cx:250,cy:188,rx:222,ry:100,fill:"var(--leaf-soft)",stroke:"var(--leaf)","stroke-width":3});
+    [150,212].forEach(gx=>{for(let i=0;i<5;i++)add(svg,"rect",{x:gx-24,y:150+i*10,width:48,height:7,rx:3.5,fill:"var(--leaf)"});});
+    sl(svg,181,222,L.grana,"middle","var(--ink)",13);sl(svg,300,268,L.stroma,"middle","var(--muted)",13);
+    arw(svg,52,56,140,146,"var(--sunny)",true);sl(svg,20,96,L.light,"start","var(--ink)",14);
+    arw(svg,6,212,118,196,"var(--water)");sl(svg,8,240,L.water,"start","var(--water)",14);
+    arw(svg,196,146,232,64,"var(--water)");sl(svg,238,72,S.ui.o2,"start","var(--water)",14);
+    arw(svg,240,186,316,186,"var(--sunny)");sl(svg,278,176,L.energy,"middle","var(--ink)",12);
+    cycleIcon(svg,352,188,22);
+    arw(svg,474,112,386,166,"var(--muted)");sl(svg,474,100,S.ui.co2,"end","var(--ink)",14);
+    cubes(svg,388,214,3);sl(svg,432,240,L.sugar,"start","var(--ink)",14);
+  }},
+  /* epigeal (bean) beside hypogeal (maize, pea) */
+  emerge:{vb:"0 0 480 280",draw(svg,L){
+    sky(svg,480,160);add(svg,"rect",{y:160,width:480,height:120,fill:"var(--soil)"});
+    add(svg,"line",{x1:240,y1:40,x2:240,y2:280,stroke:"var(--line)","stroke-width":2,"stroke-dasharray":"5 5"});
+    sl(svg,120,26,L.epi,"middle","var(--ink)",14);sl(svg,360,26,L.hypo,"middle","var(--ink)",14);
+    const root=(x,y)=>{[["0","60"],["-22","48"],["24","46"]].forEach(([dx,dy])=>add(svg,"path",{d:`M${x} ${y}q${dx/2} ${dy/2} ${dx} ${dy}`,stroke:"#f3ead2","stroke-width":3,fill:"none","stroke-linecap":"round"}));};
+    /* bean: stem lifts the seed leaves into the air */
+    root(120,200);add(svg,"path",{d:"M120 200V64",stroke:"var(--leaf)","stroke-width":5,fill:"none"});
+    add(svg,"ellipse",{cx:103,cy:108,rx:16,ry:9,fill:"#b7c96a"});add(svg,"ellipse",{cx:137,cy:108,rx:16,ry:9,fill:"#b7c96a"});
+    add(svg,"ellipse",{cx:105,cy:66,rx:17,ry:8,transform:"rotate(-28 105 66)",fill:"var(--leaf)"});add(svg,"ellipse",{cx:135,cy:66,rx:17,ry:8,transform:"rotate(28 135 66)",fill:"var(--leaf)"});
+    callout(svg,140,110,200,136,L.seedLeaves,"end");
+    /* maize: the seed stays below, the shoot comes up */
+    root(360,206);add(svg,"path",{d:"M360 196V70",stroke:"#cfe3a0","stroke-width":5,fill:"none"});
+    add(svg,"path",{d:"M360 96C352 80 338 66 326 52C342 64 354 76 362 94Z",fill:"var(--leaf)"});add(svg,"path",{d:"M360 86C368 70 380 56 394 44C382 60 370 74 362 90Z",fill:"var(--leaf)"});
+    add(svg,"ellipse",{cx:360,cy:204,rx:15,ry:11,fill:"#e9b949",stroke:"#3a2a1a","stroke-width":1.2});
+    callout(svg,374,206,470,248,L.below,"end");
+  }},
+  /* tips grow longer; the cambium ring makes a dicot trunk thicker; a palm has none */
+  growth:{vb:"0 0 480 290",draw(svg,L){
+    sky(svg,480,290);add(svg,"rect",{x:0,y:160,width:200,height:130,fill:"var(--soil)",opacity:.85});
+    add(svg,"path",{d:"M80 160V52",stroke:"var(--leaf)","stroke-width":5,fill:"none"});add(svg,"path",{d:"M80 160V258",stroke:"#f3ead2","stroke-width":4,fill:"none"});
+    add(svg,"ellipse",{cx:64,cy:96,rx:16,ry:7,transform:"rotate(-25 64 96)",fill:"var(--leaf)"});add(svg,"ellipse",{cx:96,cy:118,rx:16,ry:7,transform:"rotate(25 96 118)",fill:"var(--leaf)"});
+    [[80,48],[80,262]].forEach(([x,y])=>add(svg,"circle",{cx:x,cy:y,r:7,fill:"var(--sunny)",stroke:"var(--warn)","stroke-width":2}));
+    arw(svg,80,40,80,14,"var(--warn)");arw(svg,80,270,80,286,"var(--warn)");
+    sl(svg,96,30,L.apical,"start","var(--ink)",13);sl(svg,96,54,L.longer,"start","var(--warn)",13);
+    /* durian trunk */
+    const cx=330,cy=112;add(svg,"circle",{cx,cy,r:58,fill:"#8b5b37"});add(svg,"circle",{cx,cy,r:51,fill:"#e8d3a8"});
+    [14,27,39].forEach(r=>add(svg,"circle",{cx,cy,r,fill:"none",stroke:"#b88a55","stroke-width":2}));
+    add(svg,"circle",{cx,cy,r:48,fill:"none",stroke:"var(--warn)","stroke-width":3});
+    sl(svg,cx,40,L.durian,"middle","var(--ink)",13);callout(svg,cx+40,cy+28,470,184,L.cambium,"end");sl(svg,470,210,L.thicker,"end","var(--warn)",13);
+    /* palm trunk: scattered bundles, no rings */
+    const px=300,py=238;add(svg,"circle",{cx:px,cy:py,r:34,fill:"#d9c08c",stroke:"#8b5b37","stroke-width":4});
+    for(let k=0;k<26;k++){const a=k*2.4,r=6+(k*7)%26;add(svg,"circle",{cx:px+r*Math.cos(a),cy:py+r*Math.sin(a),r:2.2,fill:"#8b5b37"});}
+    sl(svg,346,232,L.palm,"start","var(--ink)",13);sl(svg,346,258,L.none,"start","var(--muted)",13);
+  }},
+  /* six groups: three with seeds or flowers, two without, and a fungus that is not a plant */
+  types:{vb:"0 0 480 300",draw(svg,L){
+    sky(svg,480,300);
+    const cells=[[80,60],[240,60],[400,60],[80,210],[240,210],[400,210]];
+    const D=[
+      (x,y)=>{add(svg,"path",{d:`M${x} ${y+40}V${y-14}`,stroke:"var(--leaf)","stroke-width":4});add(svg,"ellipse",{cx:x-14,cy:y+16,rx:14,ry:6,transform:`rotate(-25 ${x-14} ${y+16})`,fill:"var(--leaf)"});
+        add(svg,"ellipse",{cx:x+14,cy:y+4,rx:14,ry:6,transform:`rotate(25 ${x+14} ${y+4})`,fill:"var(--leaf)"});for(let k=0;k<5;k++){const a=k*1.257;add(svg,"circle",{cx:x+8*Math.cos(a),cy:y-22+8*Math.sin(a),r:6,fill:"#f2b6d0"});}add(svg,"circle",{cx:x,cy:y-22,r:4,fill:"var(--sunny)"});},
+      (x,y)=>{for(let k=-3;k<=3;k++)add(svg,"line",{x1:x,y1:y-30,x2:x+k*9,y2:y-48,stroke:"var(--leaf)","stroke-width":2.5,"stroke-linecap":"round"});
+        add(svg,"ellipse",{cx:x,cy:y+4,rx:17,ry:28,fill:"#8b5b37"});for(let r=0;r<4;r++)for(let c=-1;c<=1;c++)add(svg,"path",{d:`M${x+c*10-6} ${y-14+r*12}q6 6 12 0`,stroke:"#d9b27c","stroke-width":2,fill:"none"});},
+      (x,y)=>{add(svg,"path",{d:`M${x-34} ${y+38}Q${x} ${y-4} ${x+30} ${y-42}`,stroke:"var(--leaf)","stroke-width":3,fill:"none"});
+        for(let k=0;k<7;k++){const t=k/7,bx=x-34+64*t,by=y+38-80*t+18*Math.sin(Math.PI*t);add(svg,"ellipse",{cx:bx-7,cy:by-6,rx:9,ry:4,transform:`rotate(-40 ${bx-7} ${by-6})`,fill:"var(--leaf)"});add(svg,"ellipse",{cx:bx+7,cy:by+6,rx:9,ry:4,transform:`rotate(-40 ${bx+7} ${by+6})`,fill:"var(--leaf)"});add(svg,"circle",{cx:bx+8,cy:by+9,r:1.8,fill:"#8b5b37"});}},
+      (x,y)=>{add(svg,"ellipse",{cx:x,cy:y+30,rx:46,ry:12,fill:"#8b5b37",opacity:.6});for(let k=0;k<14;k++){const bx=x-38+k*6;add(svg,"path",{d:`M${bx} ${y+28}q${k%2?3:-3} -12 ${k%3-1} -20`,stroke:"var(--leaf)","stroke-width":3,fill:"none","stroke-linecap":"round"});}},
+      (x,y)=>{add(svg,"rect",{x:x-48,y:y-30,width:96,height:64,rx:10,fill:"var(--water)",opacity:.35});for(let k=0;k<4;k++)add(svg,"path",{d:`M${x-36+k*22} ${y+30}c-8 -14 8 -24 0 -40c-6 -10 6 -14 2 -20`,stroke:"var(--leaf)","stroke-width":3,fill:"none","stroke-linecap":"round"});},
+      (x,y)=>{add(svg,"rect",{x:x-7,y:y,width:14,height:32,rx:4,fill:"#efe2c4"});add(svg,"path",{d:`M${x-34} ${y+4}Q${x} ${y-44} ${x+34} ${y+4}Z`,fill:"#b0391b"});
+        [[-14,-12],[6,-20],[16,-6]].forEach(([dx,dy])=>add(svg,"circle",{cx:x+dx,cy:y+dy,r:3.5,fill:"#fff",opacity:.8}));}
+    ];
+    cells.forEach(([x,y],i)=>{D[i](x,y);sl(svg,x,y+70,L.groups[i],"middle",i===5?"var(--warn)":"var(--ink)",13);});
+  }},
+  /* what every crop needs: light, water, air, soil, warmth (labels are the card's own headings) */
+  needs:{vb:"0 0 480 150",draw(svg,L){
+    sky(svg,480,150);const X=[48,144,240,336,432],y=58,T=L.short;
+    sun(svg,X[0],y,17);
+    add(svg,"path",{d:`M${X[1]} ${y-26}C${X[1]+20} ${y} ${X[1]+18} ${y+22} ${X[1]} ${y+22}C${X[1]-18} ${y+22} ${X[1]-20} ${y} ${X[1]} ${y-26}Z`,fill:"var(--water)"});
+    [[-18,-8,"CO₂"],[14,8,"O₂"]].forEach(([dx,dy,t])=>{add(svg,"circle",{cx:X[2]+dx,cy:y+dy,r:16,fill:"var(--surface)",stroke:"var(--muted)","stroke-width":2});if(lang!=="zh")sl(svg,X[2]+dx,y+dy+5,t,"middle","var(--ink)",12);   /* Chinese spells these out, so the bubbles stay plain there */});
+    add(svg,"rect",{x:X[3]-34,y:y-6,width:68,height:32,rx:6,fill:"var(--soil)"});[[-20,4],[-4,12],[14,2],[22,16],[-14,20]].forEach(([dx,dy])=>add(svg,"circle",{cx:X[3]+dx,cy:y+dy,r:2.5,fill:"#c9a979"}));
+    add(svg,"path",{d:`M${X[3]} ${y-6}V${y-26}`,stroke:"var(--leaf)","stroke-width":3});add(svg,"ellipse",{cx:X[3]-7,cy:y-26,rx:8,ry:4,fill:"var(--leaf)"});add(svg,"ellipse",{cx:X[3]+7,cy:y-26,rx:8,ry:4,fill:"var(--leaf)"});
+    add(svg,"rect",{x:X[4]-6,y:y-30,width:12,height:44,rx:6,fill:"var(--surface)",stroke:"var(--ink)","stroke-width":2});add(svg,"circle",{cx:X[4],cy:y+20,r:10,fill:"var(--warn)"});add(svg,"rect",{x:X[4]-2.5,y:y-14,width:5,height:30,fill:"var(--warn)"});
+    X.forEach((x,i)=>sl(svg,x,y+62,T[i],"middle","var(--ink)",13));
+  }},
+  /* root pressure pushes drops out of the leaf edge; a narrow tube lifts water higher than a wide one */
+  lift:{vb:"0 0 480 260",draw(svg,L){
+    sky(svg,480,260);add(svg,"rect",{y:220,width:240,height:40,fill:"var(--soil)"});
+    add(svg,"path",{d:"M110 220V120",stroke:"var(--leaf)","stroke-width":5,fill:"none"});
+    add(svg,"path",{d:"M110 122C80 104 40 70 26 34C64 40 104 70 114 116Z",fill:"var(--leaf)"});add(svg,"path",{d:"M112 118C140 96 184 70 214 50C200 86 160 112 116 122Z",fill:"var(--leaf)"});
+    [[30,40],[46,50],[64,62],[208,56],[192,70],[174,82]].forEach(([x,y])=>add(svg,"circle",{cx:x,cy:y+6,r:4,fill:"var(--water)",stroke:"#fff","stroke-width":1}));
+    arw(svg,124,214,124,150,"var(--water)");sl(svg,134,190,L.push,"start","var(--water)",13);sl(svg,120,20,L.drops,"middle","var(--ink)",13);
+    /* capillary tubes */
+    add(svg,"rect",{x:270,y:196,width:190,height:44,rx:6,fill:"var(--water)",opacity:.35});
+    add(svg,"rect",{x:308,y:60,width:10,height:170,fill:"none",stroke:"var(--ink)","stroke-width":2});add(svg,"rect",{x:310,y:96,width:6,height:134,fill:"var(--water)"});
+    add(svg,"rect",{x:384,y:60,width:44,height:170,fill:"none",stroke:"var(--ink)","stroke-width":2});add(svg,"rect",{x:386,y:186,width:40,height:44,fill:"var(--water)"});
+    sl(svg,313,50,L.narrow,"middle","var(--ink)",13);sl(svg,406,50,L.wide,"middle","var(--ink)",13);
+  }}
+};
+
+/* set-up sketches for the six investigations (no words, so one drawing serves all three languages) */
+const INV_ART={
+  bag(svg){sky(svg,480,170);sun(svg,450,28,12);
+    add(svg,"path",{d:"M90 168L100 130H160L170 168Z",fill:"#b0643a"});add(svg,"path",{d:"M130 130V70",stroke:"var(--leaf)","stroke-width":4});
+    [[112,80,-30],[148,74,30],[118,56,-20],[142,52,20]].forEach(([x,y,r])=>add(svg,"ellipse",{cx:x,cy:y,rx:16,ry:7,transform:`rotate(${r} ${x} ${y})`,fill:"var(--leaf)"}));
+    add(svg,"path",{d:"M92 92Q90 26 130 22Q170 26 168 92Q130 104 92 92Z",fill:"#ffffff",opacity:.35,stroke:"var(--muted)","stroke-width":2});
+    [[104,40],[156,46],[110,64],[150,70],[128,30]].forEach(([x,y])=>add(svg,"circle",{cx:x,cy:y,r:3,fill:"var(--water)"}));
+    add(svg,"path",{d:"M330 160V60l6 -12l6 12V160Z",fill:"#f2c94c",stroke:"#3a2a1a","stroke-width":1.5});
+    add(svg,"path",{d:"M310 112Q308 30 336 26Q364 30 362 112Q336 122 310 112Z",fill:"#ffffff",opacity:.35,stroke:"var(--muted)","stroke-width":2});},
+  dye(svg){sky(svg,480,170);
+    add(svg,"path",{d:"M190 70H290L280 166H200Z",fill:"#ffffff",opacity:.5,stroke:"var(--muted)","stroke-width":2});add(svg,"path",{d:"M195 110H285L280 166H200Z",fill:"#c0392b",opacity:.45});
+    add(svg,"path",{d:"M240 150V30",stroke:"var(--leaf)","stroke-width":4});for(let k=0;k<8;k++){const a=k*Math.PI/4;add(svg,"ellipse",{cx:240+12*Math.cos(a),cy:24+12*Math.sin(a),rx:9,ry:6,transform:`rotate(${k*45} ${240+12*Math.cos(a)} ${24+12*Math.sin(a)})`,fill:"#fbe3ea",stroke:"#c0392b","stroke-width":1.5});}},
+  potato(svg){sky(svg,480,170);
+    const cup=x=>{add(svg,"path",{d:`M${x-50} 70H${x+50}L${x+40} 166H${x-40}Z`,fill:"#ffffff",opacity:.5,stroke:"var(--muted)","stroke-width":2});add(svg,"path",{d:`M${x-46} 96H${x+46}L${x+40} 166H${x-40}Z`,fill:"var(--water)",opacity:.35});};
+    cup(150);cup(330);add(svg,"rect",{x:118,y:110,width:64,height:22,rx:8,fill:"#f1dca0",stroke:"#b8964e","stroke-width":2});
+    add(svg,"path",{d:"M300 136Q330 108 360 136",stroke:"#b8964e","stroke-width":9,fill:"none","stroke-linecap":"round"});
+    add(svg,"rect",{x:400,y:20,width:28,height:42,rx:6,fill:"#ffffff",stroke:"var(--muted)","stroke-width":2});[[408,28],[414,26],[420,28]].forEach(([x,y])=>add(svg,"circle",{cx:x,cy:y,r:1.6,fill:"var(--muted)"}));
+    for(let k=0;k<6;k++)add(svg,"circle",{cx:398+k*5,cy:70+k*6,r:1.6,fill:"var(--muted)"});},
+  dark(svg){sky(svg,480,170);sun(svg,40,30,14);
+    const pot=x=>add(svg,"path",{d:`M${x-34} 168L${x-28} 136H${x+28}L${x+34} 168Z`,fill:"#b0643a"});
+    pot(130);[[-12,40],[0,46],[12,40]].forEach(([dx,h])=>{add(svg,"path",{d:`M${130+dx} 136V${136-h}`,stroke:"var(--leaf)","stroke-width":3});add(svg,"ellipse",{cx:130+dx-6,cy:136-h,rx:7,ry:4,fill:"var(--leaf)"});add(svg,"ellipse",{cx:130+dx+6,cy:136-h,rx:7,ry:4,fill:"var(--leaf)"});});
+    add(svg,"rect",{x:260,y:8,width:150,height:162,rx:8,fill:"var(--night)"});pot(335);
+    [[-12,110],[0,118],[12,108]].forEach(([dx,h])=>{add(svg,"path",{d:`M${335+dx} 136V${136-h}`,stroke:"#e8e0a0","stroke-width":2});add(svg,"ellipse",{cx:335+dx+4,cy:136-h,rx:4,ry:2.5,fill:"#e8e0a0"});});},
+  ripe(svg){sky(svg,480,170);
+    add(svg,"path",{d:"M150 166V60L160 46H260L270 60V166Z",fill:"#c9a26b",stroke:"#8b6b3e","stroke-width":2});
+    add(svg,"path",{d:"M176 120Q200 150 236 118",stroke:"#f2c94c","stroke-width":16,fill:"none","stroke-linecap":"round"});for(let k=0;k<4;k++)add(svg,"circle",{cx:186+k*14,cy:128+(k%2)*4,r:1.8,fill:"#6b4b1e"});
+    add(svg,"circle",{cx:212,cy:92,r:17,fill:"#7fb24a"});
+    add(svg,"circle",{cx:380,cy:140,r:20,fill:"#7fb24a"});add(svg,"path",{d:"M380 120v-6",stroke:"var(--leaf)","stroke-width":3});},
+  seedtest(svg){sky(svg,480,170);
+    add(svg,"rect",{x:80,y:40,width:320,height:110,rx:6,fill:"#ffffff",stroke:"var(--muted)","stroke-width":2});
+    for(let r=0;r<3;r++)for(let c=0;c<6;c++){const x=120+c*48,y=72+r*30,ok=(r*6+c)%5!==3;add(svg,"ellipse",{cx:x,cy:y,rx:7,ry:5,fill:"#c58b4a"});
+      if(ok)add(svg,"path",{d:`M${x+6} ${y+2}q10 4 16 -2`,stroke:"#d9e6b0","stroke-width":2.5,fill:"none","stroke-linecap":"round"});}
+    add(svg,"rect",{x:400,y:40,width:22,height:110,rx:11,fill:"#ffffff",stroke:"var(--muted)","stroke-width":2});}
+};
+
 /* ---------- syllabus cards: short titled lists filled from the language pack ---------- */
 function drawInfo(){
   document.querySelectorAll("[data-info]").forEach(box=>{const k=box.dataset.info,I=S.info[k];
     box.innerHTML=`<h3>${I.title}</h3>`+(I.intro?`<p>${cites(I.intro)}</p>`:"")+
       (k==="leaf"?`<svg id="leaf-svg" class="scene" viewBox="0 0 480 300" role="img" aria-label="${I.aria}"></svg>`:"")+
+      (INFO_ART[k]?`<svg class="scene art" id="art-${k}" viewBox="${INFO_ART[k].vb}" role="img" aria-label="${I.lab.aria}"></svg>`:"")+
       `<dl>${I.items.map(([t,d])=>`<div><dt>${t}</dt><dd>${cites(d)}</dd></div>`).join("")}</dl>`;});
   drawLeafSvg();
+  Object.keys(INFO_ART).forEach(k=>{const svg=$("art-"+k);if(svg)INFO_ART[k].draw(svg,S.info[k].lab);});
 }
 /* a leaf on its stem with the parts named, and a row of six leaf shapes */
 function drawLeafSvg(){

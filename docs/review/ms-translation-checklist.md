@@ -1,6 +1,6 @@
 # Bahasa Melayu translation review checklist
 
-For the reviewer of the Bahasa Melayu text in **Plant Physiology**. It covers all 1372 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Bahasa Melayu text in **Plant Physiology**. It covers all 1412 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *Ringkasan: senarai semak ini untuk penyemak bahasa. Setiap item menunjukkan teks Inggeris dan terjemahan Bahasa Melayu yang digunakan sekarang. Tandakan item yang betul; jika perlu dibetulkan, tulis ayat yang betul di bawahnya. Mulakan dengan istilah utama dan nasihat keselamatan.*
 
@@ -2803,6 +2803,30 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.info.growth.items.2.1`
   - EN: The environment: light, temperature, water and nutrients. If any one is far from ideal, it limits growth.[osuenv] The plant's own inheritance: different kinds of plant grow differently in the same place.[mumg2] Pests and disease, which strike when a pathogen, a susceptible plant and favourable conditions come together.[ncsudis] And growth regulators that people apply, which act like the plant's own hormones.[osuhorm]
   - BM: Persekitaran: cahaya, suhu, air dan nutrien. Jika mana-mana satu jauh daripada keadaan ideal, ia mengehadkan pertumbuhan.[osuenv] Baka tumbuhan itu sendiri: jenis tumbuhan yang berbeza tumbuh secara berbeza di tempat yang sama.[mumg2] Perosak dan penyakit, yang menyerang apabila patogen, tumbuhan yang mudah dijangkiti dan keadaan yang sesuai wujud bersama.[ncsudis] Dan pengawal atur pertumbuhan yang digunakan oleh manusia, yang bertindak seperti hormon tumbuhan sendiri.[osuhorm]
+- [ ] `j.info.growth.lab.apical`
+  - EN: apical meristem
+  - BM: meristem apeks
+- [ ] `j.info.growth.lab.longer`
+  - EN: grows longer
+  - BM: memanjang
+- [ ] `j.info.growth.lab.durian`
+  - EN: durian trunk
+  - BM: batang durian
+- [ ] `j.info.growth.lab.cambium`
+  - EN: cambium ring
+  - BM: gelang kambium
+- [ ] `j.info.growth.lab.thicker`
+  - EN: grows thicker
+  - BM: menebal
+- [ ] `j.info.growth.lab.palm`
+  - EN: palm trunk
+  - BM: batang palma
+- [ ] `j.info.growth.lab.none`
+  - EN: no cambium
+  - BM: tiada kambium
+- [ ] `j.info.growth.lab.aria`
+  - EN: Growing tips make a plant longer; a cambium ring makes a durian trunk thicker, while a palm trunk has none
+  - BM: Hujung yang tumbuh memanjangkan tumbuhan; gelang kambium menebalkan batang durian, manakala batang palma tidak mempunyainya
 - [ ] `j.info.types.title`
   - EN: Plants with and without flowers
   - BM: Tumbuhan berbunga dan tidak berbunga
@@ -2848,6 +2872,27 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.info.types.items.5.1`
   - EN: Not plants. They have no chlorophyll, cannot photosynthesise, absorb their food, have cell walls made of chitin, and are more closely related to animals.[openstax241]
   - BM: Bukan tumbuhan. Kulat tiada klorofil, tidak dapat berfotosintesis, menyerap makanannya, mempunyai dinding sel daripada kitin, dan lebih rapat dengan haiwan.[openstax241]
+- [ ] `j.info.types.lab.groups.0`
+  - EN: Flowering
+  - BM: Berbunga
+- [ ] `j.info.types.lab.groups.1`
+  - EN: Cone-bearing
+  - BM: Berkon
+- [ ] `j.info.types.lab.groups.2`
+  - EN: Fern
+  - BM: Paku pakis
+- [ ] `j.info.types.lab.groups.3`
+  - EN: Moss
+  - BM: Lumut
+- [ ] `j.info.types.lab.groups.4`
+  - EN: Algae
+  - BM: Alga
+- [ ] `j.info.types.lab.groups.5`
+  - EN: Fungus: not a plant
+  - BM: Kulat: bukan tumbuhan
+- [ ] `j.info.types.lab.aria`
+  - EN: A flowering plant, a pine cone, a fern with spores, moss, green algae and a mushroom
+  - BM: Tumbuhan berbunga, kon pain, paku pakis dengan spora, lumut, alga hijau dan cendawan
 - [ ] `j.info.matter.title`
   - EN: Why plants matter, and where they grow
   - BM: Kepentingan tumbuhan, dan tempat ia tumbuh
@@ -2920,6 +2965,33 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.info.stages.items.2.1`
   - EN: Carbon dioxide + water → (light, chlorophyll) → sugar + oxygen. With numbers: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. The cycle first makes a small three-carbon sugar; two of these make one glucose.[openstax81][openstax8]
   - BM: Karbon dioksida + air → (cahaya, klorofil) → gula + oksigen. Dengan nombor: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. Kitaran itu mula-mula membuat gula kecil dengan tiga karbon; dua daripadanya membentuk satu glukosa.[openstax81][openstax8]
+- [ ] `j.info.stages.lab.s1`
+  - EN: Stage 1
+  - BM: Peringkat 1
+- [ ] `j.info.stages.lab.s2`
+  - EN: Stage 2: Calvin cycle
+  - BM: Peringkat 2: kitaran Calvin
+- [ ] `j.info.stages.lab.grana`
+  - EN: thylakoids
+  - BM: tilakoid
+- [ ] `j.info.stages.lab.stroma`
+  - EN: stroma
+  - BM: stroma
+- [ ] `j.info.stages.lab.light`
+  - EN: light
+  - BM: cahaya
+- [ ] `j.info.stages.lab.water`
+  - EN: water
+  - BM: air
+- [ ] `j.info.stages.lab.energy`
+  - EN: ATP + NADPH
+  - BM: ATP + NADPH
+- [ ] `j.info.stages.lab.sugar`
+  - EN: sugar
+  - BM: gula
+- [ ] `j.info.stages.lab.aria`
+  - EN: A chloroplast: light and water enter the thylakoid stacks, oxygen leaves; energy carriers pass to the Calvin cycle, which takes in carbon dioxide and makes sugar
+  - BM: Kloroplas: cahaya dan air masuk ke tilakoid, oksigen keluar; pembawa tenaga ke kitaran Calvin, yang mengambil karbon dioksida dan membuat gula
 - [ ] `j.info.lift.title`
   - EN: What lifts the water?
   - BM: Apakah yang menaikkan air?
@@ -2953,6 +3025,21 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.info.lift.items.3.1`
   - EN: Water creeps up narrow tubes, but xylem vessels are too wide for this to lift water to the top of a tall plant.[saupewater]
   - BM: Air merayap naik dalam tiub halus, tetapi salur xilem terlalu lebar untuk menaikkan air ke puncak tumbuhan yang tinggi dengan cara ini.[saupewater]
+- [ ] `j.info.lift.lab.drops`
+  - EN: guttation drops
+  - BM: titisan gutasi
+- [ ] `j.info.lift.lab.push`
+  - EN: root pressure
+  - BM: tekanan akar
+- [ ] `j.info.lift.lab.narrow`
+  - EN: narrow
+  - BM: halus
+- [ ] `j.info.lift.lab.wide`
+  - EN: wide
+  - BM: lebar
+- [ ] `j.info.lift.lab.aria`
+  - EN: Root pressure pushing water drops out of leaf edges, and water rising higher in a narrow tube than a wide one
+  - BM: Tekanan akar menolak titisan air keluar dari tepi daun, dan air naik lebih tinggi dalam tiub halus berbanding tiub lebar
 - [ ] `j.info.emerge.title`
   - EN: Two ways seedlings come up
   - BM: Dua cara anak benih muncul
@@ -2980,6 +3067,21 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.info.emerge.items.2.1`
   - EN: Epigeal seedlings must push their seed leaves up through the soil, so sowing too deep delays them and weakens the stand. Sow at the recommended depth.[ncsudeep]
   - BM: Anak benih epigeal mesti menolak kotiledonnya naik melalui tanah, jadi semaian yang terlalu dalam melambatkannya dan melemahkan dirian tanaman. Semai pada kedalaman yang disyorkan.[ncsudeep]
+- [ ] `j.info.emerge.lab.epi`
+  - EN: Epigeal: bean
+  - BM: Epigeal: kacang
+- [ ] `j.info.emerge.lab.hypo`
+  - EN: Hypogeal: maize, pea
+  - BM: Hipogeal: jagung, kacang pis
+- [ ] `j.info.emerge.lab.seedLeaves`
+  - EN: seed leaves
+  - BM: kotiledon
+- [ ] `j.info.emerge.lab.below`
+  - EN: seed stays in soil
+  - BM: biji kekal dalam tanah
+- [ ] `j.info.emerge.lab.aria`
+  - EN: A bean seedling lifting its seed leaves above the soil beside a maize seedling whose seed stays below
+  - BM: Anak benih kacang mengangkat kotiledon ke atas tanah, di sebelah anak benih jagung yang bijinya kekal di bawah
 - [ ] `j.info.needs.title`
   - EN: What a plant needs
   - BM: Apa yang diperlukan tumbuhan
@@ -3019,6 +3121,24 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 - [ ] `j.info.needs.items.4.1`
   - EN: Temperature affects photosynthesis, respiration, transpiration, germination and flowering.[osuenv]
   - BM: Suhu mempengaruhi fotosintesis, respirasi, transpirasi, percambahan dan pembungaan.[osuenv]
+- [ ] `j.info.needs.lab.aria`
+  - EN: Sun for light, a water drop, air with carbon dioxide and oxygen, soil, and a thermometer for warmth
+  - BM: Matahari untuk cahaya, titisan air, udara dengan karbon dioksida dan oksigen, tanah, dan termometer untuk kehangatan
+- [ ] `j.info.needs.lab.short.0`
+  - EN: Light
+  - BM: Cahaya
+- [ ] `j.info.needs.lab.short.1`
+  - EN: Water
+  - BM: Air
+- [ ] `j.info.needs.lab.short.2`
+  - EN: Air
+  - BM: Udara
+- [ ] `j.info.needs.lab.short.3`
+  - EN: Soil
+  - BM: Tanah
+- [ ] `j.info.needs.lab.short.4`
+  - EN: Warmth
+  - BM: Suhu
 
 ### Try it yourself · Investigations
 

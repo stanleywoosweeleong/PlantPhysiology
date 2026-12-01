@@ -1,6 +1,6 @@
 # Chinese (Simplified) translation review checklist
 
-For the reviewer of the Chinese (Simplified) text in **Plant Physiology**. It covers all 1372 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Chinese (Simplified) text in **Plant Physiology**. It covers all 1412 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *摘要：这份清单供中文审稿人使用。每一项都并列英文原文和目前的中文译文。确认无误就打勾；需要修改的，请把正确的写法写在下面。请先处理“关键术语”和“与安全有关的建议”。*
 
@@ -2791,6 +2791,30 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
 - [ ] `j.info.growth.items.2.1`
   - EN: The environment: light, temperature, water and nutrients. If any one is far from ideal, it limits growth.[osuenv] The plant's own inheritance: different kinds of plant grow differently in the same place.[mumg2] Pests and disease, which strike when a pathogen, a susceptible plant and favourable conditions come together.[ncsudis] And growth regulators that people apply, which act like the plant's own hormones.[osuhorm]
   - 中文: 环境：光、温度、水和养分。任何一项远离理想，都会限制生长。[osuenv]植物本身的遗传：在同一个地方，不同种类的植物长得不一样。[mumg2]病虫害：当病原体、易感的植物和有利的条件同时出现时就会发病。[ncsudis]还有人施用的植物生长调节剂，它们的作用就像植物自己的激素。[osuhorm]
+- [ ] `j.info.growth.lab.apical`
+  - EN: apical meristem
+  - 中文: 顶端分生组织
+- [ ] `j.info.growth.lab.longer`
+  - EN: grows longer
+  - 中文: 变长
+- [ ] `j.info.growth.lab.durian`
+  - EN: durian trunk
+  - 中文: 榴梿树干
+- [ ] `j.info.growth.lab.cambium`
+  - EN: cambium ring
+  - 中文: 形成层
+- [ ] `j.info.growth.lab.thicker`
+  - EN: grows thicker
+  - 中文: 变粗
+- [ ] `j.info.growth.lab.palm`
+  - EN: palm trunk
+  - 中文: 棕榈树干
+- [ ] `j.info.growth.lab.none`
+  - EN: no cambium
+  - 中文: 没有形成层
+- [ ] `j.info.growth.lab.aria`
+  - EN: Growing tips make a plant longer; a cambium ring makes a durian trunk thicker, while a palm trunk has none
+  - 中文: 生长点让植物变长；形成层让榴梿树干变粗，棕榈树干没有形成层
 - [ ] `j.info.types.title`
   - EN: Plants with and without flowers
   - 中文: 开花植物和不开花植物
@@ -2836,6 +2860,27 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
 - [ ] `j.info.types.items.5.1`
   - EN: Not plants. They have no chlorophyll, cannot photosynthesise, absorb their food, have cell walls made of chitin, and are more closely related to animals.[openstax241]
   - 中文: 不是植物。它们没有叶绿素，不能进行光合作用，靠吸收取得养料，细胞壁由几丁质构成，和动物的亲缘关系更近。[openstax241]
+- [ ] `j.info.types.lab.groups.0`
+  - EN: Flowering
+  - 中文: 开花植物
+- [ ] `j.info.types.lab.groups.1`
+  - EN: Cone-bearing
+  - 中文: 球果植物
+- [ ] `j.info.types.lab.groups.2`
+  - EN: Fern
+  - 中文: 蕨类
+- [ ] `j.info.types.lab.groups.3`
+  - EN: Moss
+  - 中文: 苔藓
+- [ ] `j.info.types.lab.groups.4`
+  - EN: Algae
+  - 中文: 藻类
+- [ ] `j.info.types.lab.groups.5`
+  - EN: Fungus: not a plant
+  - 中文: 真菌：不是植物
+- [ ] `j.info.types.lab.aria`
+  - EN: A flowering plant, a pine cone, a fern with spores, moss, green algae and a mushroom
+  - 中文: 开花植物、松球、带孢子的蕨类、苔藓、绿藻和蘑菇
 - [ ] `j.info.matter.title`
   - EN: Why plants matter, and where they grow
   - 中文: 植物为什么重要，又长在哪里
@@ -2908,6 +2953,33 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
 - [ ] `j.info.stages.items.2.1`
   - EN: Carbon dioxide + water → (light, chlorophyll) → sugar + oxygen. With numbers: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. The cycle first makes a small three-carbon sugar; two of these make one glucose.[openstax81][openstax8]
   - 中文: 二氧化碳 + 水 →（光、叶绿素）→ 糖 + 氧气。写成化学式：6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂。卡尔文循环先制造一种含三个碳的小糖分子，两个这样的分子合成一个葡萄糖。[openstax81][openstax8]
+- [ ] `j.info.stages.lab.s1`
+  - EN: Stage 1
+  - 中文: 第一阶段
+- [ ] `j.info.stages.lab.s2`
+  - EN: Stage 2: Calvin cycle
+  - 中文: 第二阶段：卡尔文循环
+- [ ] `j.info.stages.lab.grana`
+  - EN: thylakoids
+  - 中文: 类囊体
+- [ ] `j.info.stages.lab.stroma`
+  - EN: stroma
+  - 中文: 基质
+- [ ] `j.info.stages.lab.light`
+  - EN: light
+  - 中文: 光
+- [ ] `j.info.stages.lab.water`
+  - EN: water
+  - 中文: 水
+- [ ] `j.info.stages.lab.energy`
+  - EN: ATP + NADPH
+  - 中文: ATP + NADPH
+- [ ] `j.info.stages.lab.sugar`
+  - EN: sugar
+  - 中文: 糖
+- [ ] `j.info.stages.lab.aria`
+  - EN: A chloroplast: light and water enter the thylakoid stacks, oxygen leaves; energy carriers pass to the Calvin cycle, which takes in carbon dioxide and makes sugar
+  - 中文: 叶绿体：光和水进入类囊体，放出氧气；能量载体送到卡尔文循环，吸收二氧化碳，制造糖
 - [ ] `j.info.lift.title`
   - EN: What lifts the water?
   - 中文: 是什么把水往上送？
@@ -2941,6 +3013,21 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
 - [ ] `j.info.lift.items.3.1`
   - EN: Water creeps up narrow tubes, but xylem vessels are too wide for this to lift water to the top of a tall plant.[saupewater]
   - 中文: 水会沿着细管往上爬，但木质部导管太宽，单靠毛细作用无法把水送到高大植物的顶端。[saupewater]
+- [ ] `j.info.lift.lab.drops`
+  - EN: guttation drops
+  - 中文: 吐水的水滴
+- [ ] `j.info.lift.lab.push`
+  - EN: root pressure
+  - 中文: 根压
+- [ ] `j.info.lift.lab.narrow`
+  - EN: narrow
+  - 中文: 细管
+- [ ] `j.info.lift.lab.wide`
+  - EN: wide
+  - 中文: 粗管
+- [ ] `j.info.lift.lab.aria`
+  - EN: Root pressure pushing water drops out of leaf edges, and water rising higher in a narrow tube than a wide one
+  - 中文: 根压把水滴从叶缘挤出；细管里的水比粗管升得高
 - [ ] `j.info.emerge.title`
   - EN: Two ways seedlings come up
   - 中文: 幼苗出土的两种方式
@@ -2968,6 +3055,21 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
 - [ ] `j.info.emerge.items.2.1`
   - EN: Epigeal seedlings must push their seed leaves up through the soil, so sowing too deep delays them and weakens the stand. Sow at the recommended depth.[ncsudeep]
   - 中文: 子叶出土型的幼苗要把子叶顶出土面，所以播得太深会推迟出苗、让苗势变弱。请按建议的深度播种。[ncsudeep]
+- [ ] `j.info.emerge.lab.epi`
+  - EN: Epigeal: bean
+  - 中文: 子叶出土型：豆
+- [ ] `j.info.emerge.lab.hypo`
+  - EN: Hypogeal: maize, pea
+  - 中文: 子叶留土型：玉米、豌豆
+- [ ] `j.info.emerge.lab.seedLeaves`
+  - EN: seed leaves
+  - 中文: 子叶
+- [ ] `j.info.emerge.lab.below`
+  - EN: seed stays in soil
+  - 中文: 种子留在土里
+- [ ] `j.info.emerge.lab.aria`
+  - EN: A bean seedling lifting its seed leaves above the soil beside a maize seedling whose seed stays below
+  - 中文: 豆苗把子叶举出土面，玉米苗的种子留在土里
 - [ ] `j.info.needs.title`
   - EN: What a plant needs
   - 中文: 植物需要什么
@@ -3007,6 +3109,24 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
 - [ ] `j.info.needs.items.4.1`
   - EN: Temperature affects photosynthesis, respiration, transpiration, germination and flowering.[osuenv]
   - 中文: 温度影响光合作用、呼吸作用、蒸腾作用、发芽和开花。[osuenv]
+- [ ] `j.info.needs.lab.aria`
+  - EN: Sun for light, a water drop, air with carbon dioxide and oxygen, soil, and a thermometer for warmth
+  - 中文: 阳光、水滴、含二氧化碳和氧气的空气、土壤和温度计
+- [ ] `j.info.needs.lab.short.0`
+  - EN: Light
+  - 中文: 光
+- [ ] `j.info.needs.lab.short.1`
+  - EN: Water
+  - 中文: 水
+- [ ] `j.info.needs.lab.short.2`
+  - EN: Air
+  - 中文: 空气
+- [ ] `j.info.needs.lab.short.3`
+  - EN: Soil
+  - 中文: 土壤
+- [ ] `j.info.needs.lab.short.4`
+  - EN: Warmth
+  - 中文: 温度
 
 ### Try it yourself · Investigations
 

@@ -2006,7 +2006,17 @@
       "Faktor yang mempengaruhi pertumbuhan",
       "Persekitaran: cahaya, suhu, air dan nutrien. Jika mana-mana satu jauh daripada keadaan ideal, ia mengehadkan pertumbuhan.[[osuenv]] Baka tumbuhan itu sendiri: jenis tumbuhan yang berbeza tumbuh secara berbeza di tempat yang sama.[[mumg2]] Perosak dan penyakit, yang menyerang apabila patogen, tumbuhan yang mudah dijangkiti dan keadaan yang sesuai wujud bersama.[[ncsudis]] Dan pengawal atur pertumbuhan yang digunakan oleh manusia, yang bertindak seperti hormon tumbuhan sendiri.[[osuhorm]]"
      ]
-    ]
+    ],
+    "lab": {
+     "apical": "meristem apeks",
+     "longer": "memanjang",
+     "durian": "batang durian",
+     "cambium": "gelang kambium",
+     "thicker": "menebal",
+     "palm": "batang palma",
+     "none": "tiada kambium",
+     "aria": "Hujung yang tumbuh memanjangkan tumbuhan; gelang kambium menebalkan batang durian, manakala batang palma tidak mempunyainya"
+    }
    },
    "types": {
     "title": "Tumbuhan berbunga dan tidak berbunga",
@@ -2037,7 +2047,18 @@
       "Kulat (cendawan dan kulapuk)",
       "Bukan tumbuhan. Kulat tiada klorofil, tidak dapat berfotosintesis, menyerap makanannya, mempunyai dinding sel daripada kitin, dan lebih rapat dengan haiwan.[[openstax241]]"
      ]
-    ]
+    ],
+    "lab": {
+     "groups": [
+      "Berbunga",
+      "Berkon",
+      "Paku pakis",
+      "Lumut",
+      "Alga",
+      "Kulat: bukan tumbuhan"
+     ],
+     "aria": "Tumbuhan berbunga, kon pain, paku pakis dengan spora, lumut, alga hijau dan cendawan"
+    }
    },
    "matter": {
     "title": "Kepentingan tumbuhan, dan tempat ia tumbuh",
@@ -2087,7 +2108,18 @@
       "Persamaan perkataan",
       "Karbon dioksida + air → (cahaya, klorofil) → gula + oksigen. Dengan nombor: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂. Kitaran itu mula-mula membuat gula kecil dengan tiga karbon; dua daripadanya membentuk satu glukosa.[[openstax81]][[openstax8]]"
      ]
-    ]
+    ],
+    "lab": {
+     "s1": "Peringkat 1",
+     "s2": "Peringkat 2: kitaran Calvin",
+     "grana": "tilakoid",
+     "stroma": "stroma",
+     "light": "cahaya",
+     "water": "air",
+     "energy": "ATP + NADPH",
+     "sugar": "gula",
+     "aria": "Kloroplas: cahaya dan air masuk ke tilakoid, oksigen keluar; pembawa tenaga ke kitaran Calvin, yang mengambil karbon dioksida dan membuat gula"
+    }
    },
    "lift": {
     "title": "Apakah yang menaikkan air?",
@@ -2110,7 +2142,14 @@
       "Tindakan kapilari",
       "Air merayap naik dalam tiub halus, tetapi salur xilem terlalu lebar untuk menaikkan air ke puncak tumbuhan yang tinggi dengan cara ini.[[saupewater]]"
      ]
-    ]
+    ],
+    "lab": {
+     "drops": "titisan gutasi",
+     "push": "tekanan akar",
+     "narrow": "halus",
+     "wide": "lebar",
+     "aria": "Tekanan akar menolak titisan air keluar dari tepi daun, dan air naik lebih tinggi dalam tiub halus berbanding tiub lebar"
+    }
    },
    "emerge": {
     "title": "Dua cara anak benih muncul",
@@ -2129,7 +2168,14 @@
       "Di kebun",
       "Anak benih epigeal mesti menolak kotiledonnya naik melalui tanah, jadi semaian yang terlalu dalam melambatkannya dan melemahkan dirian tanaman. Semai pada kedalaman yang disyorkan.[[ncsudeep]]"
      ]
-    ]
+    ],
+    "lab": {
+     "epi": "Epigeal: kacang",
+     "hypo": "Hipogeal: jagung, kacang pis",
+     "seedLeaves": "kotiledon",
+     "below": "biji kekal dalam tanah",
+     "aria": "Anak benih kacang mengangkat kotiledon ke atas tanah, di sebelah anak benih jagung yang bijinya kekal di bawah"
+    }
    },
    "needs": {
     "title": "Apa yang diperlukan tumbuhan",
@@ -2156,7 +2202,17 @@
       "Suhu yang sesuai",
       "Suhu mempengaruhi fotosintesis, respirasi, transpirasi, percambahan dan pembungaan.[[osuenv]]"
      ]
-    ]
+    ],
+    "lab": {
+     "aria": "Matahari untuk cahaya, titisan air, udara dengan karbon dioksida dan oksigen, tanah, dan termometer untuk kehangatan",
+     "short": [
+      "Cahaya",
+      "Air",
+      "Udara",
+      "Tanah",
+      "Suhu"
+     ]
+    }
    }
   }
  }

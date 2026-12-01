@@ -232,6 +232,24 @@ const views = p => p.evaluate(() => [...document.querySelectorAll("section.view"
     await p.context().close();
   }
 
+  /* card pictures and investigation sketches draw, with every label inside its picture */
+  for (const L of LANGS) {
+    const p = await page(b, L, "start");
+    const bad = [];
+    for (const [v, ids] of [["plant", ["needs", "growth", "types"]], ["light", ["stages"]], ["water", ["lift"]], ["germination", ["emerge"]]]) {
+      await p.evaluate(v => location.hash = v, v); await p.waitForTimeout(150);
+      for (const id of ids) {
+        const r = await p.evaluate(id => { const s = document.querySelector("#art-" + id); if (!s || s.childElementCount < 5) return "missing";
+          const B = s.getBoundingClientRect(); return [...s.querySelectorAll("text")].filter(t => { const q = t.getBoundingClientRect(); return q.left < B.left - 1 || q.right > B.right + 1; }).map(t => t.textContent).join(","); }, id);
+        if (r) bad.push(id + ":" + r);
+      }
+    }
+    await p.evaluate(() => location.hash = "investigate"); await p.waitForTimeout(150);
+    const sketches = await p.$$eval("#inv-list svg[data-art]", e => e.filter(s => s.childElementCount > 3).length);
+    check(`${L} card pictures and investigation sketches draw with labels inside`, !bad.length && sketches === 6, bad.join(" | ") + " sketches " + sketches);
+    await p.context().close();
+  }
+
   /* a double tap on Next moves one lesson, not two, and the page cannot be double-tap zoomed */
   {
     const p = await page(b, "en", "water");
