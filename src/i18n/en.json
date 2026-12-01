@@ -1391,7 +1391,8 @@
     "seed": "seed",
     "fruit": "fruit",
     "noseed": "no seeds"
-   }
+   },
+   "replay": "↺ Play again"
   },
   "germ": {
    "title": "Seed sowing simulator",

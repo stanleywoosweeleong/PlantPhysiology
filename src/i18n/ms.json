@@ -1391,7 +1391,8 @@
     "seed": "biji",
     "fruit": "buah",
     "noseed": "tiada biji"
-   }
+   },
+   "replay": "↺ Main semula"
   },
   "germ": {
    "title": "Simulasi menyemai biji",

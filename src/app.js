@@ -536,7 +536,7 @@ function ffFlower(svg,c,opt){
     add(svg,"path",{d:`M${c+b} 198Q${c+t*.6} 160 ${c+t} ${y}`,fill:"none",stroke:"#c9b26a","stroke-width":2.5});
     add(svg,"ellipse",{cx:c+t,cy:y-6,rx:5,ry:9,fill:"var(--sun)",stroke:ink,"stroke-width":1});});
   const k=o.swell||1;
-  add(svg,"ellipse",{cx:c,cy:186-(k-1)*20,rx:17*k,ry:22*k,fill:o.ripe?"#e0662f":"var(--leaf-soft)",stroke:o.ripe?"#a23a16":"var(--leaf)","stroke-width":2,"class":o.swellAnim?"ffswell":""});
+  add(svg,"ellipse",{cx:c,cy:186-(k-1)*20,rx:17*k,ry:22*k,fill:o.ripe?"#e0662f":"var(--leaf-soft)",stroke:o.ripe?"#a23a16":"var(--leaf)","stroke-width":2,"class":o.swellAnim?"ffswell":o.ripen?"ffripen":""});
   if(!o.seedless)[[-6,178],[6,178],[-6,192],[6,192]].forEach(([dx,y])=>add(svg,"circle",{cx:c+dx*k,cy:y-(k-1)*20+(y-185)*(k-1),r:4*(o.seeds?1.25:1),fill:o.seeds?"#d9b98a":"var(--surface)",stroke:o.seeds?"#7d5a35":"var(--leaf)","stroke-width":1.2}));
   if(!o.noStyle){add(svg,"rect",{x:c-3,y:98,width:6,height:68,fill:"var(--leaf)"});add(svg,"ellipse",{cx:c,cy:96,rx:12,ry:6,fill:"var(--warn)"});}
 }
@@ -544,7 +544,7 @@ function drawFF(){
   const F=S.ff,L=F.lab,svg=$("ff-svg"),c=170,st=ffStep;svg.textContent="";
   $("ff-title").textContent=F.title;$("ff-tag").textContent=F.tag;$("ff-farm").innerHTML=cites(F.farm);
   $("ff-seg").innerHTML=F.steps.map((x,i)=>`<button type="button" data-ff="${i}" aria-pressed="${i===st}">${i+1}. ${x[0]}</button>`).join("")+`<button type="button" data-ff="6" aria-pressed="${st===6}">${F.seedless}</button>`;
-  $("ff-play").textContent=ffTimer?F.stop:F.play;
+  $("ff-play").textContent=ffTimer?F.stop:(ffStep>=FF_LAST?F.replay:F.play);
   add(svg,"rect",{width:480,height:260,fill:"var(--sunk)"});
   const num=(x,y,t,anchor)=>lbl(svg,x,y,t,anchor||"start");
   const pollen=(pts)=>pts.forEach(([x,y])=>add(svg,"circle",{cx:x,cy:y,r:2.6,fill:"var(--sunny)",stroke:"var(--ink)","stroke-width":.6}));
@@ -575,7 +575,7 @@ function drawFF(){
     [[70,236,-20],[285,234,15]].forEach(([x,y,r])=>add(svg,"ellipse",{cx:x,cy:y,rx:22,ry:6,transform:`rotate(${r} ${x} ${y})`,fill:"#f6c9dd",opacity:.7}));
     add(svg,"rect",{x:c-2,y:116,width:4,height:16,fill:"#8b6b3a"});
     callout(svg,c+26,152,300,120,L.ovary);callout(svg,c+10,170,300,176,L.seed);}
-  if(st===5){ffFlower(svg,c,{noPetals:true,swell:2,seeds:true,ripe:true,noStyle:true});
+  if(st===5){ffFlower(svg,c,{noPetals:true,swell:2,seeds:true,ripe:true,noStyle:true,ripen:!calm});
     callout(svg,c+32,140,300,110,L.fruit);callout(svg,c+12,170,300,176,L.seed);}
   if(st===6){
     [[0,0],[1,1],[2,2]].forEach(([k])=>{const y=70+k*42;add(svg,"path",{d:`M110 ${y}q60 34 120 0q-60 18-120 0z`,fill:"#f2c94c",stroke:"#6b5a1c","stroke-width":1.5});});
@@ -589,8 +589,10 @@ function drawFF(){
 }
 function ffStop(){if(ffTimer){clearInterval(ffTimer);ffTimer=null;}}
 $("ff-seg").addEventListener("click",e=>{const b=e.target.closest("button[data-ff]");if(!b)return;ffStop();ffStep=+b.getAttribute("data-ff");drawFF();});
+/* Play runs all seven steps, ending on the seedless banana; at the end the button offers to play again */
+const FF_LAST=6;
 $("ff-play").onclick=()=>{if(ffTimer){ffStop();drawFF();return;}
-  if(ffStep>=5)ffStep=0;ffTimer=setInterval(()=>{if(ffStep>=5){ffStop();drawFF();return;}ffStep++;drawFF();},3500);drawFF();};
+  if(ffStep>=FF_LAST)ffStep=0;ffTimer=setInterval(()=>{if(ffStep>=FF_LAST){ffStop();drawFF();return;}ffStep++;if(ffStep>=FF_LAST){ffStop();}drawFF();},3500);drawFF();};
 
 /* ---------- germination: sow a seed under chosen conditions ---------- */
 const GSEEDS=[{k:"maize",mono:1,big:1},{k:"bean",mono:0,big:1},{k:"rice",mono:1,big:0},{k:"sawi",mono:0,big:0}];

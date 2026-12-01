@@ -1,6 +1,6 @@
 # Chinese (Simplified) translation review checklist
 
-For the reviewer of the Chinese (Simplified) text in **Plant Physiology**. It covers all 1412 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Chinese (Simplified) text in **Plant Physiology**. It covers all 1413 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *摘要：这份清单供中文审稿人使用。每一项都并列英文原文和目前的中文译文。确认无误就打勾；需要修改的，请把正确的写法写在下面。请先处理“关键术语”和“与安全有关的建议”。*
 
@@ -1369,6 +1369,9 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
 - [ ] `j.ff.lab.noseed`
   - EN: no seeds
   - 中文: 没有种子
+- [ ] `j.ff.replay`
+  - EN: ↺ Play again
+  - 中文: ↺ 重新播放
 
 ### Lesson 2 · Leaf simulator and C3 / C4 / CAM comparison
 
