@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Read aloud demo</title>
+<style>
+:root{--ink:#1d2a1b;--bg:#f6f8f1;--soft:#d8ecc4;--accent:#2f7d32}
+@media (prefers-color-scheme:dark){:root{--ink:#e7efe0;--bg:#141a12;--soft:#2c4a22;--accent:#7cc36b}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.6 system-ui,sans-serif}
+header{position:sticky;top:0;background:var(--bg);padding:10px 16px;border-bottom:1px solid var(--soft);display:flex;gap:8px}
+main{max-width:640px;margin:0 auto;padding:0 16px 120px}
+.view[hidden]{display:none}
+/* the paragraph being read */
+.reading{background:var(--soft);border-radius:6px;box-shadow:0 0 0 4px var(--soft)}
+@media print{.reading{background:none!important;box-shadow:none!important}}
+/* bottom player bar: Back · Listen · Next */
+.dock{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--soft);display:flex;justify-content:center;gap:16px;padding:8px 16px calc(8px + env(safe-area-inset-bottom))}
+.dock button{width:48px;height:48px;border-radius:50%;border:2px solid var(--accent);background:none;color:var(--accent);touch-action:manipulation}
+.dock button.primary{width:56px;height:56px;background:var(--accent);color:var(--bg);margin-block:-4px}
+.dock svg{width:22px;height:22px}
+#listenBtn .i-pause,#listenBtn .i-play{display:none}
+#listenBtn[data-state=playing] .i-pause,#listenBtn[data-state=paused] .i-play{display:inline}
+#listenBtn[data-state=playing] .i-say,#listenBtn[data-state=paused] .i-say{display:none}
+</style>
+</head>
+<body>
+<header><button id="lang" type="button">中文</button><a href="#one">1</a><a href="#two">2</a><a href="#glossary">Glossary</a></header>
+<main>
+  <section class="view" id="view-one">
+    <h2 data-t="t1"></h2>
+    <p data-t="p1"></p><p data-t="p2"></p><p data-t="p3"></p><p data-t="p4"></p><p data-t="p5"></p><p data-t="p6"></p>
+    <ul><li data-t="l1"></li><li data-t="l2"></li></ul>
+    <svg viewBox="0 0 10 10" width="40"><text x="0" y="8">skip me</text></svg>
+  </section>
+  <section class="view" id="view-two" hidden><h2 data-t="t2"></h2><p data-t="p7"></p></section>
+  <section class="view" id="view-glossary" hidden><h2>Glossary</h2><p>Not read aloud.</p></section>
+</main>
+<div class="dock">
+  <button type="button" id="prevBtn" aria-label="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 5.5v13L9 12z" fill="currentColor"/></svg></button>
+  <button type="button" id="listenBtn" hidden data-state="idle"><svg viewBox="0 0 24 24" aria-hidden="true">
+    <g class="i-say"><path d="M4 9.5h3.5L12 5.5v13L7.5 14.5H4z" fill="currentColor"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></g>
+    <g class="i-pause"><path d="M8 5.5v13M16 5.5v13" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></g>
+    <g class="i-play"><path d="M7 5.5v13l11-6.5z" fill="currentColor"/></g></svg></button>
+  <button type="button" id="nextBtn" class="primary" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5v13L15 12z" fill="currentColor"/></svg></button>
+</div>
+<script src="read-aloud.js"></script>
+<script>
+const TEXT={
+  en:{t1:"1. Photosynthesis",p1:"Leaves take in CO₂ from the air.",p2:"Air holds about 0.04% carbon dioxide. Plants grow best at 25–30 °C.",
+      p3:"The overall equation is 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂.",p4:"Light gives the energy.",p5:"Water comes up from the roots.",p6:"Sugar moves to where it is needed.",
+      l1:"Green leaves trap light.",l2:"Stomata let gas in and out.",t2:"2. Transport",p7:"Water moves up the xylem.",
+      play:"Read this page aloud",pause:"Pause reading",resume:"Resume reading"},
+  zh:{t1:"1. 光合作用",p1:"叶子从空气中吸收CO₂。",p2:"空气中约含0.04%的二氧化碳。植物在25–30 °C生长最好。",
+      p3:"总反应式是 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂。",p4:"光提供能量。",p5:"水从根部往上运。",p6:"糖被运到需要的地方。",
+      l1:"绿叶吸收光。",l2:"气孔让气体进出。",t2:"2. 运输",p7:"水沿着木质部上升。",
+      play:"朗读本页",pause:"暂停朗读",resume:"继续朗读"}};
+const SAY={
+  en:[[/6CO₂ \+ 6H₂O → C₆H₁₂O₆ \+ 6O₂/g,"six carbon dioxide plus six water gives one glucose plus six oxygen"],[/CO₂/g,"carbon dioxide"],[/H₂O/g,"water"],[/C₆H₁₂O₆/g,"glucose"],[/O₂/g,"oxygen"],
+      [/\b1\s*°C/g,"1 degree Celsius"],[/\s*°C/g," degrees Celsius"],[/\s*→\s*/g," gives "],[/\s\+\s/g," plus "],[/(\d)\s*[–-]\s*(\d)/g,"$1 to $2"]],
+  zh:[[/6CO₂ \+ 6H₂O → C₆H₁₂O₆ \+ 6O₂/g,"六个二氧化碳加六个水，变成一个葡萄糖加六个氧气"],[/CO₂/g,"二氧化碳"],[/H₂O/g,"水"],[/C₆H₁₂O₆/g,"葡萄糖"],[/O₂/g,"氧气"],
+      [/\s*°C/g,"摄氏度"],[/\s*→\s*/g,"，变成"],[/\s\+\s/g,"加"],[/(\d)\s*[–-]\s*(\d)/g,"$1到$2"]]};
+let lang="en";
+const view=()=>(location.hash||"#one").slice(1);
+function render(){
+  document.documentElement.lang=lang==="zh"?"zh-Hans":"en";
+  document.querySelectorAll("[data-t]").forEach(e=>e.textContent=TEXT[lang][e.dataset.t]);
+  document.querySelectorAll(".view").forEach(s=>s.hidden=s.id!=="view-"+view());
+  document.getElementById("lang").textContent=lang==="en"?"中文":"English";
+}
+render();
+const ra=ReadAloud({
+  button:document.getElementById("listenBtn"),
+  getLang:()=>lang, getKey:view, getRoot:()=>document.getElementById("view-"+view()),
+  canRead:k=>k!=="glossary", say:SAY,
+  labels:l=>({play:TEXT[l].play,pause:TEXT[l].pause,resume:TEXT[l].resume}),
+  topBar:()=>document.querySelector("header"), bottomBar:()=>document.querySelector(".dock"),
+  calm:matchMedia("(prefers-reduced-motion: reduce)").matches,
+  onShow:on=>{document.getElementById("listenBtn").classList.toggle("primary",on);document.getElementById("nextBtn").classList.toggle("primary",!on);}});
+addEventListener("hashchange",()=>{render();ra.refresh();});
+document.getElementById("lang").onclick=()=>{lang=lang==="en"?"zh":"en";ra.stop();render();ra.refresh();};
+</script>
+</body>
+</html>
