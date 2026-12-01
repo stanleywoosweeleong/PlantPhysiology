@@ -1,4 +1,4 @@
-# Teacher's guide: Crop Physiology
+# Teacher's guide: Plant Physiology
 
 A free, offline-capable app in English, Chinese and Malay: https://stanleywoosweeleong.github.io/PlantPhysiology/ (scan the QR code in `docs/share/qr-code.png`). Topics follow chapter 1, Plant Science (Sains Tumbuhan), of the KSSM Form 5 Agriculture syllabus. The app's text is its own wording, and every fact links to a published source on its Sources page.
 

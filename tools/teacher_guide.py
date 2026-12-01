@@ -52,7 +52,7 @@ TOOLS = {
     "stress": "Read the stress cards; predict yield loss from soil salinity.",
 }
 out = []; w = out.append
-w("# Teacher's guide: Crop Physiology\n")
+w("# Teacher's guide: Plant Physiology\n")
 w("A free, offline-capable app in English, Chinese and Malay: https://stanleywoosweeleong.github.io/PlantPhysiology/ "
   "(scan the QR code in `docs/share/qr-code.png`). Topics follow chapter 1, Plant Science (Sains Tumbuhan), of the "
   "KSSM Form 5 Agriculture syllabus. The app's text is its own wording, and every fact links to a published source on its Sources page.\n")

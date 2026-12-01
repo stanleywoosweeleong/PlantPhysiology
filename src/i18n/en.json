@@ -155,7 +155,7 @@
   "h153": "Yield the crop can reach",
   "h154": "Expected yield compared with non-salty soil",
   "h155": "Your score",
-  "brand": "Crop Physiology",
+  "brand": "Plant Physiology",
   "startBtn": "Start lesson 1",
   "note": "<b>How this material was prepared.</b> The choice and order of topics follow chapter 1, Plant Science, of the Malaysian KSSM Form 5 Agriculture syllabus. Scientific facts and equations are not owned by anyone, but the credit for discovering them is, so sources are cited wherever a lesson draws on them. The pictures and charts are drawn by this app from simple equations. Where a value comes from a publication it is cited; the rest are teaching assumptions and are labelled as illustrative.",
   "cropLbl": "Crop",
@@ -1910,10 +1910,10 @@
    "copied": "Link copied",
    "copyFail": "Could not copy. Press and hold the link to copy it.",
    "more": "More…",
-   "qr": "QR code that opens the Crop Physiology app",
-   "msg": "Crop Physiology: a free app that shows how crops grow, in English, Chinese and Malay. It works offline once opened.",
+   "qr": "QR code that opens the Plant Physiology app",
+   "msg": "Plant Physiology: a free app that shows how crops grow, in English, Chinese and Malay. It works offline once opened.",
    "shareLesson": "Share this lesson",
-   "lessonMsg": "Crop Physiology, Lesson {n}: {name}. A free lesson in English, Chinese and Malay."
+   "lessonMsg": "Plant Physiology, Lesson {n}: {name}. A free lesson in English, Chinese and Malay."
   },
   "info": {
    "flower": {

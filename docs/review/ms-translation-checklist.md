@@ -1,6 +1,6 @@
 # Bahasa Melayu translation review checklist
 
-For the reviewer of the Bahasa Melayu text in **Crop Physiology**. It covers all 1372 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Bahasa Melayu text in **Plant Physiology**. It covers all 1372 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *Ringkasan: senarai semak ini untuk penyemak bahasa. Setiap item menunjukkan teks Inggeris dan terjemahan Bahasa Melayu yang digunakan sekarang. Tandakan item yang betul; jika perlu dibetulkan, tulis ayat yang betul di bawahnya. Mulakan dengan istilah utama dan nasihat keselamatan.*
 
@@ -58,7 +58,7 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 | ☐ | `h.mono` | Monocot | Monokot | Picture labels “Monokot” / “Dikot” (shortened). |
 | ☐ | `j.missions.nutrients` | Fill the barrel to the brim. | Isi tong sampai penuh ke bibir. | Mission wording, should sound natural and encouraging. |
 | ☐ | `j.quiz.ranks.0` | Master grower. You know how a crop works. | Pekebun mahir. Anda tahu cara tanaman berfungsi. | Quiz ranks (Pekebun mahir / Pekebun cekap / Anak benih). |
-| ☐ | `h.brand` | Crop Physiology | Fisiologi Tanaman | App name (Fisiologi Tanaman). |
+| ☐ | `h.brand` | Plant Physiology | Fisiologi Tanaman | App name (Fisiologi Tanaman). |
 | ☐ | `h.h33` | On the farm | Di kebun | Heading used in every lesson. Does “Di kebun” suit field crops and estates as well as gardens, or is “Di ladang” better? |
 
 ## 2. Safety-relevant advice
@@ -651,7 +651,7 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
 ### Other page text (header, picture labels, notes)
 
 - [ ] `h.brand`
-  - EN: Crop Physiology
+  - EN: Plant Physiology
   - BM: Fisiologi Tanaman
 
 ## 4. Tool text, quiz and research findings
@@ -953,16 +953,16 @@ Open the app next to this list and switch it to Bahasa Melayu with the language 
   - EN: More…
   - BM: Lagi…
 - [ ] `j.share.qr`
-  - EN: QR code that opens the Crop Physiology app
+  - EN: QR code that opens the Plant Physiology app
   - BM: Kod QR yang membuka aplikasi Fisiologi Tanaman
 - [ ] `j.share.msg`
-  - EN: Crop Physiology: a free app that shows how crops grow, in English, Chinese and Malay. It works offline once opened.
+  - EN: Plant Physiology: a free app that shows how crops grow, in English, Chinese and Malay. It works offline once opened.
   - BM: Fisiologi Tanaman: aplikasi percuma tentang cara tanaman tumbuh, dalam bahasa Inggeris, Cina dan Melayu. Ia berfungsi di luar talian selepas dibuka sekali.
 - [ ] `j.share.shareLesson`
   - EN: Share this lesson
   - BM: Kongsi pelajaran ini
 - [ ] `j.share.lessonMsg`
-  - EN: Crop Physiology, Lesson {n}: {name}. A free lesson in English, Chinese and Malay.
+  - EN: Plant Physiology, Lesson {n}: {name}. A free lesson in English, Chinese and Malay.
   - BM: Fisiologi Tanaman, Pelajaran {n}: {name}. Pelajaran percuma dalam bahasa Inggeris, Cina dan Melayu.
 
 ### Lesson 1 · Plant explorer, close-up labels and crop sorter

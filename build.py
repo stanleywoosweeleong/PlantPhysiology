@@ -68,8 +68,8 @@ head = (
     # link previews (WhatsApp, Telegram, Facebook): title, description and a 1200x630 picture
     '<meta property="og:type" content="website">\n'
     '<meta property="og:url" content="https://stanleywoosweeleong.github.io/PlantPhysiology/">\n'
-    '<meta property="og:site_name" content="Crop Physiology">\n'
-    '<meta property="og:title" content="Crop Physiology · 作物生理 · Fisiologi Tanaman">\n'
+    '<meta property="og:site_name" content="Plant Physiology">\n'
+    '<meta property="og:title" content="Plant Physiology · 作物生理 · Fisiologi Tanaman">\n'
     '<meta property="og:description" content="Nine short plant science lessons for farmers, with living pictures, in English, Chinese and Malay. Free, and works offline.">\n'
     '<meta property="og:image" content="https://stanleywoosweeleong.github.io/PlantPhysiology/icons/og-image.png">\n'
     '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
@@ -80,7 +80,7 @@ head = (
     '<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">\n'
     '<meta name="apple-mobile-web-app-capable" content="yes">\n'
     '<meta name="mobile-web-app-capable" content="yes">\n'
-    '<meta name="apple-mobile-web-app-title" content="Crop Physiology">\n'
+    '<meta name="apple-mobile-web-app-title" content="Plant Physiology">\n'
     "<style>body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>\n"
     "</head>\n<body>\n"
 )

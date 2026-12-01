@@ -1,4 +1,4 @@
-/* Crop Physiology: app logic. PACKS (language packs) is injected above this file by build.py. */
+/* Plant Physiology: app logic. PACKS (language packs) is injected above this file by build.py. */
 (function(){
 "use strict";
 const $=id=>document.getElementById(id);

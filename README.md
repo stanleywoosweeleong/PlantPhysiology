@@ -1,4 +1,4 @@
-# Crop Physiology
+# Plant Physiology
 
 An interactive, phone-first app that teaches farmers the basics of plant science. The topics follow chapter 1 (Sains Tumbuhan) of the Malaysian KSSM Pertanian Tingkatan 5 syllabus: plant parts and monocots versus dicots, photosynthesis, respiration, water uptake and transpiration, translocation, plus nutrients, hormones and stress.
 

@@ -1,6 +1,6 @@
 # Chinese (Simplified) translation review checklist
 
-For the reviewer of the Chinese (Simplified) text in **Crop Physiology**. It covers all 1372 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
+For the reviewer of the Chinese (Simplified) text in **Plant Physiology**. It covers all 1372 pieces of text in the app. Each item shows the English and the current translation side by side. Tick an item once you are happy with it. If not, write the corrected wording under it.
 
 *摘要：这份清单供中文审稿人使用。每一项都并列英文原文和目前的中文译文。确认无误就打勾；需要修改的，请把正确的写法写在下面。请先处理“关键术语”和“与安全有关的建议”。*
 
@@ -30,7 +30,7 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
 
 | ✓ | Where | English | Current Chinese (Simplified) | Question |
 |---|---|---|---|---|
-| ☐ | `h.brand` | Crop Physiology | 作物生理 | App name (作物生理). Is this natural, or is 作物生理学 better? |
+| ☐ | `h.brand` | Plant Physiology | 作物生理 | App name (作物生理). Is this natural, or is 作物生理学 better? |
 | ☐ | `h.h33` | On the farm | 在农场上 | Heading used in every lesson (在农场上). Does it suit estates and smallholdings? |
 | ☐ | `j.views.9.0` | Stress | 逆境 | Lesson 9 title, “Stress” (逆境). Alternatives: 胁迫, 压力。 |
 | ☐ | `h.h59` | A plant grows only when it makes more than it spends. The light level where the two are equal is the <b>break-even point</b>. You can see it on the chart in Lesson 2, where the curve crosses zero. | 植物只有在赚的比花的多时才会生长。两者刚好相等时的光照强度，就是<b>光补偿点</b>。您可以在第 2 课的图上看到它，就是曲线穿过零的地方。 | Break-even / light compensation point (光补偿点). |
@@ -639,7 +639,7 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
 ### Other page text (header, picture labels, notes)
 
 - [ ] `h.brand`
-  - EN: Crop Physiology
+  - EN: Plant Physiology
   - 中文: 作物生理
 
 ## 4. Tool text, quiz and research findings
@@ -941,16 +941,16 @@ Open the app next to this list and switch it to Chinese (Simplified) with the la
   - EN: More…
   - 中文: 更多…
 - [ ] `j.share.qr`
-  - EN: QR code that opens the Crop Physiology app
+  - EN: QR code that opens the Plant Physiology app
   - 中文: 打开《作物生理》应用的二维码
 - [ ] `j.share.msg`
-  - EN: Crop Physiology: a free app that shows how crops grow, in English, Chinese and Malay. It works offline once opened.
+  - EN: Plant Physiology: a free app that shows how crops grow, in English, Chinese and Malay. It works offline once opened.
   - 中文: 《作物生理》：免费学习作物怎样生长的应用，有英文、中文和马来文。打开一次后就能离线使用。
 - [ ] `j.share.shareLesson`
   - EN: Share this lesson
   - 中文: 分享这一课
 - [ ] `j.share.lessonMsg`
-  - EN: Crop Physiology, Lesson {n}: {name}. A free lesson in English, Chinese and Malay.
+  - EN: Plant Physiology, Lesson {n}: {name}. A free lesson in English, Chinese and Malay.
   - 中文: 《作物生理》第 {n} 课：{name}。免费课程，有英文、中文和马来文。
 
 ### Lesson 1 · Plant explorer, close-up labels and crop sorter

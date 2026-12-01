@@ -159,7 +159,7 @@ w = out.append
 name = NAMES.get(lang, lang)
 total = sum(1 for _ in leaves(tr["h"], "h")) + sum(1 for _ in leaves(tr["j"], "j"))
 w(f"# {name} translation review checklist\n")
-w(f"For the reviewer of the {name} text in **Crop Physiology**. It covers all {total} pieces of text in the app. "
+w(f"For the reviewer of the {name} text in **Plant Physiology**. It covers all {total} pieces of text in the app. "
   "Each item shows the English and the current translation side by side. Tick an item once you are happy with it. "
   "If not, write the corrected wording under it.\n")
 if lang == "zh":
