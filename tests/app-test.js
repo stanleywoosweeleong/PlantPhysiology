@@ -240,13 +240,17 @@ const views = p => p.evaluate(() => [...document.querySelectorAll("section.view"
       await p.evaluate(v => location.hash = v, v); await p.waitForTimeout(150);
       for (const id of ids) {
         const r = await p.evaluate(id => { const s = document.querySelector("#art-" + id); if (!s || s.childElementCount < 5) return "missing";
-          const B = s.getBoundingClientRect(); return [...s.querySelectorAll("text")].filter(t => { const q = t.getBoundingClientRect(); return q.left < B.left - 1 || q.right > B.right + 1; }).map(t => t.textContent).join(","); }, id);
+          const B = s.getBoundingClientRect(), T = [...s.querySelectorAll("text")].map(t => [t.textContent, t.getBoundingClientRect()]), out = [];
+          T.forEach(([n, q]) => { if (q.left < B.left - 1 || q.right > B.right + 1) out.push("outside:" + n); });
+          for (let i = 0; i < T.length; i++) for (let j = i + 1; j < T.length; j++) { const p1 = T[i][1], p2 = T[j][1];
+            if (Math.min(p1.right, p2.right) - Math.max(p1.left, p2.left) > 2 && Math.min(p1.bottom, p2.bottom) - Math.max(p1.top, p2.top) > 2) out.push(T[i][0] + "×" + T[j][0]); }
+          return out.join(","); }, id);
         if (r) bad.push(id + ":" + r);
       }
     }
     await p.evaluate(() => location.hash = "investigate"); await p.waitForTimeout(150);
     const sketches = await p.$$eval("#inv-list svg[data-art]", e => e.filter(s => s.childElementCount > 3).length);
-    check(`${L} card pictures and investigation sketches draw with labels inside`, !bad.length && sketches === 6, bad.join(" | ") + " sketches " + sketches);
+    check(`${L} card pictures and investigation sketches draw, labels inside and not overlapping`, !bad.length && sketches === 6, bad.join(" | ") + " sketches " + sketches);
     await p.context().close();
   }
 

@@ -877,7 +877,7 @@ const INFO_ART={
     arw(svg,240,186,316,186,"var(--sunny)");sl(svg,278,176,L.energy,"middle","var(--ink)",12);
     cycleIcon(svg,352,188,22);
     arw(svg,474,112,386,166,"var(--muted)");sl(svg,474,100,S.ui.co2,"end","var(--ink)",14);
-    cubes(svg,388,214,3);sl(svg,432,240,L.sugar,"start","var(--ink)",14);
+    cubes(svg,382,210,3);sl(svg,400,246,L.sugar,"middle","var(--ink)",14);
   }},
   /* epigeal (bean) beside hypogeal (maize, pea) */
   emerge:{vb:"0 0 480 280",draw(svg,L){
@@ -894,7 +894,8 @@ const INFO_ART={
     root(360,206);add(svg,"path",{d:"M360 196V70",stroke:"#cfe3a0","stroke-width":5,fill:"none"});
     add(svg,"path",{d:"M360 96C352 80 338 66 326 52C342 64 354 76 362 94Z",fill:"var(--leaf)"});add(svg,"path",{d:"M360 86C368 70 380 56 394 44C382 60 370 74 362 90Z",fill:"var(--leaf)"});
     add(svg,"ellipse",{cx:360,cy:204,rx:15,ry:11,fill:"#e9b949",stroke:"#3a2a1a","stroke-width":1.2});
-    callout(svg,374,206,470,248,L.below,"end");
+    {const t=sl(svg,360,264,L.below,"middle","#ffffff",13);   /* white with a soil-coloured outline, so the roots pass behind it */
+      t.setAttribute("stroke","var(--soil)");t.setAttribute("stroke-width","6");t.setAttribute("stroke-linejoin","round");t.setAttribute("paint-order","stroke");}
   }},
   /* tips grow longer; the cambium ring makes a dicot trunk thicker; a palm has none */
   growth:{vb:"0 0 480 290",draw(svg,L){
