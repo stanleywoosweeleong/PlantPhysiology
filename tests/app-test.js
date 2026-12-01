@@ -182,7 +182,7 @@ const views = p => p.evaluate(() => [...document.querySelectorAll("section.view"
     const eng = await p.evaluate(() => [...document.querySelectorAll("[aria-label],[title]")].map(e => e.getAttribute("aria-label") || e.getAttribute("title"))
       .filter(t => /^[A-Za-z][A-Za-z ,.'·-]{3,}$/.test(t)));
     const ok = L !== "zh" ? true : eng.length === 0;   // Malay labels use Latin letters too, so only the title is checked there
-    check(`${L} labels translated and page title is "${title}"`, ok && (await p.title()) === title, eng.join(" | "));
+    check(`${L} labels translated and page title ends with "${title}"`, ok && (await p.title()).endsWith(title), eng.join(" | ") + " | title: " + (await p.title()));
     await p.context().close();
   }
 
@@ -277,6 +277,27 @@ const views = p => p.evaluate(() => [...document.querySelectorAll("section.view"
     const resumedTop = await p.evaluate(t => __said[0] === t, title);
     check(`${L} read aloud follows the reader (start on screen, tap to jump, resume from the screen)`, startsOnScreen && jumped && resumedTop, JSON.stringify({ startsOnScreen, jumped, resumedTop }));
     await c.close();
+  }
+
+  /* low-end phones: only the page on screen is drawn at start; others are drawn when first opened */
+  {
+    const p = await page(b, "en", "start");
+    const before = await p.evaluate(() => document.querySelector("#barrel").childElementCount);
+    await p.evaluate(() => location.hash = "nutrients"); await p.waitForTimeout(200);
+    const after = await p.evaluate(() => document.querySelector("#barrel").childElementCount);
+    check("only the visible page is drawn at start; others draw when opened", before === 0 && after > 0, before + " → " + after);
+    await p.context().close();
+  }
+
+  /* page changes: own title, announced to screen readers, focus on the new title (but kept on Back/Next) */
+  for (const [L, title] of [["en", "5. Transport · Plant Physiology"], ["zh", "5. 运输 · 作物生理"], ["ms", "5. Pengangkutan · Fisiologi Tanaman"]]) {
+    const p = await page(b, L, "water");
+    await p.focus("#nextBtn"); await p.keyboard.press("Enter"); await p.waitForTimeout(250);
+    const t = await p.title(), said = await p.textContent("#pageSay"), kept = await p.evaluate(() => document.activeElement.id === "nextBtn");
+    await p.click("#whereBtn"); await p.waitForTimeout(200); await p.click('#sheetList a[href="#germination"]'); await p.waitForTimeout(300);
+    const toTitle = await p.evaluate(() => document.activeElement.matches("#view-germination h2"));
+    check(`${L} page change: title "${title}", announced, focus kept on Next and moved to the title from the menu`, t === title && /5/.test(said) && kept && toTitle, JSON.stringify({ t, said, kept, toTitle }));
+    await p.context().close();
   }
 
   /* every page opens at its top: no page name may also be an element id, or the browser jumps to that element */

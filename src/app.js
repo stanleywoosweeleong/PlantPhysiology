@@ -232,10 +232,20 @@ function paintDock(){
   const nl=cur===0?S.ui.begin:S.ui.next;$("nextBtn").setAttribute("aria-label",nl);$("nextBtn").title=nl;$("nextBtn").classList.toggle("play",cur===0);
   $("whereLbl").textContent=(cur>=1&&cur<=NL?cur+". ":"")+S.views[cur][0];
   $("whereBtn").setAttribute("aria-label",S.ui.menu+": "+(cur>=1&&cur<=NL?fill(S.ui.lessonOf,{n:cur})+", ":"")+S.views[cur][0]);
+  /* each page has its own title (tab, recent-apps list, history): "5. Transport · Plant Physiology" */
+  document.title=cur===0?H.brand:(cur>=1&&cur<=NL?cur+". ":"")+S.views[cur][0]+" · "+H.brand;
   paintListen();
 }
+let routedOnce=false;
 function route(){
   const h=(location.hash||"#start").slice(1);cur=Math.max(0,VIEWS.indexOf(h));
+  drawView(VIEWS[cur]);   // first visit since the language was set: draw this page now
+  /* tell screen readers the page changed; focus the new page's title unless the learner is stepping with Back/Next */
+  if(routedOnce){const name=(cur>=1&&cur<=NL?fill(S.ui.lessonOf,{n:cur})+(lang==="zh"?"，":", "):"")+S.views[cur][0];
+    $("pageSay").textContent="";setTimeout(()=>{$("pageSay").textContent=name;},50);
+    const ae=document.activeElement,stepping=ae&&(ae.id==="prevBtn"||ae.id==="nextBtn");
+    if(!stepping&&!pendingGloss&&!pendingRef&&pendingScroll==null){const h=$("view-"+VIEWS[cur]).querySelector("h2");if(h){h.setAttribute("tabindex","-1");setTimeout(()=>h.focus({preventScroll:true}),0);}}}
+  routedOnce=true;
   if(VIEWS[cur]!=="plant"&&ffTimer){ffStop();drawFF();}
   if(tts.view&&VIEWS[cur]!==tts.view)ttsStop();   // stop reading aloud when the learner leaves that lesson
   if(VIEWS[cur]!=="germination"&&gTimer){gStop();drawGerm();}   // pause, keeping the current step, when the learner leaves the lesson
@@ -742,9 +752,9 @@ function glMatchers(){
       out.push({k,len:w.length,re:latin?new RegExp("(^|[^\\p{L}\\p{N}])("+body+")(?![\\p{L}\\p{N}])","iu"):new RegExp("()("+body+")","u")});});});
   out.sort((a,b)=>b.len-a.len);glMatch=out;glMatchLang=lang;return out;
 }
-function linkGloss(){
+function linkGloss(views){
   const M=glMatchers();
-  VIEWS.slice(1,NL+1).forEach(v=>{const used=new Set();
+  (views||VIEWS.slice(1,NL+1)).filter(v=>VIEWS.indexOf(v)>=1&&VIEWS.indexOf(v)<=NL).forEach(v=>{const used=new Set();
     const roots=[...$("view-"+v).querySelectorAll(".lede[data-t], p[data-t], li[data-t], .deeper li, .info dd, .info > p")];
     roots.forEach(root=>{
       const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest("a,button,h1,h2,h3,h4,svg,summary,.eyebrow")?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
@@ -1010,8 +1020,8 @@ const INV_ART={
 };
 
 /* ---------- syllabus cards: short titled lists filled from the language pack ---------- */
-function drawInfo(){
-  document.querySelectorAll("[data-info]").forEach(box=>{const k=box.dataset.info,I=S.info[k];
+function drawInfo(v){
+  document.querySelectorAll((v?"#view-"+v+" ":"")+"[data-info]").forEach(box=>{const k=box.dataset.info,I=S.info[k];
     box.innerHTML=`<h3>${I.title}</h3>`+(I.intro?`<p>${cites(I.intro)}</p>`:"")+
       (k==="leaf"?`<svg id="leaf-svg" class="scene" viewBox="0 0 480 300" role="img" aria-label="${I.aria}"></svg>`:"")+
       (INFO_ART[k]?`<svg class="scene art" id="art-${k}" viewBox="${INFO_ART[k].vb}" role="img" aria-label="${I.lab.aria}"></svg>`:"")+
@@ -1609,20 +1619,29 @@ function drawDeeper(){
 }
 
 /* ---------- apply a language to the whole page ---------- */
+/* Drawing every page's pictures and tools at once froze low-end phones for about half a second (on start and on
+   each language switch). Now only the page on screen is drawn; each other page is drawn the first time it opens. */
+const VIEW_DRAW={start:[()=>drawHero(),()=>drawShare()],plant:[()=>drawPlant(),()=>drawSort(),()=>drawFF(),()=>drawInfo("plant")],
+  light:[()=>drawPhoto(),()=>drawTypes(),()=>drawInfo("light")],respiration:[()=>drawResp()],
+  water:[()=>drawOsm(),()=>drawVpd(),()=>drawWJ(),()=>drawInfo("water")],transport:[()=>drawTrans(),()=>drawPF()],
+  nutrients:[()=>drawBarrel(),()=>drawSym(),()=>drawNut(),()=>drawDx()],hormones:[()=>drawHor()],
+  germination:[()=>drawGerm(),()=>drawGt(),()=>drawInfo("germination")],stress:[()=>drawStress(),()=>drawSal()],
+  investigate:[()=>drawInv()],quiz:[()=>drawQuiz()],glossary:[()=>drawGloss()],sources:[]};
+const drawn=new Set();
+function drawView(v){if(!v||drawn.has(v))return;drawn.add(v);(VIEW_DRAW[v]||[]).forEach(f=>f());linkGloss([v]);wireCites();}
 function applyLang(){
   S=PACKS[lang].j;H=PACKS[lang].h;
   root.setAttribute("lang",lang==="zh"?"zh-Hans":lang);$("langSel").value=lang;
   document.querySelectorAll("[data-t]").forEach(e=>{const v=H[e.getAttribute("data-t")];if(v!=null)e.innerHTML=cites(v);});
   document.querySelectorAll(".farm h3").forEach(h=>h.insertAdjacentHTML("afterbegin",icon("tractor","24 24")));
-  paintNav();paintCrops();drawStress();drawDeeper();
+  paintNav();paintCrops();drawDeeper();
   const A=S.aria;[["hero","hero"],["md-svg","md"],["ps-scene","psScene"],["ps-chart","psChart"],["ty-svg","ty"],["rs-scene","rs"],["os-svg","os"],["vp-scene","vp"],["tr-svg","tr"],["barrel","barrel"],["sal-chart","sal"]].forEach(([id,k])=>{const e=$(id);if(e)e.setAttribute("aria-label",A[k]);});
-  drawWJ();drawPF();drawNut();drawDx();drawFF();drawGerm();drawGloss();drawInv();drawShare();paintLessonShare();drawInfo();linkGloss();ttsStop();$("gt-intro").innerHTML=cites(S.germ.test.intro);["n","k"].forEach(x=>$("gt-l"+x).textContent=S.germ.test[x]);$("gt-lp").textContent=S.germ.test.pct;$("gm-svg").setAttribute("aria-label",S.germ.aria);drawGt();wireCites();
+  paintLessonShare();ttsStop();$("gt-intro").innerHTML=cites(S.germ.test.intro);["n","k"].forEach(x=>$("gt-l"+x).textContent=S.germ.test[x]);$("gt-lp").textContent=S.germ.test.pct;$("gm-svg").setAttribute("aria-label",S.germ.aria);drawGt();wireCites();
   $("chkIntro").textContent=S.ui.chkIntro;document.querySelectorAll("#refs .chk").forEach(e=>{e.textContent=S.ui.chk[e.className.split("chk-")[1]];});
-  drawHero();drawPlant();drawSort();drawPhoto();drawTypes();drawResp();drawOsm();drawVpd();drawTrans();drawBarrel();drawSym();drawHor();drawSal();drawQuiz();
+  drawn.clear();drawView(VIEWS[cur]);
   const LB=S.ui.labels;$("starPill").title=LB.stars;$("starPill").setAttribute("aria-label",LB.stars);$("themeBtn").setAttribute("aria-label",LB.theme);$("themeBtn").title=LB.theme;
   $("langSel").setAttribute("aria-label",LB.language);$("nav").setAttribute("aria-label",LB.lessons);$("pl-seg").setAttribute("aria-label",LB.plantPart);
   $("ps-seg").setAttribute("aria-label",LB.cropType);$("sym-seg").setAttribute("aria-label",LB.symWhere);$("hor-seg").setAttribute("aria-label",LB.practice);
-  document.title=H.brand;
   paintSize();
   $("tg-lbl").textContent=S.ui.forTeachers;$("tg-link").textContent=S.ui.guide;$("tg-note").textContent=S.ui.guideNote;
   $("ab-title").textContent=S.ui.aboutTitle;$("ab-guide").textContent=S.ui.guide;$("ab-note").textContent=S.ui.guideNote;
