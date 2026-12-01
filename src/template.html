@@ -231,6 +231,16 @@ ol.refs li.hit{background:var(--leaf-soft)}
 table.cmp{border-collapse:collapse;width:100%;min-width:400px;font-size:.95rem}
 table.cmp th,table.cmp td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
 table.cmp th{font-family:var(--display);font-weight:600}
+/* phones: no sideways scrolling. Each row's label becomes a small heading across the full width,
+   with the monocot and dicot answers side by side underneath */
+@media (max-width:600px){
+  table.cmp{min-width:0}
+  table.cmp,table.cmp tbody{display:block}
+  table.cmp tr{display:grid;grid-template-columns:1fr 1fr;column-gap:14px;border-bottom:1px solid var(--line);padding:8px 0}
+  table.cmp th,table.cmp td{display:block;border:0;padding:2px 0}
+  table.cmp tr>td:first-child{grid-column:1/-1;font-size:.85rem;color:var(--leaf);padding-bottom:4px}
+  table.cmp tr:first-child>td:first-child{display:none}
+}
 .deeper:empty{display:none}
 .deeper details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:2px 16px}
 .deeper summary{font-family:var(--display);font-weight:600;font-size:1.05rem;min-height:48px;display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;color:var(--water)}
@@ -416,14 +426,14 @@ body.picking{overflow:hidden}
         <g stroke="var(--on-leaf)" stroke-width="1.500" fill="none" opacity=".7"><path d="M410 100V16M410 84l-22-14M410 84l22-14M410 64l-24-12M410 64l24-12M410 44l-16-10M410 44l16-10M394 74l-6-12M426 74l6-12"/></g>
         <text x="120" y="190" text-anchor="middle" style="fill:#fff;font-size:17px;font-weight:700" data-t="mono">Monocot</text><text x="360" y="190" text-anchor="middle" style="fill:#fff;font-size:17px;font-weight:700" data-t="di">Dicot</text>
       </svg>
-      <div class="scroll" tabindex="0" role="region" aria-labelledby="cmp-a cmp-b"><table class="cmp">
-        <tr><td></td><th id="cmp-a" data-t="h12">Monocot</th><th id="cmp-b" data-t="h13">Dicot</th></tr>
-        <tr><td data-t="h14"><b>Seed leaves</b></td><td data-t="h15">One</td><td data-t="h16">Two</td></tr>
-        <tr><td data-t="h17"><b>Roots</b></td><td data-t="h18">Many thin fibrous roots</td><td data-t="h19">One main taproot with branches</td></tr>
-        <tr><td data-t="h20"><b>Leaf veins</b></td><td data-t="h21">Parallel</td><td data-t="h22">Branching net</td></tr>
-        <tr><td data-t="h23"><b>Flower parts</b></td><td data-t="h24">In threes</td><td data-t="h25">In fours or fives</td></tr>
-        <tr><td data-t="h26"><b>Stem</b></td><td data-t="h27">Pipes scattered, no cambium, does not thicken as wood</td><td data-t="h28">Pipes in a ring with cambium, can thicken every year</td></tr>
-        <tr><td data-t="h29"><b>Crops</b></td><td data-t="h30">Rice, maize, sugarcane, oil palm, coconut, banana, ginger</td><td data-t="h31">Chilli, eggplant, beans, rubber, durian, papaya, cassava</td></tr>
+      <div class="scroll" tabindex="0" role="region" aria-labelledby="cmp-a cmp-b"><table class="cmp" role="table">
+        <tr role="row"><td role="cell"></td><th role="columnheader" id="cmp-a" data-t="h12">Monocot</th><th role="columnheader" id="cmp-b" data-t="h13">Dicot</th></tr>
+        <tr role="row"><td role="rowheader" data-t="h14"><b>Seed leaves</b></td><td role="cell" data-t="h15">One</td><td role="cell" data-t="h16">Two</td></tr>
+        <tr role="row"><td role="rowheader" data-t="h17"><b>Roots</b></td><td role="cell" data-t="h18">Many thin fibrous roots</td><td role="cell" data-t="h19">One main taproot with branches</td></tr>
+        <tr role="row"><td role="rowheader" data-t="h20"><b>Leaf veins</b></td><td role="cell" data-t="h21">Parallel</td><td role="cell" data-t="h22">Branching net</td></tr>
+        <tr role="row"><td role="rowheader" data-t="h23"><b>Flower parts</b></td><td role="cell" data-t="h24">In threes</td><td role="cell" data-t="h25">In fours or fives</td></tr>
+        <tr role="row"><td role="rowheader" data-t="h26"><b>Stem</b></td><td role="cell" data-t="h27">Pipes scattered, no cambium, does not thicken as wood</td><td role="cell" data-t="h28">Pipes in a ring with cambium, can thicken every year</td></tr>
+        <tr role="row"><td role="rowheader" data-t="h29"><b>Crops</b></td><td role="cell" data-t="h30">Rice, maize, sugarcane, oil palm, coconut, banana, ginger</td><td role="cell" data-t="h31">Chilli, eggplant, beans, rubber, durian, papaya, cassava</td></tr>
       </table></div>
       <p class="small" data-t="h32">Botanists now split the old dicot group further, but the two-group rule still works well for crops.<a class="cite" data-ref="apg"></a></p>
       <div class="farm"><h3 data-t="h33">On the farm</h3><ul>

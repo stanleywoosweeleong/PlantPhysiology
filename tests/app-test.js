@@ -279,6 +279,20 @@ const views = p => p.evaluate(() => [...document.querySelectorAll("section.view"
     await c.close();
   }
 
+  /* phones: nothing inside a page needs sideways scrolling (scrollable areas included), even at Extra large text */
+  for (const [w, size] of [[390, 1], [320, 1.3]]) for (const L of LANGS) {
+    const c = await b.newContext({ viewport: { width: w, height: 800 } });
+    await c.addInitScript(([l, sz]) => { localStorage.setItem("cpfs-lang", JSON.stringify(l)); localStorage.setItem("cpfs-size", JSON.stringify(sz)); }, [L, size]);
+    const p = await c.newPage(); await p.goto(FILE + "#start"); await p.waitForTimeout(250); const bad = [];
+    for (const v of await views(p)) {
+      await p.evaluate(v => location.hash = v, v); await p.waitForTimeout(120);
+      const r = await p.evaluate(() => [...document.querySelectorAll(".view:not([hidden]) *")].filter(e => /auto|scroll/.test(getComputedStyle(e).overflowX) && e.scrollWidth > e.clientWidth + 1).map(e => e.className || e.tagName));
+      if (r.length) bad.push(v + ":" + r.join(","));
+    }
+    check(`${L} ${w}px text x${size}: no sideways scrolling anywhere, including tables`, !bad.length, bad.join(" | "));
+    await c.close();
+  }
+
   /* low-end phones: only the page on screen is drawn at start; others are drawn when first opened */
   {
     const p = await page(b, "en", "start");
