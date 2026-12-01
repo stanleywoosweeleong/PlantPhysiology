@@ -804,17 +804,26 @@ const SAY={
   ms:[[/6CO₂ \+ 6H₂O → C₆H₁₂O₆ \+ 6O₂/g,"enam karbon dioksida tambah enam air menjadi satu glukosa tambah enam oksigen"],[/CO₂/g,"karbon dioksida"],[/H₂O/g,"air"],[/C₆H₁₂O₆/g,"glukosa"],[/O₂/g,"oksigen"],
     [/\s*°C/g," darjah Celsius"],[/dS\/m/g,"desisiemens per meter"],[/µmol/g,"mikromol"],[/\bkPa\b/g,"kilopascal"],[/\bMPa\b/g,"megapascal"],[/m²/g,"meter persegi"],[/\s*→\s*/g," menjadi "],[/\s\+\s/g," tambah "],[/\s×\s/g," darab "],[/\s÷\s/g," bahagi "],[/(\d)\s*[–-]\s*(\d)/g,"$1 hingga $2"]]};
 const sayable=t=>(SAY[lang]||[]).reduce((a,[re,w])=>a.replace(re,w),t).replace(/[₀-₉]/g,d=>"0123456789"["₀₁₂₃₄₅₆₇₈₉".indexOf(d)]);
+/* the screen area between the sticky header and the bottom bar */
+const viewTop=()=>document.querySelector("header.bar").getBoundingClientRect().bottom,viewBottom=()=>innerHeight-document.querySelector(".dock").offsetHeight;
+const onScreen=el=>{const r=el.getBoundingClientRect();return r.bottom>viewTop()+8&&r.top<viewBottom()-8;};
+/* the learner's own scrolling wins: no automatic scrolling for a few seconds after they touch, wheel or key-scroll */
+let userScrollAt=0;["touchmove","wheel"].forEach(t=>addEventListener(t,()=>{userScrollAt=Date.now();},{passive:true}));
+addEventListener("keydown",e=>{if(/^(Arrow(Up|Down)|Page(Up|Down)|Home|End| )$/.test(e.key)&&!(e.target.closest&&e.target.closest("input,textarea,select")))userScrollAt=Date.now();});
 function ttsMark(el){document.querySelectorAll(".reading").forEach(e=>e.classList.remove("reading"));if(!el)return;el.classList.add("reading");
-  const r=el.getBoundingClientRect(),dock=document.querySelector(".dock").offsetHeight;
-  if(r.top<90||r.bottom>innerHeight-dock-16)window.scrollTo({top:scrollY+r.top-innerHeight*.28,behavior:calm?"auto":"smooth"});}
+  if(Date.now()-userScrollAt<4000)return;
+  const r=el.getBoundingClientRect();
+  if(r.top<viewTop()+8||r.bottom>viewBottom()-16)window.scrollTo({top:scrollY+r.top-innerHeight*.28,behavior:calm?"auto":"smooth"});}
+/* where to start: the first sentence whose paragraph is on screen (the top of the lesson if nothing is) */
+const ttsFirstVisible=parts=>{const i=parts.findIndex(p=>onScreen(p.el));return i<0?0:i;};
 function ttsStop(){ttsTok++;if(TTS)speechSynthesis.cancel();tts={view:null,parts:[],i:0,playing:false};ttsMark(null);paintListen();}
 function ttsBuild(v){
   /* every block of reading text in page order: headings, paragraphs, list items, card text, nutrient rows;
      not controls, drawings, closed sections or the diagnosis questions; an element inside another chosen one is skipped */
   const view=$("view-"+v),SKIP="svg,button:not(.qopt),.seg,.eyebrow,label,output,.ctl,.dxq,.mission,details:not([open]),table,.fields";
-  view.querySelectorAll("#quiz .opts button").forEach(x=>x.classList.add("qopt"));
-  const cand=[...view.querySelectorAll("h2,h3,h4,p,li,dt,dd,.nrow > div,#lessonCards a > span:not(.star),#quiz .opts button")]
-    .filter(e=>e.offsetParent!==null&&!e.parentElement.closest(SKIP)&&!(e.matches("button")&&!e.classList.contains("qopt"))&&e.textContent.trim());
+  view.querySelectorAll("#quiz-list .opts button").forEach(x=>x.classList.add("qopt"));
+  const cand=[...view.querySelectorAll("h2,h3,h4,p,li,dt,dd,.nrow > div,#lessonCards a > span:not(.star),#quiz-list .opts button")]
+    .filter(e=>e.offsetParent!==null&&!(e.classList.contains("qopt")?e.parentElement:e).closest(SKIP)&&e.textContent.trim());   // the element itself may be one to skip (e.g. the lesson number)
   const set=new Set(cand),els=cand.filter(e=>{for(let a=e.parentElement;a&&a!==view;a=a.parentElement)if(set.has(a))return false;return true;});
   const parts=[];els.forEach(e=>{const c=e.cloneNode(true);c.querySelectorAll(".cite").forEach(x=>x.remove());const t=c.textContent.trim().replace(/^(\d+)\.\s*/,"$1 ");if(!t)return;   // "1. The plant" is read as one phrase
     /* sentences end at 。！？ or at . ! ? followed by a space: "0.04" and "2.5" are not sentence ends */
@@ -843,11 +852,17 @@ function paintListen(){
 }
 $("listenBtn").onclick=()=>{
   const v=VIEWS[cur];
-  if(tts.view!==v){ttsStop();tts={view:v,parts:ttsBuild(v),i:0,playing:true};}
+  if(tts.view!==v){ttsStop();const parts=ttsBuild(v);tts={view:v,parts,i:ttsFirstVisible(parts),playing:true};}   // start where the learner is reading
   else if(tts.playing){tts.playing=false;ttsTok++;speechSynthesis.cancel();}          // pause: remember the sentence
-  else tts.playing=true;                                                          // carry on from the same sentence
+  else{tts.playing=true;                                                          // carry on: the same sentence if it is still on screen,
+    const p=tts.parts[tts.i];if(p&&!onScreen(p.el))tts.i=ttsFirstVisible(tts.parts);}  // otherwise from what the learner has scrolled to
   paintListen();if(tts.playing)ttsNext();
 };
+/* while reading (or paused), tapping a paragraph moves reading there; links, glossary words and controls keep their own job */
+document.addEventListener("click",e=>{
+  if(!tts.view||tts.view!==VIEWS[cur]||e.target.closest("a,button,input,select,label,summary,svg,.gpop,.dock,header"))return;
+  const i=tts.parts.findIndex(p=>p.el===e.target||p.el.contains(e.target));if(i<0)return;
+  ttsTok++;speechSynthesis.cancel();tts.i=i;tts.playing=true;paintListen();ttsNext();});
 /* voices arrive late on many phones, and some (older iPhones) only report them through onvoiceschanged */
 if(TTS){speechSynthesis.addEventListener?.("voiceschanged",paintListen);if("onvoiceschanged" in speechSynthesis&&!speechSynthesis.onvoiceschanged)speechSynthesis.onvoiceschanged=paintListen;
   setTimeout(paintListen,1000);setTimeout(paintListen,3000);}
@@ -1548,7 +1563,7 @@ let answers=(()=>{let o=store.get("cpfs-quiz3",null);
   return QID.map(id=>Number.isInteger(o[id])?o[id]:null);})();
 function drawQuiz(){
   const Q=S.quiz;
-  $("quiz").innerHTML=Q.items.map((q,i)=>{const a=answers[i];
+  $("quiz-list").innerHTML=Q.items.map((q,i)=>{const a=answers[i];
     return `<div class="q"><h3>${i+1}. ${q[0]}</h3><div class="opts">`+q[1].map((o,j)=>{
       const cls=a==null?"":(j===QKEY[i]?"right":(j===a?"wrong":""));
       return `<button data-q="${i}" data-a="${j}" class="${cls}"${a!=null?" disabled":""}>${o}</button>`}).join("")+"</div>"+
@@ -1558,7 +1573,7 @@ function drawQuiz(){
   $("quiz-rank").textContent=done<n?"":Q.ranks[ok>=n-1?0:ok>=Math.round(n*.65)?1:2];
   const o={};QID.forEach((id,i)=>{if(answers[i]!=null)o[id]=answers[i];});store.set("cpfs-quiz3",o);wireCites();return {done,ok,n};
 }
-$("quiz").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;const qi=+b.getAttribute("data-q"),a=+b.getAttribute("data-a");answers[qi]=a;
+$("quiz-list").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.disabled)return;const qi=+b.getAttribute("data-q"),a=+b.getAttribute("data-a");answers[qi]=a;
   const r=drawQuiz();if(a===QKEY[qi]&&r.done===r.n&&r.ok>=r.n-1)confetti();});
 $("quiz-reset").onclick=()=>{answers=[];drawQuiz();paintMissions();};
 

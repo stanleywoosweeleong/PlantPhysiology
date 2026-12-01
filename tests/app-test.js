@@ -143,8 +143,8 @@ const views = p => p.evaluate(() => [...document.querySelectorAll("section.view"
     await p.waitForTimeout(300); await p.reload(); await p.waitForTimeout(300);
     check("text size grows in steps and is remembered", b2 > a && c2 > b2 && Math.abs((await fs()) - c2) < 0.5, [a, b2, c2].join(" "));
     await p.click("#sizeBtn");
-    await p.evaluate(() => location.hash = "quiz"); await p.waitForTimeout(200); await p.click("#quiz .q button");
-    check("quiz explanations carry a citation", !!(await p.$("#quiz .q p a.cite")));
+    await p.evaluate(() => location.hash = "quiz"); await p.waitForTimeout(200); await p.click("#quiz-list .q button");
+    check("quiz explanations carry a citation", !!(await p.$("#quiz-list .q p a.cite")));
     await p.evaluate(() => location.hash = "sources"); await p.waitForTimeout(200);
     check("Sources page shows the version and the teacher's guide link", /[0-9a-f]{7}/.test(await p.textContent("#ab-ver")) && (await p.getAttribute("#ab-guide", "href")).includes("teacher-guide"));
     await p.context().close();
@@ -254,6 +254,40 @@ const views = p => p.evaluate(() => [...document.querySelectorAll("section.view"
     await p.context().close();
   }
 
+  /* read aloud follows the reader: starts at what is on screen, tapping a paragraph jumps there,
+     resuming after scrolling away carries on from the screen, resuming in place repeats the same sentence */
+  for (const L of LANGS) {
+    const c = await b.newContext({ viewport: { width: 390, height: 844 } });
+    await c.addInitScript(l => {
+      localStorage.setItem("cpfs-lang", JSON.stringify(l)); window.__said = []; let cur = null;
+      Object.defineProperty(window, "speechSynthesis", { value: { getVoices: () => [{ lang: { zh: "zh-CN", ms: "ms-MY" }[l] || "en-GB", name: "v" }], cancel() { cur = null; }, addEventListener() {},
+        speak(u) { cur = u; window.__said.push(u.text); setTimeout(() => { if (cur === u && u.onend) u.onend(); }, 400); } }, configurable: true });
+      window.SpeechSynthesisUtterance = function (t) { this.text = t; };
+    }, L);
+    const p = await c.newPage(); await p.goto(FILE + "#water"); await p.waitForTimeout(300);
+    const title = await p.evaluate(() => document.querySelector("#view-water h2").textContent);
+    await p.evaluate(() => document.querySelectorAll("#view-water li")[3].scrollIntoView({ block: "center" })); await p.waitForTimeout(150);
+    await p.click("#listenBtn"); await p.waitForTimeout(150);
+    const startsOnScreen = await p.evaluate(t => __said[0] !== t && !!document.querySelector("#view-water .reading"), title);
+    const last = p.locator("#view-water .farm li[data-t]").last(); await last.scrollIntoViewIfNeeded(); await p.evaluate(() => __said.length = 0);
+    const bx = await last.boundingBox(); await p.mouse.click(bx.x + bx.width - 10, bx.y + 6); await p.waitForTimeout(150);
+    const jumped = await p.evaluate(() => { const l = [...document.querySelectorAll("#view-water .farm li[data-t]")].pop(); return !!__said[0] && l.classList.contains("reading"); });
+    await p.click("#listenBtn"); await p.evaluate(() => scrollTo(0, 0)); await p.waitForTimeout(150); await p.evaluate(() => __said.length = 0);
+    await p.click("#listenBtn"); await p.waitForTimeout(150);
+    const resumedTop = await p.evaluate(t => __said[0] === t, title);
+    check(`${L} read aloud follows the reader (start on screen, tap to jump, resume from the screen)`, startsOnScreen && jumped && resumedTop, JSON.stringify({ startsOnScreen, jumped, resumedTop }));
+    await c.close();
+  }
+
+  /* every page opens at its top: no page name may also be an element id, or the browser jumps to that element */
+  {
+    const p = await page(b, "en", "start");
+    const clash = await p.evaluate(() => [...document.querySelectorAll("section.view")].map(s => s.id.slice(5)).filter(v => document.getElementById(v)));
+    await p.evaluate(() => location.hash = "quiz"); await p.waitForTimeout(250);
+    check("pages open at their top (quiz included)", !clash.length && (await p.evaluate(() => scrollY)) < 5, clash.join(","));
+    await p.context().close();
+  }
+
   /* a double tap on Next moves one lesson, not two, and the page cannot be double-tap zoomed */
   {
     const p = await page(b, "en", "water");
@@ -267,7 +301,7 @@ const views = p => p.evaluate(() => [...document.querySelectorAll("section.view"
   let p = await page(b, "en", "quiz", { seed: { "cpfs-quiz2": [0, 1, null, 1, 0] } });
   const saved = await p.evaluate(() => JSON.parse(localStorage.getItem("cpfs-quiz3") || "{}"));
   check("quiz: old answers migrate, question 4 cleared", saved.q1 === 0 && saved.q2 === 1 && saved.q5 === 0 && !("q4b" in saved), JSON.stringify(saved));
-  const qn = await p.$$eval("#quiz .q", e => e.length);
+  const qn = await p.$$eval("#quiz-list .q", e => e.length);
   check("quiz: every question renders", qn === PACK("en").j.quiz.items.length, qn);
   await p.context().close();
 
