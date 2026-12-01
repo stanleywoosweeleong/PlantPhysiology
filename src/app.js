@@ -729,7 +729,7 @@ addEventListener("afterprint",()=>{printOpened.forEach(d=>d.open=false);printOpe
 
 /* ---------- glossary words in the lessons: the first mention of each word in a lesson gets a dotted link;
    tapping it shows the meaning in a small card, with a way into the glossary and back ---------- */
-let glMatch=null,glMatchLang=null,pendingGloss=null,gpopKey=null;
+let glMatch=null,glMatchLang=null,pendingGloss=null,gpopKey=null,gpopFrom=null;
 const reEsc=t=>t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
 function glMatchers(){
   if(glMatchLang===lang)return glMatch;
@@ -764,9 +764,13 @@ function openGpop(k,from){
   $("gpop-d").innerHTML=cites(d);$("gpop-go").textContent="→ "+S.gloss.open;$("gpop-x").setAttribute("aria-label",S.gloss.close);
   $("gpop").hidden=false;wireCites();$("gpop-x").focus({preventScroll:true});$("gpop").dataset.from=from||"";
 }
-function closeGpop(){if($("gpop").hidden)return;$("gpop").hidden=true;const a=document.querySelector(`a.gw[data-g="${gpopKey}"]`);if(a)a.focus({preventScroll:true});}
+/* closing the card puts focus back on the very word that opened it (or the same word in the lesson on screen) */
+function closeGpop(){if($("gpop").hidden)return;$("gpop").hidden=true;
+  let a=gpopFrom&&gpopFrom.isConnected&&gpopFrom.offsetParent!==null?gpopFrom:null;
+  if(!a)a=document.querySelector(`.view:not([hidden]) a.gw[data-g="${gpopKey}"]`);
+  if(a)a.focus({preventScroll:true});gpopFrom=null;}
 document.addEventListener("click",e=>{const a=e.target.closest("a.gw");
-  if(a){e.preventDefault();openGpop(a.dataset.g);return;}
+  if(a){e.preventDefault();gpopFrom=a;openGpop(a.dataset.g);return;}
   if(!$("gpop").hidden&&!e.target.closest("#gpop"))closeGpop();});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeGpop();});
 $("gpop-x").onclick=closeGpop;

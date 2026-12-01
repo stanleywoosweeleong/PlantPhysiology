@@ -45,6 +45,17 @@ const srv = http.createServer((q, r) => {
   check("Refresh loads the new page", !!(await p.$("#__new")));
   check("…and the toast is gone", !(await toast()));
 
+  /* the service worker itself changes along with the app: the browser installs the new worker on its own
+     (no "check" from the page). The page must still be told a new version is ready. */
+  const swf = path.join(ROOT, "sw.js");
+  fs.writeFileSync(swf, fs.readFileSync(swf, "utf8") + "\n/* changed */\n");
+  fs.writeFileSync(idx, fs.readFileSync(idx, "utf8").replace("</body>", "<i id=\"__new2\"></i></body>"));
+  await p.evaluate(() => navigator.serviceWorker.getRegistration().then(r => r && r.update()));
+  const shown2 = await p.waitForSelector(`${TOAST}:not([hidden])`, { timeout: 8000 }).then(() => true, () => false);
+  check("service worker and app changed: toast still appears", shown2);
+  if (shown2) { await Promise.all([p.waitForNavigation(), p.evaluate(s => document.querySelector(s).click(), REFRESH)]); await p.waitForTimeout(1000); }
+  check("…and Refresh loads that version", !!(await p.$("#__new2")));
+
   fail = true; await p.reload(); await p.waitForTimeout(800);
   check("server returns 503: app still loads", !(await p.evaluate(() => document.body.innerText.includes("ERROR PAGE"))) && !!(await p.$("#__new")));
   await c.setOffline(true); await p.reload().catch(() => {});

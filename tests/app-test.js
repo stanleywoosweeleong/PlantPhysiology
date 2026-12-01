@@ -218,6 +218,20 @@ const views = p => p.evaluate(() => [...document.querySelectorAll("section.view"
     await c.close();
   }
 
+  /* closing the glossary card returns keyboard focus to the word that opened it */
+  {
+    const p = await page(b, "en", "water");
+    for (const how of ["Escape", "close button"]) {
+      const link = p.locator('#view-water a.gw[data-g="xylem"]');
+      await link.focus(); await link.press("Enter"); await p.waitForTimeout(150);
+      if (how === "Escape") await p.keyboard.press("Escape"); else await p.click("#gpop-x");
+      await p.waitForTimeout(100);
+      const back = await p.evaluate(() => { const a = document.activeElement; return a && a.matches("a.gw") && a.dataset.g === "xylem" && !!a.closest("#view-water"); });
+      check(`glossary card closed with ${how}: focus returns to the word in the Water lesson`, back);
+    }
+    await p.context().close();
+  }
+
   /* a double tap on Next moves one lesson, not two, and the page cannot be double-tap zoomed */
   {
     const p = await page(b, "en", "water");

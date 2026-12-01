@@ -59,10 +59,29 @@ function refreshShell(){
   });
 }
 
+/* A new worker can find a changed index.html while installing (when sw.js itself
+   changed). That fact must outlive the install step, or the page's later "check"
+   sees nothing new and never offers a reload. It is kept as a marker entry in the
+   cache, announced once the worker is active, then removed. */
+var PENDING = "./__update-pending";
+function markPending(){ return caches.open(CACHE).then(function(c){ return c.put(PENDING, new Response("1")); }); }
+function takePending(){
+  return caches.open(CACHE).then(function(c){
+    return c.match(PENDING).then(function(hit){ return hit ? c.delete(PENDING).then(function(){ return true; }) : false; });
+  });
+}
+function tellWindows(){
+  return self.clients.matchAll({ type: "window", includeUncontrolled: true }).then(function(list){
+    list.forEach(function(c){ c.postMessage("updated"); });
+  });
+}
+
 /* install: precache, then take over at once. Safe because the cache name is
    stable — a new worker never strands an open page on a deleted cache. */
 self.addEventListener("install", function(e){
-  e.waitUntil(refreshShell().then(function(){ return self.skipWaiting(); }));
+  e.waitUntil(refreshShell().then(function(changed){
+    return changed ? markPending() : null;
+  }).then(function(){ return self.skipWaiting(); }));
 });
 
 /* activate: delete only THIS app's other caches (e.g. old versioned ones).
@@ -75,6 +94,7 @@ self.addEventListener("activate", function(e){
         return (k.indexOf(CACHE_PREFIX) === 0 && k !== CACHE) ? caches.delete(k) : null;
       }));
     }).then(function(){ return self.clients.claim(); })
+      .then(takePending).then(function(pending){ return pending ? tellWindows() : null; })
   );
 });
 
@@ -126,11 +146,8 @@ self.addEventListener("fetch", function(e){
 self.addEventListener("message", function(e){
   if (e.data !== "check") return;
   e.waitUntil(
-    refreshShell().then(function(changed){
-      if (!changed) return;
-      return self.clients.matchAll({ type: "window" }).then(function(list){
-        list.forEach(function(c){ c.postMessage("updated"); });
-      });
+    Promise.all([refreshShell(), takePending()]).then(function(r){
+      if (r[0] || r[1]) return tellWindows();
     })
   );
 });
