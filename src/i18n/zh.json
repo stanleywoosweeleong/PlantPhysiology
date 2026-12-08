@@ -219,6 +219,7 @@
    "version": "版本 {id} · 内容最后更新于 {date}",
    "guide": "教师指南",
    "guideNote": "（在 GitHub 上打开，英文版）",
+   "moreApps": "更多应用：",
    "forTeachers": "给老师：",
    "labels": {
     "stars": "已完成的任务",

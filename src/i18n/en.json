@@ -219,6 +219,7 @@
    "version": "Version {id} · content last updated {date}",
    "guide": "Teacher's guide",
    "guideNote": "(opens on GitHub, in English)",
+   "moreApps": "More apps: ",
    "forTeachers": "For teachers:",
    "labels": {
     "stars": "Missions completed",

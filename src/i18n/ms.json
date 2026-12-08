@@ -219,6 +219,7 @@
    "version": "Versi {id} · kandungan dikemas kini pada {date}",
    "guide": "Panduan guru",
    "guideNote": "(dibuka di GitHub, dalam bahasa Inggeris)",
+   "moreApps": "Lagi aplikasi: ",
    "forTeachers": "Untuk guru:",
    "labels": {
     "stars": "Misi yang selesai",

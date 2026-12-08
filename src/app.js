@@ -1646,7 +1646,7 @@ function applyLang(){
   $("ps-seg").setAttribute("aria-label",LB.cropType);$("sym-seg").setAttribute("aria-label",LB.symWhere);$("hor-seg").setAttribute("aria-label",LB.practice);
   paintSize();
   $("tg-lbl").textContent=S.ui.forTeachers;$("tg-link").textContent=S.ui.guide;$("tg-note").textContent=S.ui.guideNote;
-  $("ab-title").textContent=S.ui.aboutTitle;$("ab-guide").textContent=S.ui.guide;$("ab-note").textContent=S.ui.guideNote;
+  $("ab-title").textContent=S.ui.aboutTitle;$("ab-guide").textContent=S.ui.guide;$("ab-note").textContent=S.ui.guideNote;$("ab-more").textContent=S.ui.moreApps;
   $("ab-ver").textContent=fill(S.ui.version,{id:BUILD.id,date:new Intl.DateTimeFormat(lang==="zh"?"zh-CN":lang==="ms"?"ms-MY":"en-GB",{dateStyle:"long"}).format(new Date(BUILD.date+"T00:00:00"))});
   $("uptoastmsg").textContent=S.ui.update;$("uptoastgo").textContent=S.ui.refresh;
   $("installBtn").textContent=S.ui.install;$("iosHint").textContent=S.ui.iosHint;

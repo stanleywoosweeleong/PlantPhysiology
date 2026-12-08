@@ -62,7 +62,7 @@ body = f"{template.rstrip()}\n\n<script>\nconst PACKS={data};\nconst BUILD={buil
 head = (
     '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
     '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
-    '<meta name="description" content="Plant science lessons for farmers, with interactive tools, in English, Chinese and Malay. Works offline.">\n'
+    '<meta name="description" content="Plant science lessons for farmers, with interactive tools, in English, Chinese and Malay. Works offline. By Woo Brothers.">\n'
     '<meta name="theme-color" content="#266b22" media="(prefers-color-scheme: light)">\n'
     '<meta name="theme-color" content="#172014" media="(prefers-color-scheme: dark)">\n'
     # link previews (WhatsApp, Telegram, Facebook): title, description and a 1200x630 picture
