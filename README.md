@@ -50,6 +50,14 @@ The read-aloud player is written up as a reusable skill in `skills/web-read-alou
 `skills/web-read-aloud.skill` is the same folder packaged for upload as a Claude skill.
 Run its tests with `node skills/web-read-aloud/assets/read-aloud-test.js`.
 
+## Reusable skill: share box
+
+Every app's standard share box (QR code, link, WhatsApp, Copy, and the "More apps: Woo Brothers ·
+woobrothers.my" link that sends visitors and search ranking to woobrothers.my) is written up in
+`skills/app-share-box/` (rules, QR script, demo page, checker and pitfalls).
+`skills/app-share-box.skill` is the same folder packaged for upload as a Claude skill.
+Check an app with `node skills/app-share-box/assets/share-box-test.js <url-or-file>`.
+
 ## Fonts and version
 
 The live site uses its own copies of Fredoka and Source Sans 3 in `fonts/` (SIL Open Font License, see the `OFL-*.txt` files there), cached for offline use. `build.py` stamps a short content id and the date the content last changed into the app (`src/build-stamp.json`); the Sources page shows them.

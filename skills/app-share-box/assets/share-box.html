@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Share box demo</title>
+<meta name="description" content="A demo of the Woo Brothers share box. By Woo Brothers.">
+<style>
+/* Copy these rules; rename the colour variables to the app's own. */
+:root{--bg:#EFF0E8;--surface:#FBFAF5;--ink:#18201A;--muted:#4B564C;--line:#D3DACD;--accent:#12704A;--wa:#1FA855}
+body{margin:0;font:16px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+.top{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;background:var(--surface);border-bottom:1px solid var(--line)}
+.top select,.top button{font:inherit;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+main{max-width:640px;margin:24px auto;padding:0 16px}
+
+.sheet{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.45);display:grid;align-items:end;justify-items:center}
+.sheet[hidden]{display:none}
+.sheet-card{position:relative;width:min(440px,100%);background:var(--surface);border-radius:20px 20px 0 0;padding:20px 20px calc(20px + env(safe-area-inset-bottom,0px));display:grid;justify-items:center;gap:10px;text-align:center}
+@media (min-width:600px){.sheet{align-items:center}.sheet-card{border-radius:20px}}
+.sheet-x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);font-size:1.4rem;color:var(--ink)}
+.sheet-card h2{margin:4px 0 0;font-size:1.2rem}
+/* The QR always sits on pure white, whatever the theme, or phones may not scan it. */
+.qr-box{background:#fff;padding:12px;border-radius:16px;width:min(232px,66vw);box-shadow:0 0 0 1px var(--line)}
+.qr-box svg{display:block;width:100%;height:auto}
+.hint{margin:0;color:var(--muted);font-size:.92rem}
+.share-url{margin:0;width:100%;box-sizing:border-box;padding:8px 10px;border-radius:10px;background:var(--bg);font:600 .85rem ui-monospace,monospace;overflow-wrap:anywhere;user-select:all}
+.share-actions{display:grid;gap:8px;width:100%}
+.btn-wa,.btn-sec{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:12px;font:700 1rem system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.btn-wa{background:var(--wa);color:#fff;border:0}
+.btn-sec{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.share-status{margin:0;min-height:1.4em;font-size:.9rem;color:var(--accent)}.share-status.err{color:#B3261E}
+/* More apps: Woo Brothers · woobrothers.my — an ordinary link, in the app's link colour */
+.wb-row{margin:4px 0 0;color:var(--muted);font-size:.92rem}
+.wb-link{font-weight:700;color:var(--accent)}
+</style>
+</head>
+<body>
+<header class="top">
+  <select id="lang" aria-label="Language"><option value="en">English</option><option value="zh">中文</option><option value="ms">Bahasa Melayu</option></select>
+  <button type="button" id="shareBtn" aria-haspopup="dialog" data-t="share">Share</button>
+</header>
+<main><p data-t="body">Tap Share to see the share box.</p></main>
+
+<div id="shareDlg" class="sheet" role="dialog" aria-modal="true" aria-labelledby="shareTitle" hidden>
+  <div class="sheet-card">
+    <button type="button" class="sheet-x" id="shareClose" aria-label="Close">×</button>
+    <h2 id="shareTitle" data-t="title">Share this app</h2>
+    <!-- make_qr.py fills this in at build time -->
+    <div class="qr-box"><!--QR--><!--/QR--></div>
+    <p class="hint" data-t="hint">Scan this code with a phone camera to open the app.</p>
+    <p id="shareUrl" class="share-url" tabindex="0" data-noi18n translate="no"></p>
+    <div class="share-actions">
+      <a id="shareWa" class="btn-wa" href="https://wa.me/" target="_blank" rel="noopener" data-t="wa">Share on WhatsApp</a>
+      <button type="button" id="shareCopy" class="btn-sec" data-t="copy">Copy link</button>
+      <button type="button" id="shareMore" class="btn-sec" hidden data-t="more">More…</button>
+    </div>
+    <p id="shareStatus" class="share-status" role="status" aria-live="polite"></p>
+    <!-- Woo Brothers standard: a plain link in the HTML, no nofollow, link text never translated -->
+    <p class="wb-row"><span class="wb-more" data-t="moreApps">More apps:</span> <a class="wb-link" href="https://woobrothers.my/" data-noi18n translate="no">Woo Brothers · woobrothers.my</a></p>
+  </div>
+</div>
+
+<script>
+const APP_URL='https://example.github.io/myapp/';
+const T={
+  en:{share:'Share',body:'Tap Share to see the share box.',title:'Share this app',hint:'Scan this code with a phone camera to open the app.',wa:'Share on WhatsApp',copy:'Copy link',more:'More…',moreApps:'More apps:',
+      msg:'My App: what it does for farmers, in one sentence.',copied:'Link copied',nocopy:"Couldn't copy automatically. The link is selected; copy it from there."},
+  zh:{share:'分享',body:'点“分享”查看分享框。',title:'分享这个应用',hint:'用手机相机扫描二维码即可打开应用。',wa:'通过 WhatsApp 分享',copy:'复制链接',more:'更多…',moreApps:'更多应用：',
+      msg:'我的应用：一句话说明它帮农友做什么。',copied:'链接已复制',nocopy:'无法自动复制。链接已选中，请手动复制。'},
+  ms:{share:'Kongsi',body:'Tekan Kongsi untuk melihat kotak kongsi.',title:'Kongsi aplikasi ini',hint:'Imbas kod ini dengan kamera telefon untuk membuka aplikasi.',wa:'Kongsi di WhatsApp',copy:'Salin pautan',more:'Lagi…',moreApps:'Lagi aplikasi:',
+      msg:'Aplikasi Saya: satu ayat tentang apa yang dibantunya untuk petani.',copied:'Pautan disalin',nocopy:'Tidak dapat menyalin secara automatik. Pautan sudah dipilih; salin dari situ.'}};
+let L='en';
+function setLang(l){L=T[l]?l:'en';document.documentElement.lang=L==='zh'?'zh-Hans':L;
+  document.querySelectorAll('[data-t]').forEach(e=>{const v=T[L][e.dataset.t];if(v!=null)e.textContent=v});
+  /* a full-width Chinese colon carries its own space; English and Malay keep one */
+  const wb=document.querySelector('.wb-more');if(wb&&wb.nextSibling&&wb.nextSibling.nodeType===3)wb.nextSibling.textContent=L==='zh'?'':' '}
+document.getElementById('lang').addEventListener('change',e=>setLang(e.target.value));
+
+const dlg=document.getElementById('shareDlg'),url=document.getElementById('shareUrl'),status=document.getElementById('shareStatus');
+url.textContent=APP_URL;let back=null;
+const page=()=>[document.querySelector('header'),document.querySelector('main')];
+function say(m,err){status.classList.toggle('err',!!err);status.textContent=m}
+function openShare(){back=document.activeElement;
+  document.getElementById('shareWa').href='https://wa.me/?text='+encodeURIComponent(T[L].msg+' '+APP_URL);
+  let native=false;try{native=!!navigator.share&&window.top===window}catch(e){}
+  document.getElementById('shareMore').hidden=!native;say('');
+  page().forEach(e=>e.inert=true);dlg.hidden=false;setTimeout(()=>document.getElementById('shareClose').focus(),30)}
+function closeShare(){dlg.hidden=true;page().forEach(e=>e.inert=false);if(back&&back.focus)back.focus()}
+document.getElementById('shareBtn').addEventListener('click',openShare);
+document.getElementById('shareClose').addEventListener('click',closeShare);
+dlg.addEventListener('click',e=>{if(e.target===dlg)closeShare()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!dlg.hidden)closeShare()});
+document.getElementById('shareCopy').addEventListener('click',()=>{
+  const fallback=()=>{url.focus();const r=document.createRange();r.selectNodeContents(url);const s=getSelection();s.removeAllRanges();s.addRange(r);
+    let ok=false;try{ok=document.execCommand('copy')}catch(e){}say(ok?T[L].copied:T[L].nocopy,!ok)};
+  try{navigator.clipboard.writeText(APP_URL).then(()=>say(T[L].copied),fallback)}catch(e){fallback()}});
+document.getElementById('shareMore').addEventListener('click',()=>{navigator.share({title:document.title,text:T[L].msg,url:APP_URL}).catch(()=>{})});
+setLang('en');
+</script>
+</body>
+</html>
