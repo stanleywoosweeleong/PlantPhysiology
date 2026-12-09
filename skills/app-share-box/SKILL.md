@@ -25,10 +25,10 @@ Files in this skill:
 | # | Part | Rules |
 |---|---|---|
 | 1 | **QR code** | Opens the app's public address. Generated offline at build time (`make_qr.py`), embedded as inline SVG so it works with no network. Never an external QR service. Always **pure white** behind it (`#fff`), even in paper-white or dark themes, or phones may not scan it. |
-| 2 | **App address** as text | Shown in full, selectable, `data-noi18n` (never translated). |
-| 3 | **Share on WhatsApp** | A real `<a href="https://wa.me/?text=...">` with `target="_blank" rel="noopener"`. The text is one translated sentence about the app, then a space, then the address. Set the `href` when the box opens, so it uses the current language. |
-| 4 | **Copy link** (and **More…**) | Copy uses `navigator.clipboard.writeText`; if that fails, select the address text and try `document.execCommand('copy')`; if that fails too, say "the link is selected, copy it from there". Show the result in a `role="status"` line. Show a **More…** button for `navigator.share` only when it exists and the page is not in an iframe. |
-| 5 | **More apps: Woo Brothers · woobrothers.my** | See the next section. This line is **not optional**. |
+| 2 | **More apps: Woo Brothers · woobrothers.my** | See the next section. This line is **not optional**. Put it **right under the QR code** (after its one-line "scan this" hint), above the address and buttons, so it is on screen without scrolling on every phone. |
+| 3 | **App address** as text | Shown in full, selectable, `data-noi18n` (never translated). |
+| 4 | **Share on WhatsApp** | A real `<a href="https://wa.me/?text=...">` with `target="_blank" rel="noopener"`. The text is one translated sentence about the app, then a space, then the address. Set the `href` when the box opens, so it uses the current language. |
+| 5 | **Copy link** (and **More…**) | Copy uses `navigator.clipboard.writeText`; if that fails, select the address text and try `document.execCommand('copy')`; if that fails too, say "the link is selected, copy it from there". Show the result in a `role="status"` line. Show a **More…** button for `navigator.share` only when it exists and the page is not in an iframe. |
 
 ## The woobrothers.my link: exact rules
 

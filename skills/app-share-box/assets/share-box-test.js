@@ -40,7 +40,7 @@ let fails=0;const ok=(c,m)=>{console.log((c?'PASS ':'FAIL ')+m);if(!c)fails++};
       const inBox=box?links.filter(x=>box.contains(x)):[];
       const wa=document.querySelector('a[href^="https://wa.me/"]');
       return{texts:links.map(x=>x.textContent.trim()),inBox:inBox.length,visible:inBox.some(x=>!!x.offsetParent),
-        row:inBox[0]?inBox[0].parentElement.textContent.trim():'',oneLine:inBox.every(x=>x.getClientRects().length===1),qr:!!document.querySelector(QR),wa:wa?decodeURIComponent(wa.href):'',
+        row:inBox[0]?inBox[0].parentElement.textContent.trim():'',above:!!(inBox[0]&&wa&&(inBox[0].compareDocumentPosition(wa)&Node.DOCUMENT_POSITION_FOLLOWING)),oneLine:inBox.every(x=>x.getClientRects().length===1),qr:!!document.querySelector(QR),wa:wa?decodeURIComponent(wa.href):'',
         copy:[...document.querySelectorAll('button')].some(x=>/copy|复制|複製|salin/i.test(x.textContent)),
         over:document.documentElement.scrollWidth>innerWidth}},{WB,QR});
     ok(r.qr,tag+'QR code present');
@@ -48,6 +48,7 @@ let fails=0;const ok=(c,m)=>{console.log((c?'PASS ':'FAIL ')+m);if(!c)fails++};
     ok(r.copy,tag+'Copy link button present');
     ok(r.inBox>0&&r.visible,tag+'Woo Brothers link visible in the share box');
     ok(r.texts.every(t=>t===TEXT),tag+'link text not translated');
+    ok(r.above,tag+'link placed above the WhatsApp and Copy buttons (on screen without scrolling)');
     ok(r.oneLine,tag+'link not split across two lines (white-space:nowrap)');
     ok(r.row.length>TEXT.length,tag+`a "More apps" label before the link: "${r.row}"`);
     ok(!r.over,tag+'no sideways scrolling at 390 px');

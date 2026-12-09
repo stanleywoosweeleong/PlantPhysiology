@@ -46,3 +46,7 @@
     bottom. Fix: `white-space:nowrap` on the link, so the label wraps and the link stays whole;
     and give a scrolling sheet `max-height:92dvh` (after `92vh` as a fallback), because on
     iPhone `vh` counts the space behind Safari's toolbar and the last line falls off screen.
+
+13. **The link at the bottom of the sheet.** Placed after the buttons, it sat below the fold on an
+    iPhone once Safari's bars and the More… button took their space, so nobody saw it. Fix: put
+    it right under the QR code and its hint, above the address and buttons.
