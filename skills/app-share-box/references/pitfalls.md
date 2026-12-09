@@ -40,3 +40,9 @@
 11. **"The change isn't showing."** Installed PWAs open their saved copy first. The new version
     appears after the app's "new version is ready" prompt or a full close and reopen. Check the
     live HTML (`curl -s <url> | grep woobrothers`) before assuming the change did not publish.
+
+12. **The link split in two on a phone.** In the Chinese share sheet on an iPhone the link broke
+    after "Woo Brothers ·", leaving "woobrothers.my" alone on the next line, half hidden at the
+    bottom. Fix: `white-space:nowrap` on the link, so the label wraps and the link stays whole;
+    and give a scrolling sheet `max-height:92dvh` (after `92vh` as a fallback), because on
+    iPhone `vh` counts the space behind Safari's toolbar and the last line falls off screen.
