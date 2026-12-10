@@ -61,3 +61,6 @@ Check an app with `node skills/app-share-box/assets/share-box-test.js <url-or-fi
 ## Fonts and version
 
 The live site uses its own copies of Fredoka and Source Sans 3 in `fonts/` (SIL Open Font License, see the `OFL-*.txt` files there), cached for offline use. `build.py` stamps a short content id and the date the content last changed into the app (`src/build-stamp.json`); the Sources page shows them.
+
+## Sharing an address with other apps
+This app lives on stanleywoosweeleong.github.io beside other apps (Soil Recovery, Wood Vinegar). To keep their icons and files apart: the manifest has its own `"id": "/PlantPhysiology/"`, icon files carry the app's name (`icons/plant-physiology-*.png`), and the service worker handles only requests inside `/PlantPhysiology/` and reads only its own cache (`crop-physiology-shell`).

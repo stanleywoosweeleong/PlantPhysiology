@@ -191,7 +191,7 @@ const views = p => p.evaluate(() => [...document.querySelectorAll("section.view"
     const html = fs.readFileSync(path.resolve(process.argv[2] || "index.html"), "utf8");
     const img = (html.match(/property="og:image" content="([^"]+)"/) || [])[1] || "";
     check("link-preview tags present (title, description, 1200x630 picture)", /og:title/.test(html) && /og:description/.test(html) &&
-      img.endsWith("icons/og-image.png") && fs.existsSync(path.join(ROOT, "icons/og-image.png")));
+      img.endsWith("icons/plant-physiology-og-image.png") && fs.existsSync(path.join(ROOT, "icons/plant-physiology-og-image.png")));
     const p = await page(b, "zh", "germination", { http: true });
     const href = await p.getAttribute("#view-germination .lshare", "href");
     check("each lesson has a WhatsApp link to itself", decodeURIComponent(href).includes("#germination") && (await p.$$eval(".lshare", e => e.length)) === 9);

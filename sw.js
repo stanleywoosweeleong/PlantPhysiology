@@ -13,15 +13,16 @@
 var CACHE_PREFIX = "crop-physiology-";        /* unique to THIS app — see activate */
 var CACHE = "crop-physiology-shell";          /* fixed name; never changes between deploys */
 var INDEX = "./index.html";
+var SCOPE = new URL("./", self.location.href).pathname;   /* e.g. /PlantPhysiology/ */
 
 var SHELL = [
   INDEX,
   "./manifest.webmanifest",
-  "./icons/icon-192.png",
-  "./icons/icon-512.png",
-  "./icons/icon-maskable-512.png",
-  "./icons/apple-touch-icon.png",
-  "./icons/favicon-64.png",
+  "./icons/plant-physiology-icon-192.png",
+  "./icons/plant-physiology-icon-512.png",
+  "./icons/plant-physiology-icon-maskable-512.png",
+  "./icons/plant-physiology-apple-touch-icon.png",
+  "./icons/plant-physiology-favicon-64.png",
   "./fonts/fredoka-latin.woff2",
   "./fonts/source-sans-3-latin.woff2"
 ];
@@ -99,9 +100,66 @@ self.addEventListener("activate", function(e){
 });
 
 /* fetch:
-   - navigations  → the cached app, instantly; network only if nothing is cached
-   - same-origin  → cache first, then network, and cache what comes back
-   - cross-origin → left alone (API calls etc. are the page's business)
+   - the app's own address → the cached app, instantly; network only if nothing is cached
+   - other pages in this folder → network first, this app's cache when offline
+   - files in this folder → this app's cache first, then network, and cache what comes back
+   - anything outside this folder (other apps on the same github.io address) or
+     on another site → left alone; only this app's own cache is ever read
+   Freshness is handled by the "check" message, not here. */
+function fromCache(req){
+  return caches.open(CACHE).then(function(c){ return c.match(req); });
+}
+
+/* A new worker can find a changed index.html while installing (when sw.js itself
+   changed). That fact must outlive the install step, or the page's later "check"
+   sees nothing new and never offers a reload. It is kept as a marker entry in the
+   cache, announced once the worker is active, then removed. */
+var PENDING = "./__update-pending";
+function markPending(){ return caches.open(CACHE).then(function(c){ return c.put(PENDING, new Response("1")); }); }
+function takePending(){
+  return caches.open(CACHE).then(function(c){
+    return c.match(PENDING).then(function(hit){ return hit ? c.delete(PENDING).then(function(){ return true; }) : false; });
+  });
+}
+function tellWindows(){
+  return self.clients.matchAll({ type: "window", includeUncontrolled: true }).then(function(list){
+    list.forEach(function(c){ c.postMessage("updated"); });
+  });
+}
+
+/* install: precache, then take over at once. Safe because the cache name is
+   stable — a new worker never strands an open page on a deleted cache. */
+self.addEventListener("install", function(e){
+  e.waitUntil(refreshShell().then(function(changed){
+    return changed ? markPending() : null;
+  }).then(function(){
+    // The app must be in the cache before this worker may take over: if index.html
+    // could not be fetched (first visit cut off), fail the install so the browser
+    // tries again on the next visit. An update that fails keeps the copy already cached.
+    return fromCache(INDEX).then(function(hit){ if (!hit) throw new Error("app not cached"); });
+  }).then(function(){ return self.skipWaiting(); }));
+});
+
+/* activate: delete only THIS app's other caches (e.g. old versioned ones).
+   Cache Storage is shared by the whole origin — on <user>.github.io that is
+   every project page — so never delete caches without our prefix. */
+self.addEventListener("activate", function(e){
+  e.waitUntil(
+    caches.keys().then(function(keys){
+      return Promise.all(keys.map(function(k){
+        return (k.indexOf(CACHE_PREFIX) === 0 && k !== CACHE) ? caches.delete(k) : null;
+      }));
+    }).then(function(){ return self.clients.claim(); })
+      .then(takePending).then(function(pending){ return pending ? tellWindows() : null; })
+  );
+});
+
+/* fetch:
+   - the app's own address → the cached app, instantly; network only if nothing is cached
+   - other pages in this folder → network first, this app's cache when offline
+   - files in this folder → this app's cache first, then network, and cache what comes back
+   - anything outside this folder (other apps on the same github.io address) or
+     on another site → left alone; only this app's own cache is ever read
    Freshness is handled by the "check" message, not here. */
 self.addEventListener("fetch", function(e){
   var req = e.request;
@@ -110,10 +168,22 @@ self.addEventListener("fetch", function(e){
   var url;
   try { url = new URL(req.url); } catch (err) { return; }
   if (url.origin !== self.location.origin) return;
+  // Every app on this github.io address shares the origin. Anything outside this
+  // app's own folder (another app's page, icon or manifest) is left alone: never
+  // answered from, or stored in, this app's cache.
+  if (url.pathname.indexOf(SCOPE) !== 0) return;
 
+  // Only the app's own address (the folder or index.html; the part after # never
+  // reaches here) is answered with the cached app. Any other page in the folder
+  // goes to the network, with the cache as an offline fallback.
+  var isApp = url.pathname === SCOPE || url.pathname === SCOPE + "index.html";
+  if (req.mode === "navigate" && !isApp){
+    e.respondWith(fetch(req).catch(function(){ return fromCache(req).then(function(hit){ return hit || Response.error(); }); }));
+    return;
+  }
   if (req.mode === "navigate"){
     e.respondWith(
-      caches.match(INDEX).then(function(hit){
+      fromCache(INDEX).then(function(hit){
         if (hit) return hit;
         return fetch(req).then(function(res){
           if (res.ok){
@@ -128,7 +198,7 @@ self.addEventListener("fetch", function(e){
   }
 
   e.respondWith(
-    caches.match(req).then(function(hit){
+    fromCache(req).then(function(hit){
       if (hit) return hit;
       return fetch(req).then(function(res){
         if (res && res.status === 200 && res.type === "basic"){

@@ -36,7 +36,7 @@ for(const l of ["en","zh","ms"]){const c=await b.newContext({viewport:{width:400
  for(const v of ["plant","light","water","nutrients","stress","quiz","sources"]){await p.goto(U+"#"+v).catch(()=>{});await p.waitForTimeout(150);}
  await p.goto(U+"#light");await p.click('#ty-seg button[data-i="2"]');
  check("offline: lessons and tools work",(await p.evaluate(()=>!document.getElementById("view-light").hidden&&document.querySelectorAll("#ty-svg *").length>10)));
- check("offline: icon loads",await p.evaluate(async()=>{const r=await fetch("icons/icon-192.png");return r.ok}));
+ check("offline: icon loads",await p.evaluate(async()=>{const r=await fetch("icons/plant-physiology-icon-192.png");return r.ok}));
  check("offline: no page errors",errs.length===0);if(errs.length)console.log(errs);
  await c.close();}
 await b.close();srv.close();process.exit(ok?0:1);})();
