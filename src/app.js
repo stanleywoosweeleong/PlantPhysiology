@@ -231,7 +231,8 @@ function paintDock(){
   $("prevBtn").setAttribute("aria-label",S.ui.back);$("prevBtn").title=S.ui.back;
   const nl=cur===0?S.ui.begin:S.ui.next;$("nextBtn").setAttribute("aria-label",nl);$("nextBtn").title=nl;$("nextBtn").classList.toggle("play",cur===0);
   $("whereLbl").textContent=(cur>=1&&cur<=NL?cur+". ":"")+S.views[cur][0];
-  $("whereBtn").setAttribute("aria-label",S.ui.menu+": "+(cur>=1&&cur<=NL?fill(S.ui.lessonOf,{n:cur})+", ":"")+S.views[cur][0]);
+  /* the spoken name starts with the words on the button (as WCAG 2.5.3 asks), so voice control can find it */
+  $("whereBtn").setAttribute("aria-label",$("whereLbl").textContent+" ("+(cur>=1&&cur<=NL?fill(S.ui.lessonOf,{n:cur})+", ":"")+S.ui.menu+")");
   /* each page has its own title (tab, recent-apps list, history): "5. Transport · Plant Physiology" */
   document.title=cur===0?H.brand:(cur>=1&&cur<=NL?cur+". ":"")+S.views[cur][0]+" · "+H.brand;
   paintListen();
