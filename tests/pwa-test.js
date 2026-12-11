@@ -37,6 +37,8 @@ for(const l of ["en","zh","ms"]){const c=await b.newContext({viewport:{width:400
  await p.goto(U+"#light");await p.click('#ty-seg button[data-i="2"]');
  check("offline: lessons and tools work",(await p.evaluate(()=>!document.getElementById("view-light").hidden&&document.querySelectorAll("#ty-svg *").length>10)));
  check("offline: icon loads",await p.evaluate(async()=>{const r=await fetch("icons/plant-physiology-icon-192.png");return r.ok}));
+ /* Chrome checks offline support by fetching the start address without a page visit */
+ check("offline: a plain request for the start address gets the app",await p.evaluate(async()=>{try{const r=await fetch("./");return r.ok&&/<html/i.test(await r.text())}catch(e){return false}}));
  check("offline: no page errors",errs.length===0);if(errs.length)console.log(errs);
  await c.close();}
 await b.close();srv.close();process.exit(ok?0:1);})();

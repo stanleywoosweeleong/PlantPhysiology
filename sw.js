@@ -176,12 +176,14 @@ self.addEventListener("fetch", function(e){
   // Only the app's own address (the folder or index.html; the part after # never
   // reaches here) is answered with the cached app. Any other page in the folder
   // goes to the network, with the cache as an offline fallback.
+  // Chrome checks offline support by asking for the start address without it being a page
+  // visit, so the app's own address is answered with the cached app for any kind of request.
   var isApp = url.pathname === SCOPE || url.pathname === SCOPE + "index.html";
   if (req.mode === "navigate" && !isApp){
     e.respondWith(fetch(req).catch(function(){ return fromCache(req).then(function(hit){ return hit || Response.error(); }); }));
     return;
   }
-  if (req.mode === "navigate"){
+  if (isApp){
     e.respondWith(
       fromCache(INDEX).then(function(hit){
         if (hit) return hit;
@@ -192,7 +194,7 @@ self.addEventListener("fetch", function(e){
           }
           return res;
         });
-      })
+      }).catch(function(){ return Response.error(); })
     );
     return;
   }
@@ -207,7 +209,7 @@ self.addEventListener("fetch", function(e){
         }
         return res;
       });
-    })
+    }).catch(function(){ return Response.error(); })
   );
 });
 
