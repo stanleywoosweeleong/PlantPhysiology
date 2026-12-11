@@ -332,6 +332,21 @@ const views = p => p.evaluate(() => [...document.querySelectorAll("section.view"
     await p.context().close();
   }
 
+  /* update notice: two rows (message with ✕, then a full-width Refresh button), never squeezed */
+  for (const L of LANGS) for (const w of [360, 390]) {
+    const q = await page(b, L, "home"); await q.setViewportSize({ width: w, height: 850 });
+    const t = await q.evaluate(() => {
+      const box = document.getElementById("uptoast"); box.hidden = false;
+      const lines = e => { const r = document.createRange(); r.selectNodeContents(e); return new Set([...r.getClientRects()].map(x => Math.round(x.top))).size; };
+      const msg = document.getElementById("uptoastmsg"), go = document.getElementById("uptoastgo"), x = document.getElementById("uptoastx");
+      const R = box.getBoundingClientRect(), m = msg.getBoundingClientRect(), g = go.getBoundingClientRect(), xr = x.getBoundingClientRect();
+      return { msgLines: lines(msg), goLines: lines(go), below: g.top >= m.bottom - 1, wide: g.width >= R.width * 0.8,
+        xTap: Math.min(xr.width, xr.height) >= 44, inside: R.left >= 0 && R.right <= innerWidth };
+    });
+    check(`update notice in two rows (${L}, ${w}px)`, t.msgLines <= 2 && t.goLines === 1 && t.below && t.wide && t.xTap && t.inside, JSON.stringify(t));
+    await q.context().close();
+  }
+
   /* quiz: old saves migrate, question 4 cleared */
   let p = await page(b, "en", "quiz", { seed: { "cpfs-quiz2": [0, 1, null, 1, 0] } });
   const saved = await p.evaluate(() => JSON.parse(localStorage.getItem("cpfs-quiz3") || "{}"));
